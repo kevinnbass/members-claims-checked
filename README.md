@@ -27,5 +27,9 @@ Some folders hold a donations card instead of a claim check: what the member who
 - `murray_ai_needs_guardrails_post_dec17_2026/`: Senator Patty Murray's post of Dec. 17, 2026 saying AI needs guardrails. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `landsman_lutnick_testimony_disaster_post_dec17_2026/`: Rep. Greg Landsman's post of Dec. 17, 2026 calling Secretary Lutnick's testimony on Nvidia chips a disaster. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `ricketts_ai_chips_lutnick_post_dec17_2026/`: Senator Pete Ricketts's post of Dec. 17, 2026 on asking Secretary Lutnick about AI chips diverted to China. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side, and the ads beside it.
+- `mccormick_export_control_gaps_post_dec18_2026/`: Senator Dave McCormick's post of Dec. 18, 2026 on smuggling and gaps in the export controls. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `lieu_sacks_china_nvidia_chips_post_dec17_2026/`: Rep. Ted Lieu's post of Dec. 17, 2026 on David Sacks and China's demand for Nvidia chips. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `blunt_rochester_bis_hollowed_out_post_dec17_2026/`: Senator Lisa Blunt Rochester's post of Dec. 17, 2026 saying the administration hollowed out the export controls. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `harrigan_testing_advanced_ai_models_post_dec18_2026/`: Rep. Pat Harrigan's post of Dec. 18, 2026 on the capacity to test the most advanced AI models. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 
 Made by scripts and AI models; not checked by a person.
