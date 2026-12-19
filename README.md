@@ -42,5 +42,6 @@ Some folders hold a donations card instead of a claim check: what the member who
 - `liccardo_ai_safety_package_post_dec18_2026/`: Rep. Sam Liccardo's post of Dec. 18, 2026 calling for an AI safety package in January (a second card on him). A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `cramer_ai_chips_to_china_risks_post_dec18_2026/`: Senator Kevin Cramer's post of Dec. 18, 2026 on the national security risks of selling advanced AI chips to China (a second card on him). A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `khanna_pause_new_ai_model_development_post_dec19_2026/`: Rep. Ro Khanna's post of Dec. 19, 2026 calling for a pause of new AI model development. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `the_pause_talk_of_dec18_19_2026__a_resignation_post_and_three_members/`: references for a long text on the pause talk of Dec. 18 and 19, 2026 (Neel Nanda's resignation post; the posts of Senators Van Hollen and Sanders and Rep. Khanna; Amodei's essay; the two gifts cards). No new count.
 
 Made by scripts and AI models; not checked by a person.
