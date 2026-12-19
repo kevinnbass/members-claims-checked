@@ -12,5 +12,7 @@ Some folders hold a donations card instead of a claim check: what the member who
 - `krishnamoorthi_huang_investigation_post_dec18_2026/`: Rep. Raja Krishnamoorthi's post of Dec. 18, 2026 on Jensen Huang and the Justice Department. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `pat_ryan_ai_evaluation_office_post_dec18_2026/`: Rep. Pat Ryan's post of Dec. 18, 2026 on funding the office that evaluates frontier AI models. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `liccardo_ai_safety_post_dec18_2026/`: Rep. Sam Liccardo's post of Dec. 18, 2026 naming AI safety. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `hickenlooper_securing_ai_technologies_post_dec18_2026/`: Senator John Hickenlooper's post of Dec. 18, 2026 on securing AI technologies. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `hawley_ai_chatbots_bill_post_dec18_2026/`: Senator Josh Hawley's post of Dec. 18, 2026 asking Congress to pass his bill on AI chatbots. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side, and the TV time Public First Action bought under his name.
 
 Made by scripts and AI models; not checked by a person.
