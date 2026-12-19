@@ -1,0 +1,38 @@
+Excerpts of a saved news article
+Outlet: CNBC
+Headline: Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.
+By: Eamon Javers, Paige Tortorelli
+Date of the article: published Thu, Dec 3 2026, 6:00 AM EST; updated Thu, Dec 3 2026, 1:01 PM EST
+Address: https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html
+Date read (UTC): 2026-12-19T02:06:19Z (the .txt); 2026-12-19T02:06:08Z (the .html)
+sha256 of the whole saved .html (cnbc_20261203_nvidia_china_iran_satellite_attack.html): bda9c356398751b8b8c77f0c5654af539ec09cbded7970cfa93087601f0f07b9
+sha256 of the whole saved .txt (cnbc_20261203_nvidia_china_iran_satellite_attack.txt): 042c116391abfb95652c17a2cce5d56aa4e0a06a21aa11d5d834fba40cc1a249
+The whole saved copies stay in the project, not in this repository.
+Excerpts only: the passages this entry quotes or rests on, each with the sentence before and after it. The whole article is at the address above.
+A sentence before or after is given only where a passage needs it to be read (who speaks, what a pronoun refers to); otherwise it is left out to keep the excerpt small.
+
+[...]
+Key Points
+
+Nvidia chips were used to train the AI on a satellite that was later purchased by Iran, according to documents reviewed by CNBC.
+[...]
+Nvidia artificial intelligence chips were used to train an Iranian-owned Chinese satellite's AI that targeted U.S. military bases in the Middle East, according to documents reviewed by CNBC.
+[...]
+The satellite was built by China's Chang Guang Satellite Technology Co., and was sold to Iran's Revolutionary Guard.
+[...]
+The A800 chips were legal to sell in China during parts of 2022 and 2023 for commercial use, but were prohibited to export if the end user was a military entity. It isn't clear when the chips involved in training the satellite's AI were purchased.
+[...]
+In a statement to CNBC, Nvidia said that the A800 chip is a four-generation-old product that Nvidia has not sold since 2023, the year it was put under export controls. The chips were delivered to customers in China in compliance with U.S. export controls, the company said.
+[...]
+At a Senate banking committee hearing Thursday, after this story was first published, Sen. Jim Banks (R-Ind.) asked Nvidia CEO Jensen Huang about CNBC's reporting on Nvidia chips being used to train the AI for a satellite that was used against American troops. "How does that make you feel?" Banks asked. 
+
+"Terrible, sir," replied Huang.
+[...]
+It is possible that old chips are used in certain circumstances. They're available around the world, and so I don't know exactly how that happened.
+[...]
+In May, Chang Guang became one of four entities sanctioned by the State Department for providing satellite imagery that enabled Iran to launch military strikes against U.S. forces in the Middle East. The company was previously sanctioned by the Department of the Treasury in December 2023 for providing the Russian military with satellite imagery to support the invasion of Ukraine. 
+Leaked Iranian military documents obtained by the Financial Times in April show Iran's Revolutionary Guard bought a satellite known as TEE-01B from the Jilin-1 network in September 2024 after the Chinese had launched it into orbit. The FT found that Iranian military commanders tasked the satellite with monitoring key U.S. military sites, and captured images with it in March, both before and after Iranian drone and missile strikes on American bases in Saudi Arabia and Jordan.
+[...]
+According to a research paper authored by scientists at Chang Guang, the company developed an AI model called CGEarthEye to analyze images from the Jilin-1 satellite network. 
+That model was trained with 16 Nvidia A800 chips, Chinese researchers wrote in an academic paper titled, "CGEarthEye: A High-Resolution Remote Sensing Vision Foundation Model Based on the Jilin-1 Satellite Constellation."
+[...]

@@ -1,8 +1,8 @@
 quotation	saved_page	source	start	end	words	where
 post	fx_status_2133985896714145996.json	Sen. Elissa Slotkin on X, Dec. 18, 2026	75	277	We're seeing these chips used in Chinese satellites to target Americans in Iran. This is what happens when the President of the United States decides to enrich himself instead of protecting our country.	card text
-register	theregister_20221108_chipmakers_alter_products_china_ban.txt	The Register, Nov. 8, 2022 (Nvidia spokesperson)	3271	3343	The A800 meets the US government's clear test for reduced export control	card text
+register	theregister_20221108_chipmakers_alter_products_china_ban__excerpts.txt	The Register, Nov. 8, 2022 (Nvidia spokesperson)	1243	1315	The A800 meets the US government's clear test for reduced export control	card text
 k8a	sec_nvda_8k_20231023__heldcopy_ms-gf-origin-135.txt	NVIDIA Corporation, Form 8-K, Oct. 24, 2023	2089	2133	the United States Government informed NVIDIA	card text and crop
 k8b	sec_nvda_8k_20231023__heldcopy_ms-gf-origin-135.txt	NVIDIA Corporation, Form 8-K, Oct. 24, 2023	2526	2627	effective immediately, impacting shipments of the Company's A100, A800, H100, H800, and L40S products	card text and crop
-ft	irishtimes_20260415.txt	Financial Times, Apr. 15, 2026, as reprinted by The Irish Times	7370	7453	agreed to pay about Rmb250mn ($36.6mn) to acquire control over the satellite system	card text
+ft	irishtimes_20260415__excerpts.txt	Financial Times, Apr. 15, 2026, as reprinted by The Irish Times	2472	2555	agreed to pay about Rmb250mn ($36.6mn) to acquire control over the satellite system	card text
 paper	arxiv_2507.00356_pdftotext.txt	Chang Guang Satellite Technology, CGEarthEye, arXiv 2507.00356 (text layer of the PDF)	21896	21971	The experiment was conducted over 150 days using 16 NVIDIA A800 GPUs (80GB)	card text and crop
 gpu	arxiv_2507.00356_pdftotext.txt	Chang Guang Satellite Technology, CGEarthEye, arXiv 2507.00356 (text layer of the PDF)	22181	22217	GPU: 16× NVIDIA A800 GPU / 80GB VRAM	crop

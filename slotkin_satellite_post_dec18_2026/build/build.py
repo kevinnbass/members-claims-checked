@@ -3,7 +3,7 @@
 
   python3 -I build/build.py        (run build/pdf_words.py and build/render_8k.py SCRATCH first if record/page_images is empty)
 
-Reads record/pages (the saved pages), record/page_images (the paper's page 16 at 300 dpi with its text-layer word boxes; the
+Reads record/pages (the saved pages; news articles as excerpt files, <stem>__excerpts.txt), record/page_images (the paper's page 16 at 300 dpi with its text-layer word boxes; the
 saved Form 8-K drawn by a browser with the boxes of the quoted words) and build/fonts. Writes cards/card.png, cards/card.html,
 elements.tsv, crops.tsv, quotations.tsv, layout.tsv. A quotation not found letter for letter in its saved page (curly marks set
 straight, runs of spaces made one) stops the build (exit 2); a string under 70 px, a colour outside the table, a card over
@@ -40,8 +40,8 @@ SRC = {
           norm(json.load(open(page('fx_status_2133985896714145996.json'), encoding='utf-8'))['status']['text'])),
  'paper': ('Chang Guang Satellite Technology, CGEarthEye, arXiv 2507.00356 (text layer of the PDF)', 'arxiv_2507.00356_pdftotext.txt', None),
  '8k': ('NVIDIA Corporation, Form 8-K, Oct. 24, 2023', 'sec_nvda_8k_20231023__heldcopy_ms-gf-origin-135.txt', None),
- 'register': ('The Register, Nov. 8, 2022 (Nvidia spokesperson)', 'theregister_20221108_chipmakers_alter_products_china_ban.txt', None),
- 'ft': ('Financial Times, Apr. 15, 2026, as reprinted by The Irish Times', 'irishtimes_20260415.txt', None),
+ 'register': ('The Register, Nov. 8, 2022 (Nvidia spokesperson)', 'theregister_20221108_chipmakers_alter_products_china_ban__excerpts.txt', None),
+ 'ft': ('Financial Times, Apr. 15, 2026, as reprinted by The Irish Times', 'irishtimes_20260415__excerpts.txt', None),
 }
 for k, (lab, fn, txt) in list(SRC.items()):
     if txt is None: SRC[k] = (lab, fn, norm(open(page(fn), encoding='utf-8').read()))

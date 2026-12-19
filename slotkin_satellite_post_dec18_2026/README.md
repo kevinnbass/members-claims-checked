@@ -17,10 +17,10 @@ Two marked slices of the original pages stand under the line: page 16 of the pap
 
 Files
 - `elements.tsv`: every text element of the card, its kind, size, colour and box; a quotation carries its saved page and its offsets there.
-- `quotations.tsv`: every quotation, its saved page and offsets (curly marks set straight, runs of spaces made one).
+- `quotations.tsv`: every quotation, its saved page and offsets (curly marks set straight, runs of spaces made one; for a news article the page is its excerpt file).
 - `crops.tsv`: each page slice: the page picture, its pixel box, the boxes of the marked words, its scale and place on the card.
 - `layout.tsv`: rules, panel, bars and slices as drawn.
-- `record/`: the saved pages the card rests on (`record/pages`, listed with address, date read and sha256 in `record/sources.tsv`), the page pictures (`record/page_images`), and the checked chains `CHAIN_CHIPS.tsv`, `CLAIMS_CHIPS.tsv`, `CHAIN_IRAN.tsv`.
+- `record/`: the pages the card rests on (`record/pages`: the paper, the Form 8-K, the Federal Register rule and the post's saved record whole; the three news articles, CNBC, The Irish Times's reprint of the Financial Times and The Register, as excerpt files `<name>__excerpts.txt` that give each article's address and only the passages this entry quotes or rests on; all listed with address, date read and sha256 in `record/sources.tsv`), the page pictures (`record/page_images`), and the checked chains `CHAIN_CHIPS.tsv`, `CLAIMS_CHIPS.tsv`, `CHAIN_IRAN.tsv`.
 - `build/`: the scripts and the two type families with their licences (Inter, Newsreader; SIL Open Font License).
 - `views/`: the card at 1200, 430 and 390 px wide.
 - `LIMITS.md`: what this entry does not establish. `REPRODUCE.md`: how to draw it again.

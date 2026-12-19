@@ -1,0 +1,18 @@
+Excerpts of a saved news article
+Outlet: The Register
+Headline: Chipmakers cripple products to dodge US China ban
+By: Laura Dobberstein
+Date of the article: Tue 8 Nov 2022, 15:00 UTC
+Address: https://www.theregister.com/2022/11/08/chipmakers_alter_products_china_ban/
+Date read (UTC): 2026-12-19T02:08:33Z (the .txt); 2026-12-19T02:08:31Z (the .html)
+sha256 of the whole saved .html (theregister_20221108_chipmakers_alter_products_china_ban.html): 96ffb1ff667d5edaa6e9dcc3c4ad02053d0aed70be5db24f8a0108616af073e3
+sha256 of the whole saved .txt (theregister_20221108_chipmakers_alter_products_china_ban.txt): eb05dfaf281e7f52d3bb8a2c77d1378a7f60957c4bb680975ab3f96a0050f903
+The whole saved copies stay in the project, not in this repository.
+Excerpts only: the passages this entry quotes or rests on, each with the sentence before and after it. The whole article is at the address above.
+A sentence before or after is given only where a passage needs it to be read (who speaks, what a pronoun refers to); otherwise it is left out to keep the excerpt small.
+
+[...]
+An Nvidia spokesperson told The Reg:
+[...]
+The Nvidia A800 GPU, which went into production in Q3 2022, is another alternative product to the Nvidia A100 GPU for customers in China. The A800 meets the US government's clear test for reduced export control and cannot be programmed to exceed it.
+[...]

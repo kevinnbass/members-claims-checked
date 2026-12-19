@@ -12,7 +12,7 @@ e10	plain	The Commerce Department's export rule on advanced chips takes effect.	
 e11	date	2022					x	70	#141413	135	1332	306	1385
 e12	president	President Biden					b	70	#4a4843	135	1414	634	1466
 e13	plain	Nvidia's A800 for China goes into production. Nvidia, Nov. 2022:					r	70	#141413	695	1331	2639	1397
-e14	quotation	"The A800 meets the US government's clear test for reduced export control"	register	theregister_20221108_chipmakers_alter_products_china_ban.txt	3271	3343	r	70	#141413	695	1332	2862	1479
+e14	quotation	"The A800 meets the US government's clear test for reduced export control"	register	theregister_20221108_chipmakers_alter_products_china_ban__excerpts.txt	1243	1315	r	70	#141413	695	1332	2862	1479
 e15	date	Oct. 23, 2023					x	70	#141413	135	1529	569	1591
 e16	president	President Biden					b	70	#4a4843	135	1611	634	1663
 e17	plain	Nvidia's 8-K:					r	70	#141413	695	1528	1079	1581
@@ -22,7 +22,7 @@ e20	quotation	"effective immediately, impacting shipments of the Company's A100,
 e21	date	Sept. 2024					x	70	#141413	135	1809	492	1874
 e22	president	President Biden					b	70	#4a4843	135	1891	634	1943
 e23	plain	TEE-01B: Iran's Revolutionary Guard					r	70	#141413	695	1808	1787	1874
-e24	quotation	"agreed to pay about Rmb250mn ($36.6mn) to acquire control over the satellite system"	ft	irishtimes_20260415.txt	7370	7453	r	70	#141413	695	1808	2822	1956
+e24	quotation	"agreed to pay about Rmb250mn ($36.6mn) to acquire control over the satellite system"	ft	irishtimes_20260415__excerpts.txt	2472	2555	r	70	#141413	695	1808	2822	1956
 e25	plain	(FT)					r	70	#141413	2349	1884	2472	1948
 e26	date	Jan. 20, 2025					x	70	#9a3e20	135	2021	571	2083
 e27	event	·  President Trump takes office					x	70	#9a3e20	586	2021	1546	2086

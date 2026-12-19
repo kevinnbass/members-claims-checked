@@ -1,0 +1,30 @@
+Excerpts of a saved news article
+Outlet: The Irish Times, reprinting the Financial Times ("Copyright The Financial Times Limited 2026")
+Headline: Iran used Chinese spy satellite to target US bases
+By: Miles Johnson, Peter Andringa, Alison Killing and Charles Clover in London and Demetri Sevastopulo in Washington
+Date of the article: Wed Apr 15 2026, 07:32
+Address: https://www.irishtimes.com/world/middle-east/2026/04/15/iran-used-chinese-spy-satellite-to-target-us-bases/
+Date read (UTC): 2026-12-19T02:06:47Z (the .txt); 2026-12-19T02:06:47Z (the .html)
+sha256 of the whole saved .html (irishtimes_20260415.html): a7f3ad18ab05b74b50816c4237abd9d915ff104923e28cc152406a7362ac4fd1
+sha256 of the whole saved .txt (irishtimes_20260415.txt): bce7eaa4b89d17e39895df81a59bd23da07481b3b13e27f529e53c26dae4480b
+The whole saved copies stay in the project, not in this repository.
+Excerpts only: the passages this entry quotes or rests on, each with the sentence before and after it. The whole article is at the address above.
+A sentence before or after is given only where a passage needs it to be read (who speaks, what a pronoun refers to); otherwise it is left out to keep the excerpt small.
+
+[...]
+Iran secretly acquired a Chinese spy satellite that gave the Islamic republic a powerful new capability to target US military bases across the Middle East during the recent war , according to leaked Iranian military documents.
+The records show the satellite, known as TEE-01B, was acquired by the Islamic Revolutionary Guard Corps’ Aerospace Force in late 2024 after it was launched into space from China.
+[...]
+TEE-01B was built and launched by Earth Eye Co, a Chinese company that says it offers “in-orbit delivery”, a little-known export model under which spacecraft launched in China are transferred to overseas customers after reaching orbit.
+[...]
+The logs show that the satellite captured images of Prince Sultan Air Base in Saudi Arabia on March 13, 14 and 15. On March 14, US president Donald Trump confirmed US planes at the base had been hit. Five US Air Force refuelling planes were damaged.
+The satellite also conducted surveillance of the Muwaffaq Salti Air Base in Jordan and locations close to the US Fifth Fleet naval base in Manama, Bahrain, and Erbil airport, Iraq, around the time of IRGC-claimed attacks on facilities in those areas.
+[...]
+In September 2024, the IRGC Aerospace Force – which oversees Iran’s ballistic missile, drone and space programmes – agreed to pay about Rmb250mn ($36.6mn) to acquire control over the satellite system, according to the documents seen by the FT.
+[...]
+The FT reported last year that Chang Guang Satellite Technology, a commercial group with ties to the Chinese military, provided satellite imagery to the Iran-backed Houthi rebels in Yemen to help them target US warships and international ships in the Red Sea.
+[...]
+Asked whether the Chinese government had any knowledge about the relationship between Emposat and the IRGC, the Chinese embassy in Washington said: “We firmly oppose relevant parties spreading speculative and insinuative disinformation against China.”
+[...]
+– Copyright The Financial Times Limited 2026
+[...]
