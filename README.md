@@ -23,5 +23,9 @@ Some folders hold a donations card instead of a claim check: what the member who
 - `coons_commerce_responsible_for_export_controls_post_dec17_2026/`: Senator Chris Coons's post of Dec. 17, 2026 saying Commerce is responsible for export controls. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `ansari_regulate_ai_post_dec18_2026/`: Rep. Yassamin Ansari's post of Dec. 18, 2026 saying Congress must regulate AI. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
 - `cortez_masto_entity_list_transparency_act_post_dec18_2026/`: Senator Catherine Cortez Masto's post of Dec. 18, 2026 on her Entity List Transparency Act. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `kelly_ai_safety_standards_post_dec17_2026/`: Senator Mark Kelly's post of Dec. 17, 2026 calling for AI safety standards with independent oversight. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `murray_ai_needs_guardrails_post_dec17_2026/`: Senator Patty Murray's post of Dec. 17, 2026 saying AI needs guardrails. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `landsman_lutnick_testimony_disaster_post_dec17_2026/`: Rep. Greg Landsman's post of Dec. 17, 2026 calling Secretary Lutnick's testimony on Nvidia chips a disaster. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side.
+- `ricketts_ai_chips_lutnick_post_dec17_2026/`: Senator Pete Ricketts's post of Dec. 17, 2026 on asking Secretary Lutnick about AI chips diverted to China. A donations card: what the member received since Jan. 1, 2025 from Anthropic's side and from Nvidia's side, and the ads beside it.
 
 Made by scripts and AI models; not checked by a person.
