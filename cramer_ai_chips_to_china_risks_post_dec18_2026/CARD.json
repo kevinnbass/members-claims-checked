@@ -1,46 +1,47 @@
 {
  "ads_in_took": false,
  "bioguide": "C001096",
- "foot": "Sources: FEC filings received to Dec. 9, 2026; gifts since Jan. 1, 2025. Employees: people who name the company as their employer.",
+ "foot": "Gifts since Jan. 1, 2025: employees, reports received through Dec. 9, 2026; Anthropic's PAC, its gifts through Sept. 30, 2026; lobbyists, their reports through June 30, 2026. Employees: people who name the company as their employer.",
  "foot_bold": "A person's gift is that person's own money.",
  "kind": "member",
  "lead": "gifts",
+ "lobbyists_from": "study",
  "member_key": "cramer",
  "name": "Kevin Cramer",
  "numbers": [
   {
-   "column": "a_employees",
+   "column": "usd",
    "display": "$57,000",
    "id": "a_employees",
-   "method": "cell",
+   "method": "computed: sum of usd over this member's rows of study/employee_gifts.tsv dated 2025-01-01 or later (the Congress study's own rows)",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
-   "table": "tables/member_money_both_sides.tsv",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
+   "table": "study/employee_gifts.tsv",
    "value": "57000.00",
    "what": "gifts from people who name Anthropic as employer"
   },
   {
-   "column": "a_pac",
+   "column": "amount",
    "display": "$1,000",
    "id": "a_pac",
-   "method": "cell",
+   "method": "computed: sum of amount over this member's rows of study/anthropac_gifts.tsv dated 2025-01-01 or later (the Congress study's own rows)",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
-   "table": "tables/member_money_both_sides.tsv",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
+   "table": "study/anthropac_gifts.tsv",
    "value": "1000.00",
    "what": "gifts from Anthropic's PAC"
   },
   {
-   "column": "a_lobbyists",
+   "column": "amount_usd",
    "display": "$1,000",
    "id": "a_lobbyists",
-   "method": "cell",
+   "method": "computed: sum of amount_usd over this member's rows of study/anthropic_lobbyist_gifts.tsv dated 2025-01-01 or later (the Congress study's own rows)",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
-   "table": "tables/member_money_both_sides.tsv",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
+   "table": "study/anthropic_lobbyist_gifts.tsv",
    "value": "1000.00",
    "what": "gifts from lobbyists on Anthropic's reports"
   },
@@ -48,24 +49,24 @@
    "column": "a_direct",
    "display": "$59,000",
    "id": "a_direct",
-   "method": "cell",
+   "method": "computed: the sum of the three lines, each the study's own rows since the date",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "tables/member_money_both_sides.tsv",
    "value": "59000.00",
    "what": "Anthropic's side, the three kinds together"
   },
   {
-   "column": "n_employees",
+   "column": "nvidia_by_the_corrected_lines_rule",
    "display": "$0",
    "id": "n_employees",
    "method": "cell",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
-   "table": "tables/member_money_both_sides.tsv",
-   "value": "0",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
+   "table": "study/nvidia_by_corrected_rule.tsv",
+   "value": "0.00",
    "what": "gifts from people who name Nvidia as employer"
   },
   {
@@ -75,7 +76,7 @@
    "method": "cell",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "tables/member_money_both_sides.tsv",
    "value": "0.00",
    "what": "gifts from Nvidia's PAC"
@@ -87,7 +88,7 @@
    "method": "cell",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "tables/member_money_both_sides.tsv",
    "value": "0.00",
    "what": "gifts from lobbyists on Nvidia's reports"
@@ -96,24 +97,24 @@
    "column": "n_direct",
    "display": "$0",
    "id": "n_direct",
-   "method": "cell",
+   "method": "computed: study/nvidia_by_corrected_rule.tsv nvidia_by_the_corrected_lines_rule + n_pac + n_lobbyists",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "tables/member_money_both_sides.tsv",
    "value": "0.00",
    "what": "Nvidia's side, the three kinds together"
   },
   {
    "column": "a_direct",
-   "display": "42nd",
+   "display": "43rd",
    "id": "rank",
-   "method": "computed: 1 + members with a larger a_direct, over all 533 rows",
+   "method": "computed: 1 + members with a larger a_direct (the sum of the study's own rows since the date), over all 533 rows",
    "row_key": "cramer",
    "row_key_column": "member_key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "tables/member_money_both_sides.tsv",
-   "value": "42",
+   "value": "43",
    "what": "rank by Anthropic's side among the 533 (1 = most; ties share a rank)"
   },
   {
@@ -123,7 +124,7 @@
    "method": "computed: row count",
    "row_key": "*",
    "row_key_column": "*",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "tables/member_money_both_sides.tsv",
    "value": "533",
    "what": "members of Congress in the table"
@@ -135,7 +136,7 @@
    "method": "read: the sentence is found in the cell",
    "row_key": "com_sub",
    "row_key_column": "key",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "tables/card_spending_texts.tsv",
    "value": "40000000",
    "what": "Anthropic's announced sum to Public First Action, in the owner's sentence"
@@ -147,7 +148,7 @@
    "method": "read: ads         Frontier Ledger d00fd4739f08: ads naming the member by committees Public First Action paid",
    "row_key": 7,
    "row_key_column": "line",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "scripts/member_join.py",
    "value": "d00fd4739f08",
    "what": "Frontier Ledger release the ads come from"
@@ -159,7 +160,7 @@
    "method": "read: \"\"\"Per sitting member (533, roster of 2026-11-26): both companies' money on record since 2025-01-01, same rules both sides.",
    "row_key": 2,
    "row_key_column": "line",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "scripts/member_join.py",
    "value": "2025-01-01",
    "what": "gifts counted from this date"
@@ -171,10 +172,46 @@
    "method": "read: (the replay's own decisions, not re-derived), and filings after Dec. 9, 2026.",
    "row_key": 15,
    "row_key_column": "line",
-   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
    "table": "README.md",
    "value": "Dec. 9, 2026",
    "what": "filings received to this date"
+  },
+  {
+   "column": "through",
+   "display": "Nov. 23, 2026",
+   "id": "n_pac_through",
+   "method": "read: CHECKED.json nvidia_pac.through (nvidia/pac_reports.tsv (company nvidia, status used: coverage_from, coverage_through) and nvidia/pac_run.out (its line for the committee), the Congress study owner's check of the two reports)",
+   "row_key": "nvidia_pac",
+   "row_key_column": "key",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
+   "table": "CHECKED.json",
+   "value": "2026-11-23",
+   "what": "last day covered by the reports of Nvidia's PAC on file"
+  },
+  {
+   "column": "pac_through",
+   "display": "Sept. 30, 2026",
+   "id": "pac_through",
+   "method": "read: CHECKED.json lobbyists_cutoff (the newest date of study/anthropac_gifts.tsv)",
+   "row_key": "lobbyists_cutoff",
+   "row_key_column": "key",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
+   "table": "CHECKED.json",
+   "value": "2026-09-30",
+   "what": "end date: pac_through"
+  },
+  {
+   "column": "study_through",
+   "display": "June 30, 2026",
+   "id": "lob_study_through",
+   "method": "read: CHECKED.json lobbyists_cutoff (study/METHODS.md line 43: \"The frozen Anthropic table contains items from 2023-01-23 to 2026-06-30\"; the newest row of study/anthropic_lobbyist_gifts.tsv is 2026-06-30)",
+   "row_key": "lobbyists_cutoff",
+   "row_key_column": "key",
+   "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
+   "table": "CHECKED.json",
+   "value": "2026-06-30",
+   "what": "end date: lob_study_through"
   }
  ],
  "panel": {
@@ -204,7 +241,7 @@
     "kinds": [
      [
       "employees",
-      "0"
+      "0.00"
      ],
      [
       "pac",
@@ -276,8 +313,9 @@
    ]
   }
  ],
+ "rule": "round 7b: Both sides keep a gift as first filed and count gifts to a member's joint fundraising committees.",
  "source_label": "snapshot",
- "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+ "sources_sha256": "21deca3117d34e210da4702263d7486137e97da14f02cf0c45af7a99c378c3da",
  "texts": {
   "headline": "Kevin Cramer",
   "kicker": "ANTHROPIC, NVIDIA & CONGRESS · GIFTS",
@@ -292,7 +330,7 @@
     1
    ]
   ],
-  "number_note": "Gifts since Jan. 1, 2025: the 42nd most of the 533 members of Congress.",
+  "number_note": "Gifts since Jan. 1, 2025: the 43rd most of the 533 members of Congress.",
   "sub": "U.S. senator, R-ND (North Dakota)"
  },
  "took_sum": {

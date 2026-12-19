@@ -1,0 +1,5 @@
+company	member_key	date	amount	committee_id	committee	kinds_in_the_members_set	reason	name_as_filed	employer_as_filed	file_number	line_no
+nvidia	liccardo	2025-03-31	2000.00	C00858688	LICCARDO FOR CONGRESS	campaign	COUNTED	Hoose, Mark	NVIDIA	1964671	144
+nvidia	liccardo	2025-06-30	1000.00	C00858688	LICCARDO FOR CONGRESS	campaign	COUNTED	Zazueta, Katie	NVIDIA	1902118	26
+nvidia	liccardo	2025-09-30	3500.00	C00858688	LICCARDO FOR CONGRESS	campaign	COUNTED	Finkle, Ned	NVIDIA	1923977	195
+nvidia	liccardo	2026-10-05	1000.00	C00858688	LICCARDO FOR CONGRESS	campaign	COUNTED	Rico-Johnson, Flynn	NVIDIA	2036893	13

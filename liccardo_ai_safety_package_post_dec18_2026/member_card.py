@@ -13,7 +13,11 @@ they are given on the command line (--fonts, --source, --posts), so the copy of 
 this same file.
 
 Commands (python3 -I member_card.py COMMAND ...):
-  freeze [--source DIR] [--snapshots DIR]            copy the tables into snapshots/<UTC>/ with SHA256SUMS; replaces nothing
+  freeze [--source DIR] [--snapshots DIR] [--study DIR] [--tables-from SNAPSHOT]
+                                                     copy the tables into snapshots/<UTC>/ with SHA256SUMS; replaces nothing.
+                                                     Round 7: with --study (or "study" in member_card_local.json) the Congress
+                                                     study's own rows go beside them and CHECKED.json says which column equals
+                                                     them for all 533; --tables-from takes the tables from an earlier snapshot.
   list [--top N] [--snapshot DIR]                    rank, name, party-state, both sides' totals and ads
   make --member WHO --out DIR [--snapshot DIR] [--posts FILE] [--fonts DIR] [--lead KIND] [--panel on|off]
                                                      WHO: a full name, a unique last name, a member_key or a bioguide id
@@ -21,16 +25,32 @@ Commands (python3 -I member_card.py COMMAND ...):
                                                      gifts from Anthropic's side, ads for, ads against (the four
                                                      committees, FEC), or TV time billed by invoice for issue ads under
                                                      the member's name; a tie goes to gifts. --lead gifts|ads_for|
-                                                     ads_against|tv_billed forces one (default auto).
+                                                     ads_against|tv_billed forces one (default auto). A candidate's card
+                                                     (--politician) follows the same rule for gifts, ads for, ads against.
   make --politician WHO --out DIR ...                a candidate who is not a sitting member (spending_politicians.tsv)
   redraw ENTRY_DIR [--out DIR] [--fonts DIR]         the card again from a REPO_ENTRY folder alone; exit 1 if CARD.json differs
   check DIR [--fonts DIR]                            the placement checks on a made card, each with its verdict
   sheet --top N --out DIR [--snapshot DIR]           a contact sheet of the first N members' cards
   specs [--snapshot DIR]                             compute all 533 specs (not drawn) and print the roster checks
+Round 7b: freeze [--site DIR] [--nvidia-series FILE] (or "site" and "nvidia_series" in member_card_local.json) makes a snapshot
+that holds the study's rows, the Frontier Ledger's public rows (site/), the study owner's same-rule Nvidia series with its line
+tables (study/nvidia_by_corrected_rule.tsv, nvidia/) and the Nvidia PAC statement, or it refuses; CHECKED.json then says the
+printed figure is the study's rows. From such a snapshot Anthropic's three lines are the sums of the study's own rows since the
+card's date (no column), Nvidia's employees line is the series, Nvidia's PAC is named with the last day its reports cover, a
+member whose printed line differs from the site's rows counted like with like by $1 or more is refused by name, and the foot
+says "net of refunds" where a printed line holds a negative row. Older snapshots behave as round 7 built them.
+Round 7c: freeze --lobbyists-from study|site (default study) writes CHECKED.json lobbyists_from. The lobbyists' line is then
+never a refusal: "study" prints the study's rows (LD-203 reports, through the date the study's METHODS.md states, frozen as
+study/METHODS.md); "site" prints the Frontier Ledger's rows since the date, negatives in. The foot, the caption facts, NOTES.md
+and the entry say which, with its cutoff; NOTES.md lists the rows that make the other count. A round 7b snapshot (no
+lobbyists_from) is treated as round 7b treated it.
+Round 7: the employees figure is the column CHECKED.json names (a_employees when it names none); a member whose
+employee columns part by more than $1,000 without that statement, or whose study rows do not sum to the printed figure,
+is refused by name (exit 2).
 Exit codes: 0 done; 1 a check failed or CARD.json differs; 2 a refusal (unknown or ambiguous WHO, bad arguments,
 a snapshot whose sums do not hold, a card too tall). Standard library and PIL only; no network.
 """
-import csv, datetime, difflib, hashlib, json, os, re, shutil, sys, unicodedata
+import csv, datetime, difflib, hashlib, io, json, os, re, shutil, sys, unicodedata
 from decimal import Decimal as D, ROUND_HALF_UP
 from pathlib import Path
 
@@ -77,6 +97,296 @@ FROZEN = ['tables/member_money_both_sides.tsv', 'tables/member_money_summary.txt
           'tables/committee_ads_by_candidate.tsv', 'tables/politician_money_all.tsv', 'tables/card_spending_texts.tsv',
           'README.md', 'scripts/member_join.py']
 LIVE_ROOTS = [Path(x) for x in LOCAL.get('live_roots', [])]   # the tables' own project: a card is never written into it
+# ---- round 7: the Congress study's own published rows (its public repository), frozen beside the tables, and the
+# statement CHECKED.json that freeze writes from them: which column of member_money_both_sides.tsv equals the study's
+# rows dated on or after the card's "since" date, summed per member, for all 533. snapshot name: (repository path,
+# member column, date column, dollars column)
+STUDY = LOCAL.get('study')    # the study's repository tree on this machine (member_card_local.json); never in an entry
+STUDY_FILES = {
+    'study/employee_gifts.tsv': ('figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv', 'member_key', 'date', 'usd'),
+    'study/anthropac_gifts.tsv': ('data/money/anthropac_gifts.tsv', 'member_key', 'date', 'amount'),
+    'study/anthropic_lobbyist_gifts.tsv': ('data/money/anthropic_lobbyist_gifts.tsv', 'member_key', 'date', 'amount_usd'),
+}
+STUDY_LINE = {'study/employee_gifts.tsv': 'employees', 'study/anthropac_gifts.tsv': 'pac', 'study/anthropic_lobbyist_gifts.tsv': 'lobbyists'}
+EMPLOYEE_COLUMNS = ('a_employees', 'a_employees_replay', 'ledger_employees')   # the snapshot's employee columns, compared
+PART_USD = D(1000)   # columns that part by more than this need the snapshot's statement of the checked one
+# ---- round 7b: ONE SNAPSHOT, ONE RULE. Anthropic's three lines are the SUM of the study's own rows dated on or after the
+# card's since date (no column of the members table); the Frontier Ledger's public rows are frozen beside them and compared
+# like with like (rows since the date, negative rows included); Nvidia's employees line is the Congress study owner's
+# same-rule series; Nvidia's PAC line carries the last day its reports on file cover. All places from member_card_local.json.
+SITE = LOCAL.get('site')                    # the Frontier Ledger's public data folder (holds tables/contributions.csv)
+NVIDIA_SERIES = LOCAL.get('nvidia_series')  # the study owner's nvidia_by_corrected_rule.tsv; its folder holds the line tables
+SITE_FILES = {'site/contributions.csv': 'tables/contributions.csv', 'site/catalog.json': 'catalog.json',
+              'site/README.md': 'README.md'}
+SITE_LINE = {'Employees': 'employees', 'AnthroPAC': 'pac', 'Lobbyists': 'lobbyists'}
+NV_SERIES_REL = 'study/nvidia_by_corrected_rule.tsv'
+NV_COL = 'nvidia_by_the_corrected_lines_rule'
+NV_PARTS = ('nvidia_one_method', 'first_filed_lines_added', 'single_member_joint_committee_added',
+            'shares_of_shared_joint_committees_added')
+NV_FILES = {   # snapshot name: path in the series' folder
+    'nvidia/lines_two_companies.tsv': 'lines_two_companies.tsv',
+    'nvidia/amended_away.tsv': 'h_cardsrule/amended_away.tsv',
+    'nvidia/joint_single_member.tsv': 'h_cardsrule/joint_single_member.tsv',
+    'nvidia/pac_reports.tsv': 'nvpac/out/pac_reports.tsv',
+    'nvidia/pac_run.out': 'nvpac/run.out',
+}
+SITE_DOLLAR = D(1)   # a printed line that differs from the site's like-with-like sum by this or more is refused
+METHOD_7B = "Both sides keep a gift as first filed and count gifts to a member's joint fundraising committees."
+LIMITS_7B = ("Nvidia's side rests on the R-329 count plus the three additions (first-filed lines, joint committees of a single "
+             "member, the member's share of a shared joint committee as the member's own report gives it), not on a "
+             "hand-ruled record. It cannot see a line whose employer is withheld or misspelled in every version of its "
+             "report, nor four small joint committees with no participants on file (the largest 13,500.00). Gifts before "
+             "2025 are not in it. (The Congress study owner, Dec. 19, 2026.)")
+ZERO3 = {'employees': D(0), 'pac': D(0), 'lobbyists': D(0)}
+# ---- round 7c: the lobbyists' line follows the snapshot's statement (CHECKED.json lobbyists_from)
+STUDY_META = {'study/METHODS.md': 'METHODS.md'}   # frozen beside the rows: it states the lobbyist table's coverage
+LOB_COVER_RE = r'The frozen Anthropic table contains items from (\d{4}-\d\d-\d\d) to (\d{4}-\d\d-\d\d)'
+LOB_CHOICES = ('study', 'site')
+
+
+def lob_from(chk):
+    """'study' or 'site' on a round 7c snapshot; None on a round 7b one (its lobbyist guard stands)."""
+    return chk.get('lobbyists_from') if is7b(chk) else None
+
+
+def printed_sums(src, since, chk):
+    """{member_key: {line: Decimal}}: the lines a card prints. The study's rows; on a 'site' snapshot the lobbyists' line is
+    the site's rows since the date (negatives in)."""
+    ss = study_sums(src, since)
+    if lob_from(chk) == 'site':
+        site = site_sums(src, since)[0]
+        for k in set(ss) | set(site):
+            d = ss.setdefault(k, dict(ZERO3))
+            d['lobbyists'] = site.get(k, ZERO3)['lobbyists']
+    return ss
+
+
+def lob_rows(src, since, key):
+    """(study rows, site rows) of this member's lobbyists since the date."""
+    st = [r for r in src.rows('study/anthropic_lobbyist_gifts.tsv') if r.get('member_key') == key and r['date'] >= since]
+    si = [r for r in read_csv_text(src.text('site/contributions.csv'))
+          if r['member_key'] == key and r['source'] == 'Lobbyists' and r['date'] >= since]
+    return st, si
+
+
+def lob_difference(src, since, key):
+    """The rows that make the study's and the site's lobbyist counts differ: (only in the site, only in the study), matched
+    by LD-203 item and dollars, else by date, dollars and lobbyist."""
+    st, si = lob_rows(src, since, key)
+    left = list(st)
+    only_site = []
+    for r in si:
+        hit = next((x for x in left if r.get('item') and x.get('item') == r['item'] and D(x['amount_usd']) == D(r['amount_usd'])), None)
+        if hit is None:
+            hit = next((x for x in left if x['date'] == r['date'] and D(x['amount_usd']) == D(r['amount_usd'])
+                        and norm(x['lobbyist']) == norm(r['contributor'])), None)
+        if hit is None:
+            only_site.append(r)
+        else:
+            left.remove(hit)
+    return only_site, left
+
+
+def lob_clause(chk):
+    """The foot's clause on the lobbyists' cutoff (None on a round 7b snapshot)."""
+    lf = lob_from(chk)
+    if not lf:
+        return None
+    c = chk['lobbyists_cutoff']
+    if lf == 'study':
+        return f"Lobbyists' gifts: their own reports through {ap_date(c['study_through'])}."
+    return (f"Lobbyists' gifts: Anthropic's through {ap_date(c['site_newest'])}, Nvidia's from reports through "
+            f"{ap_date(c['study_through'])}.")
+
+
+def is7b(chk):
+    return bool(chk and isinstance(chk.get('printed_from'), dict) and chk['printed_from'].get('kind') == 'study_rows')
+
+
+def read_csv_text(text):
+    return list(csv.DictReader(io.StringIO(text, newline='')))
+
+
+def _memo(src, k, f):
+    m = src.__dict__.setdefault('_memo7b', {})
+    if k not in m:
+        m[k] = f()
+    return m[k]
+
+
+def site_sums(src, since):
+    """({member_key: {line: Decimal}}, {line: {member_key: [negative rows as the site gives them]}}) from site/contributions.csv,
+    rows dated on or after since, negative rows included."""
+    def f():
+        s, neg = {}, {}
+        for r in read_csv_text(src.text('site/contributions.csv')):
+            if r['date'] >= since and r['source'] in SITE_LINE:
+                line = SITE_LINE[r['source']]
+                d = s.setdefault(r['member_key'], dict(ZERO3))
+                d[line] += D(r['amount_usd'])
+                if D(r['amount_usd']) < 0:
+                    neg.setdefault(line, {}).setdefault(r['member_key'], []).append(
+                        {k: r[k] for k in ('date', 'amount_usd', 'source', 'payee', 'contributor', 'refund', 'reversed', 'record_key')})
+        return s, neg
+    return _memo(src, ('site', since), f)
+
+
+def net_lines(src, since, key):
+    """Round 7b: the printed lines of this member (employees, pac, lobbyists) whose rows since the date hold a negative row,
+    among the site's rows or the study's own rows: there net differs from gross and the foot says "net of refunds"."""
+    out = set(line for line, d in site_sums(src, since)[1].items() if key in d)
+    for name, (_, kcol, dcol, ucol) in STUDY_FILES.items():
+        for r in src.rows(name):
+            if r.get(kcol) == key and r[dcol] >= since and D(r[ucol]) < 0:
+                out.add(STUDY_LINE[name])
+    return sorted(out)
+
+
+def nvidia_parts_from_lines(src, since):
+    """{member_key: {part: Decimal}} for the parts that have line tables: the one method (lines_two_companies.tsv, company
+    nvidia, every reason, dated on or after since), first-filed lines (amended_away.tsv) and single-member joint committees
+    (joint_single_member.tsv, single_member 1). The shares of shared joint committees have no line table by member."""
+    def f():
+        out = {}
+        for r in src.rows('nvidia/lines_two_companies.tsv'):
+            if r['company'] == 'nvidia' and r['date'] >= since:
+                out.setdefault(r['member_key'], {p: D(0) for p in NV_PARTS[:3]})['nvidia_one_method'] += D(r['amount'])
+        for r in src.rows('nvidia/amended_away.tsv'):
+            if r['company'] == 'nvidia' and r['date'] >= since:
+                for k in r['member_keys'].split(';'):
+                    out.setdefault(k, {p: D(0) for p in NV_PARTS[:3]})['first_filed_lines_added'] += D(r['amount'])
+        for r in src.rows('nvidia/joint_single_member.tsv'):
+            if r['company'] == 'nvidia' and r['single_member'] == '1' and r['last_date'] >= since:
+                out.setdefault(r['member_keys'], {p: D(0) for p in NV_PARTS[:3]})['single_member_joint_committee_added'] += D(r['dollars'])
+        return out
+    return _memo(src, ('nvlines', since), f)
+
+
+def nvidia_pac_statement(pac_reports_text, run_out_text):
+    """What Nvidia's PAC gave members' committees, and the last day its reports on file cover, from the study owner's
+    check: pac_reports.tsv (company nvidia, status used) and run.out (its line for that committee)."""
+    reps = [r for r in read_tsv_text(pac_reports_text) if r['company'] == 'nvidia' and r['status'] == 'used']
+    if not reps:
+        raise Refusal("freeze: nvidia/pac_reports.tsv holds no used report of Nvidia's PAC")
+    ids = sorted({r['pac_id'] for r in reps})
+    if len(ids) != 1:
+        raise Refusal(f"freeze: nvidia/pac_reports.tsv names {len(ids)} committees for Nvidia's PAC")
+    line = next((l for l in run_out_text.splitlines() if l.startswith(f'nvidia {ids[0]}:')), None)
+    m = line and re.search(r"lines to members' committees (\d+) .*?net \$([\d,]+\.\d\d)", line)
+    if not m:
+        raise Refusal(f"freeze: nvidia/pac_run.out has no line for {ids[0]} giving its lines to members' committees")
+    return {'committee_id': ids[0], 'committee': reps[0]['pac_name_as_filed'], 'reports': len(reps),
+            'covered_from': min(r['coverage_from'] for r in reps), 'through': max(r['coverage_through'] for r in reps),
+            'lines_to_members_committees': int(m.group(1)), 'usd_to_members_committees': m.group(2).replace(',', ''),
+            'source': 'nvidia/pac_reports.tsv (company nvidia, status used: coverage_from, coverage_through) and '
+                      'nvidia/pac_run.out (its line for the committee), the Congress study owner\'s check of the two reports'}
+
+
+def checked_7b(members, src_like, since, study_sha, site_sha, nv_sha):
+    """Round 7b's part of CHECKED.json; refuses (Refusal) when the Nvidia series was built on another frozen count, when its
+    parts do not sum to it, when its line tables do not give its parts, or when the PAC statement and the table disagree."""
+    keys = [m['member_key'] for m in members]
+    ss = study_sums(src_like, since)
+    site, neg = site_sums(src_like, since)
+    st = {'printed_from': {'kind': 'study_rows', 'since': since, 'files_sha256': study_sha,
+                           'rule': "each of Anthropic's three lines is the SUM of the Congress study's own rows dated on or after "
+                                   "'since', per member: employees study/employee_gifts.tsv (usd), PAC study/anthropac_gifts.tsv "
+                                   "(amount), lobbyists study/anthropic_lobbyist_gifts.tsv (amount_usd); no column of the members "
+                                   "table is printed; a_direct is their sum and the rank is over all 533"},
+          'method': METHOD_7B, 'limits_nvidia': LIMITS_7B}
+    sc = {}
+    for line in ('employees', 'pac', 'lobbyists'):
+        dif = {k: {'study': f'{ss.get(k, ZERO3)[line]:.2f}', 'site': f'{site.get(k, ZERO3)[line]:.2f}'}
+               for k in keys if abs(ss.get(k, ZERO3)[line] - site.get(k, ZERO3)[line]) >= SITE_DOLLAR}
+        sc[line] = {'equal': len(keys) - len(dif), 'differ_count': len(dif), 'differ': dif,
+                    'study_sum': f'{sum(ss.get(k, ZERO3)[line] for k in keys):.2f}',
+                    'site_sum': f'{sum(site.get(k, ZERO3)[line] for k in keys):.2f}',
+                    'negative_rows': neg.get(line, {})}
+    unk = sorted(set(site) - set(keys))
+    st['site'] = {'rule': "the site's rows dated on or after 'since', summed per member with negative rows included "
+                          "(site/contributions.csv: date, amount_usd, source = Employees | AnthroPAC | Lobbyists, member_key), "
+                          "against the study's rows; a card is refused when a printed line differs by $1 or more",
+                  'files_sha256': site_sha, 'member_keys_not_in_the_533': unk, 'lines': sc}
+    nets = {}
+    for line, d in neg.items():
+        for k in d:
+            nets.setdefault(k, []).append(line)
+    for name, (_, kcol, dcol, ucol) in STUDY_FILES.items():   # a negative row among the printed study rows too
+        for r in src_like.rows(name):
+            if r.get(kcol) and r[dcol] >= since and D(r[ucol]) < 0 and STUDY_LINE[name] not in nets.get(r[kcol], []):
+                nets.setdefault(r[kcol], []).append(STUDY_LINE[name])
+    st['net_of_refunds'] = {k: sorted(v) for k, v in sorted(nets.items()) if k in keys}
+    # Nvidia
+    nv = {r['member_key']: r for r in src_like.rows(NV_SERIES_REL)}
+    if sorted(nv) != sorted(keys):
+        raise Refusal(f'freeze: {NV_SERIES_REL} holds {len(nv)} members, not the 533 of the members table '
+                      f'(missing {sorted(set(keys) - set(nv))[:5]}, extra {sorted(set(nv) - set(keys))[:5]})')
+    off = [k for k in keys if D(nv[k]['nvidia_one_method']) != D(next(m for m in members if m['member_key'] == k)['n_employees'] or 0)]
+    if off:
+        raise Refusal(f'freeze: the Nvidia series\' nvidia_one_method differs from the snapshot\'s n_employees for {len(off)} '
+                      f'members ({", ".join(off[:8])}): the series was built on another frozen count. Not frozen.')
+    bad = [k for k in keys if sum(D(nv[k][p]) for p in NV_PARTS) != D(nv[k][NV_COL])]
+    if bad:
+        raise Refusal(f'freeze: the Nvidia series\' parts do not sum to {NV_COL} for {", ".join(bad[:8])}. Not frozen.')
+    lp = nvidia_parts_from_lines(src_like, since)
+    z = {p: D(0) for p in NV_PARTS[:3]}
+    badl = [f'{k} {p}' for k in keys for p in NV_PARTS[:3] if lp.get(k, z)[p] != D(nv[k][p])]
+    if badl:
+        raise Refusal(f'freeze: the Nvidia line tables do not give the series\' parts: {", ".join(badl[:8])}. Not frozen.')
+    st['nvidia'] = {'series': NV_SERIES_REL, 'column': NV_COL, 'parts': list(NV_PARTS), 'files_sha256': nv_sha,
+                    'one_method_equals_n_employees': len(keys),
+                    'sum': f'{sum(D(nv[k][NV_COL]) for k in keys):.2f}', 'members_above_zero': sum(1 for k in keys if D(nv[k][NV_COL]) > 0),
+                    'parts_from_line_tables': list(NV_PARTS[:3]) + [' (equal for all 533)'],
+                    'no_line_table_by_member': ['shares_of_shared_joint_committees_added']}
+    pac = nvidia_pac_statement(src_like.text('nvidia/pac_reports.tsv'), src_like.text('nvidia/pac_run.out'))
+    tab = sum(D(m['n_pac'] or 0) for m in members)
+    if tab != D(pac['usd_to_members_committees']):
+        raise Refusal(f"freeze: the members table's n_pac sums to {tab:.2f}, the PAC's reports to members' committees to "
+                      f"{pac['usd_to_members_committees']}. Not frozen.")
+    st['nvidia_pac'] = pac
+    return st
+
+
+def study_sums(src, since):
+    """{member_key: {'employees','pac','lobbyists': Decimal}} from the study rows held by src, dated on or after since."""
+    def f():
+        out = {}
+        for name, (_, kcol, dcol, ucol) in STUDY_FILES.items():
+            for r in src.rows(name):
+                if r.get(kcol) and r[dcol] >= since:
+                    d = out.setdefault(r[kcol], {'employees': D(0), 'pac': D(0), 'lobbyists': D(0)})
+                    d[STUDY_LINE[name]] += D(r[ucol])
+        return out
+    return {k: dict(v) for k, v in _memo(src, ('study', since), f).items()}
+
+
+def checked_statement(members, sums, since, study_sha):
+    """CHECKED.json: for every numeric column of the members table, how many of the 533 equal the study's line; the
+    employees column named is one that equals the study's employees line for all 533, else none (null)."""
+    z = {'employees': D(0), 'pac': D(0), 'lobbyists': D(0)}
+    cmp = {}
+    for col in [c for c in members[0] if c.startswith(('a_', 'ledger_'))]:
+        try:
+            vals = {m['member_key']: D(m[col] or 0) for m in members}
+        except Exception:
+            continue
+        for line in ('employees', 'pac', 'lobbyists'):
+            eq = [k for k, v in vals.items() if v == sums.get(k, z)[line]]
+            cmp.setdefault(line, {})[col] = {'equal': len(eq), 'differ': sorted(set(vals) - set(eq))}
+    def pick(line, prefer):
+        for c in prefer + sorted(cmp[line]):
+            if c in cmp[line] and cmp[line][c]['equal'] == len(members):
+                return c
+        return None
+    st = {'rule': ("the figure a card prints for each line is the column of tables/member_money_both_sides.tsv that equals, "
+                   "for all 533 members, the Congress study's own published rows dated on or after 'since' summed per member "
+                   "(study/: its corrected employees table of Dec. 18, 2026, note PN3; its AnthroPAC table; its lobbyists' table)"),
+          'since': since, 'members': len(members), 'study_files_sha256': study_sha,
+          'employees_column': pick('employees', ['a_employees']), 'pac_column': pick('pac', ['a_pac']),
+          'lobbyists_column': pick('lobbyists', ['a_lobbyists']),
+          'compared': {line: {c: {'equal': v['equal'], 'differ_count': len(v['differ']), 'differ': v['differ'][:600]}
+                              for c, v in d.items()} for line, d in cmp.items()}}
+    return st
 WORDS_FORBIDDEN = ['anthropic gave', 'nvidia gave', 'donated by anthropic', 'donated by nvidia', 'steered', 'steer ',
                    'coordinated', 'directed', ' he ', ' she ', ' his ', ' her ', ' him ']
 # the sentence of Anthropic's statement, as the tables' owner words it (card_spending_texts.tsv quoted_sub / com_sub)
@@ -200,9 +510,26 @@ def newest_snapshot(root=SNAPSHOTS_DEFAULT):
     return c[-1]
 
 
-def freeze(source=SOURCE_DEFAULT, snapshots=SNAPSHOTS_DEFAULT):
+def freeze(source=SOURCE_DEFAULT, snapshots=SNAPSHOTS_DEFAULT, study=STUDY, tables_from=None, site=SITE, nvidia_series=NVIDIA_SERIES,
+           lobbyists_from='study'):
+    """A new snapshots/<UTC>/: the tables (from the source project, or with --tables-from from an earlier snapshot, whose
+    sums are checked first), the study's rows (round 7) and CHECKED.json written from them. Replaces nothing."""
+    if tables_from:
+        old = Source(tables_from, 'snapshot')     # refuses if its bytes do not hold its sums
+        source = old.root
+    if lobbyists_from not in LOB_CHOICES:
+        raise Refusal(f'--lobbyists-from {lobbyists_from}: one of {", ".join(LOB_CHOICES)}')
     if not source:
         raise Refusal('freeze needs --source DIR (the folder that holds tables/): no member_card_local.json names one')
+    # round 7b: one snapshot, one rule: the study's rows, the site's rows, the Nvidia series and the PAC statement, or nothing
+    for what, v, flag in (("the Congress study's rows", study, '--study'), ("the Frontier Ledger's public rows", site, '--site'),
+                          ("the Congress study owner's Nvidia series", nvidia_series, '--nvidia-series')):
+        if not v:
+            raise Refusal(f'freeze needs {what} ({flag}, or its key in member_card_local.json): a snapshot holds all of '
+                          'the study\'s rows, the site\'s rows, the Nvidia series and the PAC statement, or none is made')
+    for what, p in (('site', Path(site) / SITE_FILES['site/contributions.csv']), ('nvidia series', Path(nvidia_series))):
+        if not p.is_file():
+            raise Refusal(f'freeze: the {what} file {p} is not there; nothing frozen')
     source, snapshots = Path(source), Path(snapshots)
     stamp = utcnow()
     out = snapshots / stamp
@@ -210,9 +537,24 @@ def freeze(source=SOURCE_DEFAULT, snapshots=SNAPSHOTS_DEFAULT):
         raise Refusal(f'{out} exists; a second freeze makes a new folder and replaces nothing')
     out.mkdir(parents=True)
     lines, meta = [], {'frozen_utc': stamp, 'source': str(source), 'files': {}}
-    for rel in FROZEN:
-        b = (source / rel).read_bytes()          # read once; the copy is these bytes
-        st = (source / rel).stat()
+    if tables_from:
+        meta['tables_from_snapshot'] = {'folder': Path(tables_from).name, 'SHA256SUMS_sha256': old.sums_sha}
+    todo = [(rel, source / rel) for rel in FROZEN]
+    if study:
+        for rel, (path, *_r) in STUDY_FILES.items():
+            todo.append((rel, Path(study) / path))
+        for rel, path in STUDY_META.items():
+            todo.append((rel, Path(study) / path))
+    for rel, path in SITE_FILES.items():
+        todo.append((rel, Path(site) / path))
+    todo.append((NV_SERIES_REL, Path(nvidia_series)))
+    for rel, path in NV_FILES.items():
+        todo.append((rel, Path(nvidia_series).parent / path))
+    for rel, srcp in todo:
+        b = srcp.read_bytes()          # read once; the copy is these bytes
+        if tables_from and rel in old.sums and sha(b) != old.sums[rel]:
+            raise Refusal(f'{rel} of {tables_from} changed after its check')
+        st = srcp.stat()
         (out / rel).parent.mkdir(parents=True, exist_ok=True)
         (out / rel).write_bytes(b)
         if sha((out / rel).read_bytes()) != sha(b):
@@ -220,6 +562,71 @@ def freeze(source=SOURCE_DEFAULT, snapshots=SNAPSHOTS_DEFAULT):
         lines.append(f'{sha(b)}  {rel}')
         meta['files'][rel] = {'sha256': sha(b), 'bytes': len(b),
                               'source_mtime_utc': datetime.datetime.fromtimestamp(st.st_mtime, datetime.timezone.utc).isoformat()}
+    if study:
+        meta['study'] = str(study)
+        members = read_tsv_text((out / 'tables/member_money_both_sides.tsv').read_text(encoding='utf-8'))
+        since = re.search(r'on record since (\d{4}-\d\d-\d\d)', (out / 'scripts/member_join.py').read_text(encoding='utf-8'))
+        if not since:
+            raise Refusal('freeze: no "on record since" date in scripts/member_join.py')
+
+        class _S:   # the copied study files, read through the same reader the card uses
+            def text(self, name):
+                return (out / name).read_text(encoding='utf-8')
+
+            def rows(self, name):
+                return read_tsv_text((out / name).read_text(encoding='utf-8'))
+        st_ = checked_statement(members, study_sums(_S(), since.group(1)), since.group(1),
+                                {rel: meta['files'][rel]['sha256'] for rel in STUDY_FILES})
+        meta['site'] = str(site)
+        meta['nvidia_series'] = str(nvidia_series)
+        cat = json.loads((out / 'site/catalog.json').read_text(encoding='utf-8'))
+        ct = next((t for t in cat.get('tables', []) if t.get('name') == 'contributions'), {})
+        site_sha = {rel: meta['files'][rel]['sha256'] for rel in SITE_FILES}
+        if ct.get('sha256') != site_sha['site/contributions.csv']:
+            raise Refusal(f"freeze: the site's contributions.csv ({site_sha['site/contributions.csv'][:16]}) is not the file its "
+                          f"catalog.json names ({str(ct.get('sha256'))[:16]}); the site is mid-release. Not frozen.")
+        try:
+            st7 = checked_7b(members, _S(), since.group(1), {rel: meta['files'][rel]['sha256'] for rel in STUDY_FILES},
+                             site_sha, {rel: meta['files'][rel]['sha256'] for rel in [NV_SERIES_REL, *NV_FILES]})
+        except Refusal:
+            # the folder is kept (nothing is deleted) but has no SHA256SUMS, so no card is ever made from it
+            (out / 'REFUSED_NOT_A_SNAPSHOT').write_text('freeze refused; see its message\n', encoding='utf-8')
+            raise
+        st7['site']['edition'] = {'catalog_data_sha256': cat.get('data_sha256'), 'roster_as_of': cat.get('roster_as_of'),
+                                  'contributions_rows': ct.get('rows')}
+        st_.update(st7)
+        # round 7c: which rows the lobbyists' line prints, and the end dates, each read from a frozen file
+        ml = (out / 'study/METHODS.md').read_text(encoding='utf-8').splitlines()
+        hit = next(((i, l, re.search(LOB_COVER_RE, l)) for i, l in enumerate(ml, 1) if re.search(LOB_COVER_RE, l)), None)
+        if not hit:
+            (out / 'REFUSED_NOT_A_SNAPSHOT').write_text('freeze refused: study/METHODS.md states no coverage of the lobbyists\' '
+                                                       'table\n', encoding='utf-8')
+            raise Refusal('freeze: study/METHODS.md does not state the coverage of the lobbyists\' table '
+                          f'("{LOB_COVER_RE}"). Not frozen.')
+        i, l, mm = hit
+        lob_newest = max(r['date'] for r in _S().rows('study/anthropic_lobbyist_gifts.tsv'))
+        if lob_newest != mm.group(2):
+            (out / 'REFUSED_NOT_A_SNAPSHOT').write_text('freeze refused: lobbyist table and METHODS.md disagree\n', encoding='utf-8')
+            raise Refusal(f"freeze: the lobbyists' table runs to {lob_newest}, study/METHODS.md says {mm.group(2)}. Not frozen.")
+        pac_newest = max(r['date'] for r in _S().rows('study/anthropac_gifts.tsv'))
+        rows_l = [r for r in read_csv_text((out / 'site/contributions.csv').read_text(encoding='utf-8'))
+                  if r['source'] == 'Lobbyists' and r['date'] >= since.group(1)]
+        newest = max(r['date'] for r in rows_l)
+        st_['lobbyists_from'] = lobbyists_from
+        st_['lobbyists_cutoff'] = {
+            'study_from': mm.group(1), 'study_through': mm.group(2),
+            'study_source': f'study/METHODS.md line {i}: "{mm.group(0)}"; the newest row of study/anthropic_lobbyist_gifts.tsv is {lob_newest}',
+            'pac_through': pac_newest,
+            'pac_source': 'the newest date of study/anthropac_gifts.tsv',
+            'site_newest': newest,
+            'site_source': f"site/contributions.csv: the newest date among its {len(rows_l)} rows with source Lobbyists dated "
+                           f"{since.group(1)} or later",
+            'rule': ("lobbyists_from 'study': the lobbyists' line is the study's rows (anthropic_lobbyist_gifts.tsv, the "
+                     "lobbyists' own LD-203 reports); 'site': the Frontier Ledger's rows (source Lobbyists) since the date, "
+                     "negatives in. Nvidia's lobbyists' line is by the study's rule either way. The lobbyists' line is never a "
+                     "refusal. The foot names each line's end date.")}
+        (out / 'CHECKED.json').write_text(json.dumps(st_, indent=1) + '\n', encoding='utf-8')
+        lines.append(f'{sha((out / "CHECKED.json").read_bytes())}  CHECKED.json')
     (out / 'SHA256SUMS').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     (out / 'FROZEN.json').write_text(json.dumps(meta, indent=1) + '\n', encoding='utf-8')
     for p in sorted(out.rglob('*')):
@@ -312,27 +719,204 @@ def role_line(chamber, party, state):
 LEADS = ('gifts', 'ads_for', 'ads_against', 'tv_billed')
 
 
+def members_view(src):
+    """Round 7. The members table as the card reads it, and the statement it follows. Without CHECKED.json (a snapshot or an
+    entry made before round 7) the card prints a_employees as before. With it, the card prints the columns CHECKED.json
+    names; a_direct is then recomputed as their sum, and the rank over all 533 follows. Returns (members, checked, cols)
+    with cols = {'employees': column, 'pac': column, 'lobbyists': column}; members' rows keep every raw column and carry
+    the printed figures under a_employees, a_pac, a_lobbyists and a_direct (raw values under raw_<column>)."""
+    raw = src.rows('tables/member_money_both_sides.tsv')
+    if len(raw) != 533:
+        raise Refusal(f'the members table holds {len(raw)} rows, not 533')
+    chk = json.loads(src.text('CHECKED.json')) if src.has('CHECKED.json') else None
+    if is7b(chk):
+        # round 7b: the three lines are the sums of the study's own rows since the date; Nvidia's employees line is the
+        # study owner's same-rule series; a_direct and n_direct are recomputed; the raw columns are kept as raw_<column>
+        since = chk['printed_from']['since']
+        ss = printed_sums(src, since, chk)
+        nv = {r['member_key']: r for r in src.rows(NV_SERIES_REL)}
+        out = []
+        for r in raw:
+            k = r['member_key']
+            if k not in nv:
+                raise Refusal(f'{r["name"]}: no row in {NV_SERIES_REL}; not drawn')
+            v = dict(r)
+            for c in ('a_employees', 'a_pac', 'a_lobbyists', 'a_direct', 'n_employees', 'n_direct'):
+                v['raw_' + c] = r[c]
+            sm = ss.get(k, ZERO3)
+            v['a_employees'], v['a_pac'], v['a_lobbyists'] = (f'{sm[x]:.2f}' for x in ('employees', 'pac', 'lobbyists'))
+            v['a_direct'] = f'{sm["employees"] + sm["pac"] + sm["lobbyists"]:.2f}'
+            v['n_employees'] = f'{D(nv[k][NV_COL]):.2f}'
+            v['n_direct'] = f'{D(v["n_employees"]) + D(r["n_pac"] or 0) + D(r["n_lobbyists"] or 0):.2f}'
+            out.append(v)
+        cols = {'employees': 'study/employee_gifts.tsv', 'pac': 'study/anthropac_gifts.tsv',
+                'lobbyists': 'site/contributions.csv' if lob_from(chk) == 'site' else 'study/anthropic_lobbyist_gifts.tsv'}
+        return out, chk, cols
+    cols = {'employees': 'a_employees', 'pac': 'a_pac', 'lobbyists': 'a_lobbyists'}
+    if chk:
+        for line in cols:
+            if chk.get(f'{line}_column'):
+                cols[line] = chk[f'{line}_column']
+    if cols == {'employees': 'a_employees', 'pac': 'a_pac', 'lobbyists': 'a_lobbyists'}:
+        return raw, chk, cols
+    out = []
+    for r in raw:
+        v = dict(r)
+        for c in ('a_employees', 'a_pac', 'a_lobbyists', 'a_direct'):
+            v['raw_' + c] = r[c]
+        for line, c in (('employees', 'a_employees'), ('pac', 'a_pac'), ('lobbyists', 'a_lobbyists')):
+            v[c] = f'{D(r[cols[line]] or 0):.2f}'
+        v['a_direct'] = f'{D(v["a_employees"]) + D(v["a_pac"]) + D(v["a_lobbyists"]):.2f}'
+        out.append(v)
+    return out, chk, cols
+
+
+def guard_member(src, m, chk, cols, since):
+    """Round 7, the two guards; each refuses the member by name.
+    (1) The printed employees figure and the snapshot's other employee columns part by more than $1,000: printed only when
+        the snapshot's CHECKED.json names the printed column as the one that equals the study.
+    (2) When the snapshot holds the study's rows: the rows behind each printed line, dated on or after since, must sum to
+        the printed figure (the repository entry carries those rows)."""
+    if is7b(chk):
+        return guard_7b(src, m, chk, since)
+    name = m['name']
+    printed = D(m['a_employees'])
+    others = {c: D(m.get('raw_' + c, m[c]) or 0) for c in EMPLOYEE_COLUMNS if c in m and c != cols['employees']}
+    if cols['employees'] != 'a_employees':
+        others['a_employees'] = D(m['raw_a_employees'])
+    parted = {c: v for c, v in others.items() if abs(v - printed) > PART_USD}
+    named = bool(chk and chk.get('employees_column') == cols['employees'])
+    if chk and not named:
+        # the statement for this member alone: CHECKED.json lists, for the printed column, every member where it does
+        # NOT equal the study's rows (the whole list: differ_count equals its length); a member not on it is checked
+        c = chk.get('compared', {}).get('employees', {}).get(cols['employees'])
+        named = bool(c and c['differ_count'] == len(c['differ']) and m['member_key'] not in c['differ'])
+    if parted and not named:
+        raise Refusal(f'{name}: the employees figure the card would print ({cols["employees"]} {usd(printed)}) and the snapshot\'s '
+                      'other employee columns part by more than $1,000 (' + ', '.join(f'{c} {usd(v)}' for c, v in parted.items())
+                      + '), and the snapshot does not say which is the checked one (CHECKED.json employees_column). '
+                      'Not drawn: ask the table\'s owner which column the Congress study publishes.')
+    if src.has('study/employee_gifts.tsv'):
+        s = study_sums(src, since).get(m['member_key'], {'employees': D(0), 'pac': D(0), 'lobbyists': D(0)})
+        bad = [f'{line} {usd(m[c])} printed, {usd(s[line])} in the rows' for line, c in
+               (('employees', 'a_employees'), ('pac', 'a_pac'), ('lobbyists', 'a_lobbyists')) if D(m[c]) != s[line]]
+        if bad:
+            raise Refusal(f'{name}: the Congress study\'s own rows dated {since} or later do not sum to the figure the card '
+                          'would print (' + '; '.join(bad) + '). Not drawn: the snapshot has no column that equals the study '
+                          'for this member (CHECKED.json); ask the table\'s owner for one.')
+
+
+def guard_7b(src, m, chk, since):
+    """Round 7b's guards; each refuses the member by name. (1) The study's rows since the date sum to each printed line
+    (members_view computed them so; an entry's rows are summed again). (2) Like with like: the site's rows since the date,
+    negative rows included, give each printed line to within a dollar. (3) Nvidia: the series' parts sum to the printed
+    employees line, and the line tables held give the parts they cover."""
+    name, key = m['name'], m['member_key']
+    lf = lob_from(chk)
+    if lf and not src.has('site/contributions.csv'):
+        raise Refusal(f"{name}: the snapshot holds no site rows (site/contributions.csv); a round 7c card is not drawn without them")
+    s = printed_sums(src, since, chk).get(key, dict(ZERO3))
+    bad = [f'{line} {usd(m[c])} printed, {usd(s[line])} in the rows' for line, c in
+           (('employees', 'a_employees'), ('pac', 'a_pac'), ('lobbyists', 'a_lobbyists')) if D(m[c]) != s[line]]
+    if bad:
+        raise Refusal(f'{name}: the Congress study\'s own rows dated {since} or later do not sum to the figure the card would '
+                      'print (' + '; '.join(bad) + '). Not drawn.')
+    if not src.has('site/contributions.csv'):
+        raise Refusal(f"{name}: the snapshot holds no site rows (site/contributions.csv); a round 7b card is not drawn without them")
+    site = site_sums(src, since)[0].get(key, dict(ZERO3))
+    off = [f'{line}: the card would print {usd(m[c])} (the study\'s rows), the site\'s rows since {ap_date(since)} sum to '
+           f'{site[line]:,.2f}' for line, c in (('employees', 'a_employees'), ('pac', 'a_pac'), ('lobbyists', 'a_lobbyists'))
+           if abs(D(m[c]) - site[line]) >= SITE_DOLLAR and not (lf and line == 'lobbyists')]   # round 7c: the cutoff is said
+    if off:
+        raise Refusal(f'{name}: a printed line differs from the Frontier Ledger\'s rows counted like with like by a dollar or '
+                      'more (' + '; '.join(off) + '). Not drawn: the study and the site must agree first (CHECKED.json site.lines).')
+    nv = next(r for r in src.rows(NV_SERIES_REL) if r['member_key'] == key)
+    if sum(D(nv[p]) for p in NV_PARTS) != D(m['n_employees']):
+        raise Refusal(f"{name}: the Nvidia series' parts do not sum to the printed {usd(m['n_employees'])}. Not drawn.")
+    if src.has('nvidia/lines_two_companies.tsv'):
+        lp = nvidia_parts_from_lines(src, since).get(key, {p: D(0) for p in NV_PARTS[:3]})
+        badn = [f'{p} {nv[p]} in the series, {lp[p]:.2f} in the lines' for p in NV_PARTS[:3] if lp[p] != D(nv[p])]
+        if badn:
+            raise Refusal(f"{name}: the Nvidia lines held do not give the series' parts (" + '; '.join(badn) + '). Not drawn.')
+
+
+def guard_counts(src, members, m, since, rank, ties, n_zero):
+    """Round 7, guard (3): the rank, the members tied and the count of members with nothing are computed over all 533 rows;
+    when the snapshot holds the study's rows, each must be what the study's rows give over the same 533, else the member is
+    refused by name (a member's own figure can be right while the others' are not). Compares; prints nothing of its own."""
+    if not src.has('study/employee_gifts.tsv'):
+        return
+    if src.has('CHECKED.json') and is7b(json.loads(src.text('CHECKED.json'))):
+        return   # round 7b: every member's printed lines ARE the study's rows (members_view), so the ranks are the study's
+    if src.has('CHECKED.json') and json.loads(src.text('CHECKED.json')).get('employees_column'):
+        return   # the column named equals the study for all 533 (freeze checked it), so the ranks over it are the study's
+    z = {'employees': D(0), 'pac': D(0), 'lobbyists': D(0)}
+    s = study_sums(src, since)
+    tot = {r['member_key']: sum(s.get(r['member_key'], z).values(), D(0)) for r in members}
+    v = tot[m['member_key']]
+    s_rank = 1 + sum(1 for x in tot.values() if x > v)
+    s_ties = sorted(r['name'] for r in members if tot[r['member_key']] == v and r['member_key'] != m['member_key'])
+    s_zero = sum(1 for x in tot.values() if x == 0)
+    bad = []
+    if D(m['a_direct']) > 0 and (rank, sorted(ties)) != (s_rank, s_ties):
+        bad.append(f'rank {rank} with {len(ties)} tied on the snapshot, {s_rank} with {len(s_ties)} tied by the study\'s rows')
+    if D(m['a_direct']) == 0 and n_zero != s_zero:
+        bad.append(f'{n_zero} members with nothing on the snapshot, {s_zero} by the study\'s rows')
+    if bad:
+        raise Refusal(f'{m["name"]}: the count over the 533 the card would print differs from the Congress study\'s rows ('
+                      + '; '.join(bad) + '): other members\' figures on the snapshot are not the study\'s. Not drawn until '
+                      'the snapshot has a column that equals the study for all 533 (CHECKED.json employees_column).')
+
+
 def member_spec(src, who=None, member=None, lead='auto', panel_on=True):
-    members = src.rows('tables/member_money_both_sides.tsv')
-    if len(members) != 533:
-        raise Refusal(f'the members table holds {len(members)} rows, not 533')
+    members, chk, cols = members_view(src)
+    if member is not None:   # a row handed in by a caller is looked up again in the view (its printed figures)
+        member = next(r for r in members if r['member_key'] == member['member_key'])
     m = member or resolve(members, who)
     key, name = m['member_key'], m['name']
     T = 'tables/member_money_both_sides.tsv'
     N = Nums(src.sums_sha)
     cov = coverage(src)
+    guard_member(src, m, chk, cols, cov['since'][0])
     # ---- numbers from the member's row
     a = {c: D(m[c]) for c in ('a_employees', 'a_pac', 'a_lobbyists', 'a_direct')}
     n = {c: D(m[c]) for c in ('n_employees', 'n_pac', 'n_lobbyists', 'n_direct')}
     disp = {}
+    srccol = {'a_employees': cols['employees'], 'a_pac': cols['pac'], 'a_lobbyists': cols['lobbyists']}
     for c, what in [('a_employees', 'gifts from people who name Anthropic as employer'), ('a_pac', "gifts from Anthropic's PAC"),
                     ('a_lobbyists', "gifts from lobbyists on Anthropic's reports"), ('a_direct', "Anthropic's side, the three kinds together"),
                     ('n_employees', 'gifts from people who name Nvidia as employer'), ('n_pac', "gifts from Nvidia's PAC"),
                     ('n_lobbyists', "gifts from lobbyists on Nvidia's reports"), ('n_direct', "Nvidia's side, the three kinds together")]:
-        disp[c] = N.add(c, what, m[c], T, 'member_key', key, c, usd(m[c]))
+        if is7b(chk) and c == 'a_lobbyists' and lob_from(chk) == 'site':
+            disp[c] = N.add(c, what, m[c], 'site/contributions.csv', 'member_key', key, 'amount_usd', usd(m[c]),
+                            method=f"computed: sum of amount_usd over this member's rows of site/contributions.csv with source "
+                                   f"Lobbyists dated {chk['printed_from']['since']} or later (the Frontier Ledger's rows, "
+                                   "negatives in; CHECKED.json lobbyists_from site)")
+        elif is7b(chk) and c in ('a_employees', 'a_pac', 'a_lobbyists'):
+            ucol = STUDY_FILES[srccol[c]][3]
+            disp[c] = N.add(c, what, m[c], srccol[c], 'member_key', key, ucol, usd(m[c]),
+                            method=f"computed: sum of {ucol} over this member's rows of {srccol[c]} dated "
+                                   f"{chk['printed_from']['since']} or later (the Congress study's own rows)")
+        elif is7b(chk) and c == 'n_employees':
+            disp[c] = N.add(c, what, m[c], NV_SERIES_REL, 'member_key', key, NV_COL, usd(m[c]))
+        elif is7b(chk) and c == 'n_direct':
+            disp[c] = N.add(c, what, m[c], T, 'member_key', key, c, usd(m[c]),
+                            method=f'computed: {NV_SERIES_REL} {NV_COL} + n_pac + n_lobbyists')
+        elif is7b(chk) and c == 'a_direct':
+            disp[c] = N.add(c, what, m[c], T, 'member_key', key, c, usd(m[c]),
+                            method="computed: the sum of the three lines, each the study's own rows since the date")
+        elif c == 'a_direct' and m.get('raw_a_direct') is not None:
+            disp[c] = N.add(c, what, m[c], T, 'member_key', key, c, usd(m[c]),
+                            method=f'computed: {cols["employees"]} + {cols["pac"]} + {cols["lobbyists"]} (the columns CHECKED.json names)')
+        else:
+            disp[c] = N.add(c, what, m[c], T, 'member_key', key, srccol.get(c, c), usd(m[c]))
     rank, ties, n_pos, n_zero = side_rank(members, 'a_direct', key)
+    guard_counts(src, members, m, cov['since'][0], rank, ties, n_zero)
+    rk = 'a_direct' if m.get('raw_a_direct') is None else f'{cols["employees"]} + {cols["pac"]} + {cols["lobbyists"]}'
+    if is7b(chk):
+        rk = "a_direct (the sum of the study's own rows since the date)"
     disp['rank'] = N.add('rank', "rank by Anthropic's side among the 533 (1 = most; ties share a rank)", rank, T, 'member_key',
-                         key, 'a_direct', ordinal(rank), method='computed: 1 + members with a larger a_direct, over all 533 rows')
+                         key, 'a_direct', ordinal(rank), method=f'computed: 1 + members with a larger {rk}, over all 533 rows')
     disp['n_members'] = N.add('n_members', 'members of Congress in the table', len(members), T, '*', '*', '*', str(len(members)),
                               method='computed: row count')
     if a['a_direct'] == 0:
@@ -420,6 +1004,14 @@ def member_spec(src, who=None, member=None, lead='auto', panel_on=True):
     else:
         texts['number_note'] = (f'No gift from Anthropic\'s side since {since_disp}, as for {disp["n_zero"]} of the '
                                 f'{disp["n_members"]} members of Congress.')
+    # round 7b: Nvidia's PAC is named with the last day its reports on file cover (from the snapshot's CHECKED.json)
+    nv_pac_words = " from Nvidia's PAC"
+    if is7b(chk):
+        thr = chk['nvidia_pac']['through']
+        disp['n_pac_through'] = N.add('n_pac_through', "last day covered by the reports of Nvidia's PAC on file", thr,
+                                      'CHECKED.json', 'key', 'nvidia_pac', 'through', ap_date(thr),
+                                      method='read: CHECKED.json nvidia_pac.through (' + chk['nvidia_pac']['source'] + ')')
+        nv_pac_words = f" from Nvidia's PAC (its reports through {disp['n_pac_through']})"
     rows = []
     any_a, any_n = a['a_direct'] > 0, n['n_direct'] > 0
     if any_a:
@@ -430,7 +1022,7 @@ def member_spec(src, who=None, member=None, lead='auto', panel_on=True):
     if any_n:
         rows.append({'bullet': 'slate', 'text': [
             ("Nvidia's side: ", ''), (disp['n_employees'], 'b'),
-            (' from people who name Nvidia as employer, ', ''), (disp['n_pac'], 'b'), (" from Nvidia's PAC, ", ''),
+            (' from people who name Nvidia as employer, ', ''), (disp['n_pac'], 'b'), (nv_pac_words + ', ', ''),
             (disp['n_lobbyists'], 'b'), (" from lobbyists on Nvidia's reports.", '')]})
     else:
         rows.append({'bullet': 'slate', 'text': [("Nvidia's side: ", ''), (disp['n_direct'], 'b'), (' of the three kinds.', '')]})
@@ -468,8 +1060,23 @@ def member_spec(src, who=None, member=None, lead='auto', panel_on=True):
                  'key': ['employees', "the company's PAC", "lobbyists on the company's reports"]}
     foot_bold = "A person's gift is that person's own money." + (
         ' An ad is the spending of the group that bought it.' if ads_drawn else '')
-    foot = (f'Sources: FEC filings received to {cov["filings_to"][0]}; gifts since {since_disp}. Employees: people who name '
+    net_words = ''
+    if is7b(chk) and net_lines(src, cov['since'][0], key):
+        net_words = ', net of refunds'   # round 7b: a printed line holds a negative row (the site's or the study's)
+    foot = (f'Sources: FEC filings received to {cov["filings_to"][0]}; gifts since {since_disp}{net_words}. Employees: people who name '
             'the company as their employer.')
+    if lob_from(chk):
+        # round 7c, the supervisor's ruling f1cf01: the study keeper's wording, every line's end date, all from the snapshot
+        lc = chk['lobbyists_cutoff']
+        for k, v, srcd in (('pac_through', lc['pac_through'], lc['pac_source']),
+                           ('lob_study_through', lc['study_through'], lc['study_source'])):
+            disp[k] = N.add(k, f'end date: {k}', v, 'CHECKED.json', 'key', 'lobbyists_cutoff', k.replace('lob_', ''),
+                            ap_date(v), method='read: CHECKED.json lobbyists_cutoff (' + srcd + ')')
+        lobw = (f'lobbyists, their reports through {disp["lob_study_through"]}' if lob_from(chk) == 'study' else
+                f"lobbyists, Anthropic's through {ap_date(lc['site_newest'])}, Nvidia's from reports through {disp['lob_study_through']}")
+        foot = (f'Gifts since {since_disp}{net_words}: employees, reports received through {cov["filings_to"][0]}; '
+                f"Anthropic's PAC, its gifts through {disp['pac_through']}; {lobw}. Employees: people who name "
+                'the company as their employer.')
     if has_ads:
         foot += (f' Ads: independent expenditures (ads, mail, texts, canvassing), Frontier Ledger release {cov["ledger"][0]}.')
     if issue:
@@ -554,6 +1161,10 @@ def member_spec(src, who=None, member=None, lead='auto', panel_on=True):
             'ads_in_took': False, 'lead': lead,
             'took_sum': {'anthropic': {'parts': ['a_employees', 'a_pac', 'a_lobbyists'], 'total': 'a_direct'},
                          'nvidia': {'parts': ['n_employees', 'n_pac', 'n_lobbyists'], 'total': 'n_direct'}}}
+    if is7b(chk):   # only on a round 7b card, so a card of an older snapshot keeps its CARD.json
+        spec['rule'] = 'round 7b: ' + METHOD_7B
+        if lob_from(chk):
+            spec['lobbyists_from'] = lob_from(chk)
     spec['numbers'] = N.rows
     return spec, m
 
@@ -591,13 +1202,13 @@ def add_common(N, src, cov):
           'text', cov['ledger'][0], method='read: ' + cov['ledger'][3].strip())
 
 
-def politician_spec(src, who):
+def politician_spec(src, who, lead='auto', panel_on=True):
     pols = src.rows('tables/spending_politicians.tsv')
     r = resolve(pols, who, key='member_key', bio=None)
     if r['member_key']:
         members = src.rows('tables/member_money_both_sides.tsv')
         mm = next(x for x in members if x['member_key'] == r['member_key'])
-        return member_spec(src, member=mm)
+        return member_spec(src, member=mm, lead=lead, panel_on=panel_on)
     T = 'tables/spending_politicians.tsv'
     N = Nums(src.sums_sha)
     cov = coverage(src)
@@ -662,10 +1273,52 @@ def politician_spec(src, who):
                  'key': ['employees']}
     foot = (f'Sources: FEC filings received to {cov["filings_to"][0]}; gifts since {since_disp}, on lines naming the company '
             f'as employer.' + (' Ads: independent expenditures (ads, mail, texts, canvassing).' if ads_drawn else ''))
+    # ---- round 6: the supervisor's rule 5 (message 292ab8) for a candidate too. The largest single kind leads: gifts on
+    # lines naming Anthropic as employer; ads for the candidate; ads against the candidate (the four committees, FEC).
+    # Ads against the candidate's OPPONENTS are no money on the candidate: they never lead. A tie goes to gifts.
+    cands = [('gifts', ga)] + [(k, D(r[c])) for k, c in (('ads_for', 'ads_for_counted_usd'), ('ads_against', 'ads_against_counted_usd'))
+                               if D(r[c]) > 0]
+    if lead == 'auto':
+        lead = max(cands, key=lambda c: c[1])[0]      # max keeps the first of equal sums: gifts
+    elif lead not in dict(cands):
+        raise Refusal(f'--lead {lead}: {name} has no money of that kind (here: {", ".join(k for k, _ in cands)})')
+    if lead != 'gifts':
+        word = 'for' if lead == 'ads_for' else 'against'
+        lead_col = 'ads_for_counted_usd' if lead == 'ads_for' else 'ads_against_counted_usd'
+        announced = N.add('announced_usd', "Anthropic's announced sum to Public First Action, written out", '40000000',
+                          'tables/card_spending_texts.tsv', 'key', 'com_sub', 'text', usd('40000000'),
+                          method='read: the sum of the owner\'s sentence ("$40 million"), written out')
+        texts['kicker'] = f'ADS {word.upper()} THE CANDIDATE'
+        texts['number'] = disp[lead_col]
+        texts['number_label'] = [(f'of ads {word} {name}', 0)]
+        texts['number_note'] = (f'Reported to the FEC by the {n_rule} committees that got half or more of their money '
+                                f'from Public First Action. Anthropic announced {announced} for the group.')
+        texts['number_bar'] = 'ink'
+        others = [{'bullet': 'ink', 'kind': kind, 'text': [(disp[c2], 'b'), (words + ', by the same committees.', '')]}
+                  for c2, kind, words in [('ads_for_counted_usd', 'ads_for', f' of ads for {name}'),
+                                          ('ads_against_counted_usd', 'ads_against', f' of ads against {name}'),
+                                          ('ads_against_opponents_counted_usd', 'ads_against_opponents',
+                                           f' of ads against opponents of {name} in the same race')]
+                  if kind != lead and D(r[c2]) > 0]
+        rows = others + [{'bullet': 'accent', 'kind': 'gifts', 'text': [
+            ('Gifts: ', ''), (disp['gifts_anthropic_side_usd'], 'b'), (' from people who name Anthropic as employer, ', ''),
+            (disp['gifts_nvidia_side_usd'], 'b'), (' from people who name Nvidia as employer.', '')]}]
+        panel = None
+        if panel_on:
+            panel = {'title': f'The {n_rule} committees\' ads and the gifts, on one scale',
+                     'scale_max': str(max(D(r[lead_col]), ga, gn)),
+                     'bars': [{'side': 'Ads', 'label': f'Ads {word} {name}', 'total': disp[lead_col], 'colour': 'ad_kinds',
+                               'kinds': [[lead, str(D(r[lead_col]))]]},
+                              {'side': 'Anthropic', 'label': "Gifts, Anthropic's side", 'total': disp['gifts_anthropic_side_usd'],
+                               'colour': 'a_kinds', 'kinds': [['gifts', str(ga)]]},
+                              {'side': 'Nvidia', 'label': "Gifts, Nvidia's side", 'total': disp['gifts_nvidia_side_usd'],
+                               'colour': 'n_kinds', 'kinds': [['gifts', str(gn)]]}],
+                     'key': []}
+        foot += ' ' + STATEMENT
     spec = {'kind': 'politician', 'member_key': '', 'bioguide': '', 'name': name, 'texts': texts, 'rows': rows, 'panel': panel,
             'foot_bold': "A person's gift is that person's own money." + (
                 ' An ad is the spending of the group that bought it.' if ads_drawn else ''),
-            'foot': foot, 'sources_sha256': src.sums_sha, 'source_label': src.label, 'ads_in_took': False,
+            'foot': foot, 'sources_sha256': src.sums_sha, 'source_label': src.label, 'ads_in_took': False, 'lead': lead,
             'took_sum': {'anthropic': {'parts': ['gifts_anthropic_side_usd'], 'total': 'gifts_anthropic_side_usd'},
                          'nvidia': {'parts': ['gifts_nvidia_side_usd'], 'total': 'gifts_nvidia_side_usd'}}}
     spec['numbers'] = N.rows
@@ -1022,6 +1675,83 @@ def posts_naming(name, posts_path, member=None):
 def notes_md(spec, src, row, posts_path):
     L = [f'# NOTES for the card of {spec["name"]} (for the account owner and the supervisor; never on the card)', '',
          f'Snapshot: {src.root} (SHA256SUMS sha256 {src.sums_sha}).', '']
+    if spec['kind'] == 'member':
+        # round 7: the printed figure's source column, and every other employee column beside it
+        members_, chk, cols = members_view(src)
+    if spec['kind'] == 'member' and is7b(chk):
+        since = chk['printed_from']['since']
+        key = row['member_key']
+        L.append("## The figures on the card (round 7b): the study's own rows, the site's rows like with like, Nvidia's series")
+        L.append(f"- Anthropic's three lines are the SUMS of the Congress study's own rows dated {since} or later (rows/study/ in "
+                 f"the entry): employees {usd(row['a_employees'])}, PAC {usd(row['a_pac'])}, lobbyists {usd(row['a_lobbyists'])}; "
+                 f"the side {usd(row['a_direct'])}. No column of the members table is printed.")
+        site, neg = site_sums(src, since)
+        sm = site.get(key, dict(ZERO3))
+        if lob_from(chk):
+            lc = chk['lobbyists_cutoff']
+            stl = study_sums(src, since).get(key, dict(ZERO3))['lobbyists']
+            L.append(f"- The Frontier Ledger's rows dated {since} or later, negative rows included: employees {sm['employees']:,.2f}, "
+                     f"PAC {sm['pac']:,.2f} (each within a dollar of the printed line, or the card is refused).")
+            L.append(f"- The lobbyists' line (round 7c, CHECKED.json lobbyists_from = {lob_from(chk)}): printed "
+                     f"{usd(row['a_lobbyists'])} from " + ("the study's rows (the lobbyists' own LD-203 reports, through "
+                     f"{lc['study_through']}: {lc['study_source']})" if lob_from(chk) == 'study' else
+                     f"the site's rows (newest {lc['site_newest']})") + f". The other count: "
+                     + (f"the site's rows {sm['lobbyists']:,.2f}" if lob_from(chk) == 'study' else f"the study's rows {stl:,.2f}")
+                     + f"; difference {abs(sm['lobbyists'] - stl):,.2f}.")
+            only_site, only_study = lob_difference(src, since, key)
+            if not only_site and not only_study:
+                L.append("  - The rows that make the difference: none (the two counts hold the same rows).")
+            for r in only_site:
+                L.append(f"  - only in the site: {r['date']} {r['contributor']} {D(r['amount_usd']):,.2f} ({r['payee']}; "
+                         f"report: {r['report']}; study_rule: {r['study_rule'] or '-'}; matching_basis: {r['matching_basis'] or '-'}; "
+                         f"{r['ld203_coverage'] or ''} record {r['record_key']})")
+            for r in only_study:
+                L.append(f"  - only in the study: {r['date']} {r['lobbyist']} {D(r['amount_usd']):,.2f} ({r['payee']}; rule: "
+                         f"{r['rule']}; item {r['item']})")
+        else:
+            L.append(f"- The Frontier Ledger's rows dated {since} or later, negative rows included: employees {sm['employees']:,.2f}, "
+                     f"PAC {sm['pac']:,.2f}, lobbyists {sm['lobbyists']:,.2f} (each within a dollar of the printed line, or the card "
+                     "is refused).")
+        mine = [(line, r) for line, d in neg.items() for r in d.get(key, [])]
+        if mine or key in chk.get('net_of_refunds', {}):
+            L.append(f"- Net of refunds: the foot says \"gifts since {ap_date(since)}, net of refunds\". The negative rows, as the "
+                     "site gives them:")
+            for line, r in mine:
+                L.append(f"  - {line}: {r['date']} {r['amount_usd']} ({r['payee']}; {r['contributor']}; refund {r['refund'] or '-'}, "
+                         f"reversed {r['reversed'] or '-'}; record {r['record_key']})")
+            for line in chk.get('net_of_refunds', {}).get(key, []):
+                if not any(l == line for l, _ in mine):
+                    L.append(f"  - {line}: a negative row among the study's own rows (rows/study/), none among the site's.")
+        else:
+            L.append('- No negative row on a printed line since the date: net equals gross; the foot says no "net of refunds".')
+        for c in EMPLOYEE_COLUMNS:
+            L.append(f'- For information, the members table\'s `{c}`: {usd(row.get(c) if c != "a_employees" else row["raw_a_employees"])}'
+                     ' (not printed).')
+        nv = next(r for r in src.rows(NV_SERIES_REL) if r['member_key'] == key)
+        L.append(f"- Nvidia's employees line {usd(row['n_employees'])}: the Congress study owner's same-rule series "
+                 f"({NV_SERIES_REL}, {NV_COL}) = {' + '.join(f'{p} {nv[p]}' for p in NV_PARTS)}. The entry carries the lines behind "
+                 "the first three parts (rows/nvidia/); the shares of shared joint committees have no line table by member, so "
+                 "the entry carries the member's row of the series for that part.")
+        L.append(f"- Nvidia's PAC: {usd(row['n_pac'])} (committee {chk['nvidia_pac']['committee_id']}, {chk['nvidia_pac']['reports']} "
+                 f"reports covering {chk['nvidia_pac']['covered_from']} to {chk['nvidia_pac']['through']}, "
+                 f"{chk['nvidia_pac']['lines_to_members_committees']} lines to members' committees).")
+        L.append(f'- Method: {METHOD_7B}')
+        L.append(f'- Limits: {LIMITS_7B}')
+        L.append('')
+    elif spec['kind'] == 'member':
+        L.append('## The employees figure on the card: its column, and the other columns (round 7)')
+        L.append(f'- Printed: {usd(row["a_employees"])}, column `{cols["employees"]}` of tables/member_money_both_sides.tsv'
+                 + (' (named by the snapshot\'s CHECKED.json as the column that equals the Congress study\'s own rows for all '
+                    f'{chk["members"]} members)' if chk and chk.get('employees_column') == cols['employees'] else
+                    ' (no column of the snapshot is named as equal to the study for all 533; this member passed both guards)'))
+        for c in EMPLOYEE_COLUMNS:
+            v = row.get('raw_' + c, row.get(c)) if c == 'a_employees' else row.get(c)
+            L.append(f'- `{c}`: {usd(v)}' + (' (printed)' if c == cols['employees'] else ''))
+        if src.has('study/employee_gifts.tsv'):
+            s = study_sums(src, coverage(src)['since'][0]).get(row['member_key'], {'employees': D(0), 'pac': D(0), 'lobbyists': D(0)})
+            L.append(f'- The Congress study\'s own rows dated {coverage(src)["since"][0]} or later: employees {usd(s["employees"])}, '
+                     f'PAC {usd(s["pac"])}, lobbyists {usd(s["lobbyists"])} (rows/study/ in the repository entry).')
+        L.append('')
     L.append('## Where the comparison columns differ (the tables\' owner checks; the card prints the first figure)')
     diffs = 0
     if spec['kind'] == 'member':
@@ -1112,14 +1842,20 @@ def caption_facts(spec, row):
     name = spec['name']
     num = {r['id']: r['display'] for r in spec['numbers']}
     out = []
+    lobw = ''
+    if spec.get('lobbyists_from'):   # round 7c (ruling f1cf01): the three end dates, once, in the sentence of the three lines
+        lobw = (f' [employees, reports received through {num["filings_to"]}; Anthropic\'s PAC, its gifts through '
+                f'{num["pac_through"]}; lobbyists, their reports through {num["lob_study_through"]}]')
     if spec['kind'] == 'member':
         out.append(f'{name}, {t["sub"]}, has {num["a_direct"]} in gifts since {num["since"]} from Anthropic\'s side: '
                    f'{num["a_employees"]} from people who name Anthropic as employer, {num["a_pac"]} from Anthropic\'s PAC and '
-                   f'{num["a_lobbyists"]} from lobbyists on Anthropic\'s reports.')
+                   f'{num["a_lobbyists"]} from lobbyists on Anthropic\'s reports{lobw}.')
         if D(row['a_direct']) > 0:
             out.append(t.get('rank_note', t['number_note']).replace(f'Gifts since {num["since"]}: ', 'That is ', 1))
+        pacw = f' (its reports through {num["n_pac_through"]})' if 'n_pac_through' in num else ''
         out.append(f'From Nvidia\'s side: {num["n_direct"]} ({num["n_employees"]} from people who name Nvidia as employer, '
-                   f'{num["n_pac"]} from Nvidia\'s PAC, {num["n_lobbyists"]} from lobbyists on Nvidia\'s reports).')
+                   f'{num["n_pac"]} from Nvidia\'s PAC{pacw}, {num["n_lobbyists"]} from lobbyists on Nvidia\'s reports'
+                   + ').')
         parts = [f'{num[c]} of ads {w} {name}' for c, w in (('ads_for', 'for'), ('ads_against', 'against')) if c in num]
         if parts:   # ruling 6: no ads sentence when the member has none under ruling 2's rule; round 3: no sum of zero
             out.append(f'The {num["n_rule"]} committees that got half or more of their money from Public First Action reported '
@@ -1176,6 +1912,55 @@ def make_entry(spec, src, row, outdir):
     used['tables/member_money_summary.txt'] = src.text('tables/member_money_summary.txt')
     used['tables/card_spending_texts.tsv'] = cut_rows(src.text('tables/card_spending_texts.tsv'), lambda i, l: l.split('\t')[0] == 'com_sub')
     cov = coverage(src)
+    # round 7: the statement of the checked column, and the study's own rows BEHIND the printed figure (this member's,
+    # dated on or after the card's since date); the card's guard sums them again when the entry is redrawn
+    if spec['kind'] == 'member' and src.has('CHECKED.json'):
+        used['CHECKED.json'] = src.text('CHECKED.json')
+    whole_study = False
+    if spec['kind'] == 'member' and src.has('study/employee_gifts.tsv'):
+        # with no checked column named, the card's rank and counts were checked against every member's study rows
+        # (guard 3), so the entry carries them whole; with one named, CHECKED.json covers the rank and the member's own
+        # rows are cut
+        whole_study = not (src.has('CHECKED.json') and json.loads(src.text('CHECKED.json')).get('employees_column'))
+        if is7b(json.loads(src.text('CHECKED.json')) if src.has('CHECKED.json') else None):
+            whole_study = True   # round 7b: every member's printed lines (and so the rank) are sums of these rows
+        for rel, (_, kcol, dcol, _u) in STUDY_FILES.items():
+            if whole_study:
+                used[rel] = src.text(rel)
+                continue
+            hdr = src.text(rel).splitlines()[0].split('\t')
+            ki, di = hdr.index(kcol), hdr.index(dcol)
+            used[rel] = cut_rows(src.text(rel), lambda i, l, ki=ki, di=di: len(l.split('\t')) > max(ki, di)
+                                 and l.split('\t')[ki] == key and l.split('\t')[di] >= cov['since'][0])
+    chk7 = json.loads(src.text('CHECKED.json')) if src.has('CHECKED.json') else None
+    if spec['kind'] == 'member' and is7b(chk7):
+        # round 7b: Nvidia's series whole (it is read for all 533), the site's rows of this member (CSV, re-written by the
+        # csv module), the Nvidia lines of this member, the PAC's reports and the run line whole
+        used[NV_SERIES_REL] = src.text(NV_SERIES_REL)
+        buf = io.StringIO(newline='')
+        rdr = csv.reader(io.StringIO(src.text('site/contributions.csv'), newline=''))
+        hdr = next(rdr)
+        w = csv.writer(buf, quoting=csv.QUOTE_ALL, lineterminator='\n')
+        w.writerow(hdr)
+        ki = hdr.index('member_key')
+        si = hdr.index('source')
+        allob = lob_from(chk7) == 'site'   # round 7c: every member's lobbyist rows, since every printed lobbyists' line is the site's
+        for r in rdr:
+            if len(r) > ki and (r[ki] == key or (allob and len(r) > si and r[si] == 'Lobbyists')):
+                w.writerow(r)
+        used['site/contributions.csv'] = buf.getvalue()
+        def cut_tsv(rel, keep):
+            lines = src.text(rel).splitlines()
+            h = lines[0].split('\t')
+            return '\n'.join([lines[0]] + [l for l in lines[1:] if keep(dict(zip(h, l.split('\t')))) ]) + '\n'
+        used['nvidia/lines_two_companies.tsv'] = cut_tsv('nvidia/lines_two_companies.tsv',
+                                                         lambda r: r.get('company') == 'nvidia' and r.get('member_key') == key)
+        used['nvidia/amended_away.tsv'] = cut_tsv('nvidia/amended_away.tsv', lambda r: r.get('company') == 'nvidia'
+                                                  and key in (r.get('member_keys') or '').split(';'))
+        used['nvidia/joint_single_member.tsv'] = cut_tsv('nvidia/joint_single_member.tsv', lambda r: r.get('company') == 'nvidia'
+                                                         and r.get('single_member') == '1' and r.get('member_keys') == key)
+        used['nvidia/pac_reports.tsv'] = src.text('nvidia/pac_reports.tsv')
+        used['nvidia/pac_run.out'] = src.text('nvidia/pac_run.out')
     # the project's own lines the card reads its coverage from: kept at their line numbers, the rest blank
     for rel in ('README.md', 'scripts/member_join.py'):
         want = {c[2] for c in cov.values() if c[1] == rel}
@@ -1211,6 +1996,36 @@ def make_entry(spec, src, row, outdir):
            '- `rows/tables/spending_committees.tsv`: whole (the number of committees prints).',
            '- the other tables: the header and this card\'s rows only, cut by script.',
            '- `rows/README.md`, `rows/scripts/member_join.py`: only the lines the card reads its dates from, at their line numbers.']
+    if 'study/employee_gifts.tsv' in used:
+        rd += ['- `rows/study/`: the Congress study\'s own published rows behind the printed gifts (its corrected employees table of '
+               'Dec. 18, 2026, note PN3, `figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv`; its '
+               '`data/money/anthropac_gifts.tsv`; its `data/money/anthropic_lobbyist_gifts.tsv`): '
+               + (f'whole, because the rank and the counts over the 533 were checked against every member\'s rows; this member\'s rows '
+                  f'are those with member_key `{key}` dated {cov["since"][0]} or later. ' if whole_study else
+                  f'this member\'s rows dated {cov["since"][0]} or later, cut by script. ')
+               + 'They sum to the printed employees, PAC and lobbyists figures; `redraw` sums them again and refuses if they do not.',
+               '- `rows/CHECKED.json`: which column of the members table equals the study\'s rows for all 533 members, written by '
+               'the freeze from the study\'s files (their sha256 are in it).']
+    if spec['kind'] == 'member' and is7b(chk7):
+        rd += [f'- `rows/{NV_SERIES_REL}`: whole: the Congress study owner\'s Nvidia series ({NV_COL}, the printed Nvidia employees '
+               'line, and its four parts).',
+               '- `rows/nvidia/`: this member\'s Nvidia lines behind the first three parts (lines_two_companies.tsv, company nvidia: the '
+               'one method; amended_away.tsv: the first-filed lines; joint_single_member.tsv: joint committees of a single member); '
+               'the shares of shared joint committees have no line table by member, so for that part the entry carries the '
+               'member\'s row of the series. pac_reports.tsv and pac_run.out: Nvidia\'s PAC, its reports and the date they cover.',
+               '- `rows/site/contributions.csv`: this member\'s rows of the Frontier Ledger\'s public contribution ledger; summed by '
+               'line since the date, negative rows included, they give each printed line to within a dollar (`redraw` checks).',
+               ] + ([f'- The lobbyists\' line ({chk7["lobbyists_from"]}): '
+                     + ('the study\'s rows (rows/study/anthropic_lobbyist_gifts.tsv), the lobbyists\' own reports through '
+                        + ap_date(chk7['lobbyists_cutoff']['study_through']) + '.' if chk7['lobbyists_from'] == 'study' else
+                        'the Frontier Ledger\'s rows with source Lobbyists (rows/site/contributions.csv holds them for every '
+                        'member, since the rank is over all 533), newest ' + ap_date(chk7['lobbyists_cutoff']['site_newest'])
+                        + '; Nvidia\'s from reports through ' + ap_date(chk7['lobbyists_cutoff']['study_through']) + '.')]
+                    if lob_from(chk7) else []) + [
+               '', '## METHOD', '',
+               f"Anthropic's side: the sum of the Congress study's own rows dated {cov['since'][0]} or later, by line. Nvidia's "
+               f"employees: the study owner's series on the same rule. {METHOD_7B}",
+               '', '## LIMITS', '', LIMITS_7B]
     (e / 'README.md').write_text('\n'.join(rd) + '\n', encoding='utf-8')
     return e
 
@@ -1223,7 +2038,7 @@ def make(who, outdir, snapshot=None, politician=False, posts=POSTS_DEFAULT, fdir
     snap = Path(snapshot) if snapshot else newest_snapshot()
     src = Source(snap, 'snapshot')
     if politician:
-        spec, row = politician_spec(src, who)
+        spec, row = politician_spec(src, who, lead=lead, panel_on=panel_on)
     else:
         spec, row = member_spec(src, who, lead=lead, panel_on=panel_on)
     outdir.mkdir(parents=True, exist_ok=True)
@@ -1247,7 +2062,10 @@ def redraw(entry, out=None, fdir=FONTS_DEFAULT):
         if 'lead' not in old:
             spec.pop('lead', None)
     else:
-        spec, row = politician_spec(src, old['name'])
+        old_lead = old.get('lead', 'gifts')
+        spec, row = politician_spec(src, old['name'], lead=old_lead, panel_on=not (old_lead != 'gifts' and not old.get('panel')))
+        if 'lead' not in old:
+            spec.pop('lead', None)
     new = json.loads(spec_json(spec))
     # the sources' hash differs by design (the entry's rows, not the snapshot): compare everything else
     for s in (old, new):
@@ -1432,7 +2250,7 @@ def check_dir(d, fdir=FONTS_DEFAULT, snapshot=None):
 # ---------------------------------------------------------------------------------------------------------------------
 # list, specs, sheet
 def roster(src):
-    members = src.rows('tables/member_money_both_sides.tsv')
+    members = members_view(src)[0]     # round 7: the printed figures, so the ranks follow CHECKED.json
     out = []
     for m in members:
         rank, ties, _, _ = side_rank(members, 'a_direct', m['member_key'])
@@ -1449,12 +2267,18 @@ def cmd_list(src, top):
 
 
 def cmd_specs(src):
-    members = src.rows('tables/member_money_both_sides.tsv')
+    members = members_view(src)[0]
     probs, specs = [], []
+    refused = []
     for m in members:
-        spec, row = member_spec(src, member=m)
+        try:
+            spec, row = member_spec(src, member=m)
+        except Refusal as ex:     # round 7: a member the guards refuse is listed, not a problem of the roster
+            refused.append(str(ex))
+            continue
         specs.append(spec)
         probs += [f'{m["member_key"]}: {p}' for p in check_sums(spec) + check_words(spec) + check_spec_numbers(spec)]
+    cmd_specs.refused = refused
     return specs, probs
 
 
@@ -1493,7 +2317,10 @@ def main(argv):
     try:
         fdir = Path(opt('--fonts')) if opt('--fonts') else FONTS_DEFAULT
         if cmd == 'freeze':
-            out = freeze(opt('--source') or SOURCE_DEFAULT, opt('--snapshots', str(SNAPSHOTS_DEFAULT)))
+            out = freeze(opt('--source') or SOURCE_DEFAULT, opt('--snapshots', str(SNAPSHOTS_DEFAULT)),
+                         study=opt('--study') or STUDY, tables_from=opt('--tables-from'),
+                         site=opt('--site') or SITE, nvidia_series=opt('--nvidia-series') or NVIDIA_SERIES,
+                         lobbyists_from=opt('--lobbyists-from', 'study'))
             print('frozen:', out)
             print((out / 'SHA256SUMS').read_text(), end='')
             return 0
@@ -1535,7 +2362,10 @@ def main(argv):
         if cmd == 'specs':
             snap = opt('--snapshot') or newest_snapshot()
             specs, probs = cmd_specs(Source(snap, 'snapshot'))
-            print(f'specs computed: {len(specs)}; problems: {len(probs)}')
+            ref = getattr(cmd_specs, 'refused', [])
+            print(f'specs computed: {len(specs)}; refused by the round 7 guards: {len(ref)}; problems: {len(probs)}')
+            for r in ref:
+                print('  REFUSED', r)
             for p in probs[:30]:
                 print('  ', p)
             return 0 if not probs else 1
