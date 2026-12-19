@@ -1,0 +1,20 @@
+kind	x0	y0	x1	y1	color	detail
+rule	135	206	2865	210	#e1dcd0	
+quote bar	135	619	149	964	#4a4843	
+rule	135	1098	2865	1102	#e1dcd0	
+rule	135	1296	2865	1300	#e1dcd0	
+rule	135	1494	2865	1498	#e1dcd0	
+rule	135	1774	2865	1778	#e1dcd0	
+accent rule	135	1977	2865	1987	#c96442	
+rule	135	2103	2865	2107	#e1dcd0	
+rule	135	2301	2865	2305	#e1dcd0	
+panel	0	2335	3000	3367.0	#eeebe2	
+crop	135	2365	2865	2495		paper_sentence scale=1.630
+underline	156	2480	2854	2487	#c96442	paper_sentence
+crop	135	2519	1615	2883		paper_table scale=1.841
+underline	258	2749	1490	2756	#c96442	paper_table
+crop	135	2927	2865	3009		k8_line1 scale=1.015
+underline	890	3007	2454	3014	#c96442	k8_line1
+crop	135	3081	2865	3245		k8_lines7_8 scale=1.015
+underline	660	3161	2651	3168	#c96442	k8_lines7_8
+underline	159	3243	1637	3250	#c96442	k8_lines7_8

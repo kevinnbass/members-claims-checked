@@ -1,0 +1,1388 @@
+    CGEarthEye:A High-Resolution Remote Sensing Vision
+
+            Foundation Model Based on the Jilin-1 Satellite
+
+                                                Constellation
+
+    Zhiwei Yi1,2, Xin Cheng1, Jingyu Ma1, Ruifei Zhu1*, Junwei Tian1, Yuanxiu
+                                    Zhou1, Xinge Zhao1, HongzheLi1
+    (1.Chang Guang Satellite Technology Co., Ltd, China；2.College of Electronic Science and Engineering, JiLin
+                                                    University, China)
+
+Abstract：Deep learning methods have significantly advanced the development of intelligent rinterpretation in remote sensing
+
+(RS), with foundational model research based on large-scale pre-training paradigms rapidly reshaping various domains of
+
+Earth Observation (EO). However, compared to the open accessibility and high spatiotemporal coverage of medium-resolution
+
+data, the limited acquisition channels for ultra-high-resolution optical RS imagery have constrained the progress of
+
+high-resolution remote sensing vision foundation models (RSVFM). As the world's largest sub-meter-level commercial RS
+
+satellite constellation, the Jilin-1 constellation possesses abundant sub-meter-level image resources. This study proposes
+
+CGEarthEye, a RSVFM framework specifically designed for Jilin-1 satellite characteristics, comprising five backbones with
+
+different parameter scales with totaling 2.1 billion parameters. To enhance the representational capacity of the foundation
+
+model, we developed JLSSD, the first 15-million-scale multi-temporal self-supervised learning (SSL) dataset featuring global
+
+coverage with quarterly temporal sampling within a single year, constructed through multi-level representation clustering and
+
+sampling strategies. The framework integrates seasonal contrast, augmentation-based contrast, and masked patch token
+
+contrastive strategies for pre-training. Comprehensive evaluations across 10 benchmark datasets covering four typical RS tasks
+
+demonstrate that the CGEarthEye consistently achieves state-of-the-art (SOTA) performance. Further analysis reveals
+
+CGEarthEye's superior characteristics in feature visualization, model convergence, parameter efficiency, and practical
+
+mapping applications. This study anticipates that the exceptional representation capabilities of CGEarthEye will facilitate
+
+broader and more efficient applications of Jilin-1 data in traditional EO application. The code and pre-trained model weights
+
+will be released at: https://github.com/1921134176/CGEarthEye.
+
+
+
+1      Introduction
+
+       The Jilin-1 satellite constellation, currently the world's largest sub-meter-level commercial remote sensing
+
+(RS) satellite constellation operated by Chang Guang Satellite Technology Co., Ltd. (CGST), demonstrates
+    8
+
+
+
+exceptional observation capabilities with: 6 global coverage cycles annually, full coverage of China every 15 days
+
+and 38-40 daily revisits to any global location. Its operational capabilities have been extensively validated in
+
+strategic applications spanning national security surveillance, precision agriculture monitoring, ecological
+
+environment assessment, and smart city planning [1-6]. Confronted with the high-frequency, massive data streams
+
+from the Jilin-1 satellite constellation, conventional RS interpretation approaches relying on machine learning and
+
+manual analysis are increasingly inadequate for contemporary operational demands [7, 8]. The development of
+
+vision foundational models leveraging massive multi-temporal Jilin-1 satellite imagery to support diverse
+
+interpretation tasks poses a significant scientific challenge.
+
+
+     Deep learning has significantly advanced RS image interpretation. Computer vision models like ResNet [9]、
+
+DeepLabV3 [10]、HRNet [11]、ConvNeXt [12] now enable superior performance in specific tasks [13, 14]. All the
+
+aforementioned methods adopt a transfer learning approach by applying pre-trained model weights from the
+
+computer vision domain to the remote sensing domain. However, due to the significant domain gap between
+
+natural images in computer vision and remote sensing imagery, the models still heavily rely on high-quality
+
+annotated remote sensing data and exhibit limited generalization performance [15-17].
+
+
+     To address these challenges, it is critical developing remote sensing vision fundation model (RSVFM) with
+
+enhanced image feature extraction [18-21]. The remote sensing community has long grappled with limited-scale
+
+annotated datasets, creating a critical bottleneck for advancing interpretation research [22-24]. Current remote
+
+sensing datasets, fMoW [25] and BigEarthNet [26, 27] with respective sizes of 132,716 and 590,326 annotated
+
+scenes, remain orders of magnitude smaller than natural image benchmarks like ImageNet-1K [28]. Long et al.
+
+(2021) bridged this gap by introducing the MillionAID dataset with 1,000,848 samples, the first remote sensing
+
+benchmark comparable in scale to ImageNet-1K, has catalyzed a paradigm shift in supervised pre-training
+
+methodologies [20, 29]. However, supervised pre-training exhibits inherent limitations in geospatial contexts: The
+
+annotation process for remote sensing imagery demands specialized domain expertise and intensive manual
+
+annotation, making it suboptimal for developing foundational geospatial models [30-33].
+
+
+     Constructing large-scale remote sensing annotated datasets faces challenges such as high annotation
+
+complexity and high costs. In light of this situation, how to effectively mine the potential value of unlabeled data
+
+has become a key breakthrough in building robust and generalizable RS foundation models [34]. Self-supervised
+
+learning (SSL) have demonstrated unique advantages. They are capable of extracting feature representations from
+
+vast amounts of unlabeled images [35-37], providing an innovative pathway to break through the dependence on
+
+                                                                 8
+                                                                                                               9
+
+
+
+labeled data. SSL are generally divided into two categories, contrastive learning [38, 39] and generative learning
+
+[40-43]. Contrastive learning drives the aggregation of features of similar samples and increases the distance
+
+between dissimilar samples by setting up proxy tasks. In the RS field, scholars often integrate geographical
+
+coordinate metadata [44-46] and temporal features [47, 48] to construct contrastive pre-training tasks. However,
+
+the model design and the data preparation of such tasks pose significant engineering challenges, and existing
+
+studies have primarily focused on medium-resolution satellite imagery, such as the Sentinel series. In comparison,
+
+the generative learning, such as masked image modeling (MIM), enhances the model's representation ability
+
+through an image reconstruction mechanism, and its efficiency has been verified in several RS pre-training
+
+studies.[18, 49-53]. Emerging research reveals that hybrid pre-training frameworks integrating discriminative and
+
+generative paradigms synergistically enhance feature representation capabilities [54-57]. In conclusion, Large
+
+RSVFM trained via SSL on massive imagery show superior accuracy and generalization.
+
+
+     While current RSFM are increasingly integrating diverse data sources and pretraining techniques, their
+
+development remains uneven. Benefiting from the open-access policy and high-frequency global coverage of the
+
+Sentinel satellite series, medium-resolution multispectral SSL datasets centered on Sentinel imagery have rapidly
+
+advanced [26, 27]. For instance, Manas et al., 2021 constructed a large-scale multi-temporal Sentinel-2
+
+multispectral SSL dataset, employing seasonal contrastive pretext tasks to develop remote sensing foundational
+
+models. The European Space Agency (ESA) has established MajorTOM-Core, the largest publicly available
+
+Sentinel-2 imagery dataset to date. Under the MajorTOM framework, ESA further developed and released image
+
+embeddings datasets using open-source vision fundation models, driving advancements in VFM [58]. SkySense
+
+leverages a globally-scoped, self-curated dataset comprising long-term temporal Sentinel-2 multispectral and
+
+Sentinel-1 SAR observations to construct multimodal remote sensing foundation models through geo-prototypical
+
+representation and temporal characterization modeling [57]. However, existing research is constrained by the
+
+uncontrollability and scarcity of high-resolution data, which limits the spatiotemporal coverage of data and the
+
+development of pre-training algorithms. Most studies exclusively utilize MillionAID as the primary data source.
+
+Although it incorporates global sampling of Google Earth imagery, its spatial coverage and temporal span remain
+
+constrained [59]. This limitation partially impedes the advancement of high-resolution RFVFNs, since the lack of
+
+controlled data quality and diversity ultimately degrades model performance, which is critical for producing
+
+discriminative feature representations.
+
+
+     To address these challenges, this study leverages the autonomous and scalable massive database of Jilin-1
+
+
+
+                                                          9
+    10
+
+
+
+satellites. Through multi-stage representation clustering and adaptive sampling strategies, we constructed Jilin-1
+
+Self-supervised Seasonal Dataset (JLSSD). To the best of our knowledge, JLSSD is the first large-scale remote
+
+sensing self-supervised dataset featuring global coverage, multi-seasonal observations within a single calendar
+
+year, and submeter-scale spatial resolution. Based on JLSSD, we proposed a multi-scale Contrastive learning
+
+framework integrating three synergistic tasks, augmentation-aware contrastive learning 、 seasonal alignment
+
+contrastive learning and masked patch token contrastive. This framework was employed to pre-train Vision
+
+Transformer (ViT) architectures, yielding the Jilin-1 Remote Sensing Visual Foundation Model Series
+
+(CGEarthEye). Extensive evaluations across 10 high-resolution benchmarks covering four critical Earth
+
+observation tasks (e.g., land cover classification, change detection, object recognition, and semantic segmentation)
+
+demonstrate that CGEarthEye achieves state-of-the-art (SOTA) performance in all scenarios. Furthermore,
+
+practical deployment tests utilizing Jilin-1 satellite data and real-world operational workflows confirm that
+
+CGEarthEye consistently outperforms previous compact models in industrial applications, while maintaining
+
+superior generalization capability.
+
+
+     In summary, the contributions of this study are threefold,
+
+
+     (1) We propose CGEarthEye, a RSVFM specifically designed for the Jilin-1 constellation, currently the
+
+world's largest commercial sub-meter remote sensing satellite system. The framework incorporates five backbone
+
+variants with 2.1 billion total parameters, adaptable to four downstream tasks including scene classification, object
+
+detection, semantic segmentation, and change detection.
+
+
+     (2) Through a clustering and spatiotemporal sampling strategy, we established JLSSD, the first
+
+15-million-scale SSL dataset featuring global coverage and quarterly temporal sampling within a single year at
+
+2023. By synergistically integrating augmentation-aware contrastive learning, seasonal contrastive alignment, and
+
+masked patch token contrastive learning, the framework significantly enhances feature representation learning for
+
+high-resolution remote sensing data.
+
+
+     (3) Extensive evaluations across 10 high-resolution benchmarks demonstrate that CGEarthEye achieves
+
+SOTA performance on all tested EO tasks. Notably, under frozen backbone settings, CGEarthEye outperforms
+
+existing remote sensing foundation models in both accuracy and generalization capability.
+
+
+
+
+                                                           10
+                                                                                                                     11
+
+
+
+2     CGEarthEye
+
+      This section systematically presents the three core technical components of the CGEarthEye framework, SSL
+    dataset, foundation model architecture and pre-training algorithm.
+
+2.1    JLSSD
+
+      Leveraging the Jilin-1 constellation's extensive historical data, we construct JLSSD —a large-scale, globally
+covered, high-resolution SSL dataset, using multi-dimensional representation clustering and adaptive sampling
+strategie. The sampling process begins with partitioning the globe into 1 km × 1 km grid cells, followed by
+attribute stratification using ESA WorldCover land cover classification data, global Digital Elevation Model (DEM)
+data, and administrative boundary data. For an individual grid cell G, three key attributes are extracted. For an
+individual grid cell G, three key attributes are extracted, the land cover category c, elevation bin i and
+administrative region r. The land cover category c corresponds to the dominant land cover class within G derived
+from ESA WorldCover data, categorized into seven types including forest, grassland, cropland, water body,
+wetland, built-up area, and others. The elevation bin i is assigned to one of 24 discrete segments generated by
+dividing the global elevation range (-2000 m to 10,000 m) into 500 m intervals. The administrative region r
+corresponds to the jurisdictional unit of the grid cell: county-level divisions are adopted for Chinese territories,
+while country-level divisions are applied to non-Chinese regions in this study. Based on the defined attributes, let
+
+Sc_i_r denotes the grid set characterized by the land cover category c, elevation bin i and administrative region r.
+
+For each S c_i_r    set, a randomized sampling process is performed, with the sampling frequency calculated as
+
+follows.
+
+                                                                             M c_i _r
+                                            M c _ i _ r _ sample  M Wc 
+                                                                               Mc
+
+where M c _ i _ r _ sample denotes the number of sampled grid cells within subset S c_i_r , M c _ i _ r denotes the total
+
+number of the S c_i_r , M c is the number of global grid cells belonging to land cover category c.
+
+
+      Based on the aforementioned clustering and sampling rules, we divide the Chinese and non-Chinese regions
+into two distinct grid populations for independent sampling. For the Chinese region, quarterly mosaics from 2023
+serve as the data source, while annual mosaics from 2023 are used to extract sampled grids for non-Chinese
+regions. Ultimately, we constructed JLSSD, a large-scale supervised dataset comprising 15 million 0.75-meter
+resolution images filtered from 10 million global grids (Figure 1). This includes 8.06 million quarterly image
+samples derived from 2.015 million Chinese locations and 7.985 million annual mosaic samples from 7.985
+million non-Chinese locations. As illustrated in Figure 1, JLSSD demonstrates global coverage, diversity, temporal
+continuity, and spatial consistency, encompassing varied terrains and geomorphologies. To our knowledge, JLSSD
+represents the largest seasonal sub-meter-resolution self-supervised remote sensing dataset to date. Furthermore,
+JLSSD employs cluster-based data filtering to reduce redundant scene types (e.g., deserts, water bodies) and
+low-quality images, balancing inter-image diversity and intra-image heterogeneity. While increased heterogeneity
+
+
+                                                              11
+      12
+
+
+
+challenges self-supervised image modeling, it ultimately enhances the feature representation capability of
+RSVFM.
+
+
+
+
+                                         Fig.1 JLSSD global distribution map
+
+2.2    Model Architecture
+
+      We propose a multi-granularity self-supervised learning framework for remote sensing imagery, as illustrated
+in Figure 2. The framework comprises three core modules: a data augmentation module for multi-view generation,
+a feature computation module for latent representation extraction, and a hybrid loss calculation module combining
+contrastive and reconstruction objectives. The pipeline operates as follows: An input image sample undergoes data
+transformations to generate 8 standard augmented views, 2 masked variants, and 3 seasonal contrastive views. The
+base image and its transformed variants are fed into a teacher-student framework, where the teacher and student
+models encode the images into latent representations. The framework jointly optimizes model parameters through
+cross-entropy loss for contrastive learning to align these latent representations.
+
+
+
+
+                                                            12
+                                                                                                                13
+
+
+
+
+                                  Fig.2 Jilin-1 RSVFM pre-training framework diagram
+
+
+2.2.1 Augmentation Module
+    The essence of contrastive learning lies in aligning semantic consistency across different augmented views of
+the same image through model encoding. For an input image T1, the framework initiates a multi-scale cropping
+strategy that extracts both global and local regions at varying spatial scales, enhancing the model’s capacity to
+integrate fine-grained local details with global contextual semantics. Following this, random color jittering —
+including adaptive adjustments to brightness, contrast, and saturation — is applied to improve robustness against
+illumination variations. Geometric transformations such as horizontal or vertical flipping are then introduced to
+diversify spatial representations. To support masked reconstruction tasks, block-wise masking (10% – 50% of
+pixel regions) is randomly applied to globally cropped images. Through this cascaded augmentation pipeline, T₁
+generates 2 globally cropped views, 2 globally cropped views with optional masking, 8 multi-scale local crops,
+and 3 seasonal contrastive views for samples with quarterly temporal data. In total, each input image produces 15
+augmented variants. The teacher model encodes the 2 global views to establish stable semantic anchors, while the
+student model processes the remaining 13 variants (local crops and seasonal views) to learn discriminative
+representations under diverse transformations. This asymmetric architecture ensures that semantic invariance is
+preserved through the teacher’s guidance while encouraging the student to capture nuanced feature variations.
+
+2.2.2 Feature Extraction Module
+    The feature extraction module primarily performs feature encoding on the output from the data augmentation
+module. It consists of both a teacher branch and a student branch, both employing the same ViT model [60], whose
+architecture is shown in Fig. 3. The Jilin-1 RSVFM has a total of 2.1 billion parameters and includes five ViT
+models of varying sizes, with parameter counts ranging from 22 million (22M) to 1.1 billion (1100M), to
+
+
+                                                            13
+    14
+
+
+
+accommodate different application scenarios, as detailed in Table 1.
+
+
+
+
+                                            Fig.3 VIT model architecture diagram
+
+
+                                         Table 1 CGEarthEye model parameter table
+
+                Model       Backbone   Layer Num   Embedding Dimension    Hidden Dimension   Attention Heads   Params. (M)
+
+         CGEarthEye-Small    VIT-S        12              384                  1536                6               22
+         CGEarthEye-Base     VIT-B        12              768                  3072                12              86
+         CGEarthEye-Large    VIT-L        24              1024                 4096                16             307
+         CGEarthEye-Huge     VIT-H        32              1280                 5120                16             632
+         CGEarthEye-Giant    VIT-G        40              1536                 6144                24             1100
+
+     The two globally cropped images are first fed into the teacher branch for encoding, yielding features
+
+FT1t1 、FT2 t1 . The corresponding masked images are then input into the student branch for encoding, producing
+
+features ST1t1 、 ST2 t1 . Subsequently, three seasonal views and eight local crops are encoded using the student
+
+branch, resulting in feature sets STi t1 , i  [3,11] 、 STi t1 , i  [11,13] .
+
+2.2.3 Loss Calculation Module
+     To model the model's global understanding capability of remote sensing imagery, we introduce cross-entropy
+loss for contrastive learning. The classification token features encoded by the two branches are transformed
+through a three-layer fully connected neural network, after which the loss is computed to perform
+augmentation-aware contrastive learning. The specific calculation is as follows.
+
+                                                   Lclasstoken   p t logp s
+                                                                 T    S
+
+
+
+Where      pt     denotes the class token from the fully connected layer for the two globally augmented images
+
+processed by the teacher branch. ps denotes the class token from the fully connected layer for the eight locally
+
+augmented images processed by the student branch.
+
+     To model the representation capability of the model for multi-seasonal imagery, we further apply the
+contrastive loss to three locally cropped patches over Chinese regions. The specific calculation is detailed below.
+
+
+
+
+                                                                 14
+                                                                                                                  15
+
+
+
+                                       Lclasstoken_season   p t logp s_ season
+                                                           T       S
+
+
+
+Where ps _ season denotes the class token from the fully connected layer for the three seasonal views processed by
+
+the student branch.
+
+      To model the pixel-level prediction capability of the model for remote sensing imagery, we extend the
+contrastive loss calculation to encoded features of masked patches. These features are supervised using outputs
+from corresponding locations in the teacher branch, with detailed computations specified below.
+
+                                                   Lpatch   pti log psi
+                                                               i
+
+
+Where i      denotes index of the masked patches. The outputs from the corresponding positions of the teacher
+network are used to supervise the student network, as shown below.
+
+      The final loss function is computed as follows.
+
+                                          L  Lclasstoken  Lclasstoken_season  Lpatch
+
+      After computing the loss through forward propagation, the model performs backpropagation to calculate
+gradients. During backpropagation, only the parameters of the student branch are activated. These parameters are
+then updated using the Stochastic Gradient Descent (SGD) algorithm. For the teacher branch parameters, an
+Exponential Moving Average (EMA) momentum update strategy [61] is applied to prevent model collapse during
+training. The detailed computation is specified below.
+
+                                               t  m  t 1  (1  m)   s
+
+where  t 、  s denote the parameters of the teacher branch and student branch at the current time step, respectively.
+
+t 1 denote the parameters of the teacher branch at the last time step, and m is a momentum coefficient with 0.992
+in this study.
+
+
+3     Experiments and analysis
+
+3.1   Pre-training Implementation
+
+      To accelerate model training, we incorporate multiple optimization techniques across the full training pipeline.
+At the data level, LMDB is utilized for storage and management of training data to enhance loading efficiency. For
+the model architecture, the FlashAttention algorithm [62] accelerates attention computation. Regarding training
+strategy, Fully Sharded Data Parallelism (FSDP) [63] shards model, optimizer, and gradient parameters while
+enabling mixed precision training, effectively increasing batch size. Inspired by DINOv2 [36], we first train the
+model using 224 × 224 global crops and 98 × 98 local crops, then scale global crops to 518 × 518. Ultimately,
+pretraining efficiency improved by approximately 2× with 60% GPU memory reduction compared to the baseline.
+
+
+                                                               15
+      16
+
+
+
+The experiment was conducted over 150 days using 16 NVIDIA A800 GPUs (80GB), with the hardware
+environment detailed in Table 2.
+
+                          Table 2 Experiment hardware and software environment configuration
+
+                         Experimental Environment                      Configuration
+
+                                                    CPU: 2× Intel 8358P 2.6GHz / 32-core / 48MB / 240W
+                                                       GPU: 16× NVIDIA A800 GPU / 80GB VRAM
+                          Hardware Environment      RAM: 2TB DDR4 (32 slots × 32GB × 2 channels)
+                                                         Storage: 30.72TB NVMe SSD (4× 7.68TB)
+                                                    Network: 4× 200G InfiniBand + 1× 100G InfiniBand
+                              Soft Environment                       Ubuntu 20.04.5 LTS
+                             Coding Environment                      Visual Studio Code
+                                 Framework                              Pytorch2.0.0
+
+3.2    Performance in downstream task
+
+      This study comprehensively evaluates CGEarthEye's performance on four classic remote sensing tasks —
+scene classification, object recognition, semantic segmentation, and change detection — using frozen backbone
+fine-tuning. We employ the most representative and widely used benchmark datasets from the literature,
+comparing results with other remote sensing foundation models.
+
+3.2.1 Scene Classification
+      We first assess the pretrained model on scene classification tasks, which requires no extra decoder and
+directly reflects the model’s overall representation capability.
+
+      1) Dataset
+
+      RESISC-45 [64] ： A scene classification dataset from Northwestern Polytechnical University. It contains
+31,500 images across 45 classes (700 samples/class), with uniform 256×256 pixel resolution.
+
+      AID [22]：A benchmark dataset from Wuhan University for high-resolution remote sensing interpretation. It
+includes 10,000 images spanning 30 land-cover categories at 600 × 600 pixels, with spatial resolutions ranging
+from 0.5 to 8 meters.
+
+      2) Implementation Details
+
+      All experiments for scene classification are conducted within the MMPretrain framework, with identical
+hyperparameters applied to both RESISC-45 and AID datasets. The training configuration uses a batch size of 64
+over 200 epochs, an initial learning rate of 1e-6, and the AdamW optimizer with cosine annealing scheduling. Data
+augmentation employs RandomResizedCrop and RandomFlip, while input images are uniformly resized to 224×
+224 pixels. A linear classifier serves as the classification head, with parallel training under both frozen and
+activated backbone settings.
+
+      3) Finetuning Results
+
+
+
+                                                                16
+                                                                                                                    17
+
+
+
+     As shown in Table 4, CGEarthEye significantly outperforms existing remote sensing foundation models (e.g.,
+SkySense) on both datasets, achieving state-of-the-art (SOTA) accuracy. Notably, even with a frozen backbone
+(only optimizing the linear classifier), CGEarthEye consistently surpasses other vision foundation models.
+
+       Table 3 CGEarthEye experimental results of scene classification（* indicates training with frozen backbone）
+
+                                                                    RESISC-45    AID
+                                      Method          Backbone
+                                                                       OA        OA
+
+                                      SeCo[48]        ResNet50       0.9291     0.9347
+                                     GASSL[46]        ResNet50       0.9306     0.9355
+                                     CACo[47]         ResNet50       0.9194     0.9088
+                                    SatLas*[65]        Swin-B           -       0.6598
+                                       SatLas          Swin-B        0.9470     0.9496
+                                     CMID*[54]         Swin-B           -       0.8780
+                                       CMID            Swin-B        0.9553     0.9611
+                                    RingMo[50]         Swin-B        0.9567     0.9690
+                                     GFM*[33]          Swin-B           -       0.7942
+                                       GFM             Swin-B        0.9464     0.9547
+                                    SatMAE[51]         VIT-L         0.9410     0.9502
+                                  Scale-MAE*[52]       ViT-L            -       0.7643
+                                     Scale-MAE         ViT-L         0.9504     0.9644
+                                    SSL4EO[24]         ViT-B         0.9127     0.9106
+                                     RVSA[18]          ViT-B         0.9569     0.9703
+                                   SkySense*[57]      Swin-H            -       0.9407
+                                     SkySense         Swin-H         0.9632     0.9768
+                                      MTP[66]      InternImage-XL    0.9627       -
+                                    CGEarthEye*        VIT-G         0.9584     0.9760
+                                    CGEarthEye         VIT-G         0.9675     0.9769
+
+3.2.2 Object Detection
+     Following scene-level recognition tasks, this section focuses on object-level detection, evaluating both
+horizontal and rotated bounding box detection performance on the DIOR [67] and DIOR-R [68] datasets.
+
+     1) Dataset
+
+     DIOR is a benchmark dataset for multi-scale object detection in complex scenarios, jointly released by
+Wuhan University and the Aerospace Information Research Institute. It contains 23,463 images with 800 × 800
+pixels across 20 object categories with 192,472 annotated instances, featuring spatial resolutions from 0.5 to 30
+meters.
+
+     DIOR-R is an extended version designed for rotated object detection, facilitating precise localization of
+arbitrarily oriented targets in remote sensing imagery.
+
+     2) Implementation Details
+
+     For horizontal box detection (DIOR), we fine-tune models using the DINO detector head (H. Zhang et al.,
+
+                                                               17
+    18
+
+
+
+2022) within the MMDetection framework (Chen et al., 2019). The training configuration uses a batch size of 4
+over 60 epochs, an initial learning rate of 1e-4 and the AdamW optimizer with cosine annealing scheduling. Data
+augmentation employs RandomResizedCrop and RandomFlip, while input images are uniformly resized to 784×
+784 pixels. For rotated box detection (DIOR-R), the RHINO head [68] in MMRotate is adopted with identical
+hyperparameters except for a reduced batch size of 2.
+
+     3) Finetuning Results
+
+     CGEarthEye achieves superior results on both tasks, attaining mAPs of 0.8262 (DIOR) and 0.7520 (DIOR-R),
+surpassing all compared remote sensing foundation models, including SkySense and MTP. Crucially, these
+state-of-the-art results are achieved via frozen backbone fine-tuning, demonstrating that CGEarthEye’s pretrained
+backbone captures transferable object-level representations enabling high-precision detection with minimal
+adaptation.
+
+          Table 4 CGEarthEye experimental results of object detection (* indicates training with frozen backbone)
+
+                                                                     DIOR     DIOR-R
+                                         Method         Backbone
+                                                                     mAP       mAP
+
+                                        GASSL[46]       ResNet50     0.6740   0.6565
+                                        CACo[48]        ResNet50     0.6691   0.6410
+                                        SatLas[65]       Swin-B      0.7410   0.6759
+                                        CMID[54]         Swin-B      0.7511   0.6637
+                                       RingMo[50]        Swin-B      0.7590     --
+                                         GFM[33]         Swin-B      0.7284   0.6767
+                                       SatMAE[51]        VIT-L         --     0.6566
+                                      Scale-MAE[52]      ViT-L       0.7381   0.6647
+                                       SSL4EO[24]        ViT-B       0.6482   0.6123
+                                        RVSA[18]         ViT-B       0.7322   0.7105
+                                       SkySense[57]      Swin-H      0.7873   0.7427
+                                         MTP[66]      ViT-L+RVSA     0.8110   0.7454
+                                       CGEarthEye*       VIT-G       0.8262   0.7520
+
+3.2.3 Semantic Segmentation
+     To evaluate CGEarthEye’s fine-tuning performance on finer-grained pixel-level tasks, this section assesses its
+semantic segmentation capability. Semantic segmentation is a critical application for land cover and object
+recognition in remote sensing.
+
+     1) Dataset
+
+     LOVEDA is an open-source benchmark for land cover classification and cross-domain adaptation (Wuhan
+University). It comprises 5,982 high-resolution patches at 1024×1024 pixels and 0.3m resolution with 7 semantic
+classes [69].
+
+     iSAID is an aerial imagery instance segmentation benchmark (Wuhan University & ISPRS). It containsg
+2,806 images at 800 × 800 to 13,000 × 11,000 pixels with 0.3 – 1.5m resolution, and labels 655,451 instances
+
+                                                              18
+                                                                                                                     19
+
+
+
+across 15 categories [70].
+
+     Potsdam is an open benchmark dataset released by the International Society for Photogrammetry and Remote
+Sensing (ISPRS) used for semantic segmentation research of high-resolution remote sensing imagery. It comprises
+38 orthorectified aerial images with 6 categories of fine-grained semantic labels. Each image measures 6000 ×
+6000 pixels and offers a spatial resolution as high as 0.05 meters [49].
+
+     2)Implementation Details
+
+     All experiments for semantic segmentation are conducted within the MMSegmentation framework. Data
+processing follows SkySense[57] and MTP[66]. The training configurations of LoveDA, iSAID and Potsdam are
+consistent. During training, we use a batchsize of 8, an initial learning rate of 1e-6 and the AdamW optimizer with
+cosine annealing scheduling. Data augmentation employs RandomResizedCrop and RandomFlip, while input
+images are uniformly resized to 518 × 518pixels. The UperNet segmentation head is deployed with frozen
+backbone training due to computational constraints.
+
+     3)Finetuning Results
+
+
+     The fine-tuning results for semantic segmentation are presented in Table 5. Experimental findings
+demonstrate that CGEarthEye effectively enhances the performance of foundational remote sensing models on
+semantic segmentation tasks. On the LoveDA dataset, CGEarthEye achieves state-of-the-art (SOTA) performance
+with a mean Intersection over Union (mIoU) of 56.67%, surpassing the 54.17% obtained by the fully fine-tuned
+MTP model. On the iSAID and Potsdam datasets, its mIoU is 1.4% and 0.46% lower than the fully fine-tuned
+SkySense model, respectively. It is noteworthy that SkySense was trained on over 21.5 million pairs of multimodal
+data, utilizing geolocation awareness, multimodal and multitemporal contrastive learning, and leveraging more
+than 80 servers each equipped with 8 A100 GPUs. Consequently, its overall training cost significantly exceeds that
+of CGEarthEye. Notablely, it exceeds the frozen accuracy of SkySense by 4.11% and outperforms all other
+foundational vision models except for the fully fine-tuned SkySense.
+
+      Table 5 CGEarthEye experimental results of semantic segmentation (* indicates training with frozen backbone)
+
+                                                                  LoveDA   iSAID    Potsdom
+                                  Method          Backbone
+                                                                        mIoU         mF1
+
+                                  SeCo[48]        ResNet50        0.4363   0.5720   0.8903
+                                 GASSL[46]        ResNet50        0.4876   0.6595   0.9127
+                                 CACo[47]         ResNet50        0.4889   0.6432   0.9135
+                                 SatLas*[65]       Swin-B           -      0.5603      -
+                                   SatLas          Swin-B           -      0.6871   0.9128
+                                 CMID*[54]         Swin-B           -      0.5940      -
+                                   CMID            Swin-B           -      0.6621   0.9186
+                                 RingMo[50]        Swin-B           -      0.6720   0.9127
+                                 GFM*[33]          Swin-B           -      0.6086      -
+                                    GFM            Swin-B           -      0.6662   0.9185
+                               Scale-MAE*[51]      ViT-L            -      0.6577      -
+
+
+                                                             19
+    20
+
+
+
+                                 Scale-MAE        ViT-L               -      0.4653   0.9154
+                              SSL4EO[24]          ViT-B               -      0.6401   0.9154
+                                 RVSA[18]         ViT-B             0.5244   0.6449     -
+                              SkySense*[57]      Swin-H               -      0.6540     -
+                                 SkySense        Swin-H               -      0.7091   0.9399
+                                 MTP[66]      InternImage-XL        0.5417     -
+                              CGEarthEye*         VIT-G             0.5667   0.6951   0.9353
+
+3.2.4 Change Detection
+     Finally, we focus on the change detection task, which identifies temporal change features in co-registered
+remote sensing (RS) imagery by modeling it as a specialized segmentation problem. This section specifically
+examines the most representative bitemporal change detection paradigm.
+
+     1) Dataset
+
+     LEVIR-CD is an open benchmark dataset for building-scale land change detection, comprising 637
+bitemporal RS image pairs with temporal spans of 5-14 years. It employs binary semantic annotations, with image
+dimensions of 1024×1024 pixels and a spatial resolution of 0.5m[71].
+
+     SYSU-CD is an open-source benchmark dataset for multi-category change detection in complex urban scenes,
+containing 12,000 bitemporal RS image pairs. It features 5-class semantic change annotations, temporal spans of
+3-8 years, image dimensions of 512×512 pixels, and a spatial resolution of 0.8m[72].
+
+     CDD is a versatile open-source dataset for multi-scale land cover change detection, consisting of 16,000
+bitemporal RS image pairs. It adopts a multi-level annotation scheme including binary change masks, 6-class
+semantic change labels, and change driver tags. Image dimensions range from 256 to 4096 pixels with spatial
+resolutions between 0.1m and 2m. This study specifically tests on binary change annotations [73]。
+
+     2) Implementation Details
+
+     The change detection experiments are implemented using the Open-CD framework. The model architecture
+adopts Changeformer [74], with hyperparameter settings consistent with those used in the semantic segmentation
+tasks.
+
+     3) Finetuning Results
+
+     As shown in Table 6, the fine-tuning results demonstrate that CGEarthEye effectively enhances the
+performance of foundational remote sensing models on change detection tasks. With frozen backbone fine-tuning,
+CGEarthEye achieves optimal or suboptimal accuracy across all three change detection datasets: it ranks first on
+SYSU-CD, outperforming other fully fine-tuned models; places third on LEVIR-CD with its performance 0.21%
+and 0.12% lower than MTP and SkySense respectively; and trails the fully fine-tuned MTP by 0.33% on CDD.
+Notably, given the sophisticated pretraining configurations of MTP and SkySense, CGEarthEye's frozen backbone
+fine-tuning attains comparable change detection accuracy to these models, demonstrating superior generalization
+capability and robustness.
+
+
+
+                                                               20
+                                                                                                                   21
+
+
+
+         Table 6 CGEarthEye experimental results of change detection (* indicates training with frozen backbone)
+
+                                                                 LEVIR-CD     SYSU-CD   CDD
+                                 Method          Backbone
+                                                                      F1        F1       F1
+
+                            ChangeFormer[74]      MiT-B2             0.9111    0.8311     -
+
+                               BiT-18[75]        ResNet-18           0.8931      -        -
+
+                               STANet[71]            -                 -       0.7736     -
+                               HANet[76]        ResNet-101           0.9028    0.7741   0.8923
+                               CGNet[77]          VGG-16             0.9201    0.7992   0.9473
+                               SGSLN[78]             -               0.9233    0.8307   0.9624
+                               C2FNet[79]         VGG-16             0.9183    0.7797   0.9593
+                             MutSimNet[80]           -               0.9200    0.8234
+                              CACG-Net[81]           -               0.9229    0.8335   0.9473
+                                MTP[66]        InternImage-XL        0.9267      -      0.9837
+                              SkySense[57]        Swin-H             0.9258      -        -
+                             ChangeClip[19]        ViT-B             0.9201    0.8332   0.9789
+                              CGEarthEye*          VIT-G             0.9246    0.8347   0.9804
+
+
+4 Discussion
+
+     This section comprehensively investigates and discusses the characteristics of CGEarthEye, with emphasis on
+feature extraction efficacy, parameter volume, fine-tuning strategies, comparison with visual foundation models,
+and spatial distribution mapping performance.
+
+4.1 Pretrained Feature Visualization
+     To evaluate the feature representation capability of CGEarthEye, we employ Principal Component Analysis
+(PCA) transformation and K-means clustering for feature visualization. Specifically, a 518×518×3 input image
+processed through the ViT-G model yields a 37× 37× 6144 feature map. The top three principal components by
+contribution rate are visualized in true color via PCA, while the top ten principal components undergo K-means
+clustering to generate 3-5 categorical outputs, as illustrated in Figure 4. Across ten distinct terrain scenarios,
+PCA-derived features consistently delineate primary object boundaries within the imagery. Concurrently, K-means
+clustering effectively extracts foreground features including buildings, factories, roads, croplands, and water
+bodies. Collectively, these results demonstrate CGEarthEye's superior feature representation capability, providing
+robust support for downstream applications.
+
+
+
+
+                                                                21
+   22
+
+
+
+
+                    Fig.4 Visualization analysis of PCA and clustering for CGEarthEye model features
+
+4.2 Impact of Parameter Scale on Model Performance
+    ViTs establish a task-agnostic universal representation paradigm through unified global self-attention
+mechanisms and hierarchical feature encoding architectures, enabling robust cross-task and cross-dataset
+generalization. In this study, we construct five remote sensing foundation models with varying parameter scales
+under the CGEarthEye framework, using ViT-S, ViT-B, ViT-L, ViT-H, and ViT-G as backbones. To investigate
+parameter scaling effects, we conduct detailed evaluations on remote sensing image scene classification tasks
+(Table 7). Results indicate progressive performance improvement on three benchmark datasets, RESISC-45 [64],
+AID [22], and fMoW [25], as model parameters increase. Notably, this scaling behavior exhibits dataset-dependent
+patterns correlated with task difficulty. On the most challenging fMoW dataset, accuracy rises from 0.8421 for
+CGEarthEye-Small (22M parameters) to 0.9298 for CGEarthEye-Giant (1100M parameters), constituting an 8%
+absolute gain. Conversely, parameter saturation emerges on less complex datasets, where marginal differences are
+observed between CGEarthEye-Large (307M), CGEarthEye-Huge (632M), and CGEarthEye-Giant (1100M)
+models on RESISC-45 and AID. These findings confirm that scaling model size effectively enhances feature
+extraction capacity for rapid performance gains, with improvement magnitude positively correlated with task
+complexity [57]. However, the observed accuracy saturation indicates that ultra-large parameter models are not
+universally required. CGEarthEye's scalable parameter configuration facilitates adaptable deployment across
+diverse downstream applications.
+
+Table 7 Performance of CGEarthEye models with varying parameter scales in image classification tasks (* indicates training
+                                                  with frozen backbone)
+
+                                                             RESISC-45     AID     fMoW
+                                      Model       Backbone
+                                                                   OA      OA       OA
+
+                                  CGEarthEye-S*     ViT-S      0.9070     0.9438   0.4861
+                                  CGEarthEye-S      ViT-S      0.9608     0.9620   0.8421
+                                  CGEarthEye-B*    ViT-B       0.9308     0.9581   0.5612
+                                  CGEarthEye-B     ViT-B       0.9668     0.9759   0.8853
+                                  CGEarthEye-L*     ViT-L      0.9542     0.9761   0.7756
+                                  CGEarthEye-L      ViT-L      0.9676     0.9763   0.8871
+                                  CGEarthEye-H*    ViT-H       0.9563     0.9762   0.7815
+
+
+                                                              22
+                                                                                                                   23
+
+
+
+                                      CGEarthEye-H    ViT-H      0.9674   0.9766   0.9012
+                                      CGEarthEye-G*   ViT-G      0.9584   0.9760   0.8980
+                                      CGEarthEye-G    ViT-G      0.9675   0.9769   0.9298
+
+ 4.3 Impact of Frozen Backbone on Model Performance
+            Given computational constraints, our primary evaluations across four downstream tasks were conducted with
+ frozen backbones. As demonstrated in Section 3.2, CGEarthEye's superior feature extraction capability enables
+ performance comparable to fully fine-tuned state-of-the-art models like SkySense and MTP under
+ frozen-backbone settings. We quantitatively analyze performance differences between frozen and fully fine-tuned
+ configurations on image classification tasks (Table 7). Across all three classification datasets, every CGEarthEye
+ variant exhibits higher accuracy in fully fine-tuned mode than in frozen-backbone mode. This indicates that
+ unfreezing parameters during fine-tuning can further unlock CGEarthEye's potential. Notably, the performance
+ degradation from backbone freezing varies significantly across datasets and model scales. On the challenging
+ fMoW dataset, frozen-backbone CGEarthEye-Giant shows >2% accuracy drop versus full fine-tuning, while the
+ gap is narrower (<0.8%) on other datasets. More dramatically, CGEarthEye-Small suffers over 35% accuracy
+ degradation when frozen on fMoW, with varying but substantial gaps on other datasets. ntegrating findings from
+ Section 3.2 and Table 7 reveals that CGEarthEye achieves exceptional accuracy with frozen-backbone fine-tuning,
+ enabling high-performance downstream adaptation at low computational cost. When sufficient GPU resources are
+ available, full parameter fine-tuning delivers additional performance gains.
+
+ 4.4 Convergence Efficiency Comparison
+            Convergence speed on downstream tasks is a critical metric for evaluating foundation models. Fundamentally,
+ effective pretraining that learns robust feature representations accelerates convergence and enhances overall task
+ performance. We benchmark convergence efficiency against DINOv2 and smaller models on three scene
+ classification datasets. Training convergence curves are presented in Figure 5. Results show CGEarthEye achieves
+ superior convergence rates across all datasets under identical experimental setups. This accelerated convergence
+ demonstrates that our pretraining effectively captures and encodes discriminative feature representations, enabling
+ rapid adaptation to downstream tasks.
+
+
+
+
+RESISC-45
+
+
+
+
+                                                               23
+       24
+
+
+
+
+AID
+
+
+
+
+fMoW
+
+
+
+
+                  (a) curves of loss in trainning                        (b) curves of top-1 over-all accuracy
+
+ Fig.5 Convergence curves of different methods on RESISC-45, AID and fMoW datasets: (a) curves of loss in
+                       trainning, (b)curves of top-1 over-all accuracy in testing dataset
+
+4.5 Comparison Between Remote Sensing and Natural Image Foundation Models
+       Section 3.2 demonstrates the significant advantage of CGEarthEye pretrained models over randomly
+initialized models trained from scratch. Furthermore, we systematically compare CGEarthEye with the
+state-of-the-art computer vision foundation model DINOv2 across diverse Earth observation tasks. Specifically,
+we evaluate frozen-backbone fine-tuning on one representative dataset per task category (image classification,
+object detection, semantic segmentation, and change detection), with results detailed in Table 8. CGEarthEye
+consistently outperforms DINOv2 by significant margins across all four tasks. This performance discrepancy may
+be attributed to two key factors. The substantial domain gap between remote sensing imagery and natural images
+hinders effective transfer learning for models like DINOv2 pretrained exclusively on natural images. DINOv2
+lacks specialized architectural designs for remote sensing characteristics, particularly in capturing spatiotemporal
+features inherent to RS data. Consequently, DINOv2 fails to leverage the rich spatiotemporal attributes of RS
+imagery for downstream tasks. In contrast, CGEarthEye — explicitly designed for remote sensing — integrates
+large-scale RS-specific pretraining data, methodologies, and model architectures that inherently align with
+downstream interpretation tasks. This domain-specific optimization yields significantly superior performance.
+
+                                                           24
+                                                                                                                 25
+
+
+
+ Table 8 Performance comparison between CGEarthEye and DINOv2 in downstream tasks (* indicates training with frozen
+                                                        backbone)
+
+                                                       RESISC-45       DIOR       LoveDA       SYSU-CD
+                              Model       Backbone
+                                                          OA           mIoU        mIoU          F1
+
+                          DINOv2-G*[36]     ViT-G        0.9529        0.8020     0.5514        0.8159
+                          CGEarthEye-G*     ViT-G        0.9584        0.8262     0.5667        0.8347
+
+4.6 Applications for Spatial Distribution Mapping of Geographic Features
+     Spatial distribution mapping of geographic features represents a primary application of remote sensing
+imagery, where performance directly determines the utility level of vision foundation models in downstream
+implementations. To comprehensively evaluate CGEarthEye's regional-scale spatial mapping capability, we
+conduct case studies in Longhua District, Shenzhen, focusing on three practical tasks: building extraction, crane
+detection, and comprehensive change detection.
+
+     1) Crane Detection
+
+     The crane detection model combines CGEarthEye with a DINO detection head, trained exclusively on the
+Jilin-1 Crane Detection Dataset. For comparative analysis, we established a YOLOv8 baseline model. The Jilin-1
+dataset contains 24,887 image-label pairs featuring sub-meter resolution imagery captured across major Chinese
+cities. Both models processed 0.75-meter resolution satellite imagery of Longhua District from the third quarter of
+2023. Accuracy assessment employed quadrat sampling methodology. As Table 9 demonstrates, CGEarthEye
+identified 221 cranes compared to YOLOv8's 234 detections. CGEarthEye surpassed YOLOv8 universally across
+evaluation metrics: achieving 0.9457 precision exceeding YOLOv8 by 6.21%, 0.8261 recall surpassing YOLOv8
+by 7.89%, and a 0.8818 F1-score outperforming YOLOv8 by 7.2%. These results highlight CGEarthEye's
+exceptional proficiency in extracting small objects such as construction cranes, attributable to its advanced
+representation learning framework optimized for fine-grained object recognition.
+
+                      Table 9 Comparison of tower crane detection in Longhua District, Shenzhen.
+
+                              Model       Detections   Ground Truths     Recall    Precision       F1
+
+                           YOLOv8[82]        213           253           0.7472     0.8836       0.8096
+                          CGEarthEye-B       221           253           0.8261     0.9457       0.8818
+
+     Visual comparisons of crane detection results in Longhua District are presented in Figure 6. While both
+models exhibit consistent spatial distribution patterns, CGEarthEye demonstrates superior recall by identifying
+cranes missed by YOLOv8. Close-up views reveal comparable performance for cranes with high
+target-background contrast. However, in complex scenarios with low chromatic contrast (e.g., cranes against bare
+backgrounds), YOLOv8 exhibits significant omission errors whereas CGEarthEye maintains robust detection
+capability.
+
+
+
+
+                                                               25
+   26
+
+
+
+
+                  （a）Images                       （b）YOLOv8                       （c）CGEarthEye
+
+                Fig.6 Comparative visualization of tower crane detection in Longhua District, Shenzhen
+
+    2) Building Extraction
+
+    Building extraction holds significant value for urban planning, disaster management, and land monitoring. As
+a canonical semantic segmentation task, we implement CGEarthEye with UperNet framework trained on the
+Jilin-1 Building Extraction Dataset, using Swin Transformer [83] as benchmark. The dataset contains 27,000
+sub-meter resolution image-mask pairs covering urban agglomerations and rural settlements across major Chinese
+cities. Applied to 0.75m resolution imagery of Longhua District (Q3 2023), model performance was evaluated via
+quadrat sampling. Results (Table 10) show CGEarthEye detected 37,761 building footprints, with 7,410 more than
+Swin Transformer's 30,351. CGEarthEye outperformed Swin Transformer across all metrics: achieving 19% higher
+recall, marginally superior precision (>0.92 vs 0.91), and 12.3% higher F1-score (0.873 vs 0.777). This
+
+
+                                                            26
+                                                                                                                27
+
+
+
+demonstrates CGEarthEye's exceptional adaptability to regional-scale building extraction despite its compact
+architecture.
+
+                         Table 10 Comparison of building extraction in Longhua District, Shenzhen
+
+                Model             Detections     Ground Truths        Recall         Precision       F1
+
+           Swin Transformer         30351           38857             0.7725          0.9890        0.8332
+            CGEarthEye-B            37761           38857             0.9654          0.9934        0.9279
+
+     Visual comparisons of building extraction results in Longhua District are presented in Figure 7. Despite
+comparable patch-level accuracy between models, CGEarthEye demonstrates markedly superior pixel-wise
+classification capability. Compared to Swin Transformer, CGEarthEye achieves more precise boundary delineation
+and contour extraction for buildings, effectively classifying ambiguous edge regions with minimal
+over-segmentation or under-segmentation artifacts. Furthermore, CGEarthEye substantially outperforms Swin
+Transformer in complex scenarios involving vacant lots, basketball courts, and low-rise industrial buildings.
+
+
+
+
+                                                                 27
+    28
+
+
+
+
+                  （a）Images                     （b）SwinTransformer                    （c）CGEarthEye
+
+                   Fig.7 Comparative visualization of building extraction in Longhua District, Shenzhen
+
+     3) Building Change Detection
+
+     Building change detection holds significant practical value for urban management, disaster response, and land
+monitoring. We implement a CGEarthEye-backed ChangeFormer model trained on the Jilin-1 Building Change
+Detection Dataset, with comparative evaluations against baseline ChangeFormer and BAN frameworks. The
+dataset comprises 33,359 sub-meter resolution image-label pairs covering five Chinese regions: Changsha (Hunan),
+Nan'an (Fujian), Hefei (Anhui), Changchun (Jilin), and Liaoyang (Liaoning), focusing primarily on building
+construction and demolition. Applied to 0.75m resolution imagery of Longhua District from the first to third
+quarter of 2023, accuracy was assessed via quadrat sampling. Results (Table 11) demonstrate CGEarthEye's
+superior performance. It achieves the highest F1-score exceeding alternatives by 8 to 17 percent, optimal precision
+averaging 4 to 16 percent higher than other models, and best recall outperforming counterparts by 10 to 19 percent.
+These outcomes confirm CGEarthEye's exceptional feature representation capacity for effectively suppressing
+false positives while maintaining outstanding detection reliability.
+
+                      Table 11 Comparison of building change extraction in Longhua District, Shenzhen
+
+              Model             Detections      Ground Truths        Recall         Precision              F1
+
+           ChangeFormer            446              979              0.4709          0.6973               0.5622
+              BAN                  493              979              0.5557          0.8215               0.6629
+          CGEarthEye-B             584              979              0.6547          0.8613               0.7440
+
+     Visualization results are presented in Figure 8. Detailed inspection reveals that CGEarthEye merges minor
+unchanged areas within clustered change regions while preserving object segmentation boundaries, ultimately
+producing object-level patches with enhanced visual coherence. Notably, for persistent construction activities
+within development sites, the model consistently extracts entire changed parcels as unified entities.
+
+
+                                                                28
+                                                                                                             29
+
+
+
+
+         (a) Preliminary Imagery        (b) ChangeFormer              (c) BAN            (d) CG-EarthEye
+
+              Fig.8 Comparative visualization of building change extraction in Longhua District, Shenzhen.
+
+4.7 Efficiency Optimization
+    Algorithmic efficiency becomes a critical constraint for regional-scale Earth observation applications when
+image resolution reaches meter or sub-meter levels, particularly as model parameters scale to billion-level
+magnitudes. To address computational limitations in practical deployments, we optimize CGEarthEye's
+downstream implementation framework. Fine-tuned downstream models leverage TensorRT deployment with
+
+
+                                                             29
+      30
+
+
+
+INT8 quantization and an optimized multithreaded I/O strategy for large-scale geospatial data. As benchmarked on
+a consumer-grade RTX 3090 GPU using 0.75m resolution imagery (Table 12), the optimized inference achieves
+1.90× and 2.31× speedup over native PyTorch mixed-precision inference for CGEarthEye-Giant and
+CGEarthEye-Base respectively. Processing throughput reaches 5,536 km²/hour for CGEarthEye-Giant and 23,070
+km²/hour for CGEarthEye-Base on single RTX 3090 GPU.
+
+                           Table 12 Inference speed on downstream tasks (square kilometers/hour)
+
+                               Semantic Segmentaion              Object Detection             Change Detection
+              Model
+                              native        optimized        native          optimized     native         optimized
+
+           CGEarthEye-B       11000           24750          8640              23400       10600           21060
+           CGEarthEye-G        3300            5950          2890              5600         2550            5060
+
+
+5      Conclusion
+
+      This study addresses the characteristics of the massive high-resolution satellite remote sensing data from
+Jilin-1 and proposes a high-resolution remote sensing visual foundation model framework, CGEarthEye. The
+framework includes a large-scale multi-temporal high-resolution dataset, a multi-granularity self-supervised
+learning strategy, and five ViT backbones with varying parameter scales, totaling 2.1 billion parameters. To
+enhance the representation performance of the foundation model, CGEarthEye employs multi-granularity
+self-supervised learning for pre-training on the world ’ s first self-supervised dataset of over 15 million
+multi-temporal sub-meter-level images. In benchmark tests across 10 datasets covering four typical remote sensing
+observation tasks, the frozen-backbone CGEarthEye consistently achieves state-of-the-art (SOTA) performance.
+Additionally, CGEarthEye demonstrates robust image representation and generalization capabilities while being
+optimized for practical efficiency, making it highly effective in real-world Earth observation applications. In the
+future, this research will continue to expand multimodal datasets to enhance CGEarthEye's potential in multimodal
+data applications and better facilitate the synergistic use of Jilin-1 high-resolution data with other datasets. We
+believe that, with the integration of RSVFM models and satellite constellations, commercial aerospace will
+continue to drive deeper scientific advances in field of EO.
+
+
+
+
+References
+[1]        B. Fu, P. Zuo, M. Liu, G. Lan, H. He, Z. Lao, Y. Zhang, D. Fan, and E. Gao, “Classifying vegetation
+           communities karst wetland synergistic use of image fusion and object-based machine learning algorithm
+           with Jilin-1 and UAV multispectral images,” Ecol. Indic., vol. 140, 2022 JUL. 2022.
+[2]        Q. He, X. Sun, Z. Yan, B. Li, and K. Fu, “Multi-Object Tracking in Satellite Videos With Graph-Based
+           Multitask Modeling,” IEEE Trans. Geosci. Remote Sens., vol. 60, 2022. 2022.
+[3]        Y. Xiao, X. Su, Q. Yuan, D. Liu, H. Shen, and L. Zhang, “Satellite Video Super-Resolution via Multiscale
+           Deformable Convolution Alignment and Temporal Grouping Projection,” IEEE Trans. Geosci. Remote
+           Sens., vol. 60, 2022. 2022.
+
+
+
+
+                                                              30
+                                                                                                             31
+
+
+
+[4]    Q. Yin, Q. Hu, H. Liu, F. Zhang, Y. Wang, Z. Lin, W. An, and Y. Guo, “Detecting and Tracking Small and
+       Dense Moving Objects in Satellite Videos: A Benchmark,” IEEE Trans. Geosci. Remote Sens., vol. 60,
+       2022. 2022.
+[5]    E. Guk, and N. Levin, “Analyzing spatial variability in night-time lights using a high spatial resolution
+       color Jilin-1 image - Jerusalem as a case study,” ISPRS J. Photogramm. Remote Sens., vol. 163, pp.
+       121-136, 2020 MAY. 2020.
+[6]    P. Wang, Y. Y. Yang, O. Heidrich, L. Y. Chen, L. H. Chen, T. Fishman, and W. Q. Chen, “Regional
+       rare-earth element supply and demand balanced with circular economy strategies,” Nat. Geosci., vol. 17,
+       no. 1, JAN. 2024.
+[7]    J. Lu, Q. Hu, R. Zhu, Y. Wei, and T. Li, “AFWS: Angle-Free Weakly Supervised Rotating Object
+       Detection for Remote Sensing Images,” IEEE Trans. Geosci. Remote Sens., vol. 62, 2024. 2024.
+[8]    Z. Li, S. Chen, X. Meng, R. Zhu, J. Lu, L. Cao, and P. Lu, “Full Convolution Neural Network Combined
+       with Contextual Feature Representation for Cropland Extraction from High-Resolution Remote Sensing
+       Images,” REMOTE SENSING, vol. 14, no. 9, 2022 MAY. 2022.
+[9]    K. He, X. Zhang, S. Ren, J. Sun, and Ieee, “Deep Residual Learning for Image Recognition,” in 2016
+       IEEE CONFERENCE ON COMPUTER VISION AND PATTERN RECOGNITION (CVPR), 2016, pp.
+       770-778.
+[10]   L.-C. Chen, G. Papandreou, F. Schroff, and H. J. a. e.-p. Adam, "Rethinking Atrous Convolution for
+       Semantic Image Segmentation," https://ui.adsabs.harvard.edu/abs/2017arXiv170605587C, [June 01, 2017,
+       2017].
+[11]   K. Sun, Y. Zhao, B. Jiang, T. Cheng, B. Xiao, D. Liu, Y. Mu, X. Wang, W. Liu, and J. Wang,
+       “High-Resolution Representations for Labeling Pixels and Regions,” Arxiv, 2019. 2019.
+[12]   Z. Liu, H. Mao, C.-Y. Wu, C. Feichtenhofer, T. Darrell, S. Xie, and S. O. C. Ieee Comp, “A ConvNet for
+       the 2020s,” in 2022 IEEE/CVF CONFERENCE ON COMPUTER VISION AND PATTERN
+       RECOGNITION (CVPR), 2022, pp. 11966-11976.
+[13]   Z. Zheng, Y. Wan, Y. Zhang, S. Xiang, D. Peng, and B. Zhang, “CLNet: Cross-layer convolutional neural
+       network for change detection in optical remote sensing imagery,” ISPRS J. Photogramm. Remote Sens.,
+       vol. 175, pp. 247-267, 2021 MAY. 2021.
+[14]   C. Wang, J. Chen, Y. Meng, Y. Deng, K. Li, and Y. Kong, “SAMPolyBuild: Adapting the Segment
+       Anything Model for polygonal building extraction,” ISPRS J. Photogramm. Remote Sens., vol. 218, pp.
+       707-720. 2024.
+[15]   Z. Zhao, J. Li, Z. Luo, J. Li, and C. Chen, “Remote Sensing Image Scene Classification Based on an
+       Enhanced Attention Module,” IEEE Geosci. Remote Sens. Lett., vol. 18, no. 11, pp. 1926-1930, 2021 NOV.
+       2021.
+[16]   S.-B. Chen, Q.-S. Wei, W.-Z. Wang, J. Tang, B. Luo, and Z.-Y. Wang, “Remote Sensing Scene
+       Classification via Multi-Branch Local Attention Network,” IEEE Trans. Image Process., vol. 31, pp.
+       99-109, 2022. 2022.
+[17]   S. Fang, K. Li, J. Shao, and Z. Li, “SNUNet-CD: A Densely Connected Siamese Network for Change
+       Detection of VHR Images,” IEEE Geosci. Remote Sens. Lett., vol. 19, 2022. 2022.
+[18]   D. Wang, Q. Zhang, Y. Xu, J. Zhang, B. Du, D. Tao, and L. Zhang, “Advancing Plain Vision Transformer
+       Toward Remote Sensing Foundation Model,” IEEE Trans. Geosci. Remote Sens., vol. 61, 2023. 2023.
+[19]   S. J. Dong, L. B. Wang, B. Du, and X. L. Meng, “ChangeCLIP: Remote sensing change detection with
+       multimodal vision-language representation learning,” ISPRS J. Photogramm. Remote Sens., vol. 208, pp.
+       53-69, FEB. 2024.
+
+                                                        31
+   32
+
+
+
+[20]    D. Wang, J. Zhang, B. Du, G.-S. Xia, and D. Tao, “An Empirical Study of Remote Sensing Pretraining,”
+        IEEE Trans. Geosci. Remote Sens., vol. 61, 2023. 2023.
+[21]    X. Chen, S. Xie, K. He, and Ieee, “An Empirical Study of Training Self-Supervised Vision Transformers,”
+        in 2021 IEEE/CVF INTERNATIONAL CONFERENCE ON COMPUTER VISION (ICCV 2021), 2021,
+        pp. 9620-9629.
+[22]    G.-S. Xia, J. Hu, F. Hu, B. Shi, X. Bai, Y. Zhong, L. Zhang, and X. Lu, “AID: A Benchmark Data Set for
+        Performance Evaluation of Aerial Scene Classification,” IEEE Trans. Geosci. Remote Sens., vol. 55, no. 7,
+        pp. 3965-3981, 2017 JUL. 2017.
+[23]    L. Huang, B. Liu, B. Li, W. Guo, W. Yu, Z. Zhang, and W. Yu, “OpenSARShip: A Dataset Dedicated to
+        Sentinel-1 Ship Interpretation,” IEEE J. Sel. Topics Appl. Earth Observ. Remote Sens., vol. 11, no. 1, pp.
+        195-208, 2018 JAN. 2018.
+[24]    Y. Wang, N. A. A. Braham, Z. Xiong, C. Liu, C. M. Albrecht, and X. X. Zhu, “SSL4EO-S12: A large-scale
+        multimodal, multitemporal dataset for self-supervised learning in Earth observation [Software and Data
+        Sets],” IEEE Geosci. Remote Sens. Mag., vol. 11, no. 3, pp. 98-106, 2023 SEP. 2023.
+[25]    G. Christie, N. Fendley, J. Wilson, R. Mukherjee, and Ieee, “Functional Map of the World,” in 2018
+        IEEE/CVF CONFERENCE ON COMPUTER VISION AND PATTERN RECOGNITION (CVPR), 2018,
+        pp. 6172-6180.
+[26]    G. Sumbul, M. Charfuelan, B. Demir, V. Markl, and Ieee, “BIGEARTHNET: A LARGE-SCALE
+        BENCHMARK ARCHIVE FOR REMOTE SENSING IMAGE UNDERSTANDING,” in 2019 IEEE
+        INTERNATIONAL GEOSCIENCE AND REMOTE SENSING SYMPOSIUM (IGARSS 2019), 2019, pp.
+        5901-5904.
+[27]    G. Sumbul, A. de Wall, T. Kreuziger, F. Marcelino, H. Costa, P. Benevides, M. Caetano, B. Demir, and V.
+        Markl, “BigEarthNet-MM A large-scale, multimodal, multilabel benchmark archive for remote sensing
+        image classification and retrieval,” IEEE Geosci. Remote Sens. Mag., vol. 9, no. 3, pp. 174-180, 2021 SEP.
+        2021.
+[28]    J. Deng, W. Dong, R. Socher, L.-J. Li, K. Li, F.-F. Li, and Ieee, “ImageNet: A Large-Scale Hierarchical
+        Image Database,” in CVPR: 2009 IEEE CONFERENCE ON COMPUTER VISION AND PATTERN
+        RECOGNITION, VOLS 1-4, 2009, pp. 248-255.
+[29]    Q. Zhu, Y. Zhang, L. Wang, Y. Zhong, Q. Guan, X. Lu, L. Zhang, and D. Li, “A Global Context-aware and
+        Batch-independent Network for road extraction from VHR satellite imagery,” ISPRS J. Photogramm.
+        Remote Sens., vol. 175, pp. 353-365. 2021.
+[30]    Z. Yan, J. Li, X. Li, R. Zhou, W. Zhang, Y. Feng, W. Diao, K. Fu, and X. Sun, “RingMo-SAM: A
+        Foundation Model for Segment Anything in Multimodal Remote-Sensing Images,” IEEE Trans. Geosci.
+        Remote Sens., vol. 61, pp. 1-16. 2023.
+[31]    H. Xu, C. Zhang, P. Yue, and K. Wang, “SDCluster: A clustering based self-supervised pre-training
+        method for semantic segmentation of remote sensing images,” ISPRS J. Photogramm. Remote Sens., vol.
+        223, pp. 1-14. 2025.
+[32]    X. Zheng, B. Kellenberger, R. Gong, I. Hajnsek, D. Tuia, and I. C. Soc, “Self-Supervised Pretraining and
+        Controlled Augmentation Improve Rare Wildlife Recognition in UAV Images,” in 2021 IEEE/CVF
+        INTERNATIONAL CONFERENCE ON COMPUTER VISION WORKSHOPS (ICCVW 2021), 2021, pp.
+        732-741.
+[33]    M. Mendieta, B. Han, X. Shi, Y. Zhu, C. Chen, and Ieee, “Towards Geospatial Foundation Models via
+        Continual Pretraining,” in 2023 IEEE/CVF INTERNATIONAL CONFERENCE ON COMPUTER
+        VISION (ICCV 2023), 2023, pp. 16760-16770.
+
+                                                         32
+                                                                                                                   33
+
+
+
+[34]   Y. Wang, C. M. Albrecht, N. A. A. Braham, L. Mou, and X. Zhu, “Self-supervised Learning in Remote
+       Sensing: A Review,” Arxiv, 2022. 2022.
+[35]   T. Zhang, P. Gao, H. Dong, Y. Zhuang, G. Wang, W. Zhang, and H. Chen, “Consecutive Pretraining: A
+       Knowledge Transfer Learning Strategy with Relevant Unlabeled Data for Remote Sensing Domain,”
+       Arxiv, 2022. 2022.
+[36]   M. Oquab, T. Darcet, T. Moutakanni, H. Vo, M. Szafraniec, V. Khalidov, P. Fernandez, D. Haziza, F.
+       Massa, A. El-Nouby, M. Assran, N. Ballas, W. Galuba, R. Howes, P.-Y. Huang, S.-W. Li, I. Misra, M.
+       Rabbat, V. Sharma, G. Synnaeve, H. Xu, H. Jegou, J. Mairal, P. Labatut, A. Joulin, and P. J. a. e.-p.
+       Bojanowski,       "DINOv2:       Learning       Robust        Visual   Features     without      Supervision,"
+       https://ui.adsabs.harvard.edu/abs/2023arXiv230407193O, [April 01, 2023, 2023].
+[37]   M. Chen, A. Radford, R. Child, J. Wu, H. Jun, D. Luan, and I. Sutskever, “Generative Pretraining from
+       Pixels,” in INTERNATIONAL CONFERENCE ON MACHINE LEARNING, VOL 119, 2020.
+[38]   K. He, H. Fan, Y. Wu, S. Xie, R. Girshick, and Ieee, “Momentum Contrast for Unsupervised Visual
+       Representation Learning,” in 2020 IEEE/CVF CONFERENCE ON COMPUTER VISION AND
+       PATTERN RECOGNITION (CVPR 2020), 2020, pp. 9726-9735.
+[39]   J. Zhou, C. Wei, H. Wang, W. Shen, C. Xie, A. Yuille, and T. J. a. e.-p. Kong, "iBOT: Image BERT
+       Pre-Training     with   Online     Tokenizer,"     https://ui.adsabs.harvard.edu/abs/2021arXiv211107832Z,
+       [November 01, 2021, 2021].
+[40]   R. Girdhar, A. El-Nouby, M. Singh, K. Vasudev Alwala, A. Joulin, and I. J. a. e.-p. Misra, "OmniMAE:
+       Single          Model         Masked          Pretraining         on       Images          and        Videos,"
+       https://ui.adsabs.harvard.edu/abs/2022arXiv220608356G, [June 01, 2022, 2022].
+[41]   K. He, X. Chen, S. Xie, Y. Li, P. Dollar, R. Girshick, and S. O. C. Ieee Comp, “Masked Autoencoders Are
+       Scalable Vision Learners,” in 2022 IEEE/CVF CONFERENCE ON COMPUTER VISION AND
+       PATTERN RECOGNITION (CVPR 2022), 2022, pp. 15979-15988.
+[42]   P.-Y. Huang, H. Xu, J. Li, A. Baevski, M. Auli, W. Galuba, F. Metze, and C. J. a. e.-p. Feichtenhofer,
+       "Masked Autoencoders that Listen," https://ui.adsabs.harvard.edu/abs/2022arXiv220706405H, [July 01,
+       2022, 2022].
+[43]   Z. Tong, Y. Song, J. Wang, and L. J. a. e.-p. Wang, "VideoMAE: Masked Autoencoders are Data-Efficient
+       Learners                for                 Self-Supervised               Video                  Pre-Training,"
+       https://ui.adsabs.harvard.edu/abs/2022arXiv220312602T, [March 01, 2022, 2022].
+[44]   G. C. Mai, N. Lao, Y. T. He, J. M. Song, and S. Ermon, “CSP: Self-Supervised Contrastive Spatial
+       Pre-Training for Geospatial-Visual Representations,” in INTERNATIONAL CONFERENCE ON
+       MACHINE LEARNING, VOL 202, 2023.
+[45]   V. V. Cepeda, G. K. Nayak, and M. Shah, “GeoCLIP: Clip-Inspired Alignment between Locations and
+       Images for Effective Worldwide Geo-localization,” in ADVANCES IN NEURAL INFORMATION
+       PROCESSING SYSTEMS 36 (NEURIPS 2023), 2023.
+[46]   K. Ayush, B. Uzkent, C. Meng, K. Tanmay, M. Burke, D. Lobell, S. Ermon, and Ieee, “Geography-Aware
+       Self-Supervised Learning,” in 2021 IEEE/CVF INTERNATIONAL CONFERENCE ON COMPUTER
+       VISION (ICCV 2021), 2021, pp. 10161-10170.
+[47]   U. Mall, B. Hariharan, K. Bala, and Ieee, “Change-Aware Sampling and Contrastive Learning for Satellite
+       Images,”   in    2023   IEEE/CVF       CONFERENCE           ON    COMPUTER        VISION    AND     PATTERN
+       RECOGNITION, CVPR, 2023, pp. 5261-5270.
+
+
+
+
+                                                           33
+   34
+
+
+
+[48]    O. Manas, A. Lacoste, X. Giro-i-Nieto, D. Vazquez, P. Rodriguez, and Ieee, “Seasonal Contrast:
+        Unsupervised    Pre-Training    from    Uncurated        Remote   Sensing   Data,”   in   2021   IEEE/CVF
+        INTERNATIONAL CONFERENCE ON COMPUTER VISION (ICCV 2021), 2021, pp. 9394-9403.
+[49]    K. Cha, J. Seo, and T. Lee, “A Billion-scale Foundation Model for Remote Sensing Images,” arXiv
+        e-prints, pp. arXiv:2304.05215. 2023.
+[50]    X. Sun, P. Wang, W. Lu, Z. Zhu, X. Lu, Q. He, J. Li, X. Rong, Z. Yang, H. Chang, Q. He, G. Yang, R.
+        Wang, J. Lu, and K. Fu, “RingMo: A Remote Sensing Foundation Model With Masked Image Modeling,”
+        IEEE Trans. Geosci. Remote Sens., vol. 61, pp. 1-22. 2023.
+[51]    Y. Cong, S. Khanna, C. Meng, P. Liu, E. Rozi, Y. He, M. Burke, D. B. Lobell, and S. Ermon, “SatMAE:
+        Pre-training Transformers for Temporal and Multi-Spectral Satellite Imagery,” Arxiv, 2022. 2022.
+[52]    C. J. Reed, R. Gupta, S. Li, S. Brockman, C. Funk, B. Clipp, K. Keutzer, S. Candido, M. Uyttendaele, T.
+        Darrell, and Ieee, “Scale-MAE: A Scale-Aware Masked Autoencoder for Multiscale Geospatial
+        Representation Learning,” in 2023 IEEE/CVF INTERNATIONAL CONFERENCE ON COMPUTER
+        VISION, ICCV, 2023, pp. 4065-4076.
+[53]    D. Hong, B. Zhang, X. Li, Y. Li, C. Li, J. Yao, N. Yokoya, H. Li, P. Ghamisi, X. Jia, A. Plaza, P. Gamba, J.
+        A. Benediktsson, and J. Chanussot, “SpectralGPT: Spectral Remote Sensing Foundation Model,” IEEE
+        Trans. Pattern Anal. Mach. Intell., vol. 46, no. 8, pp. 5227-5244, 2024 AUG. 2024.
+[54]    D. Muhtar, X. Zhang, P. Xiao, Z. Li, and F. Gu, “CMID: A Unified Self-Supervised Learning Framework
+        for Remote Sensing Image Understanding,” IEEE Trans. Geosci. Remote Sens., vol. 61, 2023. 2023.
+[55]    Z. Huang, X. Jin, C. Lu, Q. Hou, M.-M. Cheng, D. Fu, X. Shen, and J. Feng, “Contrastive Masked
+        Autoencoders are Stronger Vision Learners,” Arxiv, 2024. 2024.
+[56]    A. Fuller, K. Millard, and J. R. Green, “CROMA: Remote Sensing Representations with Contrastive
+        Radar-Optical Masked Autoencoders,” in ADVANCES IN NEURAL INFORMATION PROCESSING
+        SYSTEMS 36 (NEURIPS 2023), 2023.
+[57]    X. Guo, J. Lao, B. Dang, Y. Zhang, L. Yu, L. Ru, L. Zhong, Z. Huang, K. Wu, D. Hu, H. He, J. Wang, J.
+        Chen, M. Yang, Y. Zhang, Y. Li, and I. C. Soc, “SkySense: A Multi-Modal Remote Sensing Foundation
+        Model Towards Universal Interpretation for Earth Observation Imagery,” in 2024 IEEE/CVF
+        CONFERENCE ON COMPUTER VISION AND PATTERN RECOGNITION (CVPR), 2024, pp.
+        27662-27673.
+[58]    A. Francis, and M. J. a. e.-p. Czerkawski, "Major TOM: Expandable Datasets for Earth Observation,"
+        https://ui.adsabs.harvard.edu/abs/2024arXiv240212095F, [February 01, 2024, 2024].
+[59]    Y. Long, G.-S. Xia, S. Li, W. Yang, M. Y. Yang, X. X. Zhu, L. Zhang, and D. Li, “On Creating Benchmark
+        Dataset for Aerial Image Interpretation: Reviews, Guidances, and Million-AID,” IEEE J. Sel. Topics Appl.
+        Earth Observ. Remote Sens., vol. 14, pp. 4205-4230, 2021. 2021.
+[60]    A. Dosovitskiy, L. Beyer, A. Kolesnikov, D. Weissenborn, X. Zhai, T. Unterthiner, M. Dehghani, M.
+        Minderer, G. Heigold, S. Gelly, J. Uszkoreit, and N. Houlsby, “An Image is Worth 16x16 Words:
+        Transformers for Image Recognition at Scale,” Arxiv, 2021. 2021.
+[61]    J.-B. Grill, F. Strub, F. Altché, C. Tallec, P. H. Richemond, E. Buchatskaya, C. Doersch, B. Avila Pires, Z.
+        D. Guo, M. Gheshlaghi Azar, B. Piot, K. Kavukcuoglu, R. Munos, and M. J. a. e.-p. Valko, "Bootstrap
+        your      own        latent:     A       new         approach       to      self-supervised      Learning,"
+        https://ui.adsabs.harvard.edu/abs/2020arXiv200607733G, [June 01, 2020, 2020].
+[62]    T. Dao, D. Y. Fu, S. Ermon, A. Rudra, and C. Re, “FLASHATTENTION: Fast and Memory-Efficient
+        Exact Attention with IO-Awareness,” in ADVANCES IN NEURAL INFORMATION PROCESSING
+        SYSTEMS 35 (NEURIPS 2022), 2022.
+
+                                                            34
+                                                                                                              35
+
+
+
+[63]   Y. Zhao, A. Gu, R. Varma, L. Luo, C.-C. Huang, M. Xu, L. Wright, H. Shojanazeri, M. Ott, S. Shleifer, A.
+       Desmaison, C. Balioglu, P. Damania, B. Nguyen, G. Chauhan, Y. Hao, A. Mathews, and S. J. a. e.-p. Li,
+       "PyTorch       FSDP:     Experiences         on    Scaling    Fully       Sharded    Data     Parallel,"
+       https://ui.adsabs.harvard.edu/abs/2023arXiv230411277Z, [April 01, 2023, 2023].
+[64]   G. Cheng, J. Han, and X. J. a. e.-p. Lu, "Remote Sensing Image Scene Classification: Benchmark and
+       State of the Art," https://ui.adsabs.harvard.edu/abs/2017arXiv170300121C, [February 01, 2017, 2017].
+[65]   F. Bastani, P. Wolters, R. Gupta, J. Ferdinando, A. Kembhavi, and Ieee, “SatlasPretrain: A Large-Scale
+       Dataset    for Remote Sensing Image          Understanding,” in 2023 IEEE/CVF INTERNATIONAL
+       CONFERENCE ON COMPUTER VISION (ICCV 2023), 2023, pp. 16726-+.
+[66]   D. Wang, J. Zhang, M. Xu, L. Liu, D. Wang, E. Gao, C. Han, H. Guo, B. Du, D. Tao, and L. Zhang, “MTP:
+       Advancing Remote Sensing Foundation Model via Multitask Pretraining,” IEEE J. Sel. Topics Appl. Earth
+       Observ. Remote Sens., vol. 17, pp. 11632-11654, January 01, 2024. 2024.
+[67]   K. Li, G. Wan, G. Cheng, L. Meng, and J. Han, “Object detection in optical remote sensing images: A
+       survey and a new benchmark,” ISPRS J. Photogramm. Remote Sens., vol. 159, pp. 296-307, 2020 JAN.
+       2020.
+[68]   G. Cheng, J. Wang, K. Li, X. Xie, C. Lang, Y. Yao, and J. Han, “Anchor-Free Oriented Proposal Generator
+       for Object Detection,” IEEE Trans. Geosci. Remote Sens., vol. 60, 2022. 2022.
+[69]   J. Wang, Z. Zheng, A. Ma, X. Lu, and Y. J. a. e.-p. Zhong, "LoveDA: A Remote Sensing Land-Cover
+       Dataset            for         Domain             Adaptive            Semantic           Segmentation,"
+       https://ui.adsabs.harvard.edu/abs/2021arXiv211008733W, [October 01, 2021, 2021].
+[70]   S. Waqas Zamir, A. Arora, A. Gupta, S. Khan, G. Sun, F. Shahbaz Khan, F. Zhu, L. Shao, G.-S. Xia, and X.
+       J. a. e.-p. Bai, "iSAID: A Large-scale Dataset for Instance Segmentation in Aerial Images,"
+       https://ui.adsabs.harvard.edu/abs/2019arXiv190512886W, [May 01, 2019, 2019].
+[71]   H. Chen, and Z. Shi, “A Spatial-Temporal Attention-Based Method and a New Dataset for Remote
+       Sensing Image Change Detection,” REMOTE SENSING, vol. 12, no. 10, 2020 MAY. 2020.
+[72]   Q. Shi, M. Liu, S. Li, X. Liu, F. Wang, and L. Zhang, “A Deeply Supervised Attention Metric-Based
+       Network and an Open Aerial Image Dataset for Remote Sensing Change Detection,” IEEE Trans. Geosci.
+       Remote Sens., vol. 60, 2022. 2022.
+[73]   M. A. Lebedev, Y. V. Vizilter, O. V. Vygolov, V. A. Knyaz, and A. Y. Rubis, “Change Detection in Remote
+       Sensing Images Using Conditional Adversarial Networks,” The International Archives of the
+       Photogrammetry, Remote Sensing and Spatial Information Sciences, vol. XLII-2, pp. 565-571. 2018.
+[74]   W. G. C. Bandara, and V. M. Patel, “A Transformer-Based Siamese Network for Change Detection,” Arxiv,
+       2022. 2022.
+[75]   H. Chen, Z. Qi, and Z. Shi, “Remote Sensing Image Change Detection With Transformers,” IEEE Trans.
+       Geosci. Remote Sens., vol. 60, 2022. 2022.
+[76]   C. X. Han, C. Wu, H. A. Guo, M. Q. Hu, and H. R. X. Chen, “HANet: A Hierarchical Attention Network
+       for Change Detection With Bitemporal Very-High-Resolution Remote Sensing Images,” IEEE J. Sel.
+       Topics Appl. Earth Observ. Remote Sens., vol. 16, pp. 3867-3878. 2023.
+[77]   C. X. Han, C. Wu, H. N. Guo, M. Q. Hu, J. P. Li, and H. R. X. Chen, “Change Guiding Network:
+       Incorporating Change Prior to Guide Change Detection in Remote Sensing Imagery,” IEEE J. Sel. Topics
+       Appl. Earth Observ. Remote Sens., vol. 16, pp. 8395-8407. 2023.
+[78]   S. J. Zhao, X. L. Zhang, P. F. Xiao, and G. J. He, “Exchanging Dual-Encoder-Decoder: A New Strategy
+       for Change Detection With Semantic Guidance and Spatial Localization,” IEEE Trans. Geosci. Remote
+       Sens., vol. 61. 2023.
+
+                                                         35
+   36
+
+
+
+[79]    C. X. Han, C. Wu, M. Q. Hu, J. P. Li, and H. R. X. Chen, “C2F-SemiCD: A Coarse-to-Fine
+        Semi-Supervised Change Detection Method Based on Consistency Regularization in High-Resolution
+        Remote Sensing Images,” IEEE Trans. Geosci. Remote Sens., vol. 62. 2024.
+[80]    X. Liu, Y. Liu, L. C. Jiao, L. L. Li, F. Liu, S. Y. Yang, and B. Hou, “MutSimNet: Mutually Reinforcing
+        Similarity Learning for RS Image Change Detection,” IEEE Trans. Geosci. Remote Sens., vol. 62. 2024.
+[81]    F. Liu, Y. G. Liu, J. Liu, X. Tang, and L. Xiao, “Candidate-Aware and Change-Guided Learning for
+        Remote Sensing Change Detection,” IEEE Trans. Geosci. Remote Sens., vol. 62. 2024.
+[82]    G. Wang, Y. Chen, P. An, H. Hong, J. Hu, and T. Huang, “UAV-YOLOv8: A Small-Object-Detection
+        Model Based on Improved YOLOv8 for UAV Aerial Photography Scenarios,” SENSORS, vol. 23, no. 16,
+        2023 AUG. 2023.
+[83]    Z. Liu, Y. Lin, Y. Cao, H. Hu, Y. Wei, Z. Zhang, S. Lin, and B. J. a. e.-p. Guo, "Swin Transformer:
+        Hierarchical         Vision          Transformer           using           Shifted         Windows,"
+        https://ui.adsabs.harvard.edu/abs/2021arXiv210314030L, [March 01, 2021, 2021].
+
+
+
+
+                                                       36
+

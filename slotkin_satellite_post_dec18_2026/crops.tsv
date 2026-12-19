@@ -1,0 +1,5 @@
+crop	page_image	box	marked_boxes	marked_words	scale	card_box
+paper_sentence	record/page_images/cgeartheye_pdf_p10-10.png	217,308,1892,388	230,316,1885,380	The experiment was conducted over 150 days using 16 NVIDIA A800 GPUs (80GB)	1.630	135,2365,2865,2495
+paper_table	record/page_images/cgeartheye_pdf_p10-10.png	1042,661,1846,859	1109,734,1778,787	GPU: 16× NVIDIA A800 GPU / 80GB VRAM	1.841	135,2519,1615,2883
+k8_line1	record/page_images/nvidia_8k_20231023_rendered.png	20,6985,2710,7066	764,6985,2305,7066	the United States Government informed NVIDIA	1.015	135,2927,2865,3009
+k8_lines7_8	record/page_images/nvidia_8k_20231023_rendered.png	20,7475,2710,7637	537,7475,2499,7556;44,7556,1500,7637	effective immediately, impacting shipments of the Company's A100, A800, H100, H800, and L40S products	1.015	135,3081,2865,3245

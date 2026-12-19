@@ -1,0 +1,36 @@
+element	kind	text	quotation	saved_page	start	end	font	size	color	x0	y0	x1	y1
+e1	kicker	SENATOR SLOTKIN'S POST OF DEC. 18, 2026 · THE CHIPS, BY DATE					b	70	#77736a	135	111	2304	172
+e2	headline	The chips in the post are Nvidia A800s: in production from 2022 to meet that year's export rule, put under export controls in October 2023, and					h	104	#141413	135	263	2792	587
+e3	headline	used in a server.					h	104	#9a3e20	2011	485	2800	566
+e4	quotation	"We're seeing these chips used in Chinese satellites to target Americans in Iran. This is what happens when the President of the United States decides to enrich himself instead of protecting our country."	post	fx_status_2133985896714145996.json	75	277	r	76	#141413	195	627	2805	881
+e5	label	Sen. Elissa Slotkin on X, Dec. 18, 2026					b	70	#77736a	195	904	1382	965
+e6	column head	DATE					b	70	#77736a	135	1024	309	1075
+e7	column head	WHAT HAPPENED, IN THE SOURCE'S WORDS					b	70	#77736a	695	1024	2169	1085
+e8	date	Oct. 7, 2022					x	70	#141413	135	1134	513	1196
+e9	president	President Biden					b	70	#4a4843	135	1216	634	1268
+e10	plain	The Commerce Department's export rule on advanced chips takes effect.					r	70	#141413	695	1133	2715	1268
+e11	date	2022					x	70	#141413	135	1332	306	1385
+e12	president	President Biden					b	70	#4a4843	135	1414	634	1466
+e13	plain	Nvidia's A800 for China goes into production. Nvidia, Nov. 2022:					r	70	#141413	695	1331	2639	1397
+e14	quotation	"The A800 meets the US government's clear test for reduced export control"	register	theregister_20221108_chipmakers_alter_products_china_ban.txt	3271	3343	r	70	#141413	695	1332	2862	1479
+e15	date	Oct. 23, 2023					x	70	#141413	135	1529	569	1591
+e16	president	President Biden					b	70	#4a4843	135	1611	634	1663
+e17	plain	Nvidia's 8-K:					r	70	#141413	695	1528	1079	1581
+e18	quotation	"the United States Government informed NVIDIA"	k8a	sec_nvda_8k_20231023__heldcopy_ms-gf-origin-135.txt	2089	2133	r	70	#141413	1096	1528	2596	1581
+e19	plain	that the license rule is					r	70	#141413	695	1529	2847	1663
+e20	quotation	"effective immediately, impacting shipments of the Company's A100, A800, H100, H800, and L40S products"	k8b	sec_nvda_8k_20231023__heldcopy_ms-gf-origin-135.txt	2526	2627	r	70	#141413	695	1611	2644	1758
+e21	date	Sept. 2024					x	70	#141413	135	1809	492	1874
+e22	president	President Biden					b	70	#4a4843	135	1891	634	1943
+e23	plain	TEE-01B: Iran's Revolutionary Guard					r	70	#141413	695	1808	1787	1874
+e24	quotation	"agreed to pay about Rmb250mn ($36.6mn) to acquire control over the satellite system"	ft	irishtimes_20260415.txt	7370	7453	r	70	#141413	695	1808	2822	1956
+e25	plain	(FT)					r	70	#141413	2349	1884	2472	1948
+e26	date	Jan. 20, 2025					x	70	#9a3e20	135	2021	571	2083
+e27	event	·  President Trump takes office					x	70	#9a3e20	586	2021	1546	2086
+e28	date	July 1, 2025					x	70	#141413	135	2139	515	2204
+e29	president	President Trump					b	70	#4a4843	135	2221	659	2286
+e30	plain	Chang Guang Satellite Technology's paper:					r	70	#141413	695	2138	2004	2204
+e31	quotation	"The experiment was conducted over 150 days using 16 NVIDIA A800 GPUs (80GB)"	paper	arxiv_2507.00356_pdftotext.txt	21896	21971	r	70	#141413	695	2139	2666	2286
+e32	crop label	Chang Guang Satellite Technology, CGEarthEye, arXiv 2507.00356, July 1, 2025, page 16: the sentence and Table 2					b	70	#4a4843	1695	2545	2844	2844
+e33	gap	...					b	70	#77736a	135	3068	185	3079
+e34	crop label	NVIDIA Corporation, Form 8-K, Oct. 24, 2023, Item 8.01					b	70	#4a4843	135	3275	1867	3340
+e35	source	Sources: Chang Guang Satellite Technology, arXiv 2507.00356 (July 1, 2025); NVIDIA Corporation, Form 8-K (Oct. 24, 2023); Nvidia's statement in The Register (Nov. 8, 2022); Federal Register 2022-21658; Financial Times (Apr. 15, 2026); CNBC (Dec. 3, 2026).					r	70	#77736a	135	3412	2823	3649

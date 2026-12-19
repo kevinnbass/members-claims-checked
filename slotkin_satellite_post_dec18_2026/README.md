@@ -1,0 +1,26 @@
+# Sen. Elissa Slotkin's post of Dec. 18, 2026: the Nvidia chips, by date
+
+One card (`cards/card.png`, 3000 by 3701 px; `cards/card.html` is the same card as positioned text and page slices).
+
+The post (https://x.com/SenatorSlotkin/status/2133985896714145996): "The threat of China getting their hands on NVIDIA chips isn't theoretical. We're seeing these chips used in Chinese satellites to target Americans in Iran. This is what happens when the President of the United States decides to enrich himself instead of protecting our country."
+
+The card sets the chips on a dated line, each row with the date, the source's own words and the President in office:
+
+- Oct. 7, 2022: the Commerce Department's export rule on advanced chips takes effect (Federal Register 2022-21658).
+- 2022: Nvidia's A800 for China goes into production; Nvidia, Nov. 2022: "The A800 meets the US government's clear test for reduced export control" (The Register, Nov. 8, 2022).
+- Oct. 23, 2023: Nvidia's Form 8-K: "the United States Government informed NVIDIA" that the license rule is "effective immediately, impacting shipments of the Company's A100, A800, H100, H800, and L40S products".
+- Sept. 2024: TEE-01B: Iran's Revolutionary Guard "agreed to pay about Rmb250mn ($36.6mn) to acquire control over the satellite system" (Financial Times, Apr. 15, 2026, as reprinted by The Irish Times).
+- Jan. 20, 2025: President Trump takes office.
+- July 1, 2025: Chang Guang Satellite Technology's paper (CGEarthEye, arXiv 2507.00356): "The experiment was conducted over 150 days using 16 NVIDIA A800 GPUs (80GB)".
+
+Two marked slices of the original pages stand under the line: page 16 of the paper (the sentence and Table 2, "GPU: 16× NVIDIA A800 GPU / 80GB VRAM" with its CPU and RAM lines) and Item 8.01 of Nvidia's Form 8-K of Oct. 24, 2023.
+
+Files
+- `elements.tsv`: every text element of the card, its kind, size, colour and box; a quotation carries its saved page and its offsets there.
+- `quotations.tsv`: every quotation, its saved page and offsets (curly marks set straight, runs of spaces made one).
+- `crops.tsv`: each page slice: the page picture, its pixel box, the boxes of the marked words, its scale and place on the card.
+- `layout.tsv`: rules, panel, bars and slices as drawn.
+- `record/`: the saved pages the card rests on (`record/pages`, listed with address, date read and sha256 in `record/sources.tsv`), the page pictures (`record/page_images`), and the checked chains `CHAIN_CHIPS.tsv`, `CLAIMS_CHIPS.tsv`, `CHAIN_IRAN.tsv`.
+- `build/`: the scripts and the two type families with their licences (Inter, Newsreader; SIL Open Font License).
+- `views/`: the card at 1200, 430 and 390 px wide.
+- `LIMITS.md`: what this entry does not establish. `REPRODUCE.md`: how to draw it again.
