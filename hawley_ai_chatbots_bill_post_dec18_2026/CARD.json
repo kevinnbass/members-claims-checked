@@ -1,9 +1,10 @@
 {
  "ads_in_took": false,
  "bioguide": "H001089",
- "foot": "Sources: FEC filings received to Dec. 9, 2026; gifts since Jan. 1, 2025. Employees: people who name the company as their employer. Issue ads: stations’ political files at the FCC and Google’s political-ads list.",
+ "foot": "Sources: FEC filings received to Dec. 9, 2026; gifts since Jan. 1, 2025. Employees: people who name the company as their employer. Issue ads: stations’ political files at the FCC and Google’s political-ads list. Anthropic announced $40 million to Public First Action, which names no donors, and says that money cannot be used to influence the election of any candidate.",
  "foot_bold": "A person's gift is that person's own money. An ad is the spending of the group that bought it.",
  "kind": "member",
+ "lead": "tv_billed",
  "member_key": "hawley",
  "name": "Josh Hawley",
  "numbers": [
@@ -258,27 +259,43 @@
    "table": "README.md",
    "value": "Dec. 9, 2026",
    "what": "filings received to this date"
+  },
+  {
+   "column": "text",
+   "display": "$40,000,000",
+   "id": "announced_usd",
+   "method": "read: the sum of the owner's sentence (\"$40 million\"), written out",
+   "row_key": "com_sub",
+   "row_key_column": "key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/card_spending_texts.tsv",
+   "value": "40000000",
+   "what": "Anthropic's announced sum to Public First Action, written out"
   }
  ],
  "panel": {
   "bars": [
    {
+    "colour": "ad_kinds",
+    "kinds": [
+     [
+      "tv_billed",
+      "581560.00"
+     ]
+    ],
+    "label": "TV time billed",
+    "side": "Ads",
+    "total": "$581,560"
+   },
+   {
     "colour": "a_kinds",
     "kinds": [
      [
-      "employees",
-      "7000.00"
-     ],
-     [
-      "pac",
-      "0.00"
-     ],
-     [
-      "lobbyists",
-      "1000.00"
+      "gifts",
+      "8000.00"
      ]
     ],
-    "label": "Anthropic's side",
+    "label": "Gifts, Anthropic's side",
     "side": "Anthropic",
     "total": "$8,000"
    },
@@ -286,109 +303,30 @@
     "colour": "n_kinds",
     "kinds": [
      [
-      "employees",
-      "0"
-     ],
-     [
-      "pac",
-      "0.00"
-     ],
-     [
-      "lobbyists",
+      "gifts",
       "0.00"
      ]
     ],
-    "label": "Nvidia's side",
+    "label": "Gifts, Nvidia's side",
     "side": "Nvidia",
     "total": "$0"
    }
   ],
-  "key": [
-   "employees",
-   "the company's PAC",
-   "lobbyists on the company's reports"
-  ],
-  "scale_max": "8000.00",
-  "title": "Gifts from each side, on one scale"
+  "key": [],
+  "scale_max": "581560.00",
+  "title": "Public First Action's TV time and the gifts, on one scale"
  },
  "rows": [
   {
-   "bullet": "accent",
-   "text": [
-    [
-     "$7,000",
-     "b"
-    ],
-    [
-     " from people who name Anthropic as employer, ",
-     ""
-    ],
-    [
-     "$0",
-     "b"
-    ],
-    [
-     " from Anthropic's PAC, ",
-     ""
-    ],
-    [
-     "$1,000",
-     "b"
-    ],
-    [
-     " from lobbyists on Anthropic's reports.",
-     ""
-    ]
-   ]
-  },
-  {
-   "bullet": "slate",
-   "text": [
-    [
-     "Nvidia's side: ",
-     ""
-    ],
-    [
-     "$0",
-     "b"
-    ],
-    [
-     " of the three kinds.",
-     ""
-    ]
-   ]
-  },
-  {
    "bullet": "ink",
    "kind": "issue_ads",
-   "note": "Anthropic announced $40 million to Public First Action, which names no donors, and says that money cannot be used to influence the election of any candidate.",
    "text": [
     [
-     "Issue ads paid for by Public First Action",
+     "Issue ads that stations labelled “MO- Hawley”, July 11 to 24, 2026",
      ""
     ],
     [
-     ", which stations labelled “MO- Hawley”",
-     ""
-    ],
-    [
-     ", July 11 to 24, 2026",
-     ""
-    ],
-    [
-     ": ",
-     ""
-    ],
-    [
-     "$581,560",
-     "b"
-    ],
-    [
-     " of TV time invoiced by stations",
-     ""
-    ],
-    [
-     ", ",
+     "; ",
      ""
     ],
     [
@@ -396,11 +334,17 @@
      "b"
     ],
     [
-     " more ordered with no invoice on file",
+     " more ordered, no invoice found.",
      ""
-    ],
+    ]
+   ]
+  },
+  {
+   "bullet": "ink",
+   "kind": "issue_ads_google",
+   "text": [
     [
-     "; Google's political-ads list, ",
+     "Google's political-ads list: ",
      ""
     ],
     [
@@ -420,25 +364,49 @@
      ""
     ]
    ]
+  },
+  {
+   "bullet": "accent",
+   "kind": "gifts",
+   "text": [
+    [
+     "Gifts: ",
+     ""
+    ],
+    [
+     "$8,000",
+     "b"
+    ],
+    [
+     " from Anthropic's side ($7,000 employees, $1,000 lobbyists), ",
+     ""
+    ],
+    [
+     "$0",
+     "b"
+    ],
+    [
+     " from Nvidia's side.",
+     ""
+    ]
+   ]
   }
  ],
  "source_label": "snapshot",
  "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
  "texts": {
   "headline": "Josh Hawley",
-  "kicker": "ANTHROPIC, NVIDIA & CONGRESS · GIFTS AND ADS",
-  "number": "$8,000",
+  "kicker": "TV ADS UNDER THE SENATOR'S NAME",
+  "number": "$581,560",
+  "number_bar": "ink",
   "number_label": [
    [
-    "from ",
+    "of TV time billed by invoice",
     0
-   ],
-   [
-    "Anthropic's side",
-    1
    ]
   ],
-  "number_note": "Gifts since Jan. 1, 2025: tied for 164th of the 533 members of Congress with Andy Kim.",
+  "number_note": "Paid by Public First Action. Anthropic announced $40,000,000 for the group.",
+  "rank_note": "Gifts since Jan. 1, 2025: tied for 164th of the 533 members of Congress with Andy Kim.",
   "sub": "U.S. senator, R-MO (Missouri)"
  },
  "took_sum": {

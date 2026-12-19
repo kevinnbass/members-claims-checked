@@ -1,0 +1,16 @@
+id	what	value	display	table	row_key_column	row_key	column	method	sources_sha256
+a_employees	gifts from people who name Anthropic as employer	10000.00	$10,000	tables/member_money_both_sides.tsv	member_key	masto	a_employees	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+a_pac	gifts from Anthropic's PAC	0.00	$0	tables/member_money_both_sides.tsv	member_key	masto	a_pac	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+a_lobbyists	gifts from lobbyists on Anthropic's reports	2500.00	$2,500	tables/member_money_both_sides.tsv	member_key	masto	a_lobbyists	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+a_direct	Anthropic's side, the three kinds together	12500.00	$12,500	tables/member_money_both_sides.tsv	member_key	masto	a_direct	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+n_employees	gifts from people who name Nvidia as employer	350.00	$350	tables/member_money_both_sides.tsv	member_key	masto	n_employees	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+n_pac	gifts from Nvidia's PAC	0.00	$0	tables/member_money_both_sides.tsv	member_key	masto	n_pac	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+n_lobbyists	gifts from lobbyists on Nvidia's reports	6000.00	$6,000	tables/member_money_both_sides.tsv	member_key	masto	n_lobbyists	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+n_direct	Nvidia's side, the three kinds together	6350.00	$6,350	tables/member_money_both_sides.tsv	member_key	masto	n_direct	cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+rank	rank by Anthropic's side among the 533 (1 = most; ties share a rank)	149	149th	tables/member_money_both_sides.tsv	member_key	masto	a_direct	computed: 1 + members with a larger a_direct, over all 533 rows	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+n_members	members of Congress in the table	533	533	tables/member_money_both_sides.tsv	*	*	*	computed: row count	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+statement_40m	Anthropic's announced sum to Public First Action, in the owner's sentence	40000000	$40	tables/card_spending_texts.tsv	key	com_sub	text	read: the sentence is found in the cell	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+ledger_release	Frontier Ledger release the ads come from	d00fd4739f08	d00fd4739f08	scripts/member_join.py	line	7	text	read: ads         Frontier Ledger d00fd4739f08: ads naming the member by committees Public First Action paid	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+since	gifts counted from this date	2025-01-01	Jan. 1, 2025	scripts/member_join.py	line	2	text	"read: """"""Per sitting member (533, roster of 2026-11-26): both companies' money on record since 2025-01-01, same rules both sides."	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+filings_to	filings received to this date	Dec. 9, 2026	Dec. 9, 2026	README.md	line	15	text	read: (the replay's own decisions, not re-derived), and filings after Dec. 9, 2026.	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc
+n_ties	other members tied at this rank	2	2	tables/member_money_both_sides.tsv	*	*	a_direct	computed: other rows with the same a_direct	5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc

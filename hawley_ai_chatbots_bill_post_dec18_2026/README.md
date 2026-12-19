@@ -10,7 +10,7 @@ python3 -I member_card.py redraw . --out redrawn --fonts FONTS_DIR   # needs Pyt
 
 It checks `rows/SHA256SUMS`, computes the card from the rows and compares the new CARD.json with this one (exit 0 when equal, 1 when not). The fonts are Newsreader and Inter (SIL Open Font License): FONTS_DIR is a folder that holds them as `newsreader.woff2` and `inter.woff2`. Without `--fonts` the numbers and words are still computed and compared; only the picture is not drawn.
 
-First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) with `member_card.py make --member hawley`.
+First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) with `member_card.py make --member hawley --lead tv_billed`.
 
 ## What each number is
 
@@ -37,6 +37,7 @@ First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) wit
 | d00fd4739f08 | Frontier Ledger release the ads come from | scripts/member_join.py | text |
 | Jan. 1, 2025 | gifts counted from this date | scripts/member_join.py | text |
 | Dec. 9, 2026 | filings received to this date | README.md | text |
+| $40,000,000 | Anthropic's announced sum to Public First Action, written out | tables/card_spending_texts.tsv | text |
 
 ## The rows
 

@@ -1,0 +1,315 @@
+{
+ "ads_in_took": false,
+ "bioguide": "B001277",
+ "foot": "Sources: FEC filings received to Dec. 9, 2026; gifts since Jan. 1, 2025. Employees: people who name the company as their employer.",
+ "foot_bold": "A person's gift is that person's own money.",
+ "kind": "member",
+ "member_key": "blumenthal",
+ "name": "Richard Blumenthal",
+ "numbers": [
+  {
+   "column": "a_employees",
+   "display": "$107,000",
+   "id": "a_employees",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "107000.00",
+   "what": "gifts from people who name Anthropic as employer"
+  },
+  {
+   "column": "a_pac",
+   "display": "$3,500",
+   "id": "a_pac",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "3500.00",
+   "what": "gifts from Anthropic's PAC"
+  },
+  {
+   "column": "a_lobbyists",
+   "display": "$0",
+   "id": "a_lobbyists",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "0.00",
+   "what": "gifts from lobbyists on Anthropic's reports"
+  },
+  {
+   "column": "a_direct",
+   "display": "$110,500",
+   "id": "a_direct",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "110500.00",
+   "what": "Anthropic's side, the three kinds together"
+  },
+  {
+   "column": "n_employees",
+   "display": "$0",
+   "id": "n_employees",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "0",
+   "what": "gifts from people who name Nvidia as employer"
+  },
+  {
+   "column": "n_pac",
+   "display": "$0",
+   "id": "n_pac",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "0.00",
+   "what": "gifts from Nvidia's PAC"
+  },
+  {
+   "column": "n_lobbyists",
+   "display": "$0",
+   "id": "n_lobbyists",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "0.00",
+   "what": "gifts from lobbyists on Nvidia's reports"
+  },
+  {
+   "column": "n_direct",
+   "display": "$0",
+   "id": "n_direct",
+   "method": "cell",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "0.00",
+   "what": "Nvidia's side, the three kinds together"
+  },
+  {
+   "column": "a_direct",
+   "display": "9th",
+   "id": "rank",
+   "method": "computed: 1 + members with a larger a_direct, over all 533 rows",
+   "row_key": "blumenthal",
+   "row_key_column": "member_key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "9",
+   "what": "rank by Anthropic's side among the 533 (1 = most; ties share a rank)"
+  },
+  {
+   "column": "*",
+   "display": "533",
+   "id": "n_members",
+   "method": "computed: row count",
+   "row_key": "*",
+   "row_key_column": "*",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/member_money_both_sides.tsv",
+   "value": "533",
+   "what": "members of Congress in the table"
+  },
+  {
+   "column": "text",
+   "display": "$40",
+   "id": "statement_40m",
+   "method": "read: the sentence is found in the cell",
+   "row_key": "com_sub",
+   "row_key_column": "key",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "tables/card_spending_texts.tsv",
+   "value": "40000000",
+   "what": "Anthropic's announced sum to Public First Action, in the owner's sentence"
+  },
+  {
+   "column": "text",
+   "display": "d00fd4739f08",
+   "id": "ledger_release",
+   "method": "read: ads         Frontier Ledger d00fd4739f08: ads naming the member by committees Public First Action paid",
+   "row_key": 7,
+   "row_key_column": "line",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "scripts/member_join.py",
+   "value": "d00fd4739f08",
+   "what": "Frontier Ledger release the ads come from"
+  },
+  {
+   "column": "text",
+   "display": "Jan. 1, 2025",
+   "id": "since",
+   "method": "read: \"\"\"Per sitting member (533, roster of 2026-11-26): both companies' money on record since 2025-01-01, same rules both sides.",
+   "row_key": 2,
+   "row_key_column": "line",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "scripts/member_join.py",
+   "value": "2025-01-01",
+   "what": "gifts counted from this date"
+  },
+  {
+   "column": "text",
+   "display": "Dec. 9, 2026",
+   "id": "filings_to",
+   "method": "read: (the replay's own decisions, not re-derived), and filings after Dec. 9, 2026.",
+   "row_key": 15,
+   "row_key_column": "line",
+   "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+   "table": "README.md",
+   "value": "Dec. 9, 2026",
+   "what": "filings received to this date"
+  }
+ ],
+ "panel": {
+  "bars": [
+   {
+    "colour": "a_kinds",
+    "kinds": [
+     [
+      "employees",
+      "107000.00"
+     ],
+     [
+      "pac",
+      "3500.00"
+     ],
+     [
+      "lobbyists",
+      "0.00"
+     ]
+    ],
+    "label": "Anthropic's side",
+    "side": "Anthropic",
+    "total": "$110,500"
+   },
+   {
+    "colour": "n_kinds",
+    "kinds": [
+     [
+      "employees",
+      "0"
+     ],
+     [
+      "pac",
+      "0.00"
+     ],
+     [
+      "lobbyists",
+      "0.00"
+     ]
+    ],
+    "label": "Nvidia's side",
+    "side": "Nvidia",
+    "total": "$0"
+   }
+  ],
+  "key": [
+   "employees",
+   "the company's PAC",
+   "lobbyists on the company's reports"
+  ],
+  "scale_max": "110500.00",
+  "title": "Gifts from each side, on one scale"
+ },
+ "rows": [
+  {
+   "bullet": "accent",
+   "text": [
+    [
+     "$107,000",
+     "b"
+    ],
+    [
+     " from people who name Anthropic as employer, ",
+     ""
+    ],
+    [
+     "$3,500",
+     "b"
+    ],
+    [
+     " from Anthropic's PAC, ",
+     ""
+    ],
+    [
+     "$0",
+     "b"
+    ],
+    [
+     " from lobbyists on Anthropic's reports.",
+     ""
+    ]
+   ]
+  },
+  {
+   "bullet": "slate",
+   "text": [
+    [
+     "Nvidia's side: ",
+     ""
+    ],
+    [
+     "$0",
+     "b"
+    ],
+    [
+     " of the three kinds.",
+     ""
+    ]
+   ]
+  }
+ ],
+ "source_label": "snapshot",
+ "sources_sha256": "5ed3657f5dfbe365cb2f72958fe687d189f7c98b735eb4c9ff02ef79bb8926dc",
+ "texts": {
+  "headline": "Richard Blumenthal",
+  "kicker": "ANTHROPIC, NVIDIA & CONGRESS · GIFTS",
+  "number": "$110,500",
+  "number_label": [
+   [
+    "from ",
+    0
+   ],
+   [
+    "Anthropic's side",
+    1
+   ]
+  ],
+  "number_note": "Gifts since Jan. 1, 2025: the 9th most of the 533 members of Congress.",
+  "sub": "U.S. senator, D-CT (Connecticut)"
+ },
+ "took_sum": {
+  "anthropic": {
+   "parts": [
+    "a_employees",
+    "a_pac",
+    "a_lobbyists"
+   ],
+   "total": "a_direct"
+  },
+  "nvidia": {
+   "parts": [
+    "n_employees",
+    "n_pac",
+    "n_lobbyists"
+   ],
+   "total": "n_direct"
+  }
+ }
+}

@@ -15,8 +15,13 @@ this same file.
 Commands (python3 -I member_card.py COMMAND ...):
   freeze [--source DIR] [--snapshots DIR]            copy the tables into snapshots/<UTC>/ with SHA256SUMS; replaces nothing
   list [--top N] [--snapshot DIR]                    rank, name, party-state, both sides' totals and ads
-  make --member WHO --out DIR [--snapshot DIR] [--posts FILE] [--fonts DIR]
+  make --member WHO --out DIR [--snapshot DIR] [--posts FILE] [--fonts DIR] [--lead KIND] [--panel on|off]
                                                      WHO: a full name, a unique last name, a member_key or a bioguide id
+                                                     The card leads with the largest single kind of money on the member:
+                                                     gifts from Anthropic's side, ads for, ads against (the four
+                                                     committees, FEC), or TV time billed by invoice for issue ads under
+                                                     the member's name; a tie goes to gifts. --lead gifts|ads_for|
+                                                     ads_against|tv_billed forces one (default auto).
   make --politician WHO --out DIR ...                a candidate who is not a sitting member (spending_politicians.tsv)
   redraw ENTRY_DIR [--out DIR] [--fonts DIR]         the card again from a REPO_ENTRY folder alone; exit 1 if CARD.json differs
   check DIR [--fonts DIR]                            the placement checks on a made card, each with its verdict
@@ -39,6 +44,7 @@ STYLE = {
     'accent': '#c96442', 'accent_text': '#9a3e20', 'slate': '#3b4a5e',
     # kinds inside a side's bar: the side's colour, then two tints of it (same hue, no new colour)
     'a_kinds': ['#c96442', '#dc9a80', '#ecc9b9'], 'n_kinds': ['#3b4a5e', '#7d8899', '#bcc3cd'],
+    'ad_kinds': ['#4a4843'],   # the bar of ad spending on an ads-lead card: the secondary ink, no new colour
     'serif': 'newsreader.woff2', 'sans': 'inter.woff2', 'serif_wght': 650,
     'kicker': 72, 'headline': 200, 'headline_min': 140, 'sub': 84, 'number': 380, 'label': 108, 'body': 80, 'small': 72,
     'hair': 4, 'accent_bar': 22, 'bar_h': 96, 'min_text_px': 70, 'pad': 46, 'gap': 90,
@@ -303,7 +309,10 @@ def role_line(chamber, party, state):
     return f'U.S. representative, {party}-{state}', st
 
 
-def member_spec(src, who=None, member=None):
+LEADS = ('gifts', 'ads_for', 'ads_against', 'tv_billed')
+
+
+def member_spec(src, who=None, member=None, lead='auto', panel_on=True):
     members = src.rows('tables/member_money_both_sides.tsv')
     if len(members) != 533:
         raise Refusal(f'the members table holds {len(members)} rows, not 533')
@@ -467,9 +476,82 @@ def member_spec(src, who=None, member=None):
         foot += ' Issue ads: stations\u2019 political files at the FCC and Google\u2019s political-ads list.'
     if not any_a and not any_n and not has_ads and not issue:
         texts['plain'] = 'Nothing from either side on these records.'
+    # ---- round 5 (desk request R-355; the supervisor's rulings, message 292ab8): the card leads with the largest SINGLE
+    # kind of money on the member, each as the record prints it: (a) gifts from Anthropic's side; (b) ads for the member
+    # and (c) ads against the member by the four committees (FEC); (d) TV time billed by invoice for issue ads under the
+    # member's name. Orders without an invoice never lead and never add into a lead; kinds are not summed; a tie goes
+    # to gifts. Where gifts lead the card is as it was.
+    cands = [('gifts', a['a_direct'])]
+    if ads_for > 0:
+        cands.append(('ads_for', ads_for))
+    if ads_against > 0:
+        cands.append(('ads_against', ads_against))
+    if issue and issue['tv_invoiced_usd'] > 0:
+        cands.append(('tv_billed', issue['tv_invoiced_usd']))
+    if lead == 'auto':
+        lead = max(cands, key=lambda c: c[1])[0]      # max keeps the first of equal sums: gifts
+    elif lead not in dict(cands):
+        raise Refusal(f'--lead {lead}: {name} has no money of that kind (here: {", ".join(k for k, _ in cands)})')
+    if lead != 'gifts':
+        senate = m['chamber'] == 'Senate'
+        announced = N.add('announced_usd', "Anthropic's announced sum to Public First Action, written out", '40000000',
+                          'tables/card_spending_texts.tsv', 'key', 'com_sub', 'text', usd('40000000'),
+                          method='read: the sum of the owner\'s sentence ("$40 million"), written out')
+        paid = f'Anthropic announced {announced} for the group.'
+        texts['rank_note'] = texts['number_note']   # the rank by gifts is not drawn beside a big number of ads
+        texts['number_bar'] = 'ink'
+        lead_row = {'tv_billed': 'issue_ads'}.get(lead, lead)
+        others = [{k: v for k, v in r.items() if k != 'note'} for r in rows
+                  if r.get('kind') in ('ads_for', 'ads_against', 'issue_ads') and r['kind'] != lead_row]
+        first = []
+        if lead == 'tv_billed':
+            lead_value = issue['tv_invoiced_usd']
+            texts['kicker'] = "TV ADS UNDER THE SENATOR'S NAME" if senate else "TV ADS UNDER THE REPRESENTATIVE'S NAME"
+            texts['number'] = disp['tv_invoiced_usd']
+            texts['number_label'] = [('of TV time billed by invoice', 0)]
+            texts['number_note'] = 'Paid by Public First Action. ' + paid
+            line = [('Issue ads' + (f' that stations labelled “{issue["label"]}”' if issue['label'] else '')
+                     + (f', {issue["flight"]}' if issue['flight'] else ''), '')]
+            if issue['tv_ordered_no_invoice_usd'] > 0:
+                line += [('; ', ''), (disp['tv_ordered_no_invoice_usd'], 'b'), (' more ordered, no invoice found.', '')]
+            else:
+                line += [('.', '')]
+            first.append({'bullet': 'ink', 'kind': 'issue_ads', 'text': line})
+            if issue['google_high_usd'] > 0:
+                first.append({'bullet': 'ink', 'kind': 'issue_ads_google', 'text': [
+                    ("Google's political-ads list: ", ''), (disp['google_low_usd'], 'b'), (' to ', ''),
+                    (disp['google_high_usd'], 'b'), ('.', '')]})
+            bar_label, panel_title = 'TV time billed', "Public First Action's TV time and the gifts, on one scale"
+        else:
+            word = 'for' if lead == 'ads_for' else 'against'
+            lead_value = ads_for if lead == 'ads_for' else ads_against
+            texts['kicker'] = f'ADS {word.upper()} ' + ('THE SENATOR' if senate else 'THE REPRESENTATIVE')
+            texts['number'] = disp[lead]
+            texts['number_label'] = [(f'of ads {word} {name}', 0)]
+            texts['number_note'] = (f'Reported to the FEC by the {disp["n_rule"]} committees that got half or more of '
+                                    'their money from Public First Action. ' + paid)
+            bar_label = f'Ads {word} {name}'
+            panel_title = f'The {disp["n_rule"]} committees\' ads and the gifts, on one scale'
+        kinds = [f'{disp[c]} {w}' for w, c in (('employees', 'a_employees'), ('PAC', 'a_pac'), ('lobbyists', 'a_lobbyists'))
+                 if a[c] > 0]
+        gifts = [('Gifts: ', ''), (disp['a_direct'], 'b'),
+                 (" from Anthropic's side" + (f' ({", ".join(kinds)})' if kinds else '') + ', ', ''),
+                 (disp['n_direct'], 'b'), (" from Nvidia's side.", '')]
+        rows = first + others + [{'bullet': 'accent', 'kind': 'gifts', 'text': gifts}]
+        panel = None
+        if panel_on:
+            panel = {'title': panel_title, 'scale_max': str(max(lead_value, a['a_direct'], n['n_direct'])),
+                     'bars': [{'side': 'Ads', 'label': bar_label, 'total': texts['number'], 'colour': 'ad_kinds',
+                               'kinds': [[lead, str(lead_value)]]},
+                              {'side': 'Anthropic', 'label': "Gifts, Anthropic's side", 'total': disp['a_direct'],
+                               'colour': 'a_kinds', 'kinds': [['gifts', str(a['a_direct'])]]},
+                              {'side': 'Nvidia', 'label': "Gifts, Nvidia's side", 'total': disp['n_direct'],
+                               'colour': 'n_kinds', 'kinds': [['gifts', str(n['n_direct'])]]}],
+                     'key': []}
+        foot += ' ' + STATEMENT
     spec = {'kind': 'member', 'member_key': key, 'bioguide': m['bioguide'], 'name': name, 'texts': texts, 'rows': rows,
             'panel': panel, 'foot_bold': foot_bold, 'foot': foot, 'sources_sha256': src.sums_sha, 'source_label': src.label,
-            'ads_in_took': False,
+            'ads_in_took': False, 'lead': lead,
             'took_sum': {'anthropic': {'parts': ['a_employees', 'a_pac', 'a_lobbyists'], 'total': 'a_direct'},
                          'nvidia': {'parts': ['n_employees', 'n_pac', 'n_lobbyists'], 'total': 'n_direct'}}}
     spec['numbers'] = N.rows
@@ -731,12 +813,18 @@ def layout(spec, get, W=None, S=None):
     cv.text(nx, y, t['number'], 'serif', S['number'], S['serif_wght'], S['ink'], label='number')
     y += 60 + S['label']
     xx = nx
+    ls = S['label']
+    whole = ''.join(s for s, _ in t['number_label'])
+    while ls > S['min_text_px'] + 10 and cv.text_w('sans', ls, 600, whole) > W - M - nx:
+        ls -= 4      # a long label (ads for a long name) is set smaller, never under the smallest type
+    if cv.text_w('sans', ls, 600, whole) > W - M - nx:
+        raise Refusal(f'the line under the number does not fit at {ls} px: "{whole}"')
     for s, acc in t['number_label']:
-        xx = cv.text(xx, y, s, 'sans', S['label'], 600, S['accent_text'] if acc else S['ink'], label='number_label')
+        xx = cv.text(xx, y, s, 'sans', ls, 600, S['accent_text'] if acc else S['ink'], label='number_label')
     y += 40 + S['body']
     yb, nl = cv.runs(nx, y, W - M - nx, [(t['number_note'], '')], S['body'], int(S['body'] * 1.36), S['ink2'], S['ink2'], 'number_note')
     y = yb + 34
-    cv.rect(M, top, M + S['accent_bar'], y, S['accent'])
+    cv.rect(M, top, M + S['accent_bar'], y, S[t.get('number_bar') or 'accent'])
     cv.blocks.append(('number', M, top, W - M, y))
     y += S['gap']
     # THE COUNT PANEL
@@ -773,19 +861,22 @@ def layout(spec, get, W=None, S=None):
             cv.text(endx + 24, cy + int(S['body'] * 0.36), b['total'], 'sans', S['body'], 700, S['ink'], label='bar_value')
             y += S['bar_h'] + 34
             cv.blocks.append((f'bar_{b["side"]}', M, pt, W - M, y - 10))
-        # key: swatches of both sides' tints per kind
-        y += S['small'] + 6
-        x = M
-        sw = int(S['small'] * 0.62)
-        for i, k in enumerate(p['key']):
-            need = 2 * sw + 8 + 18 + cv.text_w('sans', S['small'], 400, k) + 50
-            if x + need > W - M:
-                x = M; y += int(S['small'] * 1.45)
-            cv.rect(x, y - sw, x + sw, y, S['a_kinds'][i])
-            cv.rect(x + sw + 8, y - sw, x + 2 * sw + 8, y, S['n_kinds'][i])
-            x = cv.text(x + 2 * sw + 26, y, k, 'sans', S['small'], 400, S['ink2'], label='key') + 50
-        cv.blocks.append(('panel', M, y - S['small'] - 4, W - M, y + 24))
-        y += 70
+        # key: swatches of both sides' tints per kind (an ads-lead panel has whole bars and no key)
+        if p['key']:
+            y += S['small'] + 6
+            x = M
+            sw = int(S['small'] * 0.62)
+            for i, k in enumerate(p['key']):
+                need = 2 * sw + 8 + 18 + cv.text_w('sans', S['small'], 400, k) + 50
+                if x + need > W - M:
+                    x = M; y += int(S['small'] * 1.45)
+                cv.rect(x, y - sw, x + sw, y, S['a_kinds'][i])
+                cv.rect(x + sw + 8, y - sw, x + 2 * sw + 8, y, S['n_kinds'][i])
+                x = cv.text(x + 2 * sw + 26, y, k, 'sans', S['small'], 400, S['ink2'], label='key') + 50
+            cv.blocks.append(('panel', M, y - S['small'] - 4, W - M, y + 24))
+            y += 70
+        else:
+            y += 30
     # ROWS
     bullet_col = {'accent': S['accent'], 'slate': S['slate'], 'ink': S['ink2']}
     for i, r in enumerate(spec['rows']):
@@ -980,7 +1071,8 @@ def notes_md(spec, src, row, posts_path):
             L.append('- none: no committee Public First Action paid reported ads naming this member '
                      f'({len(com)} committees in spending_committees.tsv searched).')
         cf_, ca_ = counted_ads(src, row['member_key'])[:2]
-        drawn = [w for w, k in (('for', 'ads_for'), ('against', 'ads_against')) if any(x.get('kind') == k for x in spec['rows'])]
+        drawn = [w for w, k in (('for', 'ads_for'), ('against', 'ads_against'))
+                 if spec.get('lead') == k or any(x.get('kind') == k for x in spec['rows'])]
         L.append(f'- Under the rule: for {usd(cf_)}, against {usd(ca_)}. On the card: '
                  + ('no ads row (both zero, ruling 6).' if not drawn else
                     'the line of ads ' + ' and the line of ads '.join(drawn)
@@ -1025,7 +1117,7 @@ def caption_facts(spec, row):
                    f'{num["a_employees"]} from people who name Anthropic as employer, {num["a_pac"]} from Anthropic\'s PAC and '
                    f'{num["a_lobbyists"]} from lobbyists on Anthropic\'s reports.')
         if D(row['a_direct']) > 0:
-            out.append(t['number_note'].replace(f'Gifts since {num["since"]}: ', 'That is ', 1))
+            out.append(t.get('rank_note', t['number_note']).replace(f'Gifts since {num["since"]}: ', 'That is ', 1))
         out.append(f'From Nvidia\'s side: {num["n_direct"]} ({num["n_employees"]} from people who name Nvidia as employer, '
                    f'{num["n_pac"]} from Nvidia\'s PAC, {num["n_lobbyists"]} from lobbyists on Nvidia\'s reports).')
         parts = [f'{num[c]} of ads {w} {name}' for c, w in (('ads_for', 'for'), ('ads_against', 'against')) if c in num]
@@ -1108,7 +1200,9 @@ def make_entry(spec, src, row, outdir):
           '(exit 0 when equal, 1 when not). The fonts are Newsreader and Inter (SIL Open Font License): FONTS_DIR is a '
           f'folder that holds them as `{STYLE["serif"]}` and `{STYLE["sans"]}`. Without `--fonts` the numbers and words '
           'are still computed and compared; only the picture is not drawn.', '',
-          f'First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) with `member_card.py make {flag} {who}`.', '',
+          f'First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) with `member_card.py make {flag} {who}'
+          + (f' --lead {spec["lead"]}' if spec.get('lead', 'gifts') != 'gifts' else '')
+          + (' --panel off' if spec.get('lead', 'gifts') != 'gifts' and not spec.get('panel') else '') + '`.', '',
           '## What each number is', '', '| on the card | what it is | table | column |', '|---|---|---|---|']
     for r in spec['numbers']:
         rd.append(f'| {r["display"]} | {r["what"]} | {r["table"]} | {r["column"]} |')
@@ -1121,14 +1215,17 @@ def make_entry(spec, src, row, outdir):
     return e
 
 
-def make(who, outdir, snapshot=None, politician=False, posts=POSTS_DEFAULT, fdir=FONTS_DEFAULT):
+def make(who, outdir, snapshot=None, politician=False, posts=POSTS_DEFAULT, fdir=FONTS_DEFAULT, lead='auto', panel_on=True):
     outdir = Path(outdir).resolve()
     for root in LIVE_ROOTS:
         if str(outdir).startswith(str(root) + '/') or outdir == root:
             raise Refusal(f'--out {outdir} is inside the source project; the card is written elsewhere')
     snap = Path(snapshot) if snapshot else newest_snapshot()
     src = Source(snap, 'snapshot')
-    spec, row = (politician_spec if politician else member_spec)(src, who)
+    if politician:
+        spec, row = politician_spec(src, who)
+    else:
+        spec, row = member_spec(src, who, lead=lead, panel_on=panel_on)
     outdir.mkdir(parents=True, exist_ok=True)
     draw(spec, outdir, fdir)
     (outdir / 'CARD.json').write_text(spec_json(spec), encoding='utf-8')
@@ -1144,7 +1241,11 @@ def redraw(entry, out=None, fdir=FONTS_DEFAULT):
     src = Source(entry / 'rows', 'repository entry')
     old = json.loads((entry / 'CARD.json').read_text(encoding='utf-8'))
     if old['kind'] == 'member':
-        spec, row = member_spec(src, old['member_key'])
+        old_lead = old.get('lead', 'gifts')     # an entry made before round 5 has no lead: it is a gifts card
+        spec, row = member_spec(src, old['member_key'], lead=old_lead,
+                                panel_on=not (old_lead != 'gifts' and not old.get('panel')))
+        if 'lead' not in old:
+            spec.pop('lead', None)
     else:
         spec, row = politician_spec(src, old['name'])
     new = json.loads(spec_json(spec))
@@ -1223,9 +1324,14 @@ def check_sums(spec, row=None):
         probs.append('ads_in_took is set: ads are added to what the member took')
     if spec.get('panel'):
         for b in spec['panel']['bars']:
+            if b['side'] not in ('Anthropic', 'Nvidia', 'Ads'):
+                probs.append(f'panel bar of an unknown side {b["side"]}')
             for k, _ in b['kinds']:
-                if 'ads' in k:
+                # a bar of gifts holds no ads; ad spending has a bar of its own (side Ads), never a segment of a gifts bar
+                if b['side'] != 'Ads' and ('ads' in k or k == 'tv_billed'):
                     probs.append(f'panel bar {b["side"]} holds an ads kind {k}')
+                if b['side'] == 'Ads' and k not in ('ads_for', 'ads_against', 'tv_billed'):
+                    probs.append(f'the ads bar holds a kind that is no ad spending: {k}')
     return probs
 
 
@@ -1400,9 +1506,16 @@ def main(argv):
             out = opt('--out')
             if not who or not out:
                 raise Refusal('make needs --member WHO (or --politician WHO) and --out DIR')
+            lead = opt('--lead', 'auto')
+            if lead != 'auto' and lead not in LEADS:
+                raise Refusal(f'--lead {lead}: one of auto, {", ".join(LEADS)}')
+            if opt('--panel', 'on') not in ('on', 'off'):
+                raise Refusal('--panel on or off')
             spec = make(who, out, opt('--snapshot'), politician='--politician' in args,
-                        posts=Path(opt('--posts')) if opt('--posts') else POSTS_DEFAULT, fdir=fdir)
-            print(f'card: {Path(out) / "CARD.png"} ({spec["name"]}; {spec["texts"]["number"]} from Anthropic\'s side)')
+                        posts=Path(opt('--posts')) if opt('--posts') else POSTS_DEFAULT, fdir=fdir, lead=lead,
+                        panel_on=opt('--panel', 'on') == 'on')
+            print(f'card: {Path(out) / "CARD.png"} ({spec["name"]}; leads with {spec.get("lead", "gifts")}: '
+                  f'{spec["texts"]["number"]} {"".join(s for s, _ in spec["texts"]["number_label"])})')
             return 0
         if cmd == 'redraw':
             if not args:
