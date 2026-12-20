@@ -1,0 +1,74 @@
+{
+ "code": 200,
+ "status": {
+  "type": "status",
+  "url": "https://x.com/SenatorRicketts/status/2134675507555758548",
+  "id": "2134675507555758548",
+  "text": "A world where Communist China leads in AI is bad for America and the rest of the world. The Senate took an important step towards protecting America’s leadership and countering Communist China. We passed a bipartisan package that will safeguard our technology, strengthen our export controls, and hold bad actors accountable.\n \nIncluded in this package was my MATCH Act. I introduced this bill with @SenatorAndyKim to prevent Communist China from accessing our high-end technology. American technology should not be used to strengthen China’s military or threaten our national security.\n \nWe cannot afford further delays in the global tech race against Communist China. Our national security depends on it. I urge the House to pass this package as soon as possible.",
+  "raw_text": {
+   "text": "A world where Communist China leads in AI is bad for America and the rest of the world. The Senate took an important step towards protecting America’s leadership and countering Communist China. We passed a bipartisan package that will safeguard our technology, strengthen our export controls, and hold bad actors accountable.\n \nIncluded in this package was my MATCH Act. I introduced this bill with @SenatorAndyKim to prevent Communist China from accessing our high-end technology. American technology should not be used to strengthen China’s military or threaten our national security.\n \nWe cannot afford further delays in the global tech race against Communist China. Our national security depends on it. I urge the House to pass this package as soon as possible.",
+   "display_text_range": [
+    0,
+    765
+   ],
+   "facets": [
+    {
+     "type": "mention",
+     "indices": [
+      399,
+      414
+     ],
+     "original": "SenatorAndyKim",
+     "id": "1078771848882593793"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "SenatorRicketts",
+   "url": "https://x.com/SenatorRicketts",
+   "id": "1610027469205082114",
+   "followers": 13196,
+   "following": 373,
+   "likes": 607,
+   "media_count": 1923,
+   "statuses": 3801,
+   "name": "Senator Pete Ricketts",
+   "description": "Husband, father of three, 40th governor of Nebraska now serving as U.S. Senator for Nebraska",
+   "raw_description": {
+    "text": "Husband, father of three, 40th governor of Nebraska now serving as U.S. Senator for Nebraska",
+    "facets": []
+   },
+   "location": "Omaha, NE",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1610027469205082114/1683212251",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1621162597302280193/UxKMKc0p_200x200.jpg",
+   "joined": "Mon Jan 02 21:37:29 +0000 2023",
+   "protected": false,
+   "website": {
+    "url": "http://www.ricketts.senate.gov",
+    "display_url": "ricketts.senate.gov"
+   },
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "government"
+   },
+   "type": "profile"
+  },
+  "replies": 164,
+  "reposts": 15,
+  "likes": 83,
+  "bookmarks": 9,
+  "quotes": 7,
+  "embed_card": "tweet",
+  "created_at": "Sun Dec 20 15:41:16 +0000 2026",
+  "created_timestamp": 1797781276,
+  "views": 11895,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ }
+}

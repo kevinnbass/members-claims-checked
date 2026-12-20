@@ -1,0 +1,64 @@
+{
+ "code": 200,
+ "status": {
+  "type": "status",
+  "url": "https://x.com/SenTomCotton/status/2134632090746462622",
+  "id": "2134632090746462622",
+  "text": "Communist China’s efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America’s national security and long-term technological advantage. By strengthening export enforcement, my bipartisan Chip Security Act would ensure our most advanced chips don’t end up in the hands of America’s enemies. \n\nI’m pleased the Chip Security Act passed the Senate as part of the Export Controls Modernization Act and look forward to it becoming law.",
+  "raw_text": {
+   "text": "Communist China’s efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America’s national security and long-term technological advantage. By strengthening export enforcement, my bipartisan Chip Security Act would ensure our most advanced chips don’t end up in the hands of America’s enemies. \n\nI’m pleased the Chip Security Act passed the Senate as part of the Export Controls Modernization Act and look forward to it becoming law.",
+   "display_text_range": [
+    0,
+    473
+   ],
+   "facets": []
+  },
+  "author": {
+   "screen_name": "SenTomCotton",
+   "url": "https://x.com/SenTomCotton",
+   "id": "968650362",
+   "followers": 817709,
+   "following": 362,
+   "likes": 140,
+   "media_count": 5138,
+   "statuses": 15288,
+   "name": "Tom Cotton",
+   "description": "U.S. Senator proudly serving the state of Arkansas.",
+   "raw_description": {
+    "text": "U.S. Senator proudly serving the state of Arkansas.",
+    "facets": []
+   },
+   "location": "",
+   "banner_url": "https://pbs.twimg.com/profile_banners/968650362/1366831169",
+   "avatar_url": "https://pbs.twimg.com/profile_images/568884049058357248/M-VeVL9u_200x200.jpeg",
+   "joined": "Sat Nov 24 19:33:10 +0000 2012",
+   "protected": false,
+   "website": {
+    "url": "http://cotton.senate.gov",
+    "display_url": "cotton.senate.gov"
+   },
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "government"
+   },
+   "type": "profile"
+  },
+  "replies": 744,
+  "reposts": 123,
+  "likes": 571,
+  "bookmarks": 47,
+  "quotes": 48,
+  "embed_card": "tweet",
+  "created_at": "Sun Dec 20 12:48:44 +0000 2026",
+  "created_timestamp": 1797770924,
+  "views": 98945,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {},
+  "provider": "twitter",
+  "reposted_by": null
+ }
+}

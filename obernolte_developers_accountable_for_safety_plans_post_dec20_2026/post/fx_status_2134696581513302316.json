@@ -1,0 +1,163 @@
+{
+ "code": 200,
+ "status": {
+  "type": "status",
+  "url": "https://x.com/JayObernolte/status/2134696581513302316",
+  "id": "2134696581513302316",
+  "text": "An effective federal regulatory framework for artificial intelligence must pair transparency with accountability. As I discussed on CNN’s AC360 this week, by ensuring that developers of advanced AI models are accountable for their safety plans, we can better protect Americans against evolving risks while allowing the positive applications of this technology to flourish.",
+  "raw_text": {
+   "text": "An effective federal regulatory framework for artificial intelligence must pair transparency with accountability. As I discussed on CNN’s AC360 this week, by ensuring that developers of advanced AI models are accountable for their safety plans, we can better protect Americans against evolving risks while allowing the positive applications of this technology to flourish.",
+   "display_text_range": [
+    0,
+    372
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      277,
+      300
+     ],
+     "id": "2134696368149049344",
+     "display": "pic.x.com/HahNxSZ59B",
+     "original": "https://t.co/HahNxSZ59B",
+     "replacement": "https://x.com/JayObernolte/status/2134696581513302316/video/1"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "JayObernolte",
+   "url": "https://x.com/JayObernolte",
+   "id": "272482466",
+   "followers": 11643,
+   "following": 982,
+   "likes": 787,
+   "media_count": 1340,
+   "statuses": 3364,
+   "name": "Rep. Jay Obernolte",
+   "description": "Proudly representing California's 23rd Congressional District. Small businessman, former mayor and state assembly member. Learn more at http://obernolte.house.gov.",
+   "raw_description": {
+    "text": "Proudly representing California's 23rd Congressional District. Small businessman, former mayor and state assembly member. Learn more at https://t.co/wHVuW5pTLi.",
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       136,
+       159
+      ],
+      "original": "https://t.co/wHVuW5pTLi",
+      "replacement": "http://obernolte.house.gov",
+      "display": "obernolte.house.gov"
+     }
+    ]
+   },
+   "location": "Hesperia, CA",
+   "banner_url": "https://pbs.twimg.com/profile_banners/272482466/1672763135",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1889743596594618368/sve-KJsN_200x200.jpg",
+   "joined": "Sat Mar 26 16:11:17 +0000 2011",
+   "protected": false,
+   "website": {
+    "url": "http://obernolte.house.gov",
+    "display_url": "obernolte.house.gov"
+   },
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "government"
+   },
+   "type": "profile"
+  },
+  "replies": 13,
+  "reposts": 4,
+  "likes": 17,
+  "bookmarks": 1,
+  "quotes": 1,
+  "embed_card": "player",
+  "created_at": "Sun Dec 20 17:05:00 +0000 2026",
+  "created_timestamp": 1797786300,
+  "possibly_sensitive": false,
+  "views": 894,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "id": "2134696368149049344",
+     "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/1280x720/J5lJA_5zGHMb8kNk.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134696368149049344/img/5Yu_J1NuBmVL2R76.jpg",
+     "duration": 324.478,
+     "width": 1280,
+     "height": 720,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/pl/Bh5jFqZqM3DlcykB.m3u8?tag=29",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/480x270/x2WV9DYwi7m_N6pI.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/640x360/iPH8CavN0aLkcxxT.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/1280x720/J5lJA_5zGHMb8kNk.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null
+    }
+   ],
+   "videos": [
+    {
+     "id": "2134696368149049344",
+     "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/1280x720/J5lJA_5zGHMb8kNk.mp4?tag=29",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134696368149049344/img/5Yu_J1NuBmVL2R76.jpg",
+     "duration": 324.478,
+     "width": 1280,
+     "height": 720,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/pl/Bh5jFqZqM3DlcykB.m3u8?tag=29",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/480x270/x2WV9DYwi7m_N6pI.mp4?tag=29",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/640x360/iPH8CavN0aLkcxxT.mp4?tag=29",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696368149049344/vid/avc1/1280x720/J5lJA_5zGHMb8kNk.mp4?tag=29",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null
+    }
+   ]
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ }
+}
