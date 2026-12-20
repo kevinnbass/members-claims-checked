@@ -22,5 +22,8 @@ The four pictures in `pictures/` are byte-for-byte copies of cards of entries th
 - RSI (recursive self-improvement) is a term of the field, not of one company; "pace" stands in the title of Amodei's essay and in Nanda's second post, and nothing says where Nanda took the word from.
 - A person's gift is that person's own money. Gifts since Jan. 1, 2025, as the two cards' feet date them.
 - Anthropic's page says its laws "would apply to every frontier developer, including us"; it is a page, not a bill.
+- The Van Hollen gifts card prints "the 19th most of the 533 members of Congress". That rank uses the earlier combined count (18 members higher). By the corrected combined count (employees, the company's committee and its lobbyists together) 21 members are higher, so he is 22nd; by employees' gifts alone 19 are higher, so he is 20th, in a tie. The 84,000 dollars to his joint fundraising committee is unchanged. The card stands here as it was posted on Dec. 18 and 19, 2026; a card with the corrected rank is not in this folder.
+- "More than 14 million people have seen his post": the figure is the post's view count when read (14,587,923 views), not a count of people.
+- The text was posted on Dec. 19, 2026 with its closing question as "Who sets the pace?" (without the name before it).
 
 Made by scripts and AI models; not checked by a person.
