@@ -1,0 +1,123 @@
+# September 2026: $1,418,556.44 in one month from people who list Anthropic as their employer
+
+In all of 2025 such gifts came to $455,537.12. September 2026 alone is 3.1 times that. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
+
+## Month by month
+
+| Month | Anthropic | Jane Street | Blackstone | Google |
+| --- | ---: | ---: | ---: | ---: |
+| January 2025 | $0 | $0 | $11,200 | $39,295.49 |
+| February 2025 | $0 | $3,500 | $30,000 | $90,771.80 |
+| March 2025 | $23,000 | $159,900 | $364,210.71 | $148,262.49 |
+| April 2025 | $0 | $103,083 | $182,835.35 | $29,621.69 |
+| May 2025 | $7,000 | $35,283 | $58,893.56 | $137,855.83 |
+| June 2025 | $42,500 | $39,583 | $285,450 | $120,603.49 |
+| July 2025 | $33,500 | $21,583 | $23,300 | $18,462.33 |
+| August 2025 | $45,500 | $138,983 | $34,311.52 | $83,725.58 |
+| September 2025 | $45,000 | $243,983 | $190,800 | $90,281.51 |
+| October 2025 | $185,750 | $16,183 | $75,700 | $43,607.58 |
+| November 2025 | $54,787.12 | $4,083 | $103,600 | $101,298.83 |
+| December 2025 | $18,500 | $242,305.23 | $536,750 | $67,881.57 |
+| January 2026 | $117,611.11 | $95,583 | $62,250 | $76,277.87 |
+| February 2026 | $173,500 | $39,083 | $80,750 | $105,696.77 |
+| March 2026 | $113,750 | $76,083 | $329,000 | $71,247.71 |
+| April 2026 | $145,500 | $270,083 | $75,500 | $62,020.56 |
+| May 2026 | $585,742.86 | $205,083 | $125,500 | $81,804.77 |
+| June 2026 | $591,937.72 | $226,083 | $256,000 | $96,392.19 |
+| July 2026 | $750,500 | $74,700 | $33,600 | $58,932.58 |
+| August 2026 | $566,470.06 | $216,000 | $147,746.10 | $62,290.04 |
+| September 2026 | $1,418,556.44 | $255,500 | $172,490 | $120,621.27 |
+| October 2026 | $547,165.79 | $93,176.20 | $203,314.56 | $102,588.78 |
+| November 2026 | $46,500 | $4,900 | $15,500 | $11,149 |
+
+October and November 2026 are not complete. See LIMITS.md.
+
+## September 2026, by employer
+
+| | Employer the givers list | Gifts |
+| ---: | --- | ---: |
+| 1 | Anthropic | $1,418,556.44 |
+| 2 | Jane Street | $255,500 |
+| 3 | Blackstone | $172,490 |
+| 4 | BGR Group | $148,941.53 |
+| 5 | Invariant | $126,310.50 |
+| 6 | University of California | $126,308.49 |
+| 7 | Google (Alphabet) | $120,621.27 |
+| 8 | Cornerstone Government Affairs | $106,464.21 |
+| 9 | Miller Strategies | $94,500 |
+| 10 | Brownstein | $93,616.02 |
+
+## The biggest months of any employer since January 2025
+
+| | Employer the givers list | Month | Gifts |
+| ---: | --- | --- | ---: |
+| 1 | Anthropic | September 2026 | $1,418,556.44 |
+| 2 | Anthropic | July 2026 | $750,500 |
+| 3 | Arnold Ventures | April 2026 | $730,750 |
+| 4 | Anthropic | June 2026 | $591,937.72 |
+| 5 | Anthropic | May 2026 | $585,742.86 |
+| 6 | Winklevoss Capital Management | March 2025 | $577,200 |
+| 7 | Anthropic | August 2026 | $566,470.06 |
+| 8 | Anthropic | October 2026 | $547,165.79 |
+| 9 | Blackstone | December 2025 | $536,750 |
+| 10 | Blackstone | March 2025 | $364,210.71 |
+
+## Who gave
+
+41 people. That is about $47,000 a day. SEPTEMBER_GIVERS.tsv names each of them with the spellings on the filings. Spellings were joined where the city or ZIP code and the job agree.
+
+## Who got it
+
+80 members of Congress. $865,400 went to Democrats and $553,156.44 to Republicans.
+
+| | Member | | September 2026 | Since January 2025 | Seat on the ballot |
+| ---: | --- | --- | ---: | ---: | --- |
+| 1 | Chris Van Hollen | D-MD | $60,000 | $84,000 | 2028 |
+| 2 | Dave McCormick | R-PA | $60,000 | $91,000 | 2030 |
+| 3 | Deb Fischer | R-NE | $60,000 | $60,000 | 2030 |
+| 4 | John Hickenlooper | D-CO | $60,000 | $91,000 | 2026 |
+| 5 | Kirsten Gillibrand | D-NY | $55,000 | $55,000 | 2030 |
+| 6 | Ben Ray Luján | D-NM | $50,000 | $76,000 | 2026 |
+| 7 | Jennifer McClellan | D-VA | $39,000 | $54,500 | 2026 |
+| 8 | Ben Cline | R-VA | $37,500 | $37,500 | 2026 |
+| 9 | Richard Blumenthal | D-CT | $36,000 | $100,000 | 2028 |
+| 10 | Deborah Ross | D-NC | $35,000 | $35,000 | 2026 |
+| 11 | Scott Fitzgerald | R-WI | $35,000 | $35,000 | 2026 |
+| 12 | Debbie Dingell | D-MI | $34,000 | $34,000 | 2026 |
+| 13 | French Hill | R-AR | $34,000 | $34,000 | 2026 |
+| 14 | Jake Auchincloss | D-MA | $34,000 | $46,250 | 2026 |
+| 15 | Chris Pappas | D-NH | $31,900 | $64,400 | 2026 |
+| 16 | Seth Magaziner | D-RI | $31,000 | $24,000 | 2026 |
+| 17 | Maggie Goodlander | D-NH | $29,500 | $31,500 | 2026 |
+| 18 | Nathaniel Moran | R-TX | $29,500 | $60,500 | 2026 |
+| 19 | Darren Soto | D-FL | $29,000 | $38,500 | 2026 |
+| 20 | Gabe Amo | D-RI | $29,000 | $29,250 | 2026 |
+| 21 | Marilyn Strickland | D-WA | $29,000 | $37,500 | 2026 |
+| 22 | Susie Lee | D-NV | $26,500 | $29,000 | 2026 |
+| 23 | Suzan DelBene | D-WA | $26,500 | $30,000 | 2026 |
+| 24 | Andrea Salinas | D-OR | $25,500 | $25,500 | 2026 |
+| 25 | Jill Tokuda | D-HI | $25,500 | $44,500 | 2026 |
+
+Senators got $586,500. $396,000 of it, 67.5%, went to 14 senators whose seats are on the ballot in 2028 or 2030. The year is the election year in the FEC's candidate file for each of them.
+
+## What counts
+
+- Gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
+- Shares from joint fundraising committees as allocated, before shared costs, by the date of the donor's gift on the recipient's report.
+- Refunds are taken off in the month they were made. One gift is left out because the campaign says that it will be refunded: $3,500 to Bill Foster, dated Oct. 20, 2026. Gifts that a committee only flags for a possible refund or reattribution stay in. See LIMITS.md.
+- Entries that name no employer, such as retired or self-employed, are not ranked.
+- No PAC or ad money.
+
+## Files
+
+LINES.tsv holds 2,124 filing lines: every Anthropic line since January 2025 and the September 2026 lines of six other companies. MONTHS.tsv, SEPTEMBER_EMPLOYERS.tsv (every employer at $25,000 or more that month), BIGGEST_MONTHS.tsv, SEPTEMBER_GIVERS.tsv, SEPTEMBER_MEMBERS.tsv, NAME_RULES.tsv and REPORTS.tsv, the 11,460 reports read.
+
+- reports: https://docquery.fec.gov/dcdev/ · each line names its own filing
+
+RECOUNT.tsv repeats the numbers on the card, made from the tables by the script below.
+
+## Check and redraw
+
+    python3 -IB redraw.py --out ../redrawn
+
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

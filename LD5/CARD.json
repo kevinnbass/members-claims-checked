@@ -1,0 +1,115 @@
+{
+  "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+  "limits": "To the campaigns and leadership PACs of sitting members. Joint fundraising shares count before shared costs.",
+  "mark": "September 2026",
+  "mark_value": "$1,418,556",
+  "measure": "Gifts each month from people who list Anthropic as their employer",
+  "name": "$1.4 million in one month",
+  "pale": [
+    "October 2026",
+    "November 2026"
+  ],
+  "pale_note": "Pale: reports not complete",
+  "principle": "Gifts from people, not companies.",
+  "rows": [
+    {
+      "label": "January 2025",
+      "value": "$0"
+    },
+    {
+      "label": "February 2025",
+      "value": "$0"
+    },
+    {
+      "label": "March 2025",
+      "value": "$23,000"
+    },
+    {
+      "label": "April 2025",
+      "value": "$0"
+    },
+    {
+      "label": "May 2025",
+      "value": "$7,000"
+    },
+    {
+      "label": "June 2025",
+      "value": "$42,500"
+    },
+    {
+      "label": "July 2025",
+      "value": "$33,500"
+    },
+    {
+      "label": "August 2025",
+      "value": "$45,500"
+    },
+    {
+      "label": "September 2025",
+      "value": "$45,000"
+    },
+    {
+      "label": "October 2025",
+      "value": "$185,750"
+    },
+    {
+      "label": "November 2025",
+      "value": "$54,787"
+    },
+    {
+      "label": "December 2025",
+      "value": "$18,500"
+    },
+    {
+      "label": "January 2026",
+      "value": "$117,611"
+    },
+    {
+      "label": "February 2026",
+      "value": "$173,500"
+    },
+    {
+      "label": "March 2026",
+      "value": "$113,750"
+    },
+    {
+      "label": "April 2026",
+      "value": "$145,500"
+    },
+    {
+      "label": "May 2026",
+      "value": "$585,742"
+    },
+    {
+      "label": "June 2026",
+      "value": "$591,937"
+    },
+    {
+      "label": "July 2026",
+      "value": "$750,500"
+    },
+    {
+      "label": "August 2026",
+      "value": "$566,470"
+    },
+    {
+      "label": "September 2026",
+      "value": "$1,418,556"
+    },
+    {
+      "label": "October 2026",
+      "value": "$547,165"
+    },
+    {
+      "label": "November 2026",
+      "value": "$46,500"
+    }
+  ],
+  "second": "Second that month: Jane Street, $255,500",
+  "source": "FEC reports received through Dec. 9, 2026.",
+  "span": [
+    "January 2025",
+    "December 2025"
+  ],
+  "span_label": "All of 2025: $455,537"
+}
