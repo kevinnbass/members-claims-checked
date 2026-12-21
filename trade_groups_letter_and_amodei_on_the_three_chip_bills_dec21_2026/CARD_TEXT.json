@@ -1,0 +1,33 @@
+{
+ "card1": {
+  "kicker": "THE THREE CHIP BILLS \u00b7 THE TRADE GROUPS' LETTER",
+  "of": "1 / 2",
+  "headline": "Five trade groups asked Congress to keep three chip bills out of the defense bill.",
+  "count": {
+   "n": "5",
+   "label": "trade groups signed the Sept. 3 letter against adding the three bills to the defense bill as Senate amendments. No company signed it, and a company on a group's roster need not have supported it."
+  },
+  "signers_label": "The signers, as printed on page 3 of the letter:",
+  "foot_bold": "The letter was about three earlier defense-bill amendments, not S. 6088, the later Senate bill.",
+  "foot_sources": "Source: the groups' letter to the Armed Services leaders of both chambers, Sept. 3, 2026, pages 1 and 3."
+ },
+ "card2": {
+  "kicker": "THE THREE CHIP BILLS \u00b7 WHO ASKED CONGRESS FOR WHAT",
+  "of": "2 / 2",
+  "headline": "Five trade groups opposed adding three chip bills to the defense bill. Anthropic's chief urged Congress to pass them.",
+  "count": [
+   {
+    "n": "5",
+    "label": "trade groups signed the Sept. 3 letter. No company signed it, and a company on a group's roster need not have supported it.",
+    "accent": true
+   },
+   {
+    "n": "1",
+    "label": "company left ITI over the bills, ITI said, as Axios reported: Anthropic.",
+    "accent": false
+   }
+  ],
+  "foot_bold": "The letter was about three earlier defense-bill amendments; S. 6088 is a later, separate bill. Not every company's position is shown.",
+  "foot_sources": "Sources: the groups' letter, Sept. 3; Axios, Sept. 8; ITI member page, archived May 5 and Oct. 2; D. Amodei, \"We Must Pace the Frontier, Part 2\", Nov. 30; Congressional Record, page S6844 (legislative day Dec. 19). All 2026."
+ }
+}

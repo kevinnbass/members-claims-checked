@@ -1,0 +1,17 @@
+role	date	kind	source_key	label	text	value
+kicker					NVIDIA  /  IN ITS OWN WORDS  /  THE CHIP BILLS	
+headline					Huang: Nvidia supports many elements of two chip bills, but some features can work against national security.	
+panel_head	2026-12-09	ORIGINAL	R_10Q		What Nvidia's 10-Q of Dec. 9, 2026 says about each bill	
+panel	2026-12-09	ORIGINAL	R_10Q	Chip Security Act	"could help us accelerate the roll-out of features and services that combat the risk of diversion and misuse."	help
+panel	2026-12-09	ORIGINAL	R_10Q	AI OVERWATCH Act	"could reduce the risks and uncertainties stemming from changing export control rules."	help
+panel	2026-12-09	ORIGINAL	R_10Q	MATCH Act	"could expand controls on semiconductor manufacturing equipment, components and related servicing"	risk
+count	2026-12-09	ORIGINAL	R_10Q		2 of 3	bills called a possible help
+quote_head	2026-12-01	ORIGINAL	HUANG		Dec. 1, 2026 · Asked by Rep. Meeks if Nvidia opposes AI OVERWATCH and the Chip Security Act, Jensen Huang made two points:	
+excerpt	2026-12-01	ORIGINAL	HUANG		"We support many elements of them."	
+excerpt	2026-12-01	ORIGINAL	HUANG		"... they have features that sometimes we believe are counterproductive to ultimately the national security of our country"	
+crop	2026-12-01	ORIGINAL	HUANG		crops/huang_transcript_p85_lines1-2.png	615,45,2222,118;185,152,337,228
+crop	2026-12-01	ORIGINAL	HUANG		crops/huang_transcript_p85_lines15-16.png	1333,15,2215,87;181,123,1820,195
+crop_label	2026-12-01	ORIGINAL	HUANG		Transcript, Dec. 1, 2026: question p. 84, lines 23-24; answers p. 85, lines 1-21.	
+senate	2026-12-20	ORIGINAL	CREC_S6844	DEC. 20, 2026	The Senate passed S. 6088 by unanimous consent.	
+foot_bold					The 10-Q sees possible benefits for anti-diversion tools and, separately, a MATCH risk, with the outcome "subject to uncertainty." Neither source endorses S. 6088.	
+foot					Nvidia 10-Q, Dec. 9 · Huang transcript, Dec. 1 · Congressional Record, page S6844. All 2026.	

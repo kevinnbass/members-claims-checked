@@ -1,0 +1,12 @@
+key	card	date	kind	lead	quote	crop	crop_label	place
+B1s	1		ORIGINAL	Information Technology Industry Council (ITI)				signer
+B1s	1		ORIGINAL	Computer and Communications Industry Association (CCIA)				signer
+B1s	1		ORIGINAL	Consumer Technology Association (CTA)				signer
+B1s	1		ORIGINAL	Telecommunications Industry Association (TIA)				signer
+B1s	1		ORIGINAL	United States Council for International Business (USCIB)				signer
+B1	1	SEPT. 3, 2026	ORIGINAL	The groups' letter to the Armed Services leaders, page 1:		crops/letter_p1_ask_strip1.png;crops/letter_p1_ask_strip2.png;crops/letter_p1_ask_strip3.png;crops/letter_p1_ask_strip4.png;crops/letter_p1_ask_strip5.png	The letter, page 1. Its three printed lines are cut at word breaks so the original type reads on a phone; the ask is marked.	row
+B1q	2	SEPT. 3, 2026	ORIGINAL	"The groups' letter on three Senate amendments to the defense bill (card 1 / 2) asked Congress to ""reject the addition"" of all three."				row
+B2	2	SEPT. 8, 2026	PRESS	An ITI spokesperson, in a statement reported by Axios:	"""Anthropic informed us of its decision to leave ITI because of the broad consensus position of the ITI membership that the Chip Security Act, AI OVERWATCH Act, and MATCH Act should not advance in the NDAA."""			row
+B3	2		ORIGINAL	ITI's member page lists Anthropic on May 5, 2026, not on Oct. 2.				count
+B4	2	NOV. 30, 2026	ORIGINAL	Dario Amodei, Anthropic's chief executive, in an essay:	"""I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act"""			row
+B8	2	DEC. 20, 2026	ORIGINAL	The Senate passed S. 6088 by unanimous consent.				senate

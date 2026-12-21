@@ -1,0 +1,12 @@
+key	text	fact_key	note
+kicker	PUBLIC FIRST ACTION  ·  WHAT THE RECORD SHOWS		
+title	Anthropic announced $40 million for Public First Action, a group that names no donors.	P1;P3	
+amount	$40,000,000	P1	
+amount_label	announced by Anthropic for Public First Action, in two announcements	P1	
+line	Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.	P1	R-443 line, word for word
+july_lead	Anthropic, July 21, 2026:	P1b	
+july_quote	“Both of our donations were made exclusively to support Public First Action’s public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.”	P1b	
+list_head	SEPARATELY: WHAT SEVEN POLITICAL COMMITTEES REPORT RECEIVING FROM PUBLIC FIRST ACTION, FIRST RECEIPT DEC. 24, 2025	P2	
+list_foot	By the committees’ own FEC reports, covering through Nov. 30, 2026; $30,384,053 in all. Public First Action files no donor list.	P2;P3	
+foot_bold	Announcement dates do not show when money moved. Nothing here traces Anthropic’s money to any committee’s receipts or to any ad.		
+foot_sources	Sources: Anthropic’s announcements of Feb. 12 and July 21, 2026; the seven committees’ FEC reports. Figures as published in github.com/kevinnbass/times-nvidia-influence-claims-checked		
