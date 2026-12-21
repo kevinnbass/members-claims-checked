@@ -1,0 +1,95 @@
+# 62 people gave all of the money behind the 45
+
+45 members of Congress have $40,000 or more from people who list Anthropic as their employer. 62 people gave all of it: $3,080,244.90 to the members' campaign committees and leadership PACs since Jan. 1, 2025, in reports received through Dec. 9, 2026. Ten of them gave $1,516,344.26, 49%.
+
+Anthropic had approximately 5,300 employees worldwide on Sept. 30, 2026, by its prospectus.
+
+## The 62
+
+| | Giver | Members of the 45 | Total |
+| ---: | --- | ---: | ---: |
+| 1 | Steven Bills | 23 | $218,500 |
+| 2 | Daniel Ziegler | 29 | $208,700 |
+| 3 | Peter Lofgren | 27 | $194,857.14 |
+| 4 | Todor Markov | 24 | $187,000 |
+| 5 | Andrew Callahan | 17 | $142,500 |
+| 6 | Tao Lin | 21 | $139,287.12 |
+| 7 | Evan Hubinger | 15 | $111,000 |
+| 8 | Carson Denison | 12 | $110,500 |
+| 9 | Rishi Gupta | 13 | $104,000 |
+| 10 | Brian Chen | 18 | $100,000 |
+| 11 | Scott Johnston | 11 | $96,000 |
+| 12 | Ross Nordby | 11 | $81,000 |
+| 13 | Elizabeth Edwards-Appell | 11 | $80,100 |
+| 14 | Jacob Ehrlich | 8 | $76,830.58 |
+| 15 | Adly Templeton | 13 | $76,500 |
+| 16 | Sylvia Hurlimann | 7 | $76,200 |
+| 17 | Madeleine Thompson | 9 | $75,000 |
+| 18 | Jan Leike | 13 | $73,500 |
+| 19 | Timothy Maxwell | 11 | $73,000 |
+| 20 | Jascha Sohl-Dickstein | 9 | $60,000 |
+| 21 | Trenton Bricken | 8 | $55,500 |
+| 22 | Michael Lucy | 6 | $47,900 |
+| 23 | Brendan Collins | 4 | $47,200 |
+| 24 | Matt Bell | 7 | $44,500 |
+| 25 | Adam Jermyn | 6 | $43,500 |
+| 26 | Samuel Bowman | 8 | $43,500 |
+| 27 | William Saunders | 9 | $40,800 |
+| 28 | Drake Thomas | 6 | $40,500 |
+| 29 | Nicholas Joseph | 6 | $38,500 |
+| 30 | Andrew Jones | 6 | $38,500 |
+| 31 | Thomas Norell | 6 | $36,000 |
+| 32 | Raphael Lee | 5 | $31,000 |
+| 33 | Monty Evans | 3 | $30,500 |
+| 34 | Alexander Hydrie | 5 | $29,000 |
+| 35 | Kyle Fish | 4 | $27,500 |
+| 36 | Jordan Librande | 3 | $24,000 |
+| 37 | Jacob Goldman-Wetzler | 3 | $20,000 |
+| 38 | Neerav Kingsland | 6 | $19,000 |
+| 39 | Thomas Brown | 5 | $19,000 |
+| 40 | Saul Reynolds Haertle | 2 | $12,143.56 |
+| 41 | Todor Mihaylov | 1 | $12,000 |
+| 42 | David Orr | 2 | $12,000 |
+| 43 | Jason Clinton | 2 | $10,500 |
+| 44 | Thomas Ballinger | 2 | $8,500 |
+| 45 | Rebecca Raible | 2 | $8,500 |
+| 46 | Dylan Shields | 1 | $8,500 |
+| 47 | Kate Jensen | 1 | $7,000 |
+| 48 | Mike Krieger | 1 | $5,000 |
+| 49 | Zakery Lee | 1 | $5,000 |
+| 50 | Andrew Wonnacott | 1 | $5,000 |
+| 51 | Abdul Jandali | 1 | $3,500 |
+| 52 | Josiah Roberts | 1 | $3,500 |
+| 53 | Landon Goldberg | 1 | $3,500 |
+| 54 | Jared Mueller | 1 | $3,500 |
+| 55 | Kshitij Sachan | 1 | $3,500 |
+| 56 | Avital Aschenbrenner | 1 | $2,826.50 |
+| 57 | Jeff Bleich | 1 | $2,500 |
+| 58 | Gavin Weinberg | 1 | $1,000 |
+| 59 | Sihao Huang | 1 | $500 |
+| 60 | Christopher Wong | 1 | $400 |
+| 61 | Jacob Klein | 1 | $250 |
+| 62 | Jackson Kernion | 1 | $250 |
+
+## What counts
+
+- Gifts of people who list Anthropic as their employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
+- Gifts to the 45 members' campaign committees and leadership PACs, with refunds taken off. A gift marked for refund is left out.
+- Shares from joint fundraising committees as allocated, before shared costs.
+- No PAC or ad money. Two $500 gifts of Jared Powell, a registered lobbyist who lists Anthropic, are left out.
+- GIVERS_45.tsv has the 74 spellings on the filings. Spellings were joined where the ZIP code and the job agree or only a hyphen or space differs.
+
+## Files
+
+LINES_45.tsv holds the 865 filing lines, each with its giver, filing number, line and address. They add to every giver's and every member's total. MEMBERS_45.tsv names the 45. The count of members by employer is in ../LD1.
+
+- reports: https://docquery.fec.gov/dcdev/ · each line names its own filing
+- employees: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm · prospectus of Nov. 19, 2026
+
+RECOUNT.tsv repeats the count, made from LINES_45.tsv by the script below. DOTS.json holds the place of every dot on the card. The 5,300 grey dots stand for the company's own approximate figure.
+
+## Check and redraw
+
+    python3 -IB redraw.py --out ../redrawn
+
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the table above with it, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

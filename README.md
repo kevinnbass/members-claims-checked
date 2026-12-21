@@ -130,3 +130,4 @@ Each entry adds up station invoices from the FCC's public files. The label ties 
 How many sitting members of Congress have $40,000 or more from people who list the same employer, for every employer in the filings, by one rule. The money is from people, not from the companies.
 
 - [45 members, Anthropic. No other company has more than 18.](LD1/) · 532 members, gifts since Jan. 1, 2025, reports received through Dec. 9, 2026
+- [62 people gave the 45 members $3.1 million.](LD2/) · each giver by name, beside Anthropic's staff of about 5,300

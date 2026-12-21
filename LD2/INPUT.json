@@ -1,0 +1,20 @@
+{
+  "card": {
+    "few_label": "The {givers} who gave",
+    "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+    "limits": "The {members} are the members with $40,000 or more from such givers. Joint fundraising shares count before shared costs.",
+    "many_label": "Anthropic’s staff, about {staff} on Sept. 30, 2026",
+    "measure": "{total} in all. All {givers} list Anthropic as their employer.",
+    "name": "{givers} people gave {members} members\nof Congress ${millions} million",
+    "principle": "One dot is one person. Gifts from people, not the company.",
+    "source": "FEC reports received through Dec. 9, 2026, and Anthropic’s prospectus."
+  },
+  "employers": [
+    "ANTHROPIC",
+    "ANTRHOPIC",
+    "ANTROPIC"
+  ],
+  "first_day": "20250101",
+  "size_usd": 40000,
+  "staff": 5300
+}
