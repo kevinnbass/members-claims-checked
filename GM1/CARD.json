@@ -1,0 +1,23 @@
+{
+  "amount": "$101,500",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   R–NE",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Pete Ricketts",
+  "note": "For $17,000 of those allocations, the filings leave more than one possible original gift.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $52,500 allocated",
+      "value": "$53,000"
+    },
+    {
+      "label": "To the leadership PAC, including $48,500 allocated",
+      "value": "$48,500"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$1,000"
+    }
+  ],
+  "source": "$500 direct and $101,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.",
+  "subtitle": "One direct gift was $500. Joint fundraisers allocated the other $101,000 to his committees."
+}

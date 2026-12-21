@@ -1,0 +1,19 @@
+{
+  "amount": "$53,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House   /   D–IL",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Bill Foster",
+  "note": "Another $3,500 from Peter Lofgren is marked for refund and stays out.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$28,000"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$25,000"
+    }
+  ],
+  "source": "FEC filings.",
+  "subtitle": "All of it was given directly: $28,000 to his campaign and $25,000 to Fostering Progress PAC."
+}

@@ -1,0 +1,25 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	direct_campaign	3500.00	2026-03-12	C00435099	Bill Foster for Congress	SF635BA5733CF770	18	1966195	28090274	219	https://docquery.fec.gov/dcdev/posted/1966195.fec
+V00002	employee	direct_campaign	3500.00	2026-03-12	C00435099	Bill Foster for Congress	SF635BA5733CF770	19	1966195	28090275	249	https://docquery.fec.gov/dcdev/posted/1966195.fec
+V00003	employee	direct_campaign	3500.00	2026-05-07	C00435099	Bill Foster for Congress	SF635BA5733CF770	41	1995834	28456457	810	https://docquery.fec.gov/dcdev/posted/1995834.fec
+V00004	employee	direct_campaign	3500.00	2026-05-11	C00435099	Bill Foster for Congress	SF635BA5733CF770	42	1995834	28456458	882	https://docquery.fec.gov/dcdev/posted/1995834.fec
+V00005	employee	direct_campaign	3500.00	2026-10-15	C00435099	Bill Foster for Congress	SF635BA5733CF770	259	2056307	29316377	272	https://docquery.fec.gov/dcdev/posted/2056307.fec
+V00006	employee	direct_campaign	3500.00	2026-10-16	C00435099	Bill Foster for Congress	SF635BA5733CF770	260	2056307	29316378	312	https://docquery.fec.gov/dcdev/posted/2056307.fec
+V00007	employee	direct_campaign	3500.00	2026-10-16	C00435099	Bill Foster for Congress	SF635BA5733CF770	262	2056307	29316379	353	https://docquery.fec.gov/dcdev/posted/2056307.fec
+V00008	employee	direct_campaign	3500.00	2026-10-17	C00435099	Bill Foster for Congress	SF635BA5733CF770	258	2056307	29316380	32	https://docquery.fec.gov/dcdev/posted/2056307.fec
+V00009	employee	promised_refund	3500.00	2026-10-20	C00435099	Bill Foster for Congress	SF635BA5733CF770	261	2056307	29343298	318	https://docquery.fec.gov/dcdev/posted/2056307.fec
+V00010	employee	direct_leadership	5000.00	2026-02-26	C00571943	Fostering Progress PAC	SF635BA5733CF770	13	1955187	28121675	3	https://docquery.fec.gov/dcdev/posted/1955187.fec
+V00011	employee	direct_leadership	5000.00	2026-10-15	C00571943	Fostering Progress PAC	SF635BA5733CF770	256	2055914	29497412	5	https://docquery.fec.gov/dcdev/posted/2055914.fec
+V00012	employee	direct_leadership	5000.00	2026-10-16	C00571943	Fostering Progress PAC	SF635BA5733CF770	254	2055914	29497410	3	https://docquery.fec.gov/dcdev/posted/2055914.fec
+V00013	employee	direct_leadership	5000.00	2026-10-16	C00571943	Fostering Progress PAC	SF635BA5733CF770	255	2055914	29497411	4	https://docquery.fec.gov/dcdev/posted/2055914.fec
+V00014	employee	direct_leadership	5000.00	2026-10-17	C00571943	Fostering Progress PAC	SF635BA5733CF770	257	2055914	29497409	7	https://docquery.fec.gov/dcdev/posted/2055914.fec
+V00015	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00016	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00017	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00018	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00019	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00020	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00021	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00022	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00023	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	SF635BA5733CF770	176	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00024	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

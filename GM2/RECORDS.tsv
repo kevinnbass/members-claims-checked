@@ -1,0 +1,63 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	transfer_context	32196.39	2025-12-31	C00296640	Republican Majority Fund	SF635BA5733CF770	11	1951401	SA12.544520	79	https://docquery.fec.gov/dcdev/posted/1951401.fec
+V00002	employee	joint_whole	9000.00	2025-10-25	C00774703	Cotton Majority Committee	SF635BA5733CF770	4	1938051	SA11A.534640	115	https://docquery.fec.gov/dcdev/posted/1938051.fec
+V00003	employee	joint_leadership	2000.00	2025-10-25	C00296640	Republican Majority Fund	SF635BA5733CF770	12	1951401	SA.534640.9.Q425	108	https://docquery.fec.gov/dcdev/posted/1951401.fec
+V00004	employee	transfer_context	71665.74	2026-09-01	C00296640	Republican Majority Fund	SF635BA5733CF770	154	2030243	SA12.579061	16	https://docquery.fec.gov/dcdev/posted/2030243.fec
+V00005	employee	joint_whole	9500.00	2026-07-24	C00774703	Cotton Majority Committee	SF635BA5733CF770	113	2022366	SA11A.573008	67	https://docquery.fec.gov/dcdev/posted/2022366.fec
+V00006	employee	joint_leadership	5000.00	2026-07-24	C00296640	Republican Majority Fund	SF635BA5733CF770	155	2030243	SA.573008.29.0826	23	https://docquery.fec.gov/dcdev/posted/2030243.fec
+V00007	employee	joint_whole	13500.00	2026-07-17	C00774703	Cotton Majority Committee	SF635BA5733CF770	110	2022366	SA11A.571335	51	https://docquery.fec.gov/dcdev/posted/2022366.fec
+V00008	employee	joint_leadership	5000.00	2026-07-17	C00296640	Republican Majority Fund	SF635BA5733CF770	156	2030243	SA.571335.29.0826	25	https://docquery.fec.gov/dcdev/posted/2030243.fec
+V00009	employee	joint_whole	13500.00	2026-07-22	C00774703	Cotton Majority Committee	SF635BA5733CF770	112	2022366	SA11A.572743	64	https://docquery.fec.gov/dcdev/posted/2022366.fec
+V00010	employee	joint_leadership	5000.00	2026-07-22	C00296640	Republican Majority Fund	SF635BA5733CF770	157	2030243	SA.572743.29.0826	30	https://docquery.fec.gov/dcdev/posted/2030243.fec
+V00011	employee	joint_whole	5000.00	2026-07-04	C00774703	Cotton Majority Committee	SF635BA5733CF770	109	2022366	SA11A.569659	12	https://docquery.fec.gov/dcdev/posted/2022366.fec
+V00012	employee	joint_whole	13500.00	2026-07-18	C00774703	Cotton Majority Committee	SF635BA5733CF770	111	2022366	SA11A.571347	56	https://docquery.fec.gov/dcdev/posted/2022366.fec
+V00013	employee	joint_leadership	5000.00	2026-07-04	C00296640	Republican Majority Fund	SF635BA5733CF770	158	2030243	SA.569659.29.0826	34	https://docquery.fec.gov/dcdev/posted/2030243.fec
+V00014	employee	transfer_context	59682.95	2025-12-31	C00499988	Cotton for Senate	SF635BA5733CF770	6	1942040	SA12.544518	3601	https://docquery.fec.gov/dcdev/posted/1942040.fec
+V00015	employee	joint_campaign	3500.00	2025-10-25	C00499988	Cotton for Senate	SF635BA5733CF770	8	1942040	SA.534640.7.Q425	3696	https://docquery.fec.gov/dcdev/posted/1942040.fec
+V00016	employee	transfer_context	31546.51	2025-12-31	C00499988	Cotton for Senate	SF635BA5733CF770	9	1942040	SA12.544519	3720	https://docquery.fec.gov/dcdev/posted/1942040.fec
+V00017	employee	joint_campaign	3500.00	2025-10-25	C00499988	Cotton for Senate	SF635BA5733CF770	10	1942040	SA.534640.8.Q425	3766	https://docquery.fec.gov/dcdev/posted/1942040.fec
+V00018	employee	direct_campaign	3500.00	2026-04-29	C00499988	Cotton for Senate	SF635BA5733CF770	31	1995683	SA11A.560322	639	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00019	employee	direct_campaign	3500.00	2026-05-12	C00499988	Cotton for Senate	SF635BA5733CF770	32	1995683	SA11A.561892	1088	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00020	employee	direct_campaign	3500.00	2026-05-13	C00499988	Cotton for Senate	SF635BA5733CF770	33	1995683	SA11A.561893	1116	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00021	employee	direct_campaign	3500.00	2026-05-18	C00499988	Cotton for Senate	SF635BA5733CF770	34	1995683	SA11A.562825	1296	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00022	employee	direct_campaign	3500.00	2026-05-18	C00499988	Cotton for Senate	SF635BA5733CF770	35	1995683	SA11A.562824	1300	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00023	employee	direct_campaign	3500.00	2026-05-19	C00499988	Cotton for Senate	SF635BA5733CF770	36	1995683	SA11A.562826	1366	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00024	employee	direct_campaign	3500.00	2026-05-20	C00499988	Cotton for Senate	SF635BA5733CF770	37	1995683	SA11A.562827	1410	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00025	employee	direct_campaign	3500.00	2026-06-03	C00499988	Cotton for Senate	SF635BA5733CF770	38	1995683	SA11A.563902	2077	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00026	employee	direct_campaign	3500.00	2026-06-22	C00499988	Cotton for Senate	SF635BA5733CF770	39	1995683	SA11A.569412	2845	https://docquery.fec.gov/dcdev/posted/1995683.fec
+V00027	employee	direct_campaign	3500.00	2026-08-23	C00499988	Cotton for Senate	SF635BA5733CF770	141	2025400	SA11A.578043	1909	https://docquery.fec.gov/dcdev/posted/2025400.fec
+V00028	employee	transfer_context	144503.52	2026-09-01	C00499988	Cotton for Senate	SF635BA5733CF770	142	2025400	SA12.579060	3673	https://docquery.fec.gov/dcdev/posted/2025400.fec
+V00029	employee	joint_campaign	3500.00	2026-07-24	C00499988	Cotton for Senate	SF635BA5733CF770	143	2025400	SA.573008.28.0826	3698	https://docquery.fec.gov/dcdev/posted/2025400.fec
+V00030	employee	joint_campaign	3500.00	2026-07-17	C00499988	Cotton for Senate	SF635BA5733CF770	144	2025400	SA.571335.28.0826	3704	https://docquery.fec.gov/dcdev/posted/2025400.fec
+V00031	employee	joint_campaign	3500.00	2026-07-22	C00499988	Cotton for Senate	SF635BA5733CF770	145	2025400	SA.572743.28.0826	3714	https://docquery.fec.gov/dcdev/posted/2025400.fec
+V00032	employee	transfer_context	53187.38	2026-10-06	C00499988	Cotton for Senate	SF635BA5733CF770	228	2037445	SA12.585525	587	https://docquery.fec.gov/dcdev/posted/2037445.fec
+V00033	employee	joint_whole	3500.00	2026-09-28	C00774703	Cotton Majority Committee	SF635BA5733CF770	114	2022366	SA11A.584045	163	https://docquery.fec.gov/dcdev/posted/2022366.fec
+V00034	employee	joint_campaign	3500.00	2026-09-28	C00499988	Cotton for Senate	SF635BA5733CF770	229	2037445	SA.584045.50.9306	590	https://docquery.fec.gov/dcdev/posted/2037445.fec
+V00035	employee	direct_campaign	3500.00	2026-10-28	C00499988	Cotton for Senate	SF635BA5733CF770	263	2057831	SA11A.588955	585	https://docquery.fec.gov/dcdev/posted/2057831.fec
+V00036	employee	joint_other	1000.00	2026-07-24	C00728667	America One	SF635BA5733CF770	105	2021271	SA12.1225	24	https://docquery.fec.gov/dcdev/posted/2021271.fec
+V00037	employee	joint_other	5000.00	2026-07-17	C00728667	America One	SF635BA5733CF770	106	2021271	SA12.1213	25	https://docquery.fec.gov/dcdev/posted/2021271.fec
+V00038	employee	joint_other	5000.00	2026-07-22	C00728667	America One	SF635BA5733CF770	107	2021271	SA12.1215	26	https://docquery.fec.gov/dcdev/posted/2021271.fec
+V00039	employee	joint_party	8500.00	2026-07-18	C00027466	NRSC	SF635BA5733CF770	224	2032982	SA17.31019913	53801	https://docquery.fec.gov/dcdev/posted/2032982.fec
+V00040	employee	joint_other	5000.00	2026-07-18	C00728667	America One	SF635BA5733CF770	108	2021271	SA12.1214	29	https://docquery.fec.gov/dcdev/posted/2021271.fec
+V00041	pac	payment	2500.00	2026-09-30	C00946111	Anthropic PBC Political Action Committee	SF635BA5733CF770	218	2031402	23350810	160	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00042	pac	receipt	2500.00	2026-10-09	C00499988	Cotton for Senate	SF635BA5733CF770	227	2037445	SA11C.585981	575	https://docquery.fec.gov/dcdev/posted/2037445.fec
+V00043	lobbyist	ld203_item	1000.00	2025-04-07		COTTON MAJORITY	S3CB7E6A2960B215	results/9/contribution_items/0	907c5b82-5384-476f-a7d9-05b47de7dee4	LD203-907c5b82-5384-476f-a7d9-05b47de7dee4-001		https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+V00044	lobbyist	ld2_quarter		2025-07-21		AQUIA GROUP INC.	S9B2502D711C62E1	results/4/lobbying_activities/0/lobbyists/1/lobbyist	d6f37c84-ef4f-4422-bb98-419abaf28588	69148		https://lda.gov/api/v1/filings/d6f37c84-ef4f-4422-bb98-419abaf28588/
+V00045	lobbyist	jfc_gross	1000.00	2025-04-07	C00774703	Cotton Majority Committee	SF635BA5733CF770	3	1908072	SA11A.503258	175	https://docquery.fec.gov/dcdev/posted/1908072.fec
+V00046	lobbyist	joint_share	1000.00	2025-04-07	C00499988	Cotton for Senate	SF635BA5733CF770	2	1902604	SA.503258.7.25Q2	3583	https://docquery.fec.gov/dcdev/posted/1902604.fec
+V00047	lobbyist	ld203_item	1000.00	2025-11-05		COTTON MAJORITY	S3CB7E6A2960B215	results/10/contribution_items/3	234d5d75-ab81-4b7c-be16-2a9e3ad19f44	LD203-234d5d75-ab81-4b7c-be16-2a9e3ad19f44-004		https://lda.gov/api/v1/contributions/234d5d75-ab81-4b7c-be16-2a9e3ad19f44/
+V00048	lobbyist	ld2_quarter		2026-01-20		AQUIA GROUP INC.	S9B2502D711C62E1	results/21/lobbying_activities/0/lobbyists/1/lobbyist	7d16065c-e4c6-465e-8b1b-1dc1e0bd3105	69148		https://lda.gov/api/v1/filings/7d16065c-e4c6-465e-8b1b-1dc1e0bd3105/
+V00049	lobbyist	jfc_gross	1000.00	2025-11-05	C00774703	Cotton Majority Committee	SF635BA5733CF770	5	1938051	SA11A.535809	124	https://docquery.fec.gov/dcdev/posted/1938051.fec
+V00050	lobbyist	joint_share	1000.00	2025-11-05	C00499988	Cotton for Senate	SF635BA5733CF770	7	1942040	SA.535809.7.Q425	3612	https://docquery.fec.gov/dcdev/posted/1942040.fec
+V00051	lobbyist	ld203_item	1000.00	2026-02-18		COTTON MAJORITY COMMITTEE	S2FD24C955A95D3C	results/3/contribution_items/0	675902ef-0909-42b8-97ef-05fd0010fe2c	LD203-675902ef-0909-42b8-97ef-05fd0010fe2c-001		https://lda.gov/api/v1/contributions/675902ef-0909-42b8-97ef-05fd0010fe2c/
+V00052	lobbyist	ld2_quarter		2026-04-17		CONTINENTAL STRATEGY, LLC	S78CD1AB7C64BE29	results/1/lobbying_activities/0/lobbyists/0/lobbyist	7f7435b4-526f-4004-99d2-83d9becd5186	148927		https://lda.gov/api/v1/filings/7f7435b4-526f-4004-99d2-83d9becd5186/
+V00053	lobbyist	jfc_gross	1000.00	2026-02-18	C00774703	Cotton Majority Committee	SF635BA5733CF770	14	1963890	SA11A.551260	94	https://docquery.fec.gov/dcdev/posted/1963890.fec
+V00054	lobbyist	joint_share	1000.00	2026-02-18	C00499988	Cotton for Senate	SF635BA5733CF770	16	1964685	SA.551260.7.Q126	1638	https://docquery.fec.gov/dcdev/posted/1964685.fec
+V00055	lobbyist	ld203_item	5000.00	2026-03-05		COTTON MAJORITY COMMITTEE	S3CB7E6A2960B215	results/11/contribution_items/9	4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0	LD203-4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0-010		https://lda.gov/api/v1/contributions/4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0/
+V00056	lobbyist	ld2_quarter		2026-04-19		AQUIA GROUP INC.	S78CD1AB7C64BE29	results/3/lobbying_activities/0/lobbyists/1/lobbyist	342832c2-08e4-49cf-99d3-8c0a79549a6c	69148		https://lda.gov/api/v1/filings/342832c2-08e4-49cf-99d3-8c0a79549a6c/
+V00057	lobbyist	jfc_gross	5000.00	2026-03-05	C00774703	Cotton Majority Committee	SF635BA5733CF770	15	1963890	SA11A.552934	201	https://docquery.fec.gov/dcdev/posted/1963890.fec
+V00058	lobbyist	joint_share	3500.00	2026-03-05	C00499988	Cotton for Senate	SF635BA5733CF770	17	1964685	SA.552934.28.Q126	1741	https://docquery.fec.gov/dcdev/posted/1964685.fec
+V00059	lobbyist	joint_share	1500.00	2026-03-05	C00296640	Republican Majority Fund	SF635BA5733CF770	20	1969109	SA.552934.29.Q126	17	https://docquery.fec.gov/dcdev/posted/1969109.fec
+V00060	lobbyist	ld203_item	3500.00	2026-06-27		COTTON FOR SENATE	S8A094DE1BB5D779	results/22/contribution_items/18	3a724b44-a4ba-4771-a080-760be0ef3d0a	LD203-3a724b44-a4ba-4771-a080-760be0ef3d0a-019		https://lda.gov/api/v1/contributions/3a724b44-a4ba-4771-a080-760be0ef3d0a/
+V00061	lobbyist	ld2_quarter		2026-07-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/15/lobbying_activities/0/lobbyists/2/lobbyist	9389667a-a5ea-4572-bf77-a71207627990	62605		https://lda.gov/api/v1/filings/9389667a-a5ea-4572-bf77-a71207627990/
+V00062	lobbyist	direct_receipt_check	3500.00	2026-06-27	C00499988	Cotton for Senate	SF635BA5733CF770	40	1995683	SA11A.568828	3018	https://docquery.fec.gov/dcdev/posted/1995683.fec

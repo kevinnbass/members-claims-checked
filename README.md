@@ -105,6 +105,9 @@ For joint fundraisers, the figures use each member's allocated shares before sha
 - [Mark Warner](DC103/) · Senate · D-VA
 - [Raphael Warnock](DC102/) · Senate · D-GA
 - [Roger Wicker](DC101/) · Senate · R-MS
+- [Pete Ricketts](GM1/) · Senate · R-NE
+- [Tom Cotton](GM2/) · Senate · R-AR
+- [Bill Foster](GM3/) · House · D-IL
 
 ## Committees, gifts with Anthropic listed as the employer
 
