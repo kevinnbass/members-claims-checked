@@ -1,0 +1,10 @@
+part	record_id	purpose_as_filed	payee	network	spots	disbursement_date	dissemination_date	usd	public_url	public_locator
+Digital ad buy	V00285	Digital Ad Buy	Advocacy Marketing Partners			2026-05-26	2026-05-29	179500.00	https://docquery.fec.gov/dcdev/posted/1981393.fec	FEC 1981393, line 5 (SE.4304)
+TV buy	V00286	TV - Buy	SRCP Media			2026-05-27	2026-05-29	564435.00	https://docquery.fec.gov/dcdev/posted/1981393.fec	FEC 1981393, line 23 (SE.4308)
+TV production	V00287	Production - TV	SRCP Media			2026-05-29	2026-05-29	10421.00	https://docquery.fec.gov/dcdev/posted/1982724.fec	FEC 1982724, line 8 (SE.4310)
+Mailers	V00288	Mailers	SI Strategies			2026-05-28	2026-05-28	41548.00	https://docquery.fec.gov/dcdev/posted/1982724.fec	FEC 1982724, line 5 (SE.4313)
+Mailers	V00289	Mailers	SI Strategies			2026-05-29	2026-06-01	41548.00	https://docquery.fec.gov/dcdev/posted/1982724.fec	FEC 1982724, line 6 (SE.4319)
+Mailers	V00290	Mailers	SI Strategies			2026-06-02	2026-06-03	41548.00	https://docquery.fec.gov/dcdev/posted/1982724.fec	FEC 1982724, line 7 (SE.4323)
+Mailers	V00291	Mailers	SI Strategies			2026-06-08	2026-06-08	41548.00	https://docquery.fec.gov/dcdev/posted/1997889.fec	FEC 1997889, line 8 (SE.4326)
+Mailers	V00292	Mailers	SI Strategies			2026-06-12	2026-06-12	41548.00	https://docquery.fec.gov/dcdev/posted/1997889.fec	FEC 1997889, line 9 (SE.4329)
+Mailers	V00293	Mailers	SI Strategies			2026-06-12	2026-06-16	36643.00	https://docquery.fec.gov/dcdev/posted/1997889.fec	FEC 1997889, line 10 (SE.4335)

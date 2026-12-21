@@ -134,6 +134,9 @@ Each entry adds up spending lines from FEC reports, or one station affidavit, fo
 - [TV ad naming Nikki Budzinski](DC51/) · Public First Action Inc., one Form 9 notice, $104,964.75, no direction stated, March 9, 2026
 - [Ads for Adriano Espaillat](DC59/) · Latino Victory Fund, five FEC lines, $101,050 in support, June 12 to 20, 2026
 - [TV time labeled Gets It- Hamadeh](DC70/) · one station affidavit, 194 spots, $51,100 charged, Aug. 6 to 25, 2026
+- [Ads for Valerie Foushee](DC63/) · Jobs and Democracy PAC, six FEC lines, $1,621,658.36 in support, Feb. 20 to 24, 2026
+- [Ads and mailers for Celeste Maloy](DC83/) · Defending Our Values PAC, nine FEC lines, $998,739 in support, May 28 to June 16, 2026
+- [Ads for Kevin Hern's Senate bid](DC68/) · Defending Our Values PAC, two FEC lines, $808,341.40 in support, May 12, 2026
 
 ## Employers compared
 

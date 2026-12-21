@@ -1,0 +1,49 @@
+{
+  "amount": "$998,739",
+  "bars": true,
+  "dates": "Disseminated May 28 to June 16, 2026, before the July 21 announcement",
+  "flow": [
+    {
+      "label": "From Public First Action",
+      "value": "$7,935,067.63"
+    },
+    {
+      "label": "All receipts, July 1, 2025–Nov. 23, 2026",
+      "value": "$8,466,067.63"
+    }
+  ],
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "gifts": [
+    {
+      "label": "Donors listing Anthropic as employer",
+      "value": "$35,000"
+    }
+  ],
+  "gifts_head": "Separate from the ads: gifts to Maloy’s committees since Jan. 1, 2025",
+  "kicker": "U.S. Rep. Celeste Maloy   /   Utah   /   2026",
+  "label": "Reported spending in support of Maloy · nine FEC lines",
+  "name": "Defending Our Values PAC ads and mailers for Celeste Maloy",
+  "note": "93.73% of the PAC’s reported receipts came from Public First Action",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "TV buy",
+      "value": "$564,435"
+    },
+    {
+      "label": "Mailers",
+      "value": "$244,383"
+    },
+    {
+      "label": "Digital ad buy",
+      "value": "$179,500"
+    },
+    {
+      "label": "TV production",
+      "value": "$10,421"
+    }
+  ],
+  "source": "FEC filings and Anthropic’s announcements, through Dec. 9, 2026.",
+  "tag": "IN SUPPORT",
+  "tracing": "No donation is traced to these ads."
+}

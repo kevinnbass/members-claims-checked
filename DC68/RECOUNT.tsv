@@ -1,0 +1,3 @@
+part	record_id	purpose_as_filed	payee	network	spots	disbursement_date	dissemination_date	usd	public_url	public_locator
+TV production	V00222	Production - TV	Jamestown Associates			2026-05-12	2026-05-12	8391.40	https://docquery.fec.gov/dcdev/posted/1981393.fec	FEC 1981393, line 14 (SE.4295)
+TV buy	V00223	TV - Buy	SRCP Media			2026-05-11	2026-05-12	799950.00	https://docquery.fec.gov/dcdev/posted/1981393.fec	FEC 1981393, line 22 (SE.4291)

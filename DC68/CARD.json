@@ -1,0 +1,48 @@
+{
+  "amount": "$808,341.40",
+  "bars": true,
+  "dates": "Disseminated May 12, 2026, before the July 21 announcement",
+  "flow": [
+    {
+      "label": "From Public First Action",
+      "value": "$7,935,067.63"
+    },
+    {
+      "label": "All receipts, July 1, 2025–Nov. 23, 2026",
+      "value": "$8,466,067.63"
+    }
+  ],
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "gifts": [
+    {
+      "label": "Donors listing Anthropic as employer, before shared costs",
+      "value": "$8,500"
+    },
+    {
+      "label": "Anthropic’s lobbyists, personally, through June 30, 2026",
+      "value": "$4,000"
+    },
+    {
+      "label": "AnthroPAC",
+      "value": "$1,000"
+    }
+  ],
+  "gifts_head": "Separate from the ads: gifts to Hern’s committees since Jan. 1, 2025",
+  "kicker": "U.S. Senator Kevin Hern   /   Oklahoma   /   2026",
+  "label": "Reported spending in support of Hern for U.S. Senate · two FEC lines",
+  "name": "Defending Our Values PAC ads for Kevin Hern’s Senate bid",
+  "note": "93.73% of the PAC’s reported receipts came from Public First Action",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "TV buy",
+      "value": "$799,950"
+    },
+    {
+      "label": "TV production",
+      "value": "$8,391.40"
+    }
+  ],
+  "source": "FEC, LD-203 and Anthropic’s announcements, through Dec. 9, 2026.",
+  "tracing": "No donation is traced to these ads."
+}

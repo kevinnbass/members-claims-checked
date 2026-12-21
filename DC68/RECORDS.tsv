@@ -1,0 +1,60 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00222	ads	se	8391.40	2026-05-12	C00928390	Defending Our Values PAC	S2C98FE389215176	14	1981393	SE.4295	14	https://docquery.fec.gov/dcdev/posted/1981393.fec
+V00223	ads	se	799950.00	2026-05-12	C00928390	Defending Our Values PAC	S2C98FE389215176	22	1981393	SE.4291	22	https://docquery.fec.gov/dcdev/posted/1981393.fec
+V00224	ads	notice	8391.40	2026-05-12	C00928390	Defending Our Values PAC	S69FE07DB8565BCF	3	1974970	SE.4257	3	https://docquery.fec.gov/dcdev/posted/1974970.fec
+V00225	ads	notice	799950.00	2026-05-12	C00928390	Defending Our Values PAC	S69FE07DB8565BCF	4	1974970	SE.4260	4	https://docquery.fec.gov/dcdev/posted/1974970.fec
+V00226	ads	identity					SADB05E2760EAFA1	line 316				https://www.fec.gov/files/bulk-downloads/2026/cn26.zip
+V00227	ads	identity		2026-11-28			SD49C7812DDAEBC8	cn.txt line 8624				https://www.fec.gov/files/bulk-downloads/2026/cn26.zip
+V00228	ads	receipt	50000.00	2025-12-24	C00928390	Defending Our Values PAC	SC940C0C81B05095	3	1942380	SA11AI.4099	3	https://docquery.fec.gov/dcdev/posted/1942380.fec
+V00229	ads	receipt	3000000.00	2026-04-16	C00928390	Defending Our Values PAC	SDFCD64376941668	3	1975047	SA17.4194	3	https://docquery.fec.gov/dcdev/posted/1975047.fec
+V00230	ads	receipt	16483.90	2026-04-30	C00928390	Defending Our Values PAC	SDFCD64376941668	4	1975047	SA17.4228	4	https://docquery.fec.gov/dcdev/posted/1975047.fec
+V00231	ads	receipt	18583.73	2026-06-30	C00928390	Defending Our Values PAC	S395B4902CBE78D7	3	1997889	SA17.4342	3	https://docquery.fec.gov/dcdev/posted/1997889.fec
+V00232	ads	receipt	3000000.00	2026-07-16	C00928390	Defending Our Values PAC	S34AA5DB636978A7	3	2004796	SA17.4351	3	https://docquery.fec.gov/dcdev/posted/2004796.fec
+V00233	ads	receipt	300000.00	2026-02-11	C00928390	Defending Our Values PAC	S57A7C0A5C997AB2	7	2007298	SA11C.4167	7	https://docquery.fec.gov/dcdev/posted/2007298.fec
+V00234	ads	receipt	350000.00	2026-02-17	C00928390	Defending Our Values PAC	S57A7C0A5C997AB2	9	2007298	SA17.4169	9	https://docquery.fec.gov/dcdev/posted/2007298.fec
+V00235	ads	receipt	1500000.00	2026-02-24	C00928390	Defending Our Values PAC	S57A7C0A5C997AB2	10	2007298	SA17.4174	10	https://docquery.fec.gov/dcdev/posted/2007298.fec
+V00236	ads	receipt	60000.00	2026-10-26	C00928390	Defending Our Values PAC	S88EFB941F70CCDF	3	2056666	SA12.4517	3	https://docquery.fec.gov/dcdev/posted/2056666.fec
+V00237	ads	control	50000.00	2026-01-31	C00928390	Defending Our Values PAC	SC940C0C81B05095	2	1942380		2	https://docquery.fec.gov/dcdev/posted/1942380.fec
+V00238	ads	control	3016483.90	2026-05-14	C00928390	Defending Our Values PAC	SDFCD64376941668	2	1975047		2	https://docquery.fec.gov/dcdev/posted/1975047.fec
+V00239	ads	control	50000.00	2026-06-04	C00928390	Defending Our Values PAC	S2C98FE389215176	2	1981393		2	https://docquery.fec.gov/dcdev/posted/1981393.fec
+V00240	ads	control	0.00	2026-06-11	C00928390	Defending Our Values PAC	S685F5D7E2CEBB32	2	1982724		2	https://docquery.fec.gov/dcdev/posted/1982724.fec
+V00241	ads	control	18583.73	2026-07-15	C00928390	Defending Our Values PAC	S395B4902CBE78D7	2	1997889		2	https://docquery.fec.gov/dcdev/posted/1997889.fec
+V00242	ads	control	3000000.00	2026-08-06	C00928390	Defending Our Values PAC	S34AA5DB636978A7	2	2004796		2	https://docquery.fec.gov/dcdev/posted/2004796.fec
+V00243	ads	control	0.00	2026-08-06	C00928390	Defending Our Values PAC	SF7594E338539B81	2	2004797		2	https://docquery.fec.gov/dcdev/posted/2004797.fec
+V00244	ads	control	2271000.00	2026-08-18	C00928390	Defending Our Values PAC	S57A7C0A5C997AB2	2	2007298		2	https://docquery.fec.gov/dcdev/posted/2007298.fec
+V00245	ads	control	0.00	2026-10-15	C00928390	Defending Our Values PAC	S79237420C689E95	2	2027592		2	https://docquery.fec.gov/dcdev/posted/2027592.fec
+V00246	ads	control	60000.00	2026-12-03	C00928390	Defending Our Values PAC	S88EFB941F70CCDF	2	2056666		2	https://docquery.fec.gov/dcdev/posted/2056666.fec
+V00247	ads	receipt_total	8466067.63	2026-11-23	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; reports 1942380;1975047;1981393;1982724;1997889;2004796;2004797;2007298;2027592;2056666	1942380;1975047;1981393;1982724;1997889;2004796;2004797;2007298;2027592;2056666			https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00248	ads	receipt_total	8466067.63	2026-11-23	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; reports 1942380;1975047;1981393;1982724;1997889;2004796;2004797;2007298;2027592;2056666	1942380;1975047;1981393;1982724;1997889;2004796;2004797;2007298;2027592;2056666			https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00249	ads	receipt_total	8466067.63	2026-11-23	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; reports 1942380;1975047;1981393;1982724;1997889;2004796;2004797;2007298;2027592;2056666	1942380;1975047;1981393;1982724;1997889;2004796;2004797;2007298;2027592;2056666			https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00250	ads	receipt_total	5337483.90	2026-05-12	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; date<=20260512; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00251	ads	receipt_total	5337483.90	2026-05-12	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; date<=20260512; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00252	ads	receipt_total	5337483.90	2026-05-12	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; date<=20260512; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00253	ads	receipt_total	5337483.90	2026-05-12	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; date<=20260512; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00254	ads	receipt_total	5337483.90	2026-05-11	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; date<=20260511; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00255	ads	receipt_total	5337483.90	2026-05-11	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; date<=20260511; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00256	ads	control	0.00		C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; form=SA15				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00257	ads	control	0.00		C00928390	Defending Our Values PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row DOV 1942380	1942380			https://docquery.fec.gov/dcdev/posted/1942380.fec
+V00258	ads	control	0.00		C00928390	Defending Our Values PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row DOV 1975047	1975047			https://docquery.fec.gov/dcdev/posted/1975047.fec
+V00259	ads	control	0.00		C00928390	Defending Our Values PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row DOV 1981393	1981393			https://docquery.fec.gov/dcdev/posted/1981393.fec
+V00260	ads	control	0.00		C00928390	Defending Our Values PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row DOV 2007298	2007298			https://docquery.fec.gov/dcdev/posted/2007298.fec
+V00261	ads	timing		2025-12-24	C00928390	Defending Our Values PAC	SDB2969DEEB84429	committee=DOV; source_class=PFA_NONPROFIT				https://www.fec.gov/data/committee/C00928390/?cycle=2026
+V00262	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00263	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00264	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00206	employee	transfer_context	38480.62	2026-09-30	C00692715	HELP ELECT REPUBLICANS NOW	S46B635EC4CB18CB	1163	2031804	A205442EB9C214EC7B40	11	https://docquery.fec.gov/dcdev/posted/2031804.fec
+V00207	employee	joint_whole	25000.00	2026-09-09	C00736975	HERN VICTORY FUND	S46B635EC4CB18CB	623	2023059	A07F313BBD629481487B	28	https://docquery.fec.gov/dcdev/posted/2023059.fec
+V00208	employee	joint_whole	25000.00	2026-09-09	C00736975	HERN VICTORY FUND	S46B635EC4CB18CB	624	2023059	A84A3C05147F1420DB52	29	https://docquery.fec.gov/dcdev/posted/2023059.fec
+V00209	employee	joint_leadership	5000.00	2026-09-09	C00692715	HELP ELECT REPUBLICANS NOW	S46B635EC4CB18CB	1164	2031804	AEEFD4131F80F480E963	14	https://docquery.fec.gov/dcdev/posted/2031804.fec
+V00210	employee	transfer_context	123286.00	2026-09-30	C00943142	HERN FOR SENATE	S46B635EC4CB18CB	783	2024771	A6DF8E3BAF12040C3899	1629	https://docquery.fec.gov/dcdev/posted/2024771.fec
+V00211	employee	joint_campaign	3500.00	2026-09-09	C00943142	HERN FOR SENATE	S46B635EC4CB18CB	784	2024771	AFB7D67CC524547DA9E3	1657	https://docquery.fec.gov/dcdev/posted/2024771.fec
+V00212	employee	joint_party	16500.00	2026-09-09	C00027466	NRSC	S46B635EC4CB18CB	1374	2057124	SA17.31278405	93093	https://docquery.fec.gov/dcdev/posted/2057124.fec
+V00213	employee	joint_party	25000.00	2026-09-09	C00027466	NRSC	S46B635EC4CB18CB	1375	2057124	SA17.31278406	93094	https://docquery.fec.gov/dcdev/posted/2057124.fec
+V00214	pac	payment	1000.00	2026-08-06	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	551	2013792	23134218	97	https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00215	pac	receipt	1000.00	2026-08-28	C00943142	HERN FOR SENATE	S46B635EC4CB18CB	782	2024771	A82ECA3F40DA8450BB19	1541	https://docquery.fec.gov/dcdev/posted/2024771.fec
+V00216	lobbyist	ld203_item	500.00	2025-12-31		HERN FOR CONGRESS	S5F3F69B1615F832	results/23/contribution_items/33	22bef294-0e38-43cd-88d8-3b75d8107302	LD203-22bef294-0e38-43cd-88d8-3b75d8107302-034		https://lda.gov/api/v1/contributions/22bef294-0e38-43cd-88d8-3b75d8107302/
+V00217	lobbyist	ld2_quarter		2026-01-20		FIERCE GOVERNMENT RELATIONS	S9B2502D711C62E1	results/17/lobbying_activities/0/lobbyists/3/lobbyist	b0e6f976-3cb6-499d-885e-9ae42150c81e	61343		https://lda.gov/api/v1/filings/b0e6f976-3cb6-499d-885e-9ae42150c81e/
+V00218	lobbyist	direct_receipt_check	500.00	2025-12-31	C00636092	HERN FOR CONGRESS	S46B635EC4CB18CB	174	1982660	A582068272C564206BEB	22	https://docquery.fec.gov/dcdev/posted/1982660.fec
+V00219	lobbyist	ld203_item	3500.00	2026-03-08		HERN FOR CONGRESS	S5F3F69B1615F832	results/24/contribution_items/8	6800b722-3478-47ca-a7a2-d88bac90f179	LD203-6800b722-3478-47ca-a7a2-d88bac90f179-009		https://lda.gov/api/v1/contributions/6800b722-3478-47ca-a7a2-d88bac90f179/
+V00220	lobbyist	ld2_quarter		2026-04-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/5/lobbying_activities/0/lobbyists/3/lobbyist	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	61343		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+V00221	lobbyist	direct_receipt_check	3500.00	2026-03-08	C00636092	HERN FOR CONGRESS	S46B635EC4CB18CB	191	1987287	ABE0A256B4E4749A1BD8	23	https://docquery.fec.gov/dcdev/posted/1987287.fec

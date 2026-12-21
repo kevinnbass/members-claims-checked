@@ -1,0 +1,48 @@
+{
+  "amount": "$1,621,658.36",
+  "bars": true,
+  "dates": "Disseminated Feb. 20 to Feb. 24, 2026, before the July 21 announcement",
+  "flow": [
+    {
+      "label": "From Public First Action",
+      "value": "$15,398,985.04"
+    },
+    {
+      "label": "All receipts, Jan. 1–Nov. 23, 2026",
+      "value": "$21,025,723.37"
+    }
+  ],
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "gifts": [
+    {
+      "label": "Donors listing Anthropic as employer",
+      "value": "$22,500"
+    },
+    {
+      "label": "Anthropic’s lobbyists, personally, through June 30, 2026",
+      "value": "$1,000"
+    }
+  ],
+  "gifts_head": "Separate from the ads: gifts to Foushee’s committees since Jan. 1, 2025",
+  "kicker": "U.S. Rep. Valerie P. Foushee   /   North Carolina   /   2026",
+  "label": "Reported spending in support of Foushee · six FEC lines",
+  "name": "Jobs and Democracy PAC ads for Valerie P. Foushee",
+  "note": "73.24% of the PAC’s reported receipts came from Public First Action",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "TV ad buys",
+      "value": "$1,599,658.36"
+    },
+    {
+      "label": "TV ad production",
+      "value": "$18,000"
+    },
+    {
+      "label": "Radio production",
+      "value": "$4,000"
+    }
+  ],
+  "source": "FEC, LD-203 and Anthropic’s announcements, through Dec. 9, 2026.",
+  "tracing": "No donation is traced to these ads."
+}
