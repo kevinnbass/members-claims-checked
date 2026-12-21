@@ -1,0 +1,15 @@
+{
+  "amount": "$44,500",
+  "kicker": "Campaign gifts   /   U.S. House   /   D–TX",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Henry Cuellar",
+  "note": "ActBlue returned a second $3,500 from Steven Bills the same day. He is counted once.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$44,500"
+    }
+  ],
+  "source": "FEC filings.",
+  "subtitle": "13 people gave all of it directly to his campaign between August 25 and October 26, 2026."
+}

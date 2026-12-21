@@ -1,0 +1,994 @@
+page	line_no	region	network	air_date	air_time	program	charge_usd	charge_from
+11	202	BRPD/Piedmont	BRVS	2026-08-05	06:50 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	7	BRPD/Piedmont	BRVS	2026-08-08	02:42 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	80	BRPD/Piedmont	BRVS	2026-08-09	02:41 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	172	BRPD/Piedmont	BRVS	2026-08-10	07:13 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	191	BRPD/Piedmont	BRVS	2026-08-11	07:42 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	199	BRPD/Piedmont	BRVS	2026-08-12	06:50 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	2	BRPD/Piedmont	BRVS	2026-08-14	07:53 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	127	BRPD/Piedmont	BRVS	2026-08-16	02:09 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	79	BRPD/Piedmont	BRVS	2026-08-18	07:08 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	12	BRPD/Piedmont	BRVS	2026-08-19	01:02 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	21	BRPD/Piedmont	BRVS	2026-08-21	05:24 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	198	BRPD/Piedmont	BRVS	2026-08-22	01:45 PM	CT ATLB- MLB 5HR	29.00	charges column
+11	113	BRPD/Piedmont	CNN	2026-08-05	06:18 PM	Erin Burnett OutFront (Live)	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-06	11:27 AM	Inside Politics With Dana Bash	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-06	01:54 PM	CNN News Central (Live)	29.00	charges column
+11	113	BRPD/Piedmont	CNN	2026-08-06	05:44 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-07	09:25 AM	The Situation Room (Live)	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-07	09:45 AM	The Situation Room (Live)	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-07	10:59 AM	The Situation Room (Live)	29.00	charges column
+11	113	BRPD/Piedmont	CNN	2026-08-07	04:43 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-08	02:25 PM	CNN Newsroom With Fredricka	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-08	02:59 PM	CNN Newsroom With Fredricka	29.00	charges column
+11	113	BRPD/Piedmont	CNN	2026-08-08	04:28 PM	CNN Newsroom	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-09	09:28 AM	Fareed Zakaria GPS	29.00	charges column
+11	214	BRPD/Piedmont	CNN	2026-08-09	12:59 PM	Fareed Zakaria GPS	29.00	charges column
+11	113	BRPD/Piedmont	CNN	2026-08-09	05:59 PM	CNN Newsroom	29.00	charges column
+11	226	BRPD/Piedmont	CNN	2026-08-10	10:58 AM	The Situation Room (Live)	29.00	charges column
+11	226	BRPD/Piedmont	CNN	2026-08-10	02:22 PM	CNN News Central (Live)	29.00	charges column
+12	154	BRPD/Piedmont	CNN	2026-08-10	04:24 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-11	12:25 PM	CNN News Central (Live)	29.00	charges column
+12	154	BRPD/Piedmont	CNN	2026-08-11	04:29 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-12	02:58 PM	CNN News Central (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-12	03:58 PM	The Arena With Kasie Hunt (Live)	29.00	charges column
+12	154	BRPD/Piedmont	CNN	2026-08-12	06:53 PM	Erin Burnett OutFront (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-13	09:19 AM	The Situation Room (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-13	09:42 AM	The Situation Room (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-13	12:27 PM	CNN News Central (Live)	29.00	charges column
+12	154	BRPD/Piedmont	CNN	2026-08-13	04:46 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-14	12:00 PM	CNN News Central (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-14	02:55 PM	CNN News Central (Live)	29.00	charges column
+12	154	BRPD/Piedmont	CNN	2026-08-14	06:22 PM	Erin Burnett OutFront (Live)	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-15	09:59 AM	CNN Table for Five	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-15	01:25 PM	CNN Newsroom With Fredricka	29.00	charges column
+12	154	BRPD/Piedmont	CNN	2026-08-15	05:51 PM	CNN Newsroom	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-16	09:59 AM	Fareed Zakaria GPS	29.00	charges column
+12	226	BRPD/Piedmont	CNN	2026-08-16	02:00 PM	CNN Newsroom With Fredricka	29.00	charges column
+12	154	BRPD/Piedmont	CNN	2026-08-16	05:58 PM	CNN Newsroom	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-17	02:21 PM	CNN News Central (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-17	02:55 PM	CNN News Central (Live)	29.00	charges column
+12	85	BRPD/Piedmont	CNN	2026-08-17	04:44 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-18	10:59 AM	The Situation Room (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-18	02:55 PM	CNN News Central (Live)	29.00	charges column
+12	85	BRPD/Piedmont	CNN	2026-08-18	05:48 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-19	03:59 PM	The Arena With Kasie Hunt (Live)	29.00	charges column
+12	85	BRPD/Piedmont	CNN	2026-08-19	04:21 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-20	12:44 PM	CNN News Central (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-20	01:55 PM	CNN News Central (Live)	29.00	charges column
+12	85	BRPD/Piedmont	CNN	2026-08-20	06:20 PM	Erin Burnett OutFront (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-21	09:30 AM	The Situation Room (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-21	09:52 AM	The Situation Room (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-21	11:54 AM	Inside Politics With Dana Bash	29.00	charges column
+12	85	BRPD/Piedmont	CNN	2026-08-21	06:53 PM	Erin Burnett OutFront (Live)	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-22	09:59 AM	CNN Table for Five	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-22	10:56 AM	The Amanpour Hour	29.00	charges column
+12	85	BRPD/Piedmont	CNN	2026-08-22	04:57 PM	CNN Newsroom	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-23	12:25 PM	Fareed Zakaria GPS	29.00	charges column
+12	225	BRPD/Piedmont	CNN	2026-08-23	01:01 PM	CNN Newsroom With Fredricka	29.00	charges column
+12	85	BRPD/Piedmont	CNN	2026-08-23	04:29 PM	CNN Newsroom	29.00	charges column
+12	227	BRPD/Piedmont	CNN	2026-08-24	02:19 PM	CNN News Central (Live)	29.00	charges column
+12	227	BRPD/Piedmont	CNN	2026-08-24	02:53 PM	CNN News Central (Live)	29.00	charges column
+12	24	BRPD/Piedmont	CNN	2026-08-24	05:44 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	227	BRPD/Piedmont	CNN	2026-08-25	10:58 AM	The Situation Room (Live)	29.00	charges column
+12	227	BRPD/Piedmont	CNN	2026-08-25	11:26 AM	Inside Politics With Dana Bash	29.00	charges column
+12	24	BRPD/Piedmont	CNN	2026-08-25	04:23 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+12	148	BRPD/Piedmont	FS1	2026-08-07	06:50 PM	ARCA Menards Series (Live)	8.00	charges column
+12	75	BRPD/Piedmont	FS1	2026-08-14	08:29 PM	NASCAR Craftsman Truck Series	4.00	rate of the order line
+12	259	BRPD/Piedmont	FS1	2026-08-22	01:35 PM	NASCAR Craftsman Truck Series	4.00	charges column
+13	72	BRPD/Piedmont	FS1	2026-08-23	01:37 PM	ARCA Menards Series (Live)	8.00	charges column
+13	193	BRPD/Piedmont	FXNC	2026-08-05	05:49 AM	FOX and Friends (Live)	42.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-05	10:24 AM	The Faulkner Focus (Live)	40.00	charges column
+13	229	BRPD/Piedmont	FXNC	2026-08-05	06:18 PM	The Ingraham Angle (Live)	42.00	charges column
+13	193	BRPD/Piedmont	FXNC	2026-08-06	08:46 AM	America's Newsroom (Live)	42.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-06	09:43 AM	America's Newsroom (Live)	40.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-06	02:17 PM	The Story With Martha MacCallum	40.00	charges column
+13	229	BRPD/Piedmont	FXNC	2026-08-06	05:17 PM	Special Report With Bret Baier	42.00	charges column
+13	195	BRPD/Piedmont	FXNC	2026-08-06	10:28 PM	Fox News at Night (Live)	48.00	charges column
+13	193	BRPD/Piedmont	FXNC	2026-08-07	08:15 AM	America's Newsroom (Live)	42.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-07	09:19 AM	America's Newsroom (Live)	40.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-07	10:18 AM	The Faulkner Focus (Live)	40.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-07	03:14 PM	The Will Cain Show (Live)	40.00	charges column
+13	195	BRPD/Piedmont	FXNC	2026-08-07	08:21 PM	Hannity (Live)	48.00	charges column
+13	193	BRPD/Piedmont	FXNC	2026-08-08	07:24 AM	Fox & Friends Weekend (Live)	42.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-08	12:15 PM	Fox News Live (Live)	40.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-08	02:18 PM	Fox Report With Jon Scott (Live)	40.00	charges column
+13	229	BRPD/Piedmont	FXNC	2026-08-08	06:20 PM	The Big Weekend Show (Live)	42.00	charges column
+13	195	BRPD/Piedmont	FXNC	2026-08-08	11:21 PM	Life, Liberty & Levin	48.00	charges column
+13	193	BRPD/Piedmont	FXNC	2026-08-09	06:26 AM	Fox & Friends Weekend (Live)	42.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-09	09:23 AM	Sunday Morning Futures With	40.00	charges column
+13	133	BRPD/Piedmont	FXNC	2026-08-09	01:17 PM	FOX News Sunday (Live)	40.00	charges column
+13	229	BRPD/Piedmont	FXNC	2026-08-09	05:18 PM	The Big Weekend Show (Live)	42.00	charges column
+13	195	BRPD/Piedmont	FXNC	2026-08-09	09:25 PM	One Nation With Brian Kilmeade	48.00	charges column
+13	185	BRPD/Piedmont	FXNC	2026-08-10	05:23 AM	FOX and Friends (Live)	42.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-10	12:16 PM	America Reports (Live)	40.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-10	01:14 PM	America Reports (Live)	40.00	charges column
+13	173	BRPD/Piedmont	FXNC	2026-08-10	11:18 PM	The Five	48.00	charges column
+13	185	BRPD/Piedmont	FXNC	2026-08-11	08:18 AM	America's Newsroom (Live)	42.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-11	10:17 AM	The Faulkner Focus (Live)	40.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-11	11:16 AM	Outnumbered (Live)	40.00	charges column
+13	9	BRPD/Piedmont	FXNC	2026-08-11	04:16 PM	The Five (Live)	42.00	charges column
+13	185	BRPD/Piedmont	FXNC	2026-08-12	07:22 AM	FOX and Friends (Live)	42.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-12	09:17 AM	America's Newsroom (Live)	40.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-12	12:51 PM	America Reports (Live)	40.00	charges column
+13	173	BRPD/Piedmont	FXNC	2026-08-12	09:20 PM	Gutfeld	48.00	charges column
+13	185	BRPD/Piedmont	FXNC	2026-08-13	06:26 AM	FOX and Friends (Live)	42.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-13	09:42 AM	America's Newsroom (Live)	40.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-13	02:12 PM	The Story With Martha MacCallum	40.00	charges column
+13	9	BRPD/Piedmont	FXNC	2026-08-13	06:23 PM	The Ingraham Angle (Live)	42.00	charges column
+13	173	BRPD/Piedmont	FXNC	2026-08-13	10:25 PM	Fox News at Night (Live)	48.00	charges column
+13	185	BRPD/Piedmont	FXNC	2026-08-14	07:20 AM	FOX and Friends (Live)	42.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-14	11:46 AM	Outnumbered (Live)	40.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-14	03:43 PM	The Will Cain Show (Live)	40.00	charges column
+13	9	BRPD/Piedmont	FXNC	2026-08-14	06:21 PM	The Ingraham Angle (Live)	42.00	charges column
+13	185	BRPD/Piedmont	FXNC	2026-08-15	08:22 AM	Fox & Friends Weekend (Live)	42.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-15	01:19 PM	The Journal Editorial Report (Live)	40.00	charges column
+13	242	BRPD/Piedmont	FXNC	2026-08-15	02:18 PM	Fox Report With Jon Scott (Live)	40.00	charges column
+14	9	BRPD/Piedmont	FXNC	2026-08-15	04:24 PM	The Big Weekend Show (Live)	42.00	charges column
+14	173	BRPD/Piedmont	FXNC	2026-08-15	09:21 PM	FOX News Saturday Night With	48.00	charges column
+14	185	BRPD/Piedmont	FXNC	2026-08-16	05:51 AM	Fox & Friends Weekend (Live)	42.00	charges column
+14	242	BRPD/Piedmont	FXNC	2026-08-16	09:25 AM	Sunday Morning Futures With	40.00	charges column
+14	277	BRPD/Piedmont	FXNC	2026-08-16	10:22 AM	The Sunday Briefing (Live)	40.00	charges column
+14	242	BRPD/Piedmont	FXNC	2026-08-16	03:17 PM	Fox Report With Jon Scott (Live)	40.00	charges column
+14	9	BRPD/Piedmont	FXNC	2026-08-16	05:22 PM	The Big Weekend Show (Live)	42.00	charges column
+14	173	BRPD/Piedmont	FXNC	2026-08-16	07:21 PM	Life, Liberty & Levin (Live)	48.00	charges column
+14	276	BRPD/Piedmont	FXNC	2026-08-16	08:12 PM	Sunday Night in America With	48.00	charges column
+14	251	BRPD/Piedmont	FXNC	2026-08-17	06:27 AM	FOX and Friends (Live)	42.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-17	02:14 PM	The Story With Martha MacCallum	40.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-17	03:13 PM	The Will Cain Show (Live)	40.00	charges column
+14	251	BRPD/Piedmont	FXNC	2026-08-18	08:16 AM	America's Newsroom (Live)	42.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-18	10:13 AM	The Faulkner Focus (Live)	40.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-18	03:17 PM	The Will Cain Show (Live)	40.00	charges column
+14	167	BRPD/Piedmont	FXNC	2026-08-18	05:16 PM	Special Report With Bret Baier	42.00	charges column
+14	20	BRPD/Piedmont	FXNC	2026-08-18	11:16 PM	The Five	48.00	charges column
+14	251	BRPD/Piedmont	FXNC	2026-08-19	07:25 AM	FOX and Friends (Live)	42.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-19	12:24 PM	America Reports (Live)	40.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-19	02:11 PM	The Story With Martha MacCallum	40.00	charges column
+14	167	BRPD/Piedmont	FXNC	2026-08-19	04:14 PM	The Five (Live)	42.00	charges column
+14	20	BRPD/Piedmont	FXNC	2026-08-19	07:20 PM	Jesse Watters Primetime (Live)	48.00	charges column
+14	251	BRPD/Piedmont	FXNC	2026-08-20	08:15 AM	America's Newsroom (Live)	42.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-20	09:18 AM	America's Newsroom (Live)	40.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-20	11:15 AM	Outnumbered (Live)	40.00	charges column
+14	167	BRPD/Piedmont	FXNC	2026-08-20	06:17 PM	The Ingraham Angle (Live)	42.00	charges column
+14	20	BRPD/Piedmont	FXNC	2026-08-20	09:20 PM	Gutfeld	48.00	charges column
+14	251	BRPD/Piedmont	FXNC	2026-08-21	05:19 AM	FOX and Friends (Live)	42.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-21	09:15 AM	America's Newsroom (Live)	40.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-21	10:17 AM	The Faulkner Focus (Live)	40.00	charges column
+14	251	BRPD/Piedmont	FXNC	2026-08-22	05:49 AM	Fox & Friends Weekend (Live)	42.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-22	12:17 PM	Fox News Live (Live)	40.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-22	01:18 PM	The Journal Editorial Report (Live)	40.00	charges column
+14	167	BRPD/Piedmont	FXNC	2026-08-22	05:16 PM	The Big Weekend Show (Live)	42.00	charges column
+14	20	BRPD/Piedmont	FXNC	2026-08-22	08:16 PM	My View With Lara Trump (Live)	48.00	charges column
+14	251	BRPD/Piedmont	FXNC	2026-08-23	07:24 AM	Fox & Friends Weekend (Live)	42.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-23	11:20 AM	Fox News Live (Live)	40.00	charges column
+14	17	BRPD/Piedmont	FXNC	2026-08-23	01:17 PM	FOX News Sunday (Live)	40.00	charges column
+14	167	BRPD/Piedmont	FXNC	2026-08-23	06:15 PM	The Big Weekend Show (Live)	42.00	charges column
+14	20	BRPD/Piedmont	FXNC	2026-08-23	11:17 PM	Sunday Night in America With	48.00	charges column
+14	111	BRPD/Piedmont	FXNC	2026-08-24	05:51 AM	FOX and Friends (Live)	42.00	charges column
+14	272	BRPD/Piedmont	FXNC	2026-08-24	10:16 AM	The Faulkner Focus (Live)	40.00	charges column
+14	70	BRPD/Piedmont	FXNC	2026-08-24	05:17 PM	Special Report With Bret Baier	42.00	charges column
+14	118	BRPD/Piedmont	FXNC	2026-08-24	09:19 PM	Gutfeld	48.00	charges column
+14	111	BRPD/Piedmont	FXNC	2026-08-25	08:17 AM	America's Newsroom (Live)	42.00	charges column
+14	272	BRPD/Piedmont	FXNC	2026-08-25	11:16 AM	Outnumbered (Live)	40.00	charges column
+14	135	BRPD/Piedmont	GOLF	2026-08-06	03:41 PM	PGA Tour Golf (Live) Golf	5.00	rate of the order line
+15	1	BRPD/Piedmont	GOLF	2026-08-07	03:55 PM	PGA Tour Golf (Live) Golf	5.00	rate of the order line
+15	41	BRPD/Piedmont	GOLF	2026-08-08	12:30 PM	PGA Tour Golf (Live) 2026	5.00	rate of the order line
+15	208	BRPD/Piedmont	GOLF	2026-08-09	01:41 PM	PGA Tour Golf (Live) 2026	5.00	rate of the order line
+15	109	BRPD/Piedmont	GOLF	2026-08-13	03:59 PM	PGA Tour Golf (Live) LPGA	5.00	rate of the order line
+15	260	BRPD/Piedmont	GOLF	2026-08-14	03:55 PM	PGA Tour Golf (Live) LPGA	5.00	rate of the order line
+15	179	BRPD/Piedmont	GOLF	2026-08-15	12:40 PM	PGA Tour Golf (Live) LPGA	5.00	rate of the order line
+15	77	BRPD/Piedmont	GOLF	2026-08-15	04:22 PM	PGA Tour Golf (Live) LPGA	5.00	rate of the order line
+15	32	BRPD/Piedmont	GOLF	2026-08-16	12:32 PM	PGA Tour Golf (Live) LPGA	5.00	rate of the order line
+15	189	BRPD/Piedmont	GOLF	2026-08-16	03:36 PM	PGA Tour Golf (Live) LPGA	5.00	rate of the order line
+15	258	BRPD/Piedmont	GOLF	2026-08-20	04:22 PM	PGA Tour Golf (Live) LPGA	5.00	rate of the order line
+15	10	BRPD/Piedmont	GOLF	2026-08-21	04:16 PM	PGA Tour Golf (Live)	5.00	charges column
+15	218	BRPD/Piedmont	GOLF	2026-08-22	01:42 PM	PGA Tour Golf (Live)	5.00	charges column
+15	146	BRPD/Piedmont	GOLF	2026-08-22	05:24 PM	PGA Tour Champions Golf (Live)	5.00	charges column
+15	27	BRPD/Piedmont	GOLF	2026-08-23	11:32 AM	PGA Tour Golf (Live)	5.00	charges column
+15	99	BRPD/Piedmont	GOLF	2026-08-23	04:29 PM	PGA Tour Champions Golf (Live)	5.00	charges column
+15	48	BRPD/Piedmont	MNOW	2026-08-05	05:39 AM	Morning Joe (Live)	29.00	charges column
+15	186	BRPD/Piedmont	MNOW	2026-08-05	01:31 PM	The Moment With Katy Tur (Live)	29.00	charges column
+15	78	BRPD/Piedmont	MNOW	2026-08-05	04:22 PM	Deadline: White House (Live)	29.00	charges column
+15	48	BRPD/Piedmont	MNOW	2026-08-06	05:37 AM	Morning Joe (Live)	29.00	charges column
+15	186	BRPD/Piedmont	MNOW	2026-08-06	10:27 AM	MS NOW Reports (Live)	29.00	charges column
+15	78	BRPD/Piedmont	MNOW	2026-08-06	05:58 PM	The Beat With Ari Melber (Live)	29.00	charges column
+15	48	BRPD/Piedmont	MNOW	2026-08-07	05:45 AM	Morning Joe (Live)	29.00	charges column
+15	186	BRPD/Piedmont	MNOW	2026-08-07	01:35 PM	The Moment With Katy Tur (Live)	29.00	charges column
+15	78	BRPD/Piedmont	MNOW	2026-08-07	04:59 PM	Deadline: White House (Live)	29.00	charges column
+15	48	BRPD/Piedmont	MNOW	2026-08-08	05:51 AM	Morning Joe: Weekend	29.00	charges column
+15	186	BRPD/Piedmont	MNOW	2026-08-08	09:17 AM	Connect With Jacob Soboroff	29.00	charges column
+15	78	BRPD/Piedmont	MNOW	2026-08-08	06:59 PM	Connect With Jacob Soboroff	29.00	charges column
+15	48	BRPD/Piedmont	MNOW	2026-08-09	05:13 AM	Morning Joe: Weekend	29.00	charges column
+15	186	BRPD/Piedmont	MNOW	2026-08-09	12:28 PM	Alex Witt Reports (Live)	29.00	charges column
+15	78	BRPD/Piedmont	MNOW	2026-08-09	04:26 PM	PoliticsNation (Live)	29.00	charges column
+15	19	BRPD/Piedmont	MNOW	2026-08-10	12:58 PM	On the Line With Alicia Menendez	29.00	charges column
+15	104	BRPD/Piedmont	MNOW	2026-08-10	06:20 PM	The Weeknight (Live)	29.00	charges column
+15	19	BRPD/Piedmont	MNOW	2026-08-11	09:29 AM	Money, Power, Politics With	29.00	charges column
+15	104	BRPD/Piedmont	MNOW	2026-08-11	04:59 PM	Deadline: White House (Live)	29.00	charges column
+16	120	BRPD/Piedmont	MNOW	2026-08-12	05:39 AM	Morning Joe (Live)	29.00	charges column
+16	120	BRPD/Piedmont	MNOW	2026-08-12	05:56 AM	Morning Joe (Live)	29.00	charges column
+16	19	BRPD/Piedmont	MNOW	2026-08-12	09:28 AM	Money, Power, Politics With	29.00	charges column
+16	104	BRPD/Piedmont	MNOW	2026-08-12	04:20 PM	Deadline: White House (Live)	29.00	charges column
+16	120	BRPD/Piedmont	MNOW	2026-08-13	05:51 AM	Morning Joe (Live)	29.00	charges column
+16	120	BRPD/Piedmont	MNOW	2026-08-13	08:41 AM	Money, Power, Politics With	29.00	charges column
+16	104	BRPD/Piedmont	MNOW	2026-08-13	05:59 PM	The Beat With Ari Melber (Live)	29.00	charges column
+16	120	BRPD/Piedmont	MNOW	2026-08-14	08:28 AM	Money, Power, Politics With	29.00	charges column
+16	19	BRPD/Piedmont	MNOW	2026-08-14	11:59 AM	On the Line With Alicia Menendez	29.00	charges column
+16	104	BRPD/Piedmont	MNOW	2026-08-14	04:59 PM	Deadline: White House (Live)	29.00	charges column
+16	120	BRPD/Piedmont	MNOW	2026-08-15	05:12 AM	Morning Joe: Weekend	29.00	charges column
+16	19	BRPD/Piedmont	MNOW	2026-08-15	09:20 AM	Connect With Jacob Soboroff	29.00	charges column
+16	19	BRPD/Piedmont	MNOW	2026-08-15	03:56 PM	Marc Elias Joins The Best People	29.00	charges column
+16	104	BRPD/Piedmont	MNOW	2026-08-15	06:48 PM	The Deep End with Brandy	29.00	charges column
+16	120	BRPD/Piedmont	MNOW	2026-08-16	06:18 AM	The Weekend (Live)	29.00	charges column
+16	19	BRPD/Piedmont	MNOW	2026-08-16	10:59 AM	Connect With Jacob Soboroff	29.00	charges column
+16	104	BRPD/Piedmont	MNOW	2026-08-16	06:18 PM	Connect With Jacob Soboroff	29.00	charges column
+16	188	BRPD/Piedmont	MNOW	2026-08-17	12:57 PM	On the Line With Alicia Menendez	29.00	charges column
+16	25	BRPD/Piedmont	MNOW	2026-08-17	05:58 PM	The Beat With Ari Melber (Live)	29.00	charges column
+16	101	BRPD/Piedmont	MNOW	2026-08-18	08:26 AM	Money, Power, Politics With	29.00	charges column
+16	188	BRPD/Piedmont	MNOW	2026-08-18	12:56 PM	On the Line With Alicia Menendez	29.00	charges column
+16	25	BRPD/Piedmont	MNOW	2026-08-18	04:25 PM	Deadline: White House (Live)	29.00	charges column
+16	101	BRPD/Piedmont	MNOW	2026-08-19	05:50 AM	Morning Joe (Live)	29.00	charges column
+16	101	BRPD/Piedmont	MNOW	2026-08-19	07:16 AM	Morning Joe (Live)	29.00	charges column
+16	188	BRPD/Piedmont	MNOW	2026-08-19	09:32 AM	Money, Power, Politics With	29.00	charges column
+16	281	BRPD/Piedmont	MNOW	2026-08-19	12:26 PM	On the Line With Alicia Menendez	29.00	charges column
+16	25	BRPD/Piedmont	MNOW	2026-08-19	06:59 PM	The Weeknight (Live)	29.00	charges column
+16	101	BRPD/Piedmont	MNOW	2026-08-20	05:50 AM	Morning Joe (Live)	29.00	charges column
+16	188	BRPD/Piedmont	MNOW	2026-08-20	09:59 AM	Money, Power, Politics With	29.00	charges column
+16	281	BRPD/Piedmont	MNOW	2026-08-20	02:59 PM	The Moment With Katy Tur (Live)	29.00	charges column
+16	25	BRPD/Piedmont	MNOW	2026-08-20	04:58 PM	Deadline: White House (Live)	29.00	charges column
+16	101	BRPD/Piedmont	MNOW	2026-08-21	08:59 AM	Money, Power, Politics With	29.00	charges column
+16	188	BRPD/Piedmont	MNOW	2026-08-21	01:34 PM	The Moment With Katy Tur (Live)	29.00	charges column
+16	25	BRPD/Piedmont	MNOW	2026-08-21	06:20 PM	The Weeknight (Live)	29.00	charges column
+16	101	BRPD/Piedmont	MNOW	2026-08-22	06:17 AM	The Weekend (Live)	29.00	charges column
+16	188	BRPD/Piedmont	MNOW	2026-08-22	09:59 AM	Connect With Jacob Soboroff	29.00	charges column
+16	25	BRPD/Piedmont	MNOW	2026-08-22	05:59 PM	To Be Announced	29.00	charges column
+16	101	BRPD/Piedmont	MNOW	2026-08-23	05:52 AM	Morning Joe: Weekend	29.00	charges column
+16	281	BRPD/Piedmont	MNOW	2026-08-23	09:13 AM	Connect With Jacob Soboroff	29.00	charges column
+16	188	BRPD/Piedmont	MNOW	2026-08-23	03:59 PM	Deadline: White House: Weekend	29.00	charges column
+16	25	BRPD/Piedmont	MNOW	2026-08-23	04:59 PM	PoliticsNation (Live)	29.00	charges column
+16	49	BRPD/Piedmont	MNOW	2026-08-24	06:38 AM	Morning Joe (Live)	29.00	charges column
+17	119	BRPD/Piedmont	MNOW	2026-08-24	09:44 AM	Money, Power, Politics With	29.00	charges column
+17	54	BRPD/Piedmont	MNOW	2026-08-24	06:58 PM	The Weeknight (Live)	29.00	charges column
+17	49	BRPD/Piedmont	MNOW	2026-08-25	08:58 AM	Money, Power, Politics With	29.00	charges column
+17	119	BRPD/Piedmont	MNOW	2026-08-25	09:43 AM	Money, Power, Politics With	29.00	charges column
+17	54	BRPD/Piedmont	MNOW	2026-08-25	04:58 PM	Deadline: White House (Live)	29.00	charges column
+17	18	BRPD/Piedmont	TBSC	2026-08-11	07:00 PM	MLB Baseball (Live) MLB on	23.00	rate of the order line
+17	261	BRPD/Piedmont	TBSC	2026-08-18	08:51 PM	MLB Baseball (Live) MLB on	23.00	rate of the order line
+17	244	BRPD/Piedmont	TRU	2026-08-11	06:35 PM	MLB Baseball (Live) MLB on	23.00	rate of the order line
+17	255	BRPD/Piedmont	USA	2026-08-09	04:40 PM	NASCAR Cup Series (Live) USA	6.00	rate of the order line
+17	223	BRPD/Piedmont	USA	2026-08-15	06:47 PM	NASCAR Cup Series (Live) USA	6.00	rate of the order line
+17	231	BRPD/Piedmont	USA	2026-08-23	02:11 PM	NASCAR Cup Series (Live)	6.00	charges column
+17	97	BRTL/Talladega	BRVS	2026-08-05	06:50 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	61	BRTL/Talladega	BRVS	2026-08-07	08:38 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	215	BRTL/Talladega	BRVS	2026-08-08	02:42 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	76	BRTL/Talladega	BRVS	2026-08-09	02:41 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	243	BRTL/Talladega	BRVS	2026-08-10	09:02 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	126	BRTL/Talladega	BRVS	2026-08-11	08:22 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	53	BRTL/Talladega	BRVS	2026-08-12	06:50 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	149	BRTL/Talladega	BRVS	2026-08-14	07:53 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	175	BRTL/Talladega	BRVS	2026-08-16	02:48 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	183	BRTL/Talladega	BRVS	2026-08-18	08:09 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	257	BRTL/Talladega	BRVS	2026-08-19	02:40 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	45	BRTL/Talladega	BRVS	2026-08-21	04:06 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	232	BRTL/Talladega	BRVS	2026-08-22	03:10 PM	CT ATLB- MLB 5HR	39.00	charges column
+17	160	BRTL/Talladega	CNN	2026-08-05	06:18 PM	Erin Burnett OutFront (Live)	29.00	charges column
+17	252	BRTL/Talladega	CNN	2026-08-06	11:27 AM	Inside Politics With Dana Bash	22.00	charges column
+17	160	BRTL/Talladega	CNN	2026-08-06	04:47 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+17	252	BRTL/Talladega	CNN	2026-08-07	09:25 AM	The Situation Room (Live)	22.00	charges column
+17	252	BRTL/Talladega	CNN	2026-08-07	09:45 AM	The Situation Room (Live)	22.00	charges column
+17	252	BRTL/Talladega	CNN	2026-08-07	10:59 AM	The Situation Room (Live)	22.00	charges column
+17	252	BRTL/Talladega	CNN	2026-08-07	02:57 PM	CNN News Central (Live)	22.00	charges column
+17	160	BRTL/Talladega	CNN	2026-08-07	06:54 PM	Erin Burnett OutFront (Live)	29.00	charges column
+17	252	BRTL/Talladega	CNN	2026-08-08	09:29 AM	CNN Table for Five	22.00	charges column
+17	252	BRTL/Talladega	CNN	2026-08-08	09:52 AM	CNN Table for Five	22.00	charges column
+18	252	BRTL/Talladega	CNN	2026-08-08	12:30 PM	Smerconish	22.00	charges column
+18	160	BRTL/Talladega	CNN	2026-08-08	05:57 PM	CNN Newsroom	29.00	charges column
+18	252	BRTL/Talladega	CNN	2026-08-09	10:59 AM	Inside Politics With Manu Raju	22.00	charges column
+18	252	BRTL/Talladega	CNN	2026-08-09	01:29 PM	CNN Newsroom With Fredricka	22.00	charges column
+18	160	BRTL/Talladega	CNN	2026-08-09	06:29 PM	CNN Newsroom	29.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-10	09:22 AM	The Situation Room (Live)	22.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-10	02:53 PM	CNN News Central (Live)	22.00	charges column
+18	64	BRTL/Talladega	CNN	2026-08-10	05:42 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-11	02:55 PM	CNN News Central (Live)	22.00	charges column
+18	64	BRTL/Talladega	CNN	2026-08-11	05:45 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-12	12:58 PM	Solar Eclipse (Live)	22.00	charges column
+18	64	BRTL/Talladega	CNN	2026-08-12	04:43 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-13	09:19 AM	The Situation Room (Live)	22.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-13	12:27 PM	CNN News Central (Live)	22.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-13	03:59 PM	The Arena With Kasie Hunt (Live)	22.00	charges column
+18	64	BRTL/Talladega	CNN	2026-08-13	04:46 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-14	09:20 AM	The Situation Room (Live)	22.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-14	12:00 PM	CNN News Central (Live)	22.00	charges column
+18	64	BRTL/Talladega	CNN	2026-08-14	04:25 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-15	10:57 AM	The Amanpour Hour	22.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-15	01:25 PM	CNN Newsroom With Fredricka	22.00	charges column
+18	64	BRTL/Talladega	CNN	2026-08-15	06:59 PM	CNN Newsroom	29.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-16	10:58 AM	Inside Politics With Manu Raju	22.00	charges column
+18	268	BRTL/Talladega	CNN	2026-08-16	02:24 PM	CNN Newsroom With Fredricka	22.00	charges column
+18	64	BRTL/Talladega	CNN	2026-08-16	06:22 PM	CNN Newsroom	29.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-17	02:55 PM	CNN News Central (Live)	22.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-17	03:58 PM	The Arena With Kasie Hunt (Live)	22.00	charges column
+18	3	BRTL/Talladega	CNN	2026-08-17	04:27 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-18	11:59 AM	Inside Politics With Dana Bash	22.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-18	01:24 PM	CNN News Central (Live)	22.00	charges column
+18	3	BRTL/Talladega	CNN	2026-08-18	05:48 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-19	10:49 AM	The Situation Room (Live)	22.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-19	11:26 AM	Inside Politics With Dana Bash	22.00	charges column
+18	3	BRTL/Talladega	CNN	2026-08-19	04:21 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-20	10:59 AM	The Situation Room (Live)	22.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-20	03:59 PM	The Arena With Kasie Hunt (Live)	22.00	charges column
+18	3	BRTL/Talladega	CNN	2026-08-20	06:20 PM	Erin Burnett OutFront (Live)	29.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-21	09:52 AM	The Situation Room (Live)	22.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-21	09:59 AM	The Situation Room (Live)	22.00	charges column
+18	3	BRTL/Talladega	CNN	2026-08-21	04:42 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-22	12:46 PM	Smerconish	22.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-22	01:55 PM	CNN Newsroom With Fredricka	22.00	charges column
+18	3	BRTL/Talladega	CNN	2026-08-22	05:56 PM	CNN Newsroom	29.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-23	12:25 PM	Fareed Zakaria GPS	22.00	charges column
+18	141	BRTL/Talladega	CNN	2026-08-23	02:01 PM	CNN Newsroom With Fredricka	22.00	charges column
+18	3	BRTL/Talladega	CNN	2026-08-23	06:53 PM	CNN Newsroom	29.00	charges column
+18	34	BRTL/Talladega	CNN	2026-08-24	11:14 AM	Inside Politics With Dana Bash	22.00	charges column
+18	34	BRTL/Talladega	CNN	2026-08-24	01:56 PM	CNN News Central (Live)	22.00	charges column
+18	156	BRTL/Talladega	CNN	2026-08-24	06:19 PM	Erin Burnett OutFront (Live)	29.00	charges column
+19	34	BRTL/Talladega	CNN	2026-08-25	09:58 AM	The Situation Room (Live)	22.00	charges column
+19	156	BRTL/Talladega	CNN	2026-08-25	04:23 PM	The Lead With Jake Tapper (Live)	29.00	charges column
+19	147	BRTL/Talladega	FS1	2026-08-07	06:50 PM	ARCA Menards Series (Live)	14.00	charges column
+19	233	BRTL/Talladega	FS1	2026-08-14	08:29 PM	NASCAR Craftsman Truck Series	14.00	rate of the order line
+19	93	BRTL/Talladega	FS1	2026-08-22	12:40 PM	NASCAR Craftsman Truck Series	14.00	charges column
+19	273	BRTL/Talladega	FS1	2026-08-23	01:37 PM	ARCA Menards Series (Live)	14.00	charges column
+19	39	BRTL/Talladega	FXNC	2026-08-05	07:21 AM	FOX and Friends (Live)	64.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-05	01:13 PM	America Reports (Live)	57.00	charges column
+19	71	BRTL/Talladega	FXNC	2026-08-05	04:16 PM	The Five (Live)	76.00	charges column
+19	151	BRTL/Talladega	FXNC	2026-08-05	10:28 PM	Fox News at Night (Live)	76.00	charges column
+19	39	BRTL/Talladega	FXNC	2026-08-06	08:46 AM	America's Newsroom (Live)	64.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-06	09:43 AM	America's Newsroom (Live)	57.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-06	10:18 AM	The Faulkner Focus (Live)	57.00	charges column
+19	71	BRTL/Talladega	FXNC	2026-08-06	06:23 PM	The Ingraham Angle (Live)	76.00	charges column
+19	151	BRTL/Talladega	FXNC	2026-08-06	08:22 PM	Hannity (Live)	76.00	charges column
+19	39	BRTL/Talladega	FXNC	2026-08-07	05:23 AM	FOX and Friends (Live)	64.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-07	09:19 AM	America's Newsroom (Live)	57.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-07	11:14 AM	Outnumbered (Live)	57.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-07	03:14 PM	The Will Cain Show (Live)	57.00	charges column
+19	71	BRTL/Talladega	FXNC	2026-08-07	06:23 PM	The Ingraham Angle (Live)	76.00	charges column
+19	39	BRTL/Talladega	FXNC	2026-08-08	07:24 AM	Fox & Friends Weekend (Live)	64.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-08	01:19 PM	The Journal Editorial Report (Live)	57.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-08	02:18 PM	Fox Report With Jon Scott (Live)	57.00	charges column
+19	71	BRTL/Talladega	FXNC	2026-08-08	04:16 PM	The Big Weekend Show (Live)	76.00	charges column
+19	151	BRTL/Talladega	FXNC	2026-08-08	11:21 PM	Life, Liberty & Levin	76.00	charges column
+19	39	BRTL/Talladega	FXNC	2026-08-09	07:23 AM	Fox & Friends Weekend (Live)	64.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-09	11:12 AM	Fox News Live (Live)	57.00	charges column
+19	256	BRTL/Talladega	FXNC	2026-08-09	02:15 PM	Fox Report With Jon Scott (Live)	57.00	charges column
+19	151	BRTL/Talladega	FXNC	2026-08-09	07:21 PM	Life, Liberty & Levin (Live)	76.00	charges column
+19	249	BRTL/Talladega	FXNC	2026-08-10	05:48 AM	FOX and Friends (Live)	64.00	charges column
+19	74	BRTL/Talladega	FXNC	2026-08-10	11:13 AM	Outnumbered (Live)	57.00	charges column
+19	74	BRTL/Talladega	FXNC	2026-08-10	12:16 PM	America Reports (Live)	57.00	charges column
+19	239	BRTL/Talladega	FXNC	2026-08-10	06:21 PM	The Ingraham Angle (Live)	76.00	charges column
+19	33	BRTL/Talladega	FXNC	2026-08-10	11:18 PM	The Five	76.00	charges column
+19	249	BRTL/Talladega	FXNC	2026-08-11	07:23 AM	FOX and Friends (Live)	64.00	charges column
+19	74	BRTL/Talladega	FXNC	2026-08-11	09:16 AM	America's Newsroom (Live)	57.00	charges column
+19	74	BRTL/Talladega	FXNC	2026-08-11	02:12 PM	The Story With Martha MacCallum	57.00	charges column
+19	239	BRTL/Talladega	FXNC	2026-08-11	06:21 PM	The Ingraham Angle (Live)	76.00	charges column
+19	249	BRTL/Talladega	FXNC	2026-08-12	06:25 AM	FOX and Friends (Live)	64.00	charges column
+19	74	BRTL/Talladega	FXNC	2026-08-12	11:15 AM	Outnumbered (Live)	57.00	charges column
+19	74	BRTL/Talladega	FXNC	2026-08-12	02:17 PM	The Story With Martha MacCallum	57.00	charges column
+19	239	BRTL/Talladega	FXNC	2026-08-12	05:17 PM	Special Report With Bret Baier	76.00	charges column
+19	33	BRTL/Talladega	FXNC	2026-08-12	09:20 PM	Gutfeld	76.00	charges column
+19	249	BRTL/Talladega	FXNC	2026-08-13	05:22 AM	FOX and Friends (Live)	64.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-13	09:42 AM	America's Newsroom (Live)	57.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-13	03:14 PM	The Will Cain Show (Live)	57.00	charges column
+20	239	BRTL/Talladega	FXNC	2026-08-13	04:15 PM	The Five (Live)	76.00	charges column
+20	33	BRTL/Talladega	FXNC	2026-08-13	08:25 PM	Hannity (Live)	76.00	charges column
+20	249	BRTL/Talladega	FXNC	2026-08-14	08:19 AM	America's Newsroom (Live)	64.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-14	01:17 PM	America Reports (Live)	57.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-14	02:14 PM	The Story With Martha MacCallum	57.00	charges column
+20	239	BRTL/Talladega	FXNC	2026-08-14	04:16 PM	The Five (Live)	76.00	charges column
+20	33	BRTL/Talladega	FXNC	2026-08-14	08:21 PM	Hannity (Live)	76.00	charges column
+20	249	BRTL/Talladega	FXNC	2026-08-15	05:50 AM	Fox & Friends Weekend (Live)	64.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-15	12:17 PM	Fox News Live (Live)	57.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-15	03:15 PM	Fox Report With Jon Scott (Live)	57.00	charges column
+20	33	BRTL/Talladega	FXNC	2026-08-15	10:19 PM	Gutfeld	76.00	charges column
+20	249	BRTL/Talladega	FXNC	2026-08-16	07:28 AM	Fox & Friends Weekend (Live)	64.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-16	10:22 AM	The Sunday Briefing (Live)	57.00	charges column
+20	74	BRTL/Talladega	FXNC	2026-08-16	11:13 AM	Fox News Live (Live)	57.00	charges column
+20	150	BRTL/Talladega	FXNC	2026-08-17	05:52 AM	FOX and Friends (Live)	64.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-17	12:15 PM	America Reports (Live)	57.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-17	01:47 PM	America Reports (Live)	57.00	charges column
+20	132	BRTL/Talladega	FXNC	2026-08-17	11:15 PM	The Five	76.00	charges column
+20	150	BRTL/Talladega	FXNC	2026-08-18	07:21 AM	FOX and Friends (Live)	64.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-18	09:16 AM	America's Newsroom (Live)	57.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-18	10:13 AM	The Faulkner Focus (Live)	57.00	charges column
+20	237	BRTL/Talladega	FXNC	2026-08-18	05:16 PM	Special Report With Bret Baier	76.00	charges column
+20	132	BRTL/Talladega	FXNC	2026-08-18	10:27 PM	Fox News at Night (Live)	76.00	charges column
+20	150	BRTL/Talladega	FXNC	2026-08-19	08:17 AM	America's Newsroom (Live)	64.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-19	11:15 AM	Outnumbered (Live)	57.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-19	02:11 PM	The Story With Martha MacCallum	57.00	charges column
+20	237	BRTL/Talladega	FXNC	2026-08-19	06:21 PM	The Ingraham Angle (Live)	76.00	charges column
+20	132	BRTL/Talladega	FXNC	2026-08-19	09:19 PM	Gutfeld	76.00	charges column
+20	150	BRTL/Talladega	FXNC	2026-08-20	05:44 AM	FOX and Friends (Live)	64.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-20	02:44 PM	The Story With Martha MacCallum	57.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-20	03:16 PM	The Will Cain Show (Live)	57.00	charges column
+20	237	BRTL/Talladega	FXNC	2026-08-20	05:16 PM	Special Report With Bret Baier	76.00	charges column
+20	150	BRTL/Talladega	FXNC	2026-08-21	05:48 AM	FOX and Friends (Live)	64.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-21	09:42 AM	America's Newsroom (Live)	57.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-21	01:48 PM	America Reports (Live)	57.00	charges column
+20	237	BRTL/Talladega	FXNC	2026-08-21	04:17 PM	The Five (Live)	76.00	charges column
+20	132	BRTL/Talladega	FXNC	2026-08-21	07:26 PM	Jesse Watters Primetime (Live)	76.00	charges column
+20	283	BRTL/Talladega	FXNC	2026-08-22	05:25 AM	Fox & Friends Weekend (Live)	64.00	charges column
+20	150	BRTL/Talladega	FXNC	2026-08-22	05:49 AM	Fox & Friends Weekend (Live)	64.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-22	09:44 AM	Saturday in America (Live)	57.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-22	12:17 PM	Fox News Live (Live)	57.00	charges column
+20	150	BRTL/Talladega	FXNC	2026-08-23	06:22 AM	Fox & Friends Weekend (Live)	64.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-23	11:20 AM	Fox News Live (Live)	57.00	charges column
+20	174	BRTL/Talladega	FXNC	2026-08-23	03:21 PM	Fox Report With Jon Scott (Live)	57.00	charges column
+20	237	BRTL/Talladega	FXNC	2026-08-23	06:15 PM	The Big Weekend Show (Live)	76.00	charges column
+20	132	BRTL/Talladega	FXNC	2026-08-23	08:17 PM	Sunday Night in America With	76.00	charges column
+20	128	BRTL/Talladega	FXNC	2026-08-24	05:51 AM	FOX and Friends (Live)	64.00	charges column
+20	92	BRTL/Talladega	FXNC	2026-08-24	09:42 AM	America's Newsroom (Live)	57.00	charges column
+21	92	BRTL/Talladega	FXNC	2026-08-24	03:13 PM	The Will Cain Show (Live)	57.00	charges column
+21	128	BRTL/Talladega	FXNC	2026-08-25	08:17 AM	America's Newsroom (Live)	64.00	charges column
+21	92	BRTL/Talladega	FXNC	2026-08-25	11:16 AM	Outnumbered (Live)	57.00	charges column
+21	181	BRTL/Talladega	FXNC	2026-08-25	04:17 PM	The Five (Live)	76.00	charges column
+21	129	BRTL/Talladega	FXNC	2026-08-25	09:21 PM	Gutfeld	76.00	charges column
+21	200	BRTL/Talladega	GOLF	2026-08-06	03:41 PM	PGA Tour Golf (Live) Golf	14.00	rate of the order line
+21	8	BRTL/Talladega	GOLF	2026-08-07	03:55 PM	PGA Tour Golf (Live) Golf	14.00	rate of the order line
+21	130	BRTL/Talladega	GOLF	2026-08-08	12:30 PM	PGA Tour Golf (Live) 2026	14.00	rate of the order line
+21	124	BRTL/Talladega	GOLF	2026-08-09	12:33 PM	PGA Tour Golf (Live) 2026	14.00	rate of the order line
+21	209	BRTL/Talladega	GOLF	2026-08-13	03:59 PM	PGA Tour Golf (Live) LPGA	14.00	rate of the order line
+21	196	BRTL/Talladega	GOLF	2026-08-14	01:52 PM	PGA Tour Golf (Live) LPGA	14.00	rate of the order line
+21	184	BRTL/Talladega	GOLF	2026-08-15	01:39 PM	PGA Tour Golf (Live) LPGA	14.00	rate of the order line
+21	139	BRTL/Talladega	GOLF	2026-08-15	04:22 PM	PGA Tour Golf (Live) LPGA	14.00	rate of the order line
+21	11	BRTL/Talladega	GOLF	2026-08-16	11:10 AM	PGA Tour Golf (Live) LPGA	14.00	rate of the order line
+21	263	BRTL/Talladega	GOLF	2026-08-16	03:36 PM	PGA Tour Golf (Live) LPGA	14.00	rate of the order line
+21	137	BRTL/Talladega	GOLF	2026-08-20	04:22 PM	PGA Tour Golf (Live) LPGA	14.00	rate of the order line
+21	190	BRTL/Talladega	GOLF	2026-08-21	04:16 PM	PGA Tour Golf (Live)	14.00	charges column
+21	163	BRTL/Talladega	GOLF	2026-08-22	01:42 PM	PGA Tour Golf (Live)	14.00	charges column
+21	161	BRTL/Talladega	GOLF	2026-08-22	05:24 PM	PGA Tour Champions Golf (Live)	14.00	charges column
+21	65	BRTL/Talladega	GOLF	2026-08-23	12:38 PM	PGA Tour Golf (Live)	14.00	charges column
+21	246	BRTL/Talladega	GOLF	2026-08-23	04:29 PM	PGA Tour Champions Golf (Live)	14.00	charges column
+21	166	BRTL/Talladega	MNOW	2026-08-05	05:39 AM	Morning Joe (Live)	29.00	charges column
+21	86	BRTL/Talladega	MNOW	2026-08-05	06:20 PM	The Weeknight (Live)	29.00	charges column
+21	166	BRTL/Talladega	MNOW	2026-08-06	08:29 AM	Money, Power, Politics With	29.00	charges column
+21	36	BRTL/Talladega	MNOW	2026-08-06	03:22 PM	Deadline: White House (Live)	22.00	charges column
+21	86	BRTL/Talladega	MNOW	2026-08-06	06:21 PM	The Weeknight (Live)	29.00	charges column
+21	166	BRTL/Talladega	MNOW	2026-08-07	05:45 AM	Morning Joe (Live)	29.00	charges column
+21	36	BRTL/Talladega	MNOW	2026-08-07	10:29 AM	MS NOW Reports (Live)	22.00	charges column
+21	36	BRTL/Talladega	MNOW	2026-08-07	01:36 PM	The Moment With Katy Tur (Live)	22.00	charges column
+21	86	BRTL/Talladega	MNOW	2026-08-07	06:24 PM	The Weeknight (Live)	29.00	charges column
+21	166	BRTL/Talladega	MNOW	2026-08-08	05:15 AM	Morning Joe: Weekend	29.00	charges column
+21	36	BRTL/Talladega	MNOW	2026-08-08	12:24 PM	Alex Witt Reports (Live)	22.00	charges column
+21	86	BRTL/Talladega	MNOW	2026-08-08	04:26 PM	PoliticsNation (Live)	29.00	charges column
+21	166	BRTL/Talladega	MNOW	2026-08-09	08:32 AM	The Weekend (Live)	29.00	charges column
+22	36	BRTL/Talladega	MNOW	2026-08-09	10:59 AM	Connect With Jacob Soboroff	22.00	charges column
+22	86	BRTL/Talladega	MNOW	2026-08-09	06:16 PM	Connect With Jacob Soboroff	29.00	charges column
+22	241	BRTL/Talladega	MNOW	2026-08-10	08:28 AM	Money, Power, Politics With	29.00	charges column
+22	89	BRTL/Talladega	MNOW	2026-08-10	09:42 AM	Money, Power, Politics With	22.00	charges column
+22	123	BRTL/Talladega	MNOW	2026-08-10	04:21 PM	Deadline: White House (Live)	29.00	charges column
+22	89	BRTL/Talladega	MNOW	2026-08-11	04:00 PM	Deadline: White House (Live)	22.00	charges column
+22	123	BRTL/Talladega	MNOW	2026-08-11	05:59 PM	The Beat With Ari Melber (Live)	29.00	charges column
+22	241	BRTL/Talladega	MNOW	2026-08-12	05:56 AM	Morning Joe (Live)	29.00	charges column
+22	89	BRTL/Talladega	MNOW	2026-08-12	01:35 PM	The Moment With Katy Tur (Live)	22.00	charges column
+22	123	BRTL/Talladega	MNOW	2026-08-12	06:20 PM	The Weeknight (Live)	29.00	charges column
+22	241	BRTL/Talladega	MNOW	2026-08-13	05:51 AM	Morning Joe (Live)	29.00	charges column
+22	241	BRTL/Talladega	MNOW	2026-08-13	08:41 AM	Money, Power, Politics With	29.00	charges column
+22	89	BRTL/Talladega	MNOW	2026-08-13	09:58 AM	Money, Power, Politics With	22.00	charges column
+22	123	BRTL/Talladega	MNOW	2026-08-13	04:59 PM	Deadline: White House (Live)	29.00	charges column
+22	241	BRTL/Talladega	MNOW	2026-08-14	05:46 AM	Morning Joe (Live)	29.00	charges column
+22	123	BRTL/Talladega	MNOW	2026-08-14	06:17 PM	The Weeknight (Live)	29.00	charges column
+22	241	BRTL/Talladega	MNOW	2026-08-15	06:17 AM	The Weekend (Live)	29.00	charges column
+22	278	BRTL/Talladega	MNOW	2026-08-15	06:59 AM	The Weekend (Live)	29.00	charges column
+22	89	BRTL/Talladega	MNOW	2026-08-15	12:29 PM	Alex Witt Reports (Live)	22.00	charges column
+22	123	BRTL/Talladega	MNOW	2026-08-15	06:48 PM	The Deep End with Brandy	29.00	charges column
+22	241	BRTL/Talladega	MNOW	2026-08-16	08:00 AM	The Weekend (Live)	29.00	charges column
+22	89	BRTL/Talladega	MNOW	2026-08-16	02:01 PM	Alex Witt Reports (Live)	22.00	charges column
+22	123	BRTL/Talladega	MNOW	2026-08-16	04:59 PM	PoliticsNation (Live)	29.00	charges column
+22	95	BRTL/Talladega	MNOW	2026-08-17	06:59 AM	Morning Joe (Live)	29.00	charges column
+22	203	BRTL/Talladega	MNOW	2026-08-17	11:58 AM	On the Line With Alicia Menendez	22.00	charges column
+22	15	BRTL/Talladega	MNOW	2026-08-17	05:58 PM	The Beat With Ari Melber (Live)	29.00	charges column
+22	95	BRTL/Talladega	MNOW	2026-08-18	06:49 AM	Morning Joe (Live)	29.00	charges column
+22	15	BRTL/Talladega	MNOW	2026-08-18	04:01 PM	Deadline: White House (Live)	29.00	charges column
+22	203	BRTL/Talladega	MNOW	2026-08-19	09:32 AM	Money, Power, Politics With	22.00	charges column
+22	282	BRTL/Talladega	MNOW	2026-08-19	11:26 AM	On the Line With Alicia Menendez	22.00	charges column
+22	15	BRTL/Talladega	MNOW	2026-08-19	05:58 PM	The Beat With Ari Melber (Live)	29.00	charges column
+22	95	BRTL/Talladega	MNOW	2026-08-20	08:59 AM	Money, Power, Politics With	29.00	charges column
+22	203	BRTL/Talladega	MNOW	2026-08-20	01:59 PM	The Moment With Katy Tur (Live)	22.00	charges column
+22	203	BRTL/Talladega	MNOW	2026-08-20	02:59 PM	The Moment With Katy Tur (Live)	22.00	charges column
+22	15	BRTL/Talladega	MNOW	2026-08-20	05:59 PM	The Beat With Ari Melber (Live)	29.00	charges column
+22	95	BRTL/Talladega	MNOW	2026-08-21	06:45 AM	Morning Joe (Live)	29.00	charges column
+22	95	BRTL/Talladega	MNOW	2026-08-21	08:28 AM	Money, Power, Politics With	29.00	charges column
+22	203	BRTL/Talladega	MNOW	2026-08-21	09:59 AM	Money, Power, Politics With	22.00	charges column
+22	15	BRTL/Talladega	MNOW	2026-08-21	04:59 PM	Deadline: White House (Live)	29.00	charges column
+22	95	BRTL/Talladega	MNOW	2026-08-22	06:17 AM	The Weekend (Live)	29.00	charges column
+22	203	BRTL/Talladega	MNOW	2026-08-22	09:17 AM	Connect With Jacob Soboroff	22.00	charges column
+22	282	BRTL/Talladega	MNOW	2026-08-22	11:59 AM	Connect With Jacob Soboroff	22.00	charges column
+22	15	BRTL/Talladega	MNOW	2026-08-22	06:59 PM	To Be Announced	29.00	charges column
+22	95	BRTL/Talladega	MNOW	2026-08-23	06:59 AM	The Weekend (Live)	29.00	charges column
+22	203	BRTL/Talladega	MNOW	2026-08-23	09:23 AM	Connect With Jacob Soboroff	22.00	charges column
+23	282	BRTL/Talladega	MNOW	2026-08-23	03:59 PM	Deadline: White House: Weekend	22.00	charges column
+23	15	BRTL/Talladega	MNOW	2026-08-23	06:16 PM	To Be Announced	29.00	charges column
+23	106	BRTL/Talladega	MNOW	2026-08-24	08:43 AM	Money, Power, Politics With	29.00	charges column
+23	125	BRTL/Talladega	MNOW	2026-08-24	09:44 AM	Money, Power, Politics With	22.00	charges column
+23	228	BRTL/Talladega	MNOW	2026-08-24	04:22 PM	Deadline: White House (Live)	29.00	charges column
+23	106	BRTL/Talladega	MNOW	2026-08-25	05:44 AM	Morning Joe (Live)	29.00	charges column
+23	125	BRTL/Talladega	MNOW	2026-08-25	02:35 PM	The Moment With Katy Tur (Live)	22.00	charges column
+23	228	BRTL/Talladega	MNOW	2026-08-25	06:59 PM	The Weeknight (Live)	29.00	charges column
+23	171	BRTL/Talladega	TBSC	2026-08-11	08:44 PM	MLB Baseball (Live) MLB on	31.00	rate of the order line
+23	94	BRTL/Talladega	TBSC	2026-08-18	08:51 PM	MLB Baseball (Live) MLB on	31.00	rate of the order line
+23	221	BRTL/Talladega	TRU	2026-08-11	07:48 PM	MLB Baseball (Live) MLB on	31.00	rate of the order line
+23	96	BRTL/Talladega	USA	2026-08-09	04:40 PM	NASCAR Cup Series (Live) USA	14.00	rate of the order line
+23	90	BRTL/Talladega	USA	2026-08-23	02:11 PM	NASCAR Cup Series (Live)	14.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-05	12:24 PM	CNN News Central (Live)	30.00	charges column
+23	69	BRAN/Anniston Cable One	CNN	2026-08-05	06:18 PM	Erin Burnett OutFront (Live)	32.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-06	10:27 AM	The Situation Room (Live)	30.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-06	11:57 AM	Inside Politics With Dana Bash	30.00	charges column
+23	69	BRAN/Anniston Cable One	CNN	2026-08-06	06:53 PM	Erin Burnett OutFront (Live)	32.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-07	09:25 AM	The Situation Room (Live)	30.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-07	12:44 PM	CNN News Central (Live)	30.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-07	01:24 PM	CNN News Central (Live)	30.00	charges column
+23	69	BRAN/Anniston Cable One	CNN	2026-08-07	04:26 PM	The Lead With Jake Tapper (Live)	32.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-08	12:30 PM	Smerconish	30.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-08	02:59 PM	CNN Newsroom With Fredricka	30.00	charges column
+23	69	BRAN/Anniston Cable One	CNN	2026-08-08	06:28 PM	CNN Newsroom	32.00	charges column
+23	236	BRAN/Anniston Cable One	CNN	2026-08-09	03:23 PM	CNN Newsroom With Fredricka	30.00	charges column
+23	69	BRAN/Anniston Cable One	CNN	2026-08-09	05:29 PM	CNN Newsroom	32.00	charges column
+23	238	BRAN/Anniston Cable One	CNN	2026-08-10	11:25 AM	Inside Politics With Dana Bash	30.00	charges column
+23	238	BRAN/Anniston Cable One	CNN	2026-08-10	01:25 PM	CNN News Central (Live)	30.00	charges column
+23	116	BRAN/Anniston Cable One	CNN	2026-08-10	06:56 PM	Erin Burnett OutFront (Live)	32.00	charges column
+23	238	BRAN/Anniston Cable One	CNN	2026-08-11	02:24 PM	CNN News Central (Live)	30.00	charges column
+23	116	BRAN/Anniston Cable One	CNN	2026-08-11	06:57 PM	Erin Burnett OutFront (Live)	32.00	charges column
+23	238	BRAN/Anniston Cable One	CNN	2026-08-12	10:59 AM	The Situation Room (Live)	30.00	charges column
+23	238	BRAN/Anniston Cable One	CNN	2026-08-12	12:29 PM	Solar Eclipse (Live)	30.00	charges column
+23	116	BRAN/Anniston Cable One	CNN	2026-08-12	06:21 PM	Erin Burnett OutFront (Live)	32.00	charges column
+23	238	BRAN/Anniston Cable One	CNN	2026-08-13	09:19 AM	The Situation Room (Live)	30.00	charges column
+23	238	BRAN/Anniston Cable One	CNN	2026-08-13	02:27 PM	CNN News Central (Live)	30.00	charges column
+24	238	BRAN/Anniston Cable One	CNN	2026-08-13	02:53 PM	CNN News Central (Live)	30.00	charges column
+24	116	BRAN/Anniston Cable One	CNN	2026-08-13	05:42 PM	The Lead With Jake Tapper (Live)	32.00	charges column
+24	238	BRAN/Anniston Cable One	CNN	2026-08-14	10:36 AM	The Situation Room (Live)	30.00	charges column
+24	238	BRAN/Anniston Cable One	CNN	2026-08-14	03:58 PM	The Arena With Kasie Hunt (Live)	30.00	charges column
+24	116	BRAN/Anniston Cable One	CNN	2026-08-14	06:22 PM	Erin Burnett OutFront (Live)	32.00	charges column
+24	238	BRAN/Anniston Cable One	CNN	2026-08-15	10:26 AM	The Amanpour Hour	30.00	charges column
+24	238	BRAN/Anniston Cable One	CNN	2026-08-15	10:57 AM	The Amanpour Hour	30.00	charges column
+24	116	BRAN/Anniston Cable One	CNN	2026-08-15	05:51 PM	CNN Newsroom	32.00	charges column
+24	238	BRAN/Anniston Cable One	CNN	2026-08-16	09:59 AM	Fareed Zakaria GPS	30.00	charges column
+24	238	BRAN/Anniston Cable One	CNN	2026-08-16	10:58 AM	Inside Politics With Manu Raju	30.00	charges column
+24	116	BRAN/Anniston Cable One	CNN	2026-08-16	05:27 PM	CNN Newsroom	32.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-17	01:59 PM	CNN News Central (Live)	30.00	charges column
+24	264	BRAN/Anniston Cable One	CNN	2026-08-17	06:56 PM	Erin Burnett OutFront (Live)	32.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-18	09:57 AM	The Situation Room (Live)	30.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-18	01:24 PM	CNN News Central (Live)	30.00	charges column
+24	264	BRAN/Anniston Cable One	CNN	2026-08-18	05:23 PM	The Lead With Jake Tapper (Live)	32.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-19	09:31 AM	The Situation Room (Live)	30.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-19	02:23 PM	CNN News Central (Live)	30.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-19	02:56 PM	CNN News Central (Live)	30.00	charges column
+24	264	BRAN/Anniston Cable One	CNN	2026-08-19	05:49 PM	The Lead With Jake Tapper (Live)	32.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-20	10:32 AM	The Situation Room (Live)	30.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-20	11:59 AM	Inside Politics With Dana Bash	30.00	charges column
+24	264	BRAN/Anniston Cable One	CNN	2026-08-20	06:20 PM	Erin Burnett OutFront (Live)	32.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-21	01:57 PM	CNN News Central (Live)	30.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-21	02:55 PM	CNN News Central (Live)	30.00	charges column
+24	264	BRAN/Anniston Cable One	CNN	2026-08-21	06:20 PM	Erin Burnett OutFront (Live)	32.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-22	10:25 AM	The Amanpour Hour	30.00	charges column
+24	264	BRAN/Anniston Cable One	CNN	2026-08-22	05:56 PM	CNN Newsroom	32.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-23	10:29 AM	Inside Politics With Manu Raju	30.00	charges column
+24	37	BRAN/Anniston Cable One	CNN	2026-08-23	03:25 PM	CNN Newsroom With Fredricka	30.00	charges column
+24	264	BRAN/Anniston Cable One	CNN	2026-08-23	04:29 PM	CNN Newsroom	32.00	charges column
+24	107	BRAN/Anniston Cable One	CNN	2026-08-24	11:28 AM	Inside Politics With Dana Bash	30.00	charges column
+24	107	BRAN/Anniston Cable One	CNN	2026-08-24	03:59 PM	The Arena With Kasie Hunt (Live)	30.00	charges column
+24	31	BRAN/Anniston Cable One	CNN	2026-08-24	04:30 PM	The Lead With Jake Tapper (Live)	32.00	charges column
+24	107	BRAN/Anniston Cable One	CNN	2026-08-25	09:35 AM	The Situation Room (Live)	30.00	charges column
+24	31	BRAN/Anniston Cable One	CNN	2026-08-25	06:23 PM	Erin Burnett OutFront (Live)	32.00	charges column
+24	162	BRAN/Anniston Cable One	FS1	2026-08-07	07:51 PM	ARCA Menards Series (Live)	14.00	charges column
+24	235	BRAN/Anniston Cable One	FS1	2026-08-14	07:45 PM	NASCAR Craftsman Truck Series	14.00	rate of the order line
+24	144	BRAN/Anniston Cable One	FS1	2026-08-22	02:12 PM	NASCAR Craftsman Truck Series	14.00	charges column
+24	247	BRAN/Anniston Cable One	FS1	2026-08-23	01:37 PM	ARCA Menards Series (Live)	14.00	charges column
+24	13	BRAN/Anniston Cable One	FXNC	2026-08-05	05:23 AM	FOX and Friends (Live)	92.00	charges column
+24	51	BRAN/Anniston Cable One	FXNC	2026-08-05	02:14 PM	The Story With Martha MacCallum	81.00	charges column
+24	50	BRAN/Anniston Cable One	FXNC	2026-08-05	05:17 PM	Special Report With Bret Baier	94.00	charges column
+24	103	BRAN/Anniston Cable One	FXNC	2026-08-05	11:16 PM	The Five	137.00	charges column
+24	13	BRAN/Anniston Cable One	FXNC	2026-08-06	05:23 AM	FOX and Friends (Live)	92.00	charges column
+24	51	BRAN/Anniston Cable One	FXNC	2026-08-06	11:16 AM	Outnumbered (Live)	81.00	charges column
+25	51	BRAN/Anniston Cable One	FXNC	2026-08-06	02:16 PM	The Story With Martha MacCallum	81.00	charges column
+25	103	BRAN/Anniston Cable One	FXNC	2026-08-06	10:28 PM	Fox News at Night (Live)	137.00	charges column
+25	13	BRAN/Anniston Cable One	FXNC	2026-08-07	05:49 AM	FOX and Friends (Live)	92.00	charges column
+25	51	BRAN/Anniston Cable One	FXNC	2026-08-07	09:19 AM	America's Newsroom (Live)	81.00	charges column
+25	51	BRAN/Anniston Cable One	FXNC	2026-08-07	10:17 AM	The Faulkner Focus (Live)	81.00	charges column
+25	51	BRAN/Anniston Cable One	FXNC	2026-08-07	12:15 PM	America Reports (Live)	81.00	charges column
+25	50	BRAN/Anniston Cable One	FXNC	2026-08-07	05:17 PM	Special Report With Bret Baier	94.00	charges column
+25	103	BRAN/Anniston Cable One	FXNC	2026-08-07	08:20 PM	Hannity (Live)	137.00	charges column
+25	13	BRAN/Anniston Cable One	FXNC	2026-08-08	05:50 AM	Fox & Friends Weekend (Live)	92.00	charges column
+25	51	BRAN/Anniston Cable One	FXNC	2026-08-08	09:50 AM	Saturday in America (Live)	81.00	charges column
+25	51	BRAN/Anniston Cable One	FXNC	2026-08-08	03:16 PM	Fox Report With Jon Scott (Live)	81.00	charges column
+25	50	BRAN/Anniston Cable One	FXNC	2026-08-08	05:17 PM	The Big Weekend Show (Live)	94.00	charges column
+25	103	BRAN/Anniston Cable One	FXNC	2026-08-08	10:19 PM	Gutfeld	137.00	charges column
+25	13	BRAN/Anniston Cable One	FXNC	2026-08-09	05:23 AM	Fox & Friends Weekend (Live)	92.00	charges column
+25	51	BRAN/Anniston Cable One	FXNC	2026-08-09	10:22 AM	The Sunday Briefing (Live)	81.00	charges column
+25	50	BRAN/Anniston Cable One	FXNC	2026-08-09	04:19 PM	The Big Weekend Show (Live)	94.00	charges column
+25	134	BRAN/Anniston Cable One	FXNC	2026-08-10	05:48 AM	FOX and Friends (Live)	92.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-10	09:42 AM	America's Newsroom (Live)	81.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-10	03:18 PM	The Will Cain Show (Live)	81.00	charges column
+25	153	BRAN/Anniston Cable One	FXNC	2026-08-10	06:21 PM	The Ingraham Angle (Live)	94.00	charges column
+25	26	BRAN/Anniston Cable One	FXNC	2026-08-10	11:17 PM	The Five	137.00	charges column
+25	134	BRAN/Anniston Cable One	FXNC	2026-08-11	05:51 AM	FOX and Friends (Live)	92.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-11	10:17 AM	The Faulkner Focus (Live)	81.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-11	12:16 PM	America Reports (Live)	81.00	charges column
+25	153	BRAN/Anniston Cable One	FXNC	2026-08-11	06:20 PM	The Ingraham Angle (Live)	94.00	charges column
+25	26	BRAN/Anniston Cable One	FXNC	2026-08-11	11:16 PM	The Five	137.00	charges column
+25	134	BRAN/Anniston Cable One	FXNC	2026-08-12	05:49 AM	FOX and Friends (Live)	92.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-12	12:51 PM	America Reports (Live)	81.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-12	01:18 PM	America Reports (Live)	81.00	charges column
+25	26	BRAN/Anniston Cable One	FXNC	2026-08-12	10:26 PM	Fox News at Night (Live)	137.00	charges column
+25	134	BRAN/Anniston Cable One	FXNC	2026-08-13	05:49 AM	FOX and Friends (Live)	92.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-13	11:15 AM	Outnumbered (Live)	81.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-13	12:17 PM	America Reports (Live)	81.00	charges column
+25	153	BRAN/Anniston Cable One	FXNC	2026-08-13	05:18 PM	Special Report With Bret Baier	94.00	charges column
+25	26	BRAN/Anniston Cable One	FXNC	2026-08-13	08:24 PM	Hannity (Live)	137.00	charges column
+25	134	BRAN/Anniston Cable One	FXNC	2026-08-14	05:49 AM	FOX and Friends (Live)	92.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-14	02:13 PM	The Story With Martha MacCallum	81.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-14	03:43 PM	The Will Cain Show (Live)	81.00	charges column
+25	153	BRAN/Anniston Cable One	FXNC	2026-08-14	05:17 PM	Special Report With Bret Baier	94.00	charges column
+25	134	BRAN/Anniston Cable One	FXNC	2026-08-15	06:26 AM	Fox & Friends Weekend (Live)	92.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-15	09:14 AM	Saturday in America (Live)	81.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-15	01:18 PM	The Journal Editorial Report (Live)	81.00	charges column
+25	134	BRAN/Anniston Cable One	FXNC	2026-08-16	05:27 AM	Fox & Friends Weekend (Live)	92.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-16	10:21 AM	The Sunday Briefing (Live)	81.00	charges column
+25	212	BRAN/Anniston Cable One	FXNC	2026-08-16	02:19 PM	Fox Report With Jon Scott (Live)	81.00	charges column
+25	153	BRAN/Anniston Cable One	FXNC	2026-08-16	04:19 PM	The Big Weekend Show (Live)	94.00	charges column
+25	26	BRAN/Anniston Cable One	FXNC	2026-08-16	09:22 PM	One Nation With Brian Kilmeade	137.00	charges column
+25	279	BRAN/Anniston Cable One	FXNC	2026-08-16	11:12 PM	Sunday Night in America With	137.00	charges column
+26	35	BRAN/Anniston Cable One	FXNC	2026-08-17	05:52 AM	FOX and Friends (Live)	92.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-17	09:42 AM	America's Newsroom (Live)	81.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-17	11:16 AM	Outnumbered (Live)	81.00	charges column
+26	46	BRAN/Anniston Cable One	FXNC	2026-08-17	06:17 PM	The Ingraham Angle (Live)	94.00	charges column
+26	35	BRAN/Anniston Cable One	FXNC	2026-08-18	05:49 AM	FOX and Friends (Live)	92.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-18	10:13 AM	The Faulkner Focus (Live)	81.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-18	03:17 PM	The Will Cain Show (Live)	81.00	charges column
+26	46	BRAN/Anniston Cable One	FXNC	2026-08-18	06:25 PM	The Ingraham Angle (Live)	94.00	charges column
+26	217	BRAN/Anniston Cable One	FXNC	2026-08-18	11:15 PM	The Five	137.00	charges column
+26	35	BRAN/Anniston Cable One	FXNC	2026-08-19	05:50 AM	FOX and Friends (Live)	92.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-19	01:13 PM	America Reports (Live)	81.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-19	02:10 PM	The Story With Martha MacCallum	81.00	charges column
+26	46	BRAN/Anniston Cable One	FXNC	2026-08-19	04:13 PM	The Five (Live)	94.00	charges column
+26	217	BRAN/Anniston Cable One	FXNC	2026-08-19	08:23 PM	Hannity (Live)	137.00	charges column
+26	35	BRAN/Anniston Cable One	FXNC	2026-08-20	05:44 AM	FOX and Friends (Live)	92.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-20	11:14 AM	Outnumbered (Live)	81.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-20	01:14 PM	America Reports (Live)	81.00	charges column
+26	217	BRAN/Anniston Cable One	FXNC	2026-08-20	09:19 PM	Gutfeld	137.00	charges column
+26	35	BRAN/Anniston Cable One	FXNC	2026-08-21	05:48 AM	FOX and Friends (Live)	92.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-21	12:52 PM	America Reports (Live)	81.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-21	02:12 PM	The Story With Martha MacCallum	81.00	charges column
+26	217	BRAN/Anniston Cable One	FXNC	2026-08-21	11:16 PM	The Five	137.00	charges column
+26	35	BRAN/Anniston Cable One	FXNC	2026-08-22	05:49 AM	Fox & Friends Weekend (Live)	92.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-22	09:14 AM	Saturday in America (Live)	81.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-22	10:12 AM	Saturday in America (Live)	81.00	charges column
+26	46	BRAN/Anniston Cable One	FXNC	2026-08-22	04:52 PM	The Big Weekend Show (Live)	94.00	charges column
+26	217	BRAN/Anniston Cable One	FXNC	2026-08-22	09:21 PM	FOX News Saturday Night With	137.00	charges column
+26	35	BRAN/Anniston Cable One	FXNC	2026-08-23	05:25 AM	Fox & Friends Weekend (Live)	92.00	charges column
+26	284	BRAN/Anniston Cable One	FXNC	2026-08-23	05:48 AM	Fox & Friends Weekend (Live)	92.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-23	09:22 AM	Sunday Morning Futures With	81.00	charges column
+26	270	BRAN/Anniston Cable One	FXNC	2026-08-23	12:13 PM	Fox News Live (Live)	81.00	charges column
+26	145	BRAN/Anniston Cable One	FXNC	2026-08-24	06:23 AM	FOX and Friends (Live)	92.00	charges column
+26	177	BRAN/Anniston Cable One	FXNC	2026-08-24	10:15 AM	The Faulkner Focus (Live)	81.00	charges column
+26	250	BRAN/Anniston Cable One	FXNC	2026-08-24	10:29 PM	Fox News at Night (Live)	137.00	charges column
+26	145	BRAN/Anniston Cable One	FXNC	2026-08-25	05:22 AM	FOX and Friends (Live)	92.00	charges column
+26	177	BRAN/Anniston Cable One	FXNC	2026-08-25	12:14 PM	America Reports (Live)	81.00	charges column
+26	105	BRAN/Anniston Cable One	FXNC	2026-08-25	06:22 PM	The Ingraham Angle (Live)	94.00	charges column
+26	121	BRAN/Anniston Cable One	GOLF	2026-08-06	03:00 PM	PGA Tour Golf (Live) Golf	39.00	rate of the order line
+26	84	BRAN/Anniston Cable One	GOLF	2026-08-07	04:43 PM	PGA Tour Golf (Live) Golf	39.00	rate of the order line
+26	197	BRAN/Anniston Cable One	GOLF	2026-08-08	12:30 PM	PGA Tour Golf (Live) 2026	39.00	rate of the order line
+26	213	BRAN/Anniston Cable One	GOLF	2026-08-09	01:41 PM	PGA Tour Golf (Live) 2026	39.00	rate of the order line
+26	178	BRAN/Anniston Cable One	GOLF	2026-08-13	04:45 PM	PGA Tour Golf (Live) LPGA	39.00	rate of the order line
+27	142	BRAN/Anniston Cable One	GOLF	2026-08-14	02:51 PM	PGA Tour Golf (Live) LPGA	39.00	rate of the order line
+27	23	BRAN/Anniston Cable One	GOLF	2026-08-15	01:39 PM	PGA Tour Golf (Live) LPGA	39.00	rate of the order line
+27	115	BRAN/Anniston Cable One	GOLF	2026-08-16	11:10 AM	PGA Tour Golf (Live) LPGA	39.00	rate of the order line
+27	138	BRAN/Anniston Cable One	GOLF	2026-08-16	02:47 PM	PGA Tour Golf (Live) LPGA	39.00	rate of the order line
+27	110	BRAN/Anniston Cable One	GOLF	2026-08-20	05:45 PM	PGA Tour Golf (Live) LPGA	39.00	rate of the order line
+27	265	BRAN/Anniston Cable One	GOLF	2026-08-21	03:11 PM	PGA Tour Golf (Live)	39.00	charges column
+27	60	BRAN/Anniston Cable One	GOLF	2026-08-22	01:42 PM	PGA Tour Golf (Live)	39.00	charges column
+27	22	BRAN/Anniston Cable One	GOLF	2026-08-22	05:45 PM	PGA Tour Champions Golf (Live)	39.00	charges column
+27	274	BRAN/Anniston Cable One	GOLF	2026-08-23	11:15 AM	PGA Tour Golf (Live)	39.00	charges column
+27	158	BRAN/Anniston Cable One	GOLF	2026-08-23	05:39 PM	PGA Tour Champions Golf (Live)	39.00	charges column
+27	216	BRAN/Anniston Cable One	MNOW	2026-08-05	05:39 AM	Morning Joe (Live)	30.00	charges column
+27	82	BRAN/Anniston Cable One	MNOW	2026-08-05	10:35 AM	MS NOW Reports (Live)	30.00	charges column
+27	52	BRAN/Anniston Cable One	MNOW	2026-08-05	06:20 PM	The Weeknight (Live)	32.00	charges column
+27	216	BRAN/Anniston Cable One	MNOW	2026-08-06	05:36 AM	Morning Joe (Live)	30.00	charges column
+27	82	BRAN/Anniston Cable One	MNOW	2026-08-06	10:27 AM	MS NOW Reports (Live)	30.00	charges column
+27	52	BRAN/Anniston Cable One	MNOW	2026-08-06	06:20 PM	The Weeknight (Live)	32.00	charges column
+27	216	BRAN/Anniston Cable One	MNOW	2026-08-07	08:44 AM	Money, Power, Politics With	30.00	charges column
+27	82	BRAN/Anniston Cable One	MNOW	2026-08-07	01:59 PM	The Moment With Katy Tur (Live)	30.00	charges column
+27	52	BRAN/Anniston Cable One	MNOW	2026-08-07	06:58 PM	The Weeknight (Live)	32.00	charges column
+27	216	BRAN/Anniston Cable One	MNOW	2026-08-08	07:59 AM	The Weekend (Live)	30.00	charges column
+27	82	BRAN/Anniston Cable One	MNOW	2026-08-08	01:58 PM	Alex Witt Reports (Live)	30.00	charges column
+27	52	BRAN/Anniston Cable One	MNOW	2026-08-08	05:58 PM	The Weekend	32.00	charges column
+27	216	BRAN/Anniston Cable One	MNOW	2026-08-09	07:14 AM	The Weekend (Live)	30.00	charges column
+27	82	BRAN/Anniston Cable One	MNOW	2026-08-09	09:58 AM	Connect With Jacob Soboroff	30.00	charges column
+27	52	BRAN/Anniston Cable One	MNOW	2026-08-09	06:16 PM	Connect With Jacob Soboroff	32.00	charges column
+27	28	BRAN/Anniston Cable One	MNOW	2026-08-10	09:42 AM	Money, Power, Politics With	30.00	charges column
+27	205	BRAN/Anniston Cable One	MNOW	2026-08-10	04:59 PM	Deadline: White House (Live)	32.00	charges column
+27	117	BRAN/Anniston Cable One	MNOW	2026-08-11	05:49 AM	Morning Joe (Live)	30.00	charges column
+27	28	BRAN/Anniston Cable One	MNOW	2026-08-11	11:59 AM	On the Line With Alicia Menendez	30.00	charges column
+27	205	BRAN/Anniston Cable One	MNOW	2026-08-11	05:27 PM	The Beat With Ari Melber (Live)	32.00	charges column
+27	117	BRAN/Anniston Cable One	MNOW	2026-08-12	05:39 AM	Morning Joe (Live)	30.00	charges column
+27	117	BRAN/Anniston Cable One	MNOW	2026-08-12	07:58 AM	Morning Joe (Live)	30.00	charges column
+27	28	BRAN/Anniston Cable One	MNOW	2026-08-12	02:01 PM	The Moment With Katy Tur (Live)	30.00	charges column
+27	205	BRAN/Anniston Cable One	MNOW	2026-08-12	06:20 PM	The Weeknight (Live)	32.00	charges column
+27	117	BRAN/Anniston Cable One	MNOW	2026-08-13	08:41 AM	Money, Power, Politics With	30.00	charges column
+27	205	BRAN/Anniston Cable One	MNOW	2026-08-13	04:59 PM	Deadline: White House (Live)	32.00	charges column
+27	117	BRAN/Anniston Cable One	MNOW	2026-08-14	07:29 AM	Morning Joe (Live)	30.00	charges column
+27	28	BRAN/Anniston Cable One	MNOW	2026-08-14	12:30 PM	On the Line With Alicia Menendez	30.00	charges column
+27	205	BRAN/Anniston Cable One	MNOW	2026-08-14	06:17 PM	The Weeknight (Live)	32.00	charges column
+28	28	BRAN/Anniston Cable One	MNOW	2026-08-15	09:20 AM	Connect With Jacob Soboroff	30.00	charges column
+28	28	BRAN/Anniston Cable One	MNOW	2026-08-15	10:17 AM	Connect With Jacob Soboroff	30.00	charges column
+28	205	BRAN/Anniston Cable One	MNOW	2026-08-15	05:15 PM	The Beat: Weekend	32.00	charges column
+28	117	BRAN/Anniston Cable One	MNOW	2026-08-16	08:15 AM	The Weekend (Live)	30.00	charges column
+28	205	BRAN/Anniston Cable One	MNOW	2026-08-16	04:59 PM	PoliticsNation (Live)	32.00	charges column
+28	58	BRAN/Anniston Cable One	MNOW	2026-08-17	06:09 AM	Morning Joe (Live)	30.00	charges column
+28	187	BRAN/Anniston Cable One	MNOW	2026-08-17	11:27 AM	On the Line With Alicia Menendez	30.00	charges column
+28	165	BRAN/Anniston Cable One	MNOW	2026-08-17	05:25 PM	The Beat With Ari Melber (Live)	32.00	charges column
+28	58	BRAN/Anniston Cable One	MNOW	2026-08-18	07:42 AM	Morning Joe (Live)	30.00	charges column
+28	187	BRAN/Anniston Cable One	MNOW	2026-08-18	02:58 PM	The Moment With Katy Tur (Live)	30.00	charges column
+28	165	BRAN/Anniston Cable One	MNOW	2026-08-18	05:59 PM	The Beat With Ari Melber (Live)	32.00	charges column
+28	58	BRAN/Anniston Cable One	MNOW	2026-08-19	07:16 AM	Morning Joe (Live)	30.00	charges column
+28	187	BRAN/Anniston Cable One	MNOW	2026-08-19	01:32 PM	The Moment With Katy Tur (Live)	30.00	charges column
+28	165	BRAN/Anniston Cable One	MNOW	2026-08-19	06:58 PM	The Weeknight (Live)	32.00	charges column
+28	58	BRAN/Anniston Cable One	MNOW	2026-08-20	08:27 AM	Money, Power, Politics With	30.00	charges column
+28	187	BRAN/Anniston Cable One	MNOW	2026-08-20	12:30 PM	On the Line With Alicia Menendez	30.00	charges column
+28	165	BRAN/Anniston Cable One	MNOW	2026-08-20	06:57 PM	The Weeknight (Live)	32.00	charges column
+28	58	BRAN/Anniston Cable One	MNOW	2026-08-21	07:20 AM	Morning Joe (Live)	30.00	charges column
+28	187	BRAN/Anniston Cable One	MNOW	2026-08-21	09:28 AM	Money, Power, Politics With	30.00	charges column
+28	165	BRAN/Anniston Cable One	MNOW	2026-08-21	04:22 PM	Deadline: White House (Live)	32.00	charges column
+28	58	BRAN/Anniston Cable One	MNOW	2026-08-22	06:17 AM	The Weekend (Live)	30.00	charges column
+28	187	BRAN/Anniston Cable One	MNOW	2026-08-22	10:58 AM	Connect With Jacob Soboroff	30.00	charges column
+28	165	BRAN/Anniston Cable One	MNOW	2026-08-22	05:59 PM	To Be Announced	32.00	charges column
+28	58	BRAN/Anniston Cable One	MNOW	2026-08-23	07:58 AM	The Weekend (Live)	30.00	charges column
+28	187	BRAN/Anniston Cable One	MNOW	2026-08-23	10:16 AM	Connect With Jacob Soboroff	30.00	charges column
+28	165	BRAN/Anniston Cable One	MNOW	2026-08-23	05:58 PM	To Be Announced	32.00	charges column
+28	42	BRAN/Anniston Cable One	MNOW	2026-08-24	05:40 AM	Morning Joe (Live)	30.00	charges column
+28	248	BRAN/Anniston Cable One	MNOW	2026-08-24	11:58 AM	On the Line With Alicia Menendez	30.00	charges column
+28	176	BRAN/Anniston Cable One	MNOW	2026-08-24	04:58 PM	Deadline: White House (Live)	32.00	charges column
+28	42	BRAN/Anniston Cable One	MNOW	2026-08-25	08:41 AM	Money, Power, Politics With	30.00	charges column
+28	248	BRAN/Anniston Cable One	MNOW	2026-08-25	03:59 PM	Deadline: White House (Live)	30.00	charges column
+28	176	BRAN/Anniston Cable One	MNOW	2026-08-25	06:19 PM	The Weeknight (Live)	32.00	charges column
+28	44	BRAN/Anniston Cable One	TBSC	2026-08-11	07:00 PM	MLB Baseball (Live) MLB on	30.00	rate of the order line
+28	62	BRAN/Anniston Cable One	TBSC	2026-08-18	06:55 PM	MLB on TBS: Leadoff (Live)	30.00	charges column
+28	234	BRAN/Anniston Cable One	USA	2026-08-15	06:47 PM	NASCAR Cup Series (Live) USA	19.00	rate of the order line
+28	170	BRAN/Anniston Cable One	USA	2026-08-23	03:02 PM	NASCAR Cup Series (Live)	19.00	charges column
+28	122	BRGD/Gadsden Comcast	CNN	2026-08-05	11:28 AM	Inside Politics With Dana Bash	29.00	charges column
+28	267	BRGD/Gadsden Comcast	CNN	2026-08-05	06:18 PM	Erin Burnett OutFront (Live)	30.00	charges column
+28	122	BRGD/Gadsden Comcast	CNN	2026-08-06	10:57 AM	The Situation Room (Live)	29.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-06	12:26 PM	CNN News Central (Live)	29.00	charges column
+29	267	BRGD/Gadsden Comcast	CNN	2026-08-06	06:53 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-07	09:26 AM	The Situation Room (Live)	29.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-07	01:54 PM	CNN News Central (Live)	29.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-07	03:20 PM	The Arena With Kasie Hunt (Live)	29.00	charges column
+29	267	BRGD/Gadsden Comcast	CNN	2026-08-07	04:27 PM	The Lead With Jake Tapper (Live)	30.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-08	11:59 AM	The Arena: Saturday	29.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-08	12:52 PM	Smerconish	29.00	charges column
+29	267	BRGD/Gadsden Comcast	CNN	2026-08-08	05:57 PM	CNN Newsroom	30.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-09	09:28 AM	Fareed Zakaria GPS	29.00	charges column
+29	122	BRGD/Gadsden Comcast	CNN	2026-08-09	03:58 PM	CNN Newsroom With Fredricka	29.00	charges column
+29	267	BRGD/Gadsden Comcast	CNN	2026-08-09	06:30 PM	CNN Newsroom	30.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-10	09:42 AM	The Situation Room (Live)	29.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-10	02:53 PM	CNN News Central (Live)	29.00	charges column
+29	136	BRGD/Gadsden Comcast	CNN	2026-08-10	06:56 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-11	02:24 PM	CNN News Central (Live)	29.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-11	02:56 PM	CNN News Central (Live)	29.00	charges column
+29	136	BRGD/Gadsden Comcast	CNN	2026-08-11	06:19 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-12	02:28 PM	CNN News Central (Live)	29.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-12	02:58 PM	CNN News Central (Live)	29.00	charges column
+29	136	BRGD/Gadsden Comcast	CNN	2026-08-12	06:22 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-13	12:00 PM	CNN News Central (Live)	29.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-13	12:27 PM	CNN News Central (Live)	29.00	charges column
+29	136	BRGD/Gadsden Comcast	CNN	2026-08-13	06:19 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-14	09:59 AM	The Situation Room (Live)	29.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-14	01:25 PM	CNN News Central (Live)	29.00	charges column
+29	136	BRGD/Gadsden Comcast	CNN	2026-08-14	06:56 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-15	10:57 AM	The Amanpour Hour	29.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-15	12:53 PM	Smerconish	29.00	charges column
+29	136	BRGD/Gadsden Comcast	CNN	2026-08-15	05:51 PM	CNN Newsroom	30.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-16	10:59 AM	Inside Politics With Manu Raju	29.00	charges column
+29	219	BRGD/Gadsden Comcast	CNN	2026-08-16	12:59 PM	Fareed Zakaria GPS	29.00	charges column
+29	136	BRGD/Gadsden Comcast	CNN	2026-08-16	06:22 PM	CNN Newsroom	30.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-17	10:01 AM	The Situation Room (Live)	29.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-17	03:59 PM	The Arena With Kasie Hunt (Live)	29.00	charges column
+29	57	BRGD/Gadsden Comcast	CNN	2026-08-17	06:57 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-18	11:59 AM	Inside Politics With Dana Bash	29.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-18	12:43 PM	CNN News Central (Live)	29.00	charges column
+29	57	BRGD/Gadsden Comcast	CNN	2026-08-18	06:20 PM	Election Night in America (Live)	30.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-19	10:01 AM	The Situation Room (Live)	29.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-19	02:56 PM	CNN News Central (Live)	29.00	charges column
+29	57	BRGD/Gadsden Comcast	CNN	2026-08-19	06:19 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-20	12:00 PM	CNN News Central (Live)	29.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-20	03:59 PM	The Arena With Kasie Hunt (Live)	29.00	charges column
+29	57	BRGD/Gadsden Comcast	CNN	2026-08-20	06:20 PM	Erin Burnett OutFront (Live)	30.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-21	10:28 AM	The Situation Room (Live)	29.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-21	01:57 PM	CNN News Central (Live)	29.00	charges column
+29	57	BRGD/Gadsden Comcast	CNN	2026-08-21	05:40 PM	The Lead With Jake Tapper (Live)	30.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-22	09:59 AM	CNN Table for Five	29.00	charges column
+29	4	BRGD/Gadsden Comcast	CNN	2026-08-22	12:46 PM	Smerconish	29.00	charges column
+29	57	BRGD/Gadsden Comcast	CNN	2026-08-22	05:57 PM	CNN Newsroom	30.00	charges column
+30	4	BRGD/Gadsden Comcast	CNN	2026-08-23	02:46 PM	CNN Newsroom With Fredricka	29.00	charges column
+30	57	BRGD/Gadsden Comcast	CNN	2026-08-23	04:29 PM	CNN Newsroom	30.00	charges column
+30	59	BRGD/Gadsden Comcast	CNN	2026-08-24	11:28 AM	Inside Politics With Dana Bash	29.00	charges column
+30	59	BRGD/Gadsden Comcast	CNN	2026-08-24	01:24 PM	CNN News Central (Live)	29.00	charges column
+30	155	BRGD/Gadsden Comcast	CNN	2026-08-24	04:59 PM	The Lead With Jake Tapper (Live)	30.00	charges column
+30	59	BRGD/Gadsden Comcast	CNN	2026-08-25	10:59 AM	The Situation Room (Live)	29.00	charges column
+30	155	BRGD/Gadsden Comcast	CNN	2026-08-25	06:56 PM	Erin Burnett OutFront (Live)	30.00	charges column
+30	222	BRGD/Gadsden Comcast	FS1	2026-08-07	06:51 PM	ARCA Menards Series (Live)	14.00	charges column
+30	164	BRGD/Gadsden Comcast	FS1	2026-08-14	06:58 PM	NASCAR Craftsman Truck Series	14.00	rate of the order line
+30	114	BRGD/Gadsden Comcast	FS1	2026-08-22	01:35 PM	NASCAR Craftsman Truck Series	14.00	charges column
+30	98	BRGD/Gadsden Comcast	FS1	2026-08-23	01:37 PM	ARCA Menards Series (Live)	14.00	charges column
+30	40	BRGD/Gadsden Comcast	FXNC	2026-08-05	05:50 AM	FOX and Friends (Live)	87.00	charges column
+30	143	BRGD/Gadsden Comcast	FXNC	2026-08-05	11:17 PM	The Five	105.00	charges column
+30	40	BRGD/Gadsden Comcast	FXNC	2026-08-06	05:50 AM	FOX and Friends (Live)	87.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-06	11:17 AM	Outnumbered (Live)	76.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-06	12:14 PM	America Reports (Live)	76.00	charges column
+30	192	BRGD/Gadsden Comcast	FXNC	2026-08-06	06:23 PM	The Ingraham Angle (Live)	76.00	charges column
+30	143	BRGD/Gadsden Comcast	FXNC	2026-08-06	11:14 PM	The Five	105.00	charges column
+30	40	BRGD/Gadsden Comcast	FXNC	2026-08-07	07:21 AM	FOX and Friends (Live)	87.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-07	09:19 AM	America's Newsroom (Live)	76.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-07	09:44 AM	America's Newsroom (Live)	76.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-07	11:14 AM	Outnumbered (Live)	76.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-07	03:15 PM	The Will Cain Show (Live)	76.00	charges column
+30	192	BRGD/Gadsden Comcast	FXNC	2026-08-07	05:18 PM	Special Report With Bret Baier	76.00	charges column
+30	143	BRGD/Gadsden Comcast	FXNC	2026-08-07	09:20 PM	Gutfeld	105.00	charges column
+30	40	BRGD/Gadsden Comcast	FXNC	2026-08-08	06:26 AM	Fox & Friends Weekend (Live)	87.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-08	02:18 PM	Fox Report With Jon Scott (Live)	76.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-08	03:17 PM	Fox Report With Jon Scott (Live)	76.00	charges column
+30	192	BRGD/Gadsden Comcast	FXNC	2026-08-08	04:17 PM	The Big Weekend Show (Live)	76.00	charges column
+30	143	BRGD/Gadsden Comcast	FXNC	2026-08-08	09:21 PM	FOX News Saturday Night With	105.00	charges column
+30	40	BRGD/Gadsden Comcast	FXNC	2026-08-09	08:27 AM	Fox & Friends Weekend (Live)	87.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-09	09:24 AM	Sunday Morning Futures With	76.00	charges column
+30	262	BRGD/Gadsden Comcast	FXNC	2026-08-09	10:23 AM	The Sunday Briefing (Live)	76.00	charges column
+30	192	BRGD/Gadsden Comcast	FXNC	2026-08-09	05:19 PM	The Big Weekend Show (Live)	76.00	charges column
+30	66	BRGD/Gadsden Comcast	FXNC	2026-08-10	05:48 AM	FOX and Friends (Live)	87.00	charges column
+30	204	BRGD/Gadsden Comcast	FXNC	2026-08-10	09:17 AM	America's Newsroom (Live)	76.00	charges column
+30	204	BRGD/Gadsden Comcast	FXNC	2026-08-10	11:14 AM	Outnumbered (Live)	76.00	charges column
+30	254	BRGD/Gadsden Comcast	FXNC	2026-08-10	06:22 PM	The Ingraham Angle (Live)	76.00	charges column
+30	157	BRGD/Gadsden Comcast	FXNC	2026-08-10	09:21 PM	Gutfeld	105.00	charges column
+30	66	BRGD/Gadsden Comcast	FXNC	2026-08-11	07:23 AM	FOX and Friends (Live)	87.00	charges column
+30	204	BRGD/Gadsden Comcast	FXNC	2026-08-11	10:18 AM	The Faulkner Focus (Live)	76.00	charges column
+30	204	BRGD/Gadsden Comcast	FXNC	2026-08-11	11:16 AM	Outnumbered (Live)	76.00	charges column
+30	157	BRGD/Gadsden Comcast	FXNC	2026-08-11	10:28 PM	Fox News at Night (Live)	105.00	charges column
+31	66	BRGD/Gadsden Comcast	FXNC	2026-08-12	06:25 AM	FOX and Friends (Live)	87.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-12	09:39 AM	America's Newsroom (Live)	76.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-12	03:15 PM	The Will Cain Show (Live)	76.00	charges column
+31	254	BRGD/Gadsden Comcast	FXNC	2026-08-12	06:19 PM	The Ingraham Angle (Live)	76.00	charges column
+31	157	BRGD/Gadsden Comcast	FXNC	2026-08-12	11:14 PM	The Five	105.00	charges column
+31	66	BRGD/Gadsden Comcast	FXNC	2026-08-13	05:22 AM	FOX and Friends (Live)	87.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-13	11:16 AM	Outnumbered (Live)	76.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-13	12:18 PM	America Reports (Live)	76.00	charges column
+31	254	BRGD/Gadsden Comcast	FXNC	2026-08-13	05:19 PM	Special Report With Bret Baier	76.00	charges column
+31	157	BRGD/Gadsden Comcast	FXNC	2026-08-13	11:15 PM	The Five	105.00	charges column
+31	66	BRGD/Gadsden Comcast	FXNC	2026-08-14	05:50 AM	FOX and Friends (Live)	87.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-14	01:17 PM	America Reports (Live)	76.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-14	02:14 PM	The Story With Martha MacCallum	76.00	charges column
+31	254	BRGD/Gadsden Comcast	FXNC	2026-08-14	05:18 PM	Special Report With Bret Baier	76.00	charges column
+31	66	BRGD/Gadsden Comcast	FXNC	2026-08-15	08:23 AM	Fox & Friends Weekend (Live)	87.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-15	01:19 PM	The Journal Editorial Report (Live)	76.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-15	03:15 PM	Fox Report With Jon Scott (Live)	76.00	charges column
+31	66	BRGD/Gadsden Comcast	FXNC	2026-08-16	07:28 AM	Fox & Friends Weekend (Live)	87.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-16	01:17 PM	FOX News Sunday (Live)	76.00	charges column
+31	204	BRGD/Gadsden Comcast	FXNC	2026-08-16	03:17 PM	Fox Report With Jon Scott (Live)	76.00	charges column
+31	254	BRGD/Gadsden Comcast	FXNC	2026-08-16	04:20 PM	The Big Weekend Show (Live)	76.00	charges column
+31	157	BRGD/Gadsden Comcast	FXNC	2026-08-16	08:12 PM	Sunday Night in America With	105.00	charges column
+31	271	BRGD/Gadsden Comcast	FXNC	2026-08-17	07:24 AM	FOX and Friends (Live)	87.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-17	09:43 AM	America's Newsroom (Live)	76.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-17	02:15 PM	The Story With Martha MacCallum	76.00	charges column
+31	271	BRGD/Gadsden Comcast	FXNC	2026-08-18	05:49 AM	FOX and Friends (Live)	87.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-18	02:12 PM	The Story With Martha MacCallum	76.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-18	03:18 PM	The Will Cain Show (Live)	76.00	charges column
+31	112	BRGD/Gadsden Comcast	FXNC	2026-08-18	06:26 PM	The Ingraham Angle (Live)	76.00	charges column
+31	271	BRGD/Gadsden Comcast	FXNC	2026-08-19	08:18 AM	America's Newsroom (Live)	87.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-19	01:14 PM	America Reports (Live)	76.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-19	03:16 PM	The Will Cain Show (Live)	76.00	charges column
+31	81	BRGD/Gadsden Comcast	FXNC	2026-08-19	11:14 PM	The Five	105.00	charges column
+31	271	BRGD/Gadsden Comcast	FXNC	2026-08-20	08:15 AM	America's Newsroom (Live)	87.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-20	11:15 AM	Outnumbered (Live)	76.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-20	12:14 PM	America Reports (Live)	76.00	charges column
+31	112	BRGD/Gadsden Comcast	FXNC	2026-08-20	04:16 PM	The Five (Live)	76.00	charges column
+31	81	BRGD/Gadsden Comcast	FXNC	2026-08-20	07:21 PM	Jesse Watters Primetime (Live)	105.00	charges column
+31	271	BRGD/Gadsden Comcast	FXNC	2026-08-21	06:23 AM	FOX and Friends (Live)	87.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-21	11:16 AM	Outnumbered (Live)	76.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-21	12:53 PM	America Reports (Live)	76.00	charges column
+31	112	BRGD/Gadsden Comcast	FXNC	2026-08-21	05:16 PM	Special Report With Bret Baier	76.00	charges column
+31	81	BRGD/Gadsden Comcast	FXNC	2026-08-21	09:22 PM	Gutfeld	105.00	charges column
+31	271	BRGD/Gadsden Comcast	FXNC	2026-08-22	07:26 AM	Fox & Friends Weekend (Live)	87.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-22	10:13 AM	Saturday in America (Live)	76.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-22	11:16 AM	Fox News Live (Live)	76.00	charges column
+31	112	BRGD/Gadsden Comcast	FXNC	2026-08-22	06:13 PM	The Big Weekend Show (Live)	76.00	charges column
+31	81	BRGD/Gadsden Comcast	FXNC	2026-08-22	11:23 PM	Life, Liberty & Levin	105.00	charges column
+31	271	BRGD/Gadsden Comcast	FXNC	2026-08-23	05:26 AM	Fox & Friends Weekend (Live)	87.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-23	09:22 AM	Sunday Morning Futures With	76.00	charges column
+31	55	BRGD/Gadsden Comcast	FXNC	2026-08-23	11:20 AM	Fox News Live (Live)	76.00	charges column
+31	112	BRGD/Gadsden Comcast	FXNC	2026-08-23	05:22 PM	The Big Weekend Show (Live)	76.00	charges column
+32	81	BRGD/Gadsden Comcast	FXNC	2026-08-23	08:17 PM	Sunday Night in America With	105.00	charges column
+32	159	BRGD/Gadsden Comcast	FXNC	2026-08-24	08:18 AM	America's Newsroom (Live)	87.00	charges column
+32	16	BRGD/Gadsden Comcast	FXNC	2026-08-24	09:16 AM	America's Newsroom (Live)	76.00	charges column
+32	16	BRGD/Gadsden Comcast	FXNC	2026-08-24	03:14 PM	The Will Cain Show (Live)	76.00	charges column
+32	159	BRGD/Gadsden Comcast	FXNC	2026-08-25	06:24 AM	FOX and Friends (Live)	87.00	charges column
+32	16	BRGD/Gadsden Comcast	FXNC	2026-08-25	11:17 AM	Outnumbered (Live)	76.00	charges column
+32	16	BRGD/Gadsden Comcast	FXNC	2026-08-25	12:15 PM	America Reports (Live)	76.00	charges column
+32	43	BRGD/Gadsden Comcast	FXNC	2026-08-25	06:23 PM	The Ingraham Angle (Live)	76.00	charges column
+32	88	BRGD/Gadsden Comcast	FXNC	2026-08-25	11:17 PM	The Five	105.00	charges column
+32	275	BRGD/Gadsden Comcast	GOLF	2026-08-06	03:01 PM	PGA Tour Golf (Live) Golf	16.00	rate of the order line
+32	266	BRGD/Gadsden Comcast	GOLF	2026-08-07	04:44 PM	PGA Tour Golf (Live) Golf	16.00	rate of the order line
+32	83	BRGD/Gadsden Comcast	GOLF	2026-08-08	12:31 PM	PGA Tour Golf (Live) 2026	16.00	rate of the order line
+32	240	BRGD/Gadsden Comcast	GOLF	2026-08-09	12:34 PM	PGA Tour Golf (Live) 2026	16.00	rate of the order line
+32	168	BRGD/Gadsden Comcast	GOLF	2026-08-13	02:44 PM	PGA Tour Golf (Live) LPGA	16.00	rate of the order line
+32	207	BRGD/Gadsden Comcast	GOLF	2026-08-14	01:52 PM	PGA Tour Golf (Live) LPGA	16.00	rate of the order line
+32	73	BRGD/Gadsden Comcast	GOLF	2026-08-15	12:40 PM	PGA Tour Golf (Live) LPGA	16.00	rate of the order line
+32	206	BRGD/Gadsden Comcast	GOLF	2026-08-16	11:11 AM	PGA Tour Golf (Live) LPGA	16.00	rate of the order line
+32	38	BRGD/Gadsden Comcast	GOLF	2026-08-16	03:36 PM	PGA Tour Golf (Live) LPGA	16.00	rate of the order line
+32	245	BRGD/Gadsden Comcast	GOLF	2026-08-20	05:16 PM	PGA Tour Golf (Live) LPGA	16.00	rate of the order line
+32	91	BRGD/Gadsden Comcast	GOLF	2026-08-21	03:12 PM	PGA Tour Golf (Live)	16.00	charges column
+32	47	BRGD/Gadsden Comcast	GOLF	2026-08-22	01:43 PM	PGA Tour Golf (Live)	16.00	charges column
+32	108	BRGD/Gadsden Comcast	GOLF	2026-08-22	05:24 PM	PGA Tour Champions Golf (Live)	16.00	charges column
+32	169	BRGD/Gadsden Comcast	GOLF	2026-08-23	11:32 AM	PGA Tour Golf (Live)	16.00	charges column
+32	56	BRGD/Gadsden Comcast	GOLF	2026-08-23	05:40 PM	PGA Tour Champions Golf (Live)	16.00	charges column
+32	230	BRGD/Gadsden Comcast	MNOW	2026-08-05	05:39 AM	Morning Joe (Live)	17.00	charges column
+32	63	BRGD/Gadsden Comcast	MNOW	2026-08-05	12:29 PM	On the Line With Alicia Menendez	17.00	charges column
+32	87	BRGD/Gadsden Comcast	MNOW	2026-08-05	04:59 PM	Deadline: White House (Live)	19.00	charges column
+32	230	BRGD/Gadsden Comcast	MNOW	2026-08-06	05:50 AM	Morning Joe (Live)	17.00	charges column
+32	63	BRGD/Gadsden Comcast	MNOW	2026-08-06	02:59 PM	The Moment With Katy Tur (Live)	17.00	charges column
+32	87	BRGD/Gadsden Comcast	MNOW	2026-08-06	05:21 PM	The Beat With Ari Melber (Live)	19.00	charges column
+32	230	BRGD/Gadsden Comcast	MNOW	2026-08-07	08:44 AM	Money, Power, Politics With	17.00	charges column
+32	63	BRGD/Gadsden Comcast	MNOW	2026-08-07	02:00 PM	The Moment With Katy Tur (Live)	17.00	charges column
+32	87	BRGD/Gadsden Comcast	MNOW	2026-08-07	06:59 PM	The Weeknight (Live)	19.00	charges column
+33	230	BRGD/Gadsden Comcast	MNOW	2026-08-08	08:58 AM	The Weekend (Live)	17.00	charges column
+33	63	BRGD/Gadsden Comcast	MNOW	2026-08-08	02:32 PM	Alex Witt Reports (Live)	17.00	charges column
+33	87	BRGD/Gadsden Comcast	MNOW	2026-08-08	05:59 PM	The Weekend	19.00	charges column
+33	230	BRGD/Gadsden Comcast	MNOW	2026-08-09	05:24 AM	Morning Joe: Weekend	17.00	charges column
+33	63	BRGD/Gadsden Comcast	MNOW	2026-08-09	12:00 PM	Alex Witt Reports (Live)	17.00	charges column
+33	87	BRGD/Gadsden Comcast	MNOW	2026-08-09	04:26 PM	PoliticsNation (Live)	19.00	charges column
+33	182	BRGD/Gadsden Comcast	MNOW	2026-08-10	12:28 PM	On the Line With Alicia Menendez	17.00	charges column
+33	224	BRGD/Gadsden Comcast	MNOW	2026-08-10	06:21 PM	The Weeknight (Live)	19.00	charges column
+33	102	BRGD/Gadsden Comcast	MNOW	2026-08-11	08:45 AM	Money, Power, Politics With	17.00	charges column
+33	182	BRGD/Gadsden Comcast	MNOW	2026-08-11	11:31 AM	On the Line With Alicia Menendez	17.00	charges column
+33	224	BRGD/Gadsden Comcast	MNOW	2026-08-11	05:28 PM	The Beat With Ari Melber (Live)	19.00	charges column
+33	102	BRGD/Gadsden Comcast	MNOW	2026-08-12	05:40 AM	Morning Joe (Live)	17.00	charges column
+33	102	BRGD/Gadsden Comcast	MNOW	2026-08-12	07:24 AM	Morning Joe (Live)	17.00	charges column
+33	182	BRGD/Gadsden Comcast	MNOW	2026-08-12	09:41 AM	Money, Power, Politics With	17.00	charges column
+33	224	BRGD/Gadsden Comcast	MNOW	2026-08-12	05:23 PM	The Beat With Ari Melber (Live)	19.00	charges column
+33	102	BRGD/Gadsden Comcast	MNOW	2026-08-13	08:42 AM	Money, Power, Politics With	17.00	charges column
+33	224	BRGD/Gadsden Comcast	MNOW	2026-08-13	06:59 PM	The Weeknight (Live)	19.00	charges column
+33	102	BRGD/Gadsden Comcast	MNOW	2026-08-14	05:47 AM	Morning Joe (Live)	17.00	charges column
+33	182	BRGD/Gadsden Comcast	MNOW	2026-08-14	02:01 PM	The Moment With Katy Tur (Live)	17.00	charges column
+33	224	BRGD/Gadsden Comcast	MNOW	2026-08-14	06:18 PM	The Weeknight (Live)	19.00	charges column
+33	102	BRGD/Gadsden Comcast	MNOW	2026-08-15	06:17 AM	The Weekend (Live)	17.00	charges column
+33	182	BRGD/Gadsden Comcast	MNOW	2026-08-15	09:20 AM	Connect With Jacob Soboroff	17.00	charges column
+33	182	BRGD/Gadsden Comcast	MNOW	2026-08-15	12:29 PM	Alex Witt Reports (Live)	17.00	charges column
+33	224	BRGD/Gadsden Comcast	MNOW	2026-08-15	05:59 PM	The Beat: Weekend	19.00	charges column
+33	102	BRGD/Gadsden Comcast	MNOW	2026-08-16	08:00 AM	The Weekend (Live)	17.00	charges column
+33	280	BRGD/Gadsden Comcast	MNOW	2026-08-16	03:22 PM	Deadline: White House: Weekend	17.00	charges column
+33	182	BRGD/Gadsden Comcast	MNOW	2026-08-16	04:00 PM	PoliticsNation (Live)	17.00	charges column
+33	224	BRGD/Gadsden Comcast	MNOW	2026-08-16	05:00 PM	The Weekend	19.00	charges column
+33	29	BRGD/Gadsden Comcast	MNOW	2026-08-17	08:44 AM	Money, Power, Politics With	17.00	charges column
+33	68	BRGD/Gadsden Comcast	MNOW	2026-08-17	11:59 AM	On the Line With Alicia Menendez	17.00	charges column
+33	14	BRGD/Gadsden Comcast	MNOW	2026-08-17	05:26 PM	The Beat With Ari Melber (Live)	19.00	charges column
+33	29	BRGD/Gadsden Comcast	MNOW	2026-08-18	07:43 AM	Morning Joe (Live)	17.00	charges column
+33	68	BRGD/Gadsden Comcast	MNOW	2026-08-18	01:59 PM	The Moment With Katy Tur (Live)	17.00	charges column
+33	14	BRGD/Gadsden Comcast	MNOW	2026-08-18	05:26 PM	The Beat With Ari Melber (Live)	19.00	charges column
+33	29	BRGD/Gadsden Comcast	MNOW	2026-08-19	07:55 AM	Morning Joe (Live)	17.00	charges column
+33	68	BRGD/Gadsden Comcast	MNOW	2026-08-19	11:26 AM	On the Line With Alicia Menendez	17.00	charges column
+33	14	BRGD/Gadsden Comcast	MNOW	2026-08-19	06:59 PM	The Weeknight (Live)	19.00	charges column
+33	68	BRGD/Gadsden Comcast	MNOW	2026-08-20	09:47 AM	Money, Power, Politics With	17.00	charges column
+33	14	BRGD/Gadsden Comcast	MNOW	2026-08-20	04:59 PM	Deadline: White House (Live)	19.00	charges column
+33	29	BRGD/Gadsden Comcast	MNOW	2026-08-21	07:20 AM	Morning Joe (Live)	17.00	charges column
+33	285	BRGD/Gadsden Comcast	MNOW	2026-08-21	11:27 AM	On the Line With Alicia Menendez	17.00	charges column
+33	68	BRGD/Gadsden Comcast	MNOW	2026-08-21	03:00 PM	Deadline: White House (Live)	17.00	charges column
+33	14	BRGD/Gadsden Comcast	MNOW	2026-08-21	04:22 PM	Deadline: White House (Live)	19.00	charges column
+33	29	BRGD/Gadsden Comcast	MNOW	2026-08-22	06:00 AM	The Weekend (Live)	17.00	charges column
+34	68	BRGD/Gadsden Comcast	MNOW	2026-08-22	01:00 PM	Alex Witt Reports (Live)	17.00	charges column
+34	14	BRGD/Gadsden Comcast	MNOW	2026-08-22	05:59 PM	To Be Announced	19.00	charges column
+34	29	BRGD/Gadsden Comcast	MNOW	2026-08-23	05:14 AM	Morning Joe: Weekend	17.00	charges column
+34	68	BRGD/Gadsden Comcast	MNOW	2026-08-23	01:00 PM	Alex Witt Reports (Live)	17.00	charges column
+34	14	BRGD/Gadsden Comcast	MNOW	2026-08-23	05:59 PM	To Be Announced	19.00	charges column
+34	67	BRGD/Gadsden Comcast	MNOW	2026-08-24	06:38 AM	Morning Joe (Live)	17.00	charges column
+34	253	BRGD/Gadsden Comcast	MNOW	2026-08-24	11:26 AM	On the Line With Alicia Menendez	17.00	charges column
+34	180	BRGD/Gadsden Comcast	MNOW	2026-08-24	04:22 PM	Deadline: White House (Live)	19.00	charges column
+34	67	BRGD/Gadsden Comcast	MNOW	2026-08-25	08:30 AM	Money, Power, Politics With	17.00	charges column
+34	180	BRGD/Gadsden Comcast	MNOW	2026-08-25	06:19 PM	The Weeknight (Live)	19.00	charges column
+34	152	BRGD/Gadsden Comcast	TBSC	2026-08-11	07:01 PM	MLB Baseball (Live) MLB on	31.00	rate of the order line
+34	211	BRGD/Gadsden Comcast	TBSC	2026-08-18	06:59 PM	MLB on TBS: Leadoff (Live)	31.00	charges column
+34	140	BRGD/Gadsden Comcast	TRU	2026-08-11	08:14 PM	MLB Baseball (Live) MLB on	31.00	rate of the order line
+34	201	BRGD/Gadsden Comcast	USA	2026-08-15	08:02 PM	NASCAR Cup Series (Live) USA	19.00	rate of the order line
+34	100	BRGD/Gadsden Comcast	USA	2026-08-23	02:11 PM	NASCAR Cup Series (Live)	19.00	charges column

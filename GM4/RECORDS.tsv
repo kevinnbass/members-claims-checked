@@ -1,0 +1,17 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	direct_campaign	3500.00	2026-08-25	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	966	2027019	9047349	771	https://docquery.fec.gov/dcdev/posted/2027019.fec
+V00002	employee	direct_campaign	2500.00	2026-09-07	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	965	2027019	9068318	671	https://docquery.fec.gov/dcdev/posted/2027019.fec
+V00003	employee	direct_campaign	3500.00	2026-10-06	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1258	2039497	9148981	9	https://docquery.fec.gov/dcdev/posted/2039497.fec
+V00004	employee	direct_campaign	3500.00	2026-10-07	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1259	2039497	9148982	17	https://docquery.fec.gov/dcdev/posted/2039497.fec
+V00005	employee	direct_campaign	3500.00	2026-10-07	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1260	2039497	9148983	26	https://docquery.fec.gov/dcdev/posted/2039497.fec
+V00006	employee	direct_campaign	3500.00	2026-10-07	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1261	2039497	9148984	32	https://docquery.fec.gov/dcdev/posted/2039497.fec
+V00007	employee	direct_campaign	3500.00	2026-10-08	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1262	2039497	9148985	36	https://docquery.fec.gov/dcdev/posted/2039497.fec
+V00008	employee	direct_campaign	3500.00	2026-10-12	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1387	2057415	9157050	11	https://docquery.fec.gov/dcdev/posted/2057415.fec
+V00009	employee	direct_campaign	3500.00	2026-10-12	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1388	2057415	9157051	35	https://docquery.fec.gov/dcdev/posted/2057415.fec
+V00010	employee	direct_campaign	3500.00	2026-10-13	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1389	2057415	9157052	59	https://docquery.fec.gov/dcdev/posted/2057415.fec
+V00011	employee	direct_campaign	3500.00	2026-10-20	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1391	2057415	9190443	77	https://docquery.fec.gov/dcdev/posted/2057415.fec
+V00012	employee	direct_campaign	3500.00	2026-10-20	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1392	2057415	9170946	105	https://docquery.fec.gov/dcdev/posted/2057415.fec
+V00013	employee	direct_campaign	3500.00	2026-10-26	C00371302	Texans for Henry Cuellar Congressional Campaign	S46B635EC4CB18CB	1390	2057415	9219192	72	https://docquery.fec.gov/dcdev/posted/2057415.fec
+V00014	employee	conduit	3500.00	2026-10-07	C00401224	ActBlue	SCAC3898317595C9	40	2038132	SA11AI_844636311	341873	https://docquery.fec.gov/dcdev/posted/2038132.fec
+V00015	employee	conduit	3500.00	2026-10-07	C00401224	ActBlue	SCAC3898317595C9	39	2038132	SA11AI_844636363	341872	https://docquery.fec.gov/dcdev/posted/2038132.fec
+V00016	employee	conduit_refund	3500.00	2026-10-07	C00401224	ActBlue	SC4A3724AA36016C	74	2038132	SB28A_844636363	8317494	https://docquery.fec.gov/dcdev/posted/2038132.fec

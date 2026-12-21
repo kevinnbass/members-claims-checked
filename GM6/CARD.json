@@ -1,0 +1,31 @@
+{
+  "amount": "$42,554",
+  "bars": false,
+  "crop_label": "Spectrum Reach\nbill, page 5.\nIt prints his district,\nnot his name.",
+  "dates": "Aired Aug. 5 to Aug. 25, 2026, after both announcements",
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "gifts": [
+    {
+      "label": "Donors listing Anthropic as employer",
+      "value": "$45,000"
+    },
+    {
+      "label": "AnthroPAC",
+      "value": "$6,500"
+    },
+    {
+      "label": "Anthropic’s lobbyist, to June 30, 2026",
+      "value": "$3,500"
+    }
+  ],
+  "gifts_head": "Separate: gifts to Rogers’s committees since Jan. 1, 2025",
+  "kicker": "U.S. Rep. Mike Rogers   /   Alabama   /   2026",
+  "label": "993 cable TV spots labeled AL CD-03, the district he represents, billed under Public First Action’s name · gross",
+  "name": "TV ads, Mike Rogers’s district",
+  "note": "Public First Action, July 17: ads “highlighting the strong records of\n12 Republican members of Congress”, first “Rep. Mike Rogers, AL-03”.",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [],
+  "source": "FCC, FEC and LD-203 filings. Gross is before agency discounts.",
+  "tag": "BILLED",
+  "tracing": "No donation is traced to these ads."
+}

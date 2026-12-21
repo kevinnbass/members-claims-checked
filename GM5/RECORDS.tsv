@@ -1,0 +1,57 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	transfer_context	147500.00	2026-06-29	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	234	1993945	20259084	941	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00002	employee	joint_whole	5000.00	2026-05-29	C00831669	Katherine Clark Majority Fund	S46B635EC4CB18CB	225	1993726	20137313	73	https://docquery.fec.gov/dcdev/posted/1993726.fec
+V00003	employee	joint_campaign	3500.00	2026-05-31	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	235	1993945	20259183	989	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00004	employee	joint_campaign	1500.00	2026-05-31	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	236	1993945	20259184	990	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00005	employee	transfer_context	62688.33	2026-08-04	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	512	2007918	20422568	409	https://docquery.fec.gov/dcdev/posted/2007918.fec
+V00006	employee	joint_whole	6500.00	2026-07-01	C00831669	Katherine Clark Majority Fund	S46B635EC4CB18CB	738	2024404	20295272	33	https://docquery.fec.gov/dcdev/posted/2024404.fec
+V00007	employee	joint_campaign	3500.00	2026-07-05	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	513	2007918	20422675	413	https://docquery.fec.gov/dcdev/posted/2007918.fec
+V00008	employee	joint_campaign	3000.00	2026-07-05	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	514	2007918	20422676	414	https://docquery.fec.gov/dcdev/posted/2007918.fec
+V00009	employee	joint_whole	12500.00	2026-06-29	C00831669	Katherine Clark Majority Fund	S6A7BF7A3CD600D6	2	1993726	20273901	18	https://docquery.fec.gov/dcdev/posted/1993726.fec
+V00010	employee	joint_campaign	3500.00	2026-06-30	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	515	2007918	20422654	416	https://docquery.fec.gov/dcdev/posted/2007918.fec
+V00011	employee	joint_campaign	3500.00	2026-06-30	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	516	2007918	20422655	417	https://docquery.fec.gov/dcdev/posted/2007918.fec
+V00012	employee	direct_campaign	3500.00	2026-10-02	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	1269	2044171	20731789	174	https://docquery.fec.gov/dcdev/posted/2044171.fec
+V00013	employee	direct_campaign	3500.00	2026-10-02	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	1270	2044171	20731788	182	https://docquery.fec.gov/dcdev/posted/2044171.fec
+V00014	employee	direct_campaign	3500.00	2026-10-05	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	1268	2044171	20769453	128	https://docquery.fec.gov/dcdev/posted/2044171.fec
+V00015	employee	direct_campaign	3500.00	2026-10-06	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	1267	2044171	20769487	21	https://docquery.fec.gov/dcdev/posted/2044171.fec
+V00016	employee	transfer_context	2846.09	2026-08-04	C00574970	Fair Shot PAC	S46B635EC4CB18CB	532	2012902	9000310	53	https://docquery.fec.gov/dcdev/posted/2012902.fec
+V00017	employee	joint_leadership	5000.00	2026-06-30	C00574970	Fair Shot PAC	S46B635EC4CB18CB	533	2012902	9000315	54	https://docquery.fec.gov/dcdev/posted/2012902.fec
+V00018	employee	transfer_context	9482.33	2026-09-30	C00574970	Fair Shot PAC	S46B635EC4CB18CB	1149	2031567	9109668	59	https://docquery.fec.gov/dcdev/posted/2031567.fec
+V00019	employee	additional_joint_source	20500.00	2026-09-03	C00958751	CareGIVERS House Victory Fund	S46B635EC4CB18CB	788	2025310	8573740	12	https://docquery.fec.gov/dcdev/posted/2025310.fec
+V00020	employee	additional_leadership_share	5000.00	2026-09-03	C00574970	Fair Shot PAC	S46B635EC4CB18CB	1150	2031567	9109680	61	https://docquery.fec.gov/dcdev/posted/2031567.fec
+V00021	employee	joint_refund	500.00	2026-07-02	C00831669	Katherine Clark Majority Fund	S6A7BF7A3CD600D6	4	2024404	500485667	197	https://docquery.fec.gov/dcdev/posted/2024404.fec
+V00022	employee	conduit	3500.00	2026-10-02	C00401224	ActBlue	SCAC3898317595C9	37	2038132	SA11AI_842475516	4148137	https://docquery.fec.gov/dcdev/posted/2038132.fec
+V00023	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00024	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00025	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00026	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00027	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00028	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00029	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00030	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00031	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00032	pac	voided_payment	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1091	2031402	23345090	116	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00033	pac	voided_payment	-3500.00	2026-10-21	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1359	2055736	23423367	101	https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00034	lobbyist	ld203_item	1000.00	2025-03-11		FAIR SHOT PAC	S9D5C801EFFA391F	results/13/contribution_items/1	d951452e-2f1f-47d1-a899-91868835805f	LD203-d951452e-2f1f-47d1-a899-91868835805f-002		https://lda.gov/api/v1/contributions/d951452e-2f1f-47d1-a899-91868835805f/
+V00035	lobbyist	ld2_quarter		2025-04-21		TOWER 19	S939822BF10F9090	results/24/lobbying_activities/0/lobbyists/0/lobbyist	6b66df89-98f9-4c32-9547-c833a1246308	96834		https://lda.gov/api/v1/filings/6b66df89-98f9-4c32-9547-c833a1246308/
+V00036	lobbyist	direct_receipt_check	1000.00	2025-03-11	C00574970	Fair Shot PAC	S46B635EC4CB18CB	26	1908545	8249370	32	https://docquery.fec.gov/dcdev/posted/1908545.fec
+V00037	lobbyist	ld203_item	1000.00	2026-04-15		KATHERINE CLARK FOR CONGRESS	S9D5C801EFFA391F	results/15/contribution_items/10	0b2e6ce1-ce9c-4fba-9b2d-0884da302e38	LD203-0b2e6ce1-ce9c-4fba-9b2d-0884da302e38-011		https://lda.gov/api/v1/contributions/0b2e6ce1-ce9c-4fba-9b2d-0884da302e38/
+V00038	lobbyist	ld2_quarter		2026-07-20		TOWER 19	S78CD1AB7C64BE29	results/19/lobbying_activities/0/lobbyists/0/lobbyist	398ea05d-8027-49d7-910d-a7d2ae768250	96834		https://lda.gov/api/v1/filings/398ea05d-8027-49d7-910d-a7d2ae768250/
+V00039	lobbyist	direct_receipt_check	1000.00	2026-04-15	C00541888	Katherine Clark for Congress	S46B635EC4CB18CB	233	1993945	19997198	109	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00040	lobbyist	ld203_item	3500.00	2026-06-01		CLARK MAJORITY FUND	SCC5D7FD13700C96	results/14/contribution_items/26	7e90fecf-ea3c-4510-8cd8-bfc75c333c27	LD203-7e90fecf-ea3c-4510-8cd8-bfc75c333c27-027		https://lda.gov/api/v1/contributions/7e90fecf-ea3c-4510-8cd8-bfc75c333c27/
+V00041	lobbyist	ld2_quarter		2026-07-17		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/11/lobbying_activities/1/lobbyists/0/lobbyist	038ace8c-a981-4a85-91b2-a1bc556ab8dd	142331		https://lda.gov/api/v1/filings/038ace8c-a981-4a85-91b2-a1bc556ab8dd/
+V00042	lobbyist	jfc_gross	3500.00	2026-06-01	C00831669	Katherine Clark Majority Fund	S46B635EC4CB18CB	224	1993726	20160126	61	https://docquery.fec.gov/dcdev/posted/1993726.fec
+V00043	lobbyist	joint_share	3500.00	2026-06-07	C00541888	Katherine Clark for Congress	S951AA3AB9E5C6FB	6	1993945	20259197	984	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00044	lobbyist	ld203_item	3500.00	2026-06-12		KATHERINE CLARK MAJORITY FUND	S5BC0607F754BC63	results/15/contribution_items/8	010481c7-e826-4cdc-b788-08258b5a4d4d	LD203-010481c7-e826-4cdc-b788-08258b5a4d4d-009		https://lda.gov/api/v1/contributions/010481c7-e826-4cdc-b788-08258b5a4d4d/
+V00045	lobbyist	ld2_quarter		2026-07-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/16/lobbying_activities/2/lobbyists/1/lobbyist	4ebe1bae-e70b-4df7-83d1-bd39890b565c	23462		https://lda.gov/api/v1/filings/4ebe1bae-e70b-4df7-83d1-bd39890b565c/
+V00046	lobbyist	jfc_gross	3500.00	2026-06-12	C00831669	Katherine Clark Majority Fund	S46B635EC4CB18CB	226	1993726	20201222	124	https://docquery.fec.gov/dcdev/posted/1993726.fec
+V00047	lobbyist	joint_share	3500.00	2026-06-14	C00541888	Katherine Clark for Congress	S951AA3AB9E5C6FB	7	1993945	20259208	1023	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00048	lobbyist	ld203_item	3500.00	2026-06-22		KATHERINE CLARK MAJORITY FUND	S22BD136F0B97784	results/11/contribution_items/22	b030ac64-ec03-4ba4-915c-8deda99a9aaa	LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-023		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+V00049	lobbyist	ld2_quarter		2026-07-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/16/lobbying_activities/0/lobbyists/1/lobbyist	4ebe1bae-e70b-4df7-83d1-bd39890b565c	10838		https://lda.gov/api/v1/filings/4ebe1bae-e70b-4df7-83d1-bd39890b565c/
+V00050	lobbyist	jfc_gross	3500.00	2026-06-22	C00831669	Katherine Clark Majority Fund	S46B635EC4CB18CB	227	1993726	20257839	128	https://docquery.fec.gov/dcdev/posted/1993726.fec
+V00051	lobbyist	joint_share	3500.00	2026-06-28	C00541888	Katherine Clark for Congress	S951AA3AB9E5C6FB	8	1993945	20259227	1025	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00052	lobbyist	ld203_item	5000.00	2026-06-30		KATHERINE CLARK MAJORITY FUND	SA7FE93421B021C2	results/21/contribution_items/15	96bd95c3-b09a-487b-8f07-ed8841e236c0	LD203-96bd95c3-b09a-487b-8f07-ed8841e236c0-016		https://lda.gov/api/v1/contributions/96bd95c3-b09a-487b-8f07-ed8841e236c0/
+V00053	lobbyist	ld2_quarter		2026-07-19		THORN RUN PARTNERS	S78CD1AB7C64BE29	results/13/lobbying_activities/0/lobbyists/0/lobbyist	049ae75f-8e37-4de2-8d0b-0010cef2fc17	64036		https://lda.gov/api/v1/filings/049ae75f-8e37-4de2-8d0b-0010cef2fc17/
+V00054	lobbyist	jfc_gross	5000.00	2026-06-07	C00831669	Katherine Clark Majority Fund	S46B635EC4CB18CB	223	1993726	20160128	19	https://docquery.fec.gov/dcdev/posted/1993726.fec
+V00055	lobbyist	joint_share	2000.00	2026-06-07	C00541888	Katherine Clark for Congress	S951AA3AB9E5C6FB	5	1993945	20259199	948	https://docquery.fec.gov/dcdev/posted/1993945.fec
+V00056	lobbyist	joint_share	3000.00	2026-06-07	C00574970	Fair Shot PAC	S951AA3AB9E5C6FB	10	1999941	8929395	132	https://docquery.fec.gov/dcdev/posted/1999941.fec

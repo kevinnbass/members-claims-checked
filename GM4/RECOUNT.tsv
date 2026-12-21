@@ -1,0 +1,16 @@
+category	component	calculated_usd	reported_usd	difference_usd
+employee	reported_usd	44500.00	44500.00	0.00
+employee	direct_campaign_usd	44500.00	44500.00	0.00
+employee	direct_leadership_usd	0.00	0.00	0.00
+employee	joint_whole_usd	0.00	0.00	0.00
+employee	joint_campaign_usd	0.00	0.00	0.00
+employee	joint_leadership_usd	0.00	0.00	0.00
+employee	joint_party_usd	0.00	0.00	0.00
+employee	joint_other_usd	0.00	0.00	0.00
+employee	joint_pending_usd	0.00	0.00	0.00
+employee	additional_campaign_share_usd	0.00	0.00	0.00
+employee	additional_leadership_share_usd	0.00	0.00	0.00
+employee	payer_only_usd	0.00	0.00	0.00
+employee	own_campaign_usd	44500.00	44500.00	0.00
+employee	own_leadership_usd	0.00	0.00	0.00
+employee	own_usd	44500.00	44500.00	0.00

@@ -108,6 +108,8 @@ For joint fundraisers, the figures use each member's allocated shares before sha
 - [Pete Ricketts](GM1/) · Senate · R-NE
 - [Tom Cotton](GM2/) · Senate · R-AR
 - [Bill Foster](GM3/) · House · D-IL
+- [Henry Cuellar](GM4/) · House · D-TX
+- [Katherine Clark](GM5/) · House · D-MA
 
 ## Committees, gifts with Anthropic listed as the employer
 
@@ -125,6 +127,7 @@ Each entry adds up station invoices from the FCC's public files. The label ties 
 - [TV time labeled FL-Moody](DC85/) · 23 station invoices, $1,551,790 gross, Aug. 19 to Sept. 1, 2026
 - [TV time labeled FL-Donalds](DC57/) · nine station invoices, $923,175 gross, July 11 to 24, 2026
 - [TV time labeled TX-01, Nathaniel Moran's seat](DC81/) · five station invoices, $240,640 gross, July 11 to 24, 2026
+- [Cable TV time labeled AL CD-03, Mike Rogers's seat](GM6/) · one cable invoice, 993 spots, $42,554 gross, Aug. 5 to 25, 2026
 
 ## Ads by groups that Public First Action paid into, and its own
 

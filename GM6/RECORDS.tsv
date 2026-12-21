@@ -1,0 +1,40 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	direct_campaign	3500.00	2026-05-18	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	378	1997075	SA11AI.63864	33	https://docquery.fec.gov/dcdev/posted/1997075.fec
+V00002	employee	direct_campaign	3500.00	2026-05-18	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	379	1997075	SA11AI.63866	34	https://docquery.fec.gov/dcdev/posted/1997075.fec
+V00003	employee	direct_campaign	3500.00	2026-06-24	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	376	1997075	SA11AI.64107	14	https://docquery.fec.gov/dcdev/posted/1997075.fec
+V00004	employee	direct_campaign	3500.00	2026-06-25	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	380	1997075	SA11AI.64113	122	https://docquery.fec.gov/dcdev/posted/1997075.fec
+V00005	employee	direct_campaign	3500.00	2026-07-23	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	949	2026949	SA11AI.64360	81	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00006	employee	direct_campaign	3500.00	2026-07-29	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	945	2026949	SA11AI.64366	23	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00007	employee	direct_campaign	3500.00	2026-08-06	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	946	2026949	SA11AI.64383	46	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00008	employee	direct_campaign	3500.00	2026-08-13	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	948	2026949	SA11AI.64403	67	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00009	employee	direct_campaign	3500.00	2026-08-27	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	947	2026949	SA11AI.64489	65	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00010	employee	direct_campaign	3500.00	2026-09-21	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	950	2026949	SA11AI.64964	96	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00011	employee	direct_leadership	5000.00	2026-06-28	C00439521	AMERICAN SECURITY PAC	S46B635EC4CB18CB	494	2006586	SA11AI.8472	3	https://docquery.fec.gov/dcdev/posted/2006586.fec
+V00012	employee	direct_leadership	5000.00	2026-06-28	C00439521	AMERICAN SECURITY PAC	S46B635EC4CB18CB	495	2006586	SA11AI.8470	17	https://docquery.fec.gov/dcdev/posted/2006586.fec
+V00013	pac	payment	2500.00	2026-07-07	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	500	2007147	22761035	103	https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00014	pac	receipt	2500.00	2026-06-23	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	381	1997075	SA11C.64120	129	https://docquery.fec.gov/dcdev/posted/1997075.fec
+V00015	pac	receipt_offset_pair	2500.00	2026-07-27	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	951	2026949	SA11C.64503	143	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00016	pac	receipt_offset_pair	2500.00	2026-07-23	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	952	2026949	SB20C.64538	403	https://docquery.fec.gov/dcdev/posted/2026949.fec
+V00017	pac	payment	4000.00	2026-07-07	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	501	2007147	22761041	104	https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00018	pac	receipt	4000.00	2026-06-23	C00439521	AMERICAN SECURITY PAC	S46B635EC4CB18CB	496	2006586	SA11C.8465	19	https://docquery.fec.gov/dcdev/posted/2006586.fec
+V00019	pac	receipt_offset_pair	4000.00	2026-07-16	C00439521	AMERICAN SECURITY PAC	S46B635EC4CB18CB	583	2019533	SA11C.8606	24	https://docquery.fec.gov/dcdev/posted/2019533.fec
+V00020	pac	receipt_offset_pair	4000.00	2026-08-14	C00439521	AMERICAN SECURITY PAC	S46B635EC4CB18CB	584	2019533	SB28C.8618	60	https://docquery.fec.gov/dcdev/posted/2019533.fec
+V00021	lobbyist	ld203_item	3500.00	2025-06-11		AMERICAN SECURITY PAC	S3CB7E6A2960B215	results/9/contribution_items/12	907c5b82-5384-476f-a7d9-05b47de7dee4	LD203-907c5b82-5384-476f-a7d9-05b47de7dee4-013		https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+V00022	lobbyist	ld2_quarter		2025-07-21		AQUIA GROUP INC.	S9B2502D711C62E1	results/4/lobbying_activities/0/lobbyists/1/lobbyist	d6f37c84-ef4f-4422-bb98-419abaf28588	69148		https://lda.gov/api/v1/filings/d6f37c84-ef4f-4422-bb98-419abaf28588/
+V00023	lobbyist	direct_receipt_check	3500.00	2025-07-21	C00439521	AMERICAN SECURITY PAC	S46B635EC4CB18CB	82	1942992	SA11AI.8110	12	https://docquery.fec.gov/dcdev/posted/1942992.fec
+V00024	lobbyist	receipt_not_on_ld203	2500.00	2026-05-18	C00367862	Mike Rogers for Congress	S46B635EC4CB18CB	377	1997075	SA11AI.63867	19	https://docquery.fec.gov/dcdev/posted/1997075.fec
+V00025	ads	invoice	42554.00	2026-08-30		AL CD-03	SA2BDD1CC64E826E	L18		520073855	L18	https://publicfiles.fcc.gov/api/manager/download/8b2f76f3-400d-800a-670b-654fb68ec05d/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf
+V00026	ads	control	6383.10	2026-08-30		AL CD-03	SA2BDD1CC64E826E	L27		520073855	L27	https://publicfiles.fcc.gov/api/manager/download/8b2f76f3-400d-800a-670b-654fb68ec05d/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf
+V00027	ads	control	4702.22	2026-08-30		AL CD-03	SA2BDD1CC64E826E	L28		520073855	L28	https://publicfiles.fcc.gov/api/manager/download/8b2f76f3-400d-800a-670b-654fb68ec05d/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf
+V00028	ads	control	31468.68	2026-08-30		AL CD-03	SA2BDD1CC64E826E	L29		520073855	L29	https://publicfiles.fcc.gov/api/manager/download/8b2f76f3-400d-800a-670b-654fb68ec05d/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf
+V00029	ads	identity		2026-08-30		AL CD-03	SA2BDD1CC64E826E	L24		520073855	L24	https://publicfiles.fcc.gov/api/manager/download/8b2f76f3-400d-800a-670b-654fb68ec05d/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf
+V00030	ads	identity		2026-08-04		Public First Action	S42D8800AAE05B5A	L25			L25	https://publicfiles.fcc.gov/api/manager/download/1187cc65-7c8e-d79e-f877-db62aabab23b/a580d694-d011-4ce1-b1bf-5975d536a2b5.pdf
+V00031	ads	identity		2026-08-04		Public First Action	S42D8800AAE05B5A	L58			L58	https://publicfiles.fcc.gov/api/manager/download/1187cc65-7c8e-d79e-f877-db62aabab23b/a580d694-d011-4ce1-b1bf-5975d536a2b5.pdf
+V00032	ads	identity		2026-07-17		Public First Action	S6EF23E7669EF0DB	list after “Over the next month”				https://publicfirstaction.us/news/public-first-action-launches-15-million-conservative-ai-consensus-project
+V00033	ads	exclusion	2000.00	2026-08-05		AL-03	S23D2FF72D567827	L40			L40	https://files.fcc.gov/download/8faca248-723d-4fb2-8c44-7cddf92a640e.pdf
+V00034	ads	exclusion	2500.00	2026-08-04		AL-03	S9567740464E31E8	L57			L57	https://files.fcc.gov/download/ced8d71e-5d1f-48cc-8c13-cdfad873f1cb.pdf
+V00035	ads	exclusion	2500.00	2026-08-05		AL-03	S81CD1F1ED52738D	L57			L57	https://files.fcc.gov/download/09fa16f4-ed44-4981-83b2-158e681b73e3.pdf
+V00036	ads	exclusion	1200.00	2026-08-04		AL-03	S1F294EA9C4D1851	L41			L41	https://files.fcc.gov/download/81dce2fd-e76c-4d82-9c85-5f67b9f79136.pdf
+V00037	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00038	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00039	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
