@@ -1,0 +1,59 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00092	employee	transfer_context	10891.86	2026-06-26	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	202	1989486	A-3304248	1155	https://docquery.fec.gov/dcdev/posted/1989486.fec
+V00093	employee	additional_joint_source	13000.00	2026-05-04	C00896746	STRONGEST AMERICA JFC	S46B635EC4CB18CB	205	1989490	SA11AI.4138	3	https://docquery.fec.gov/dcdev/posted/1989490.fec
+V00094	employee	additional_campaign_share	1857.14	2026-06-22	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	203	1989486	A-3304257	1233	https://docquery.fec.gov/dcdev/posted/1989486.fec
+V00095	employee	transfer_context	58000.00	2026-07-15	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	684	2024017	A-3307192	3052	https://docquery.fec.gov/dcdev/posted/2024017.fec
+V00096	employee	joint_whole	10000.00	2026-07-06	C00817379	Lawler Victory Fund	S46B635EC4CB18CB	587	2019995	A-13826	200	https://docquery.fec.gov/dcdev/posted/2019995.fec
+V00097	employee	joint_campaign	3500.00	2026-07-06	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	685	2024017	A-3307267	3097	https://docquery.fec.gov/dcdev/posted/2024017.fec
+V00098	employee	joint_whole	8500.00	2026-07-08	C00817379	Lawler Victory Fund	S46B635EC4CB18CB	586	2019995	A-13843	186	https://docquery.fec.gov/dcdev/posted/2019995.fec
+V00099	employee	joint_campaign	3500.00	2026-07-08	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	686	2024017	A-3307266	3215	https://docquery.fec.gov/dcdev/posted/2024017.fec
+V00100	employee	joint_whole	7000.00	2026-07-13	C00817379	Lawler Victory Fund	S46B635EC4CB18CB	585	2019995	A-13915	147	https://docquery.fec.gov/dcdev/posted/2019995.fec
+V00101	employee	joint_campaign	3500.00	2026-07-13	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	687	2024017	A-3307265	3257	https://docquery.fec.gov/dcdev/posted/2024017.fec
+V00102	employee	transfer_context	476.49	2026-10-20	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	1290	2050353	A-3321515	1348	https://docquery.fec.gov/dcdev/posted/2050353.fec
+V00103	employee	joint_whole	11000.00	2026-10-20	C00817379	Lawler Victory Fund	S46B635EC4CB18CB	1283	2049769	A-15099	113	https://docquery.fec.gov/dcdev/posted/2049769.fec
+V00104	employee	joint_campaign	3500.00	2026-10-20	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	1289	2050353	A-3321523	1347	https://docquery.fec.gov/dcdev/posted/2050353.fec
+V00105	employee	joint_whole	11000.00	2026-10-20	C00817379	Lawler Victory Fund	S46B635EC4CB18CB	1281	2049769	A-15080	11	https://docquery.fec.gov/dcdev/posted/2049769.fec
+V00106	employee	joint_campaign	3500.00	2026-10-20	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	1291	2050353	A-3321522	1432	https://docquery.fec.gov/dcdev/posted/2050353.fec
+V00107	employee	transfer_context	4397.92	2026-10-23	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	1293	2050353	A-3321735	1502	https://docquery.fec.gov/dcdev/posted/2050353.fec
+V00108	employee	joint_whole	11000.00	2026-10-23	C00817379	Lawler Victory Fund	S46B635EC4CB18CB	1282	2049769	A-15171	31	https://docquery.fec.gov/dcdev/posted/2049769.fec
+V00109	employee	joint_campaign	3500.00	2026-10-23	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	1292	2050353	A-3321763	1467	https://docquery.fec.gov/dcdev/posted/2050353.fec
+V00110	employee	transfer_context	32000.00	2026-07-15	C00817338	Mvl PAC	S46B635EC4CB18CB	490	2006427	A-6386	17	https://docquery.fec.gov/dcdev/posted/2006427.fec
+V00111	employee	joint_leadership	3500.00	2026-07-13	C00817338	Mvl PAC	S46B635EC4CB18CB	491	2006427	A-6393	26	https://docquery.fec.gov/dcdev/posted/2006427.fec
+V00112	employee	joint_leadership	5000.00	2026-07-06	C00817338	Mvl PAC	S46B635EC4CB18CB	492	2006427	A-6395	27	https://docquery.fec.gov/dcdev/posted/2006427.fec
+V00113	employee	joint_leadership	5000.00	2026-07-08	C00817338	Mvl PAC	S46B635EC4CB18CB	493	2006427	A-6394	28	https://docquery.fec.gov/dcdev/posted/2006427.fec
+V00114	employee	transfer_context	799.87	2026-10-20	C00817338	Mvl PAC	S46B635EC4CB18CB	1286	2049786	A-6796	29	https://docquery.fec.gov/dcdev/posted/2049786.fec
+V00115	employee	joint_leadership	5000.00	2026-10-20	C00817338	Mvl PAC	S46B635EC4CB18CB	1285	2049786	A-6802	16	https://docquery.fec.gov/dcdev/posted/2049786.fec
+V00116	employee	joint_leadership	5000.00	2026-10-20	C00817338	Mvl PAC	S46B635EC4CB18CB	1287	2049786	A-6800	30	https://docquery.fec.gov/dcdev/posted/2049786.fec
+V00117	employee	transfer_context	1543.39	2026-10-23	C00817338	Mvl PAC	S46B635EC4CB18CB	1284	2049786	A-6819	15	https://docquery.fec.gov/dcdev/posted/2049786.fec
+V00118	employee	joint_leadership	5000.00	2026-10-23	C00817338	Mvl PAC	S46B635EC4CB18CB	1288	2049786	A-6825	43	https://docquery.fec.gov/dcdev/posted/2049786.fec
+V00119	employee	joint_party	1500.00	2026-07-06	C00075820	NRCC	S46B635EC4CB18CB	524	2009081	SA12.29713393	51011	https://docquery.fec.gov/dcdev/posted/2009081.fec
+V00120	employee	joint_party	2500.00	2026-10-20	C00075820	NRCC	S46B635EC4CB18CB	1400	2058177	SA12.30132662	93471	https://docquery.fec.gov/dcdev/posted/2058177.fec
+V00121	employee	joint_party	2500.00	2026-10-20	C00075820	NRCC	S46B635EC4CB18CB	1399	2058177	SA12.30132661	93465	https://docquery.fec.gov/dcdev/posted/2058177.fec
+V00122	employee	joint_party	2500.00	2026-10-23	C00075820	NRCC	S46B635EC4CB18CB	1401	2058177	SA12.30132668	93474	https://docquery.fec.gov/dcdev/posted/2058177.fec
+V00123	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00124	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00125	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00126	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00127	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00128	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00129	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00130	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00131	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00132	lobbyist	ld203_item	500.00	2025-12-31		LAWLER FOR CONGRESS	S5F3F69B1615F832	results/23/contribution_items/27	22bef294-0e38-43cd-88d8-3b75d8107302	LD203-22bef294-0e38-43cd-88d8-3b75d8107302-028		https://lda.gov/api/v1/contributions/22bef294-0e38-43cd-88d8-3b75d8107302/
+V00133	lobbyist	ld2_quarter		2026-01-20		FIERCE GOVERNMENT RELATIONS	S9B2502D711C62E1	results/17/lobbying_activities/0/lobbyists/3/lobbyist	b0e6f976-3cb6-499d-885e-9ae42150c81e	61343		https://lda.gov/api/v1/filings/b0e6f976-3cb6-499d-885e-9ae42150c81e/
+V00134	lobbyist	direct_receipt_check	500.00	2025-12-31	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	90	1944263	A-3281983	1397	https://docquery.fec.gov/dcdev/posted/1944263.fec
+V00135	lobbyist	ld203_item	500.00	2026-03-31		LAWLER FOR CONGRESS	S5E5ABBFE8140A46	results/14/contribution_items/15	0e625f27-dafe-4513-89b1-dd4ec66b087f	LD203-0e625f27-dafe-4513-89b1-dd4ec66b087f-016		https://lda.gov/api/v1/contributions/0e625f27-dafe-4513-89b1-dd4ec66b087f/
+V00136	lobbyist	ld2_quarter		2026-04-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/7/lobbying_activities/0/lobbyists/0/lobbyist	2797e93c-4d13-4570-aee7-d61488b3023e	32310		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+V00137	lobbyist	direct_receipt_check	500.00	2026-03-31	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	525	2009320	A-3292562	212	https://docquery.fec.gov/dcdev/posted/2009320.fec
+V00138	lobbyist	ld203_item	1000.00	2026-03-31		LAWLER FOR CONGRESS	S5F3F69B1615F832	results/24/contribution_items/18	6800b722-3478-47ca-a7a2-d88bac90f179	LD203-6800b722-3478-47ca-a7a2-d88bac90f179-019		https://lda.gov/api/v1/contributions/6800b722-3478-47ca-a7a2-d88bac90f179/
+V00139	lobbyist	ld2_quarter		2026-04-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/5/lobbying_activities/0/lobbyists/3/lobbyist	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	61343		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+V00140	lobbyist	direct_receipt_check	1000.00	2026-03-31	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	526	2009320	A-3292600	1521	https://docquery.fec.gov/dcdev/posted/2009320.fec
+V00141	lobbyist	ld203_item	500.00	2026-06-15		LAWLER FOR CONGRESS	S47F0CE09BDA865C	results/21/contribution_items/15	8aa234bf-7fa3-4534-a2a4-1fca4a3292be	LD203-8aa234bf-7fa3-4534-a2a4-1fca4a3292be-016		https://lda.gov/api/v1/contributions/8aa234bf-7fa3-4534-a2a4-1fca4a3292be/
+V00142	lobbyist	ld2_quarter		2026-07-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/17/lobbying_activities/0/lobbyists/1/lobbyist	e9f20834-c97d-47da-bf85-890683dca9f1	65212		https://lda.gov/api/v1/filings/e9f20834-c97d-47da-bf85-890683dca9f1/
+V00143	lobbyist	direct_receipt_check	500.00	2026-06-19	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	201	1989486	A-3303742	822	https://docquery.fec.gov/dcdev/posted/1989486.fec
+V00144	lobbyist	ld203_item	500.00	2026-06-28		LAWLER FOR CONGRESS	S7255CE177CCF99C	results/17/contribution_items/5	e9b772b3-5549-4aee-ad74-ed64d06f5238	LD203-e9b772b3-5549-4aee-ad74-ed64d06f5238-006		https://lda.gov/api/v1/contributions/e9b772b3-5549-4aee-ad74-ed64d06f5238/
+V00145	lobbyist	ld2_quarter		2026-07-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/17/lobbying_activities/0/lobbyists/3/lobbyist	e9f20834-c97d-47da-bf85-890683dca9f1	68975		https://lda.gov/api/v1/filings/e9f20834-c97d-47da-bf85-890683dca9f1/
+V00146	lobbyist	direct_receipt_check	500.00	2026-06-28	C00815415	LAWLER FOR CONGRESS, INC.	S951AA3AB9E5C6FB	4	1989486	A-3304946	741	https://docquery.fec.gov/dcdev/posted/1989486.fec
+V00147	lobbyist	ld203_item	1000.00	2026-06-30		LAWLER FOR CONGRESS	S5F3F69B1615F832	results/24/contribution_items/40	6800b722-3478-47ca-a7a2-d88bac90f179	LD203-6800b722-3478-47ca-a7a2-d88bac90f179-041		https://lda.gov/api/v1/contributions/6800b722-3478-47ca-a7a2-d88bac90f179/
+V00148	lobbyist	ld2_quarter		2026-07-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/15/lobbying_activities/0/lobbyists/3/lobbyist	9389667a-a5ea-4572-bf77-a71207627990	61343		https://lda.gov/api/v1/filings/9389667a-a5ea-4572-bf77-a71207627990/
+V00149	lobbyist	direct_receipt_check	1000.00	2026-06-30	C00815415	LAWLER FOR CONGRESS, INC.	S46B635EC4CB18CB	200	1989486	A-3305295	736	https://docquery.fec.gov/dcdev/posted/1989486.fec

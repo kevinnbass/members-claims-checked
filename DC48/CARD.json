@@ -1,0 +1,19 @@
+{
+  "amount": "$100,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   D–CT",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Richard Blumenthal",
+  "note": "Direct gifts were $36,000. The Blumenthal Victory Fund allocated $64,000 to his committees. Another $7,000 without a confirmed allocation stays out.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $39,000 allocated",
+      "value": "$60,000"
+    },
+    {
+      "label": "To the leadership PAC, including $25,000 allocated",
+      "value": "$40,000"
+    }
+  ],
+  "source": "$36,000 direct and $64,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings.",
+  "subtitle": "Campaign reports end Sept. 30, 2026. Nutmeg PAC reports end Nov. 23."
+}

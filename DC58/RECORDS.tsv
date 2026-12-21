@@ -1,0 +1,32 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	transfer_context	143996.30	2026-06-30	C00545749	Emmer for Congress	S46B635EC4CB18CB	274	1995669	SA12.1581002	7020	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00002	employee	joint_whole	10000.00	2026-06-09	C00859058	Emmer Majority Builders	S46B635EC4CB18CB	262	1995629	SA11A.1564745	143	https://docquery.fec.gov/dcdev/posted/1995629.fec
+V00003	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	275	1995669	SA.1564745.1084.MB13	7027	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00004	employee	joint_whole	10330.58	2026-06-08	C00859058	Emmer Majority Builders	S46B635EC4CB18CB	263	1995629	SA11A.1564751	145	https://docquery.fec.gov/dcdev/posted/1995629.fec
+V00005	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	276	1995669	SA.1564751.1084.MB13	7031	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00006	employee	joint_whole	10000.00	2026-06-08	C00859058	Emmer Majority Builders	S46B635EC4CB18CB	264	1995629	SA11A.1564749	146	https://docquery.fec.gov/dcdev/posted/1995629.fec
+V00007	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	277	1995669	SA.1564749.1084.MB13	7033	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00008	employee	joint_whole	10000.00	2026-06-09	C00859058	Emmer Majority Builders	S46B635EC4CB18CB	265	1995629	SA11A.1564741	148	https://docquery.fec.gov/dcdev/posted/1995629.fec
+V00009	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	278	1995669	SA.1564741.1084.MB13	7047	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00010	employee	joint_whole	10000.00	2026-06-08	C00859058	Emmer Majority Builders	S46B635EC4CB18CB	266	1995629	SA11A.1564746	150	https://docquery.fec.gov/dcdev/posted/1995629.fec
+V00011	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	279	1995669	SA.1564746.1084.MB13	7056	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00012	employee	transfer_context	146470.28	2026-06-30	C00545749	Emmer for Congress	S46B635EC4CB18CB	280	1995669	SA12.1581003	7092	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00013	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	281	1995669	SA.1564745.1085.MB13	7099	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00014	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	282	1995669	SA.1564751.1085.MB13	7107	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00015	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	283	1995669	SA.1564749.1085.MB13	7109	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00016	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	284	1995669	SA.1564741.1085.MB13	7123	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00017	employee	joint_campaign	3500.00	2026-06-15	C00545749	Emmer for Congress	S46B635EC4CB18CB	285	1995669	SA.1564746.1085.MB13	7133	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00018	employee	transfer_context	224910.17	2026-06-30	C00592089	ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS	S46B635EC4CB18CB	437	2000308	SA12.1581004	27	https://docquery.fec.gov/dcdev/posted/2000308.fec
+V00019	employee	joint_leadership	3000.00	2026-06-15	C00592089	ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS	S46B635EC4CB18CB	438	2000308	SA.1564745.1086.MB13	37	https://docquery.fec.gov/dcdev/posted/2000308.fec
+V00020	employee	joint_leadership	3330.58	2026-06-15	C00592089	ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS	S46B635EC4CB18CB	439	2000308	SA.1564751.1086.MB13	46	https://docquery.fec.gov/dcdev/posted/2000308.fec
+V00021	employee	joint_leadership	3000.00	2026-06-15	C00592089	ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS	S46B635EC4CB18CB	440	2000308	SA.1564749.1086.MB13	48	https://docquery.fec.gov/dcdev/posted/2000308.fec
+V00022	employee	joint_leadership	3000.00	2026-06-15	C00592089	ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS	S46B635EC4CB18CB	441	2000308	SA.1564741.1086.MB13	62	https://docquery.fec.gov/dcdev/posted/2000308.fec
+V00023	employee	joint_leadership	3000.00	2026-06-15	C00592089	ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS	S46B635EC4CB18CB	442	2000308	SA.1564746.1086.MB13	69	https://docquery.fec.gov/dcdev/posted/2000308.fec
+V00024	lobbyist	ld203_item	1000.00	2025-11-10		EMMER FOR CONGRESS	S4FDCDA0C6F30DC3	results/23/contribution_items/7	ba020b2e-be93-437f-acf8-a927925bbceb	LD203-ba020b2e-be93-437f-acf8-a927925bbceb-008		https://lda.gov/api/v1/contributions/ba020b2e-be93-437f-acf8-a927925bbceb/
+V00025	lobbyist	ld2_quarter		2026-01-20		FIERCE GOVERNMENT RELATIONS	S9B2502D711C62E1	results/17/lobbying_activities/0/lobbyists/4/lobbyist	b0e6f976-3cb6-499d-885e-9ae42150c81e	62662		https://lda.gov/api/v1/filings/b0e6f976-3cb6-499d-885e-9ae42150c81e/
+V00026	lobbyist	direct_receipt_check	1000.00	2025-11-10	C00545749	Emmer for Congress	S46B635EC4CB18CB	71	1940345	SA11A.1306261	5224	https://docquery.fec.gov/dcdev/posted/1940345.fec
+V00027	lobbyist	ld203_item	5000.00	2026-03-31		MAJORITY BUILDERS	S5F3F69B1615F832	results/24/contribution_items/2	6800b722-3478-47ca-a7a2-d88bac90f179	LD203-6800b722-3478-47ca-a7a2-d88bac90f179-003		https://lda.gov/api/v1/contributions/6800b722-3478-47ca-a7a2-d88bac90f179/
+V00028	lobbyist	ld2_quarter		2026-04-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/5/lobbying_activities/0/lobbyists/3/lobbyist	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	61343		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+V00029	lobbyist	jfc_gross	5000.00	2026-03-30	C00859058	Emmer Majority Builders	S46B635EC4CB18CB	123	1965568	SA11A.1485795	141	https://docquery.fec.gov/dcdev/posted/1965568.fec
+V00030	lobbyist	joint_share	2000.00	2026-03-31	C00545749	Emmer for Congress	S951AA3AB9E5C6FB	9	1995669	SA.1485795.767.MB13	7097	https://docquery.fec.gov/dcdev/posted/1995669.fec
+V00031	lobbyist	joint_share	3000.00	2026-03-31	C00592089	ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS	S951AA3AB9E5C6FB	11	2000308	SA.1485795.768.MB13	34	https://docquery.fec.gov/dcdev/posted/2000308.fec

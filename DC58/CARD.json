@@ -1,0 +1,23 @@
+{
+  "amount": "$50,330.58",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House   /   R–MN",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Tom Emmer",
+  "note": "The amount retained after joint fundraising costs is unknown.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $35,000 allocated",
+      "value": "$35,000"
+    },
+    {
+      "label": "To the leadership PAC, including $15,330.58 allocated",
+      "value": "$15,330.58"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to both committees\nPersonal gifts Jan. 1, 2025 to June 30, 2026\nIncludes $5,000 allocated before shared costs",
+      "value": "$6,000"
+    }
+  ],
+  "source": "$0 direct and $50,330.58 allocated before shared costs. FEC filings and LD-203 filings.",
+  "subtitle": "Emmer Majority Builders allocated the entire amount to his committees."
+}

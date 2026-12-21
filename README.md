@@ -73,14 +73,25 @@ These entries follow the receiving committees' records. The amount for each memb
 
 For joint fundraisers, the figures use each member's allocated shares before shared expenses. The amount left from an individual gift after expenses may be unknown. Separate lines for PAC payments and lobbyists' personal gifts have their own dates. An omitted category should not be read as zero.
 
+- [Jake Auchincloss](DC47/) · House · D-MA
+- [Richard Blumenthal](DC48/) · Senate · D-CT
+- [Ted Budd](DC50/) · Senate · R-NC
 - [Shelley Moore Capito](DC52/) · Senate · R-WV
+- [Troy Carter](DC56/) · House · D-LA
+- [Tom Emmer](DC58/) · House · R-MN
+- [Deb Fischer](DC62/) · Senate · R-NE
+- [Kirsten Gillibrand](DC64/) · Senate · D-NY
 - [Brett Guthrie](DC65/) · House · R-KY
 - [Maggie Hassan](DC67/) · Senate · D-NH
 - [Ro Khanna](DC72/) · House · D-CA
+- [Mike Lawler](DC76/) · House · R-NY
 - [Ted Lieu](DC75/) · House · D-CA
 - [Ben Ray Luján](DC74/) · Senate · D-NM
+- [Doris Matsui](DC80/) · House · D-CA
 - [Jennifer McClellan](DC82/) · House · D-VA
+- [Gregory Meeks](DC79/) · House · D-NY
 - [Patty Murray](DC78/) · Senate · D-WA
+- [Jon Ossoff](DC87/) · Senate · D-GA
 - [Frank Pallone Jr.](DC88/) · House · D-NJ
 - [Chris Pappas](DC89/) · House · D-NH
 - [Jack Reed](DC90/) · Senate · D-RI
@@ -88,6 +99,9 @@ For joint fundraisers, the figures use each member's allocated shares before sha
 - [Brian Schatz](DC97/) · Senate · D-HI
 - [Adam Schiff](DC96/) · Senate · D-CA
 - [Adam Smith](DC94/) · House · D-WA
+- [Dan Sullivan](DC98/) · Senate · R-AK
 - [Jill Tokuda](DC99/) · House · D-HI
+- [Chris Van Hollen](DC100/) · Senate · D-MD
 - [Mark Warner](DC103/) · Senate · D-VA
 - [Raphael Warnock](DC102/) · Senate · D-GA
+- [Roger Wicker](DC101/) · Senate · R-MS

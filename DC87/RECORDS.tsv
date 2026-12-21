@@ -1,0 +1,87 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00323	employee	transfer_context	1020000.00	2026-05-27	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	346	1996824	14894925	180126	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00324	employee	joint_whole	20000.00	2026-05-15	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	367	1996950	14869722	657	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00325	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	347	1996824	14895792	180365	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00326	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	348	1996824	14895793	180441	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00327	employee	joint_whole	20000.00	2026-05-17	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	369	1996950	14869735	1539	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00328	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	349	1996824	14895794	180523	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00329	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	350	1996824	14895795	180604	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00330	employee	joint_whole	20000.00	2026-05-17	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	371	1996950	14869737	2093	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00331	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	351	1996824	14895786	180676	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00332	employee	joint_whole	20000.00	2026-05-18	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	372	1996950	14867747	2124	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00333	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	352	1996824	14895796	180684	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00334	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	353	1996824	14895787	180758	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00335	employee	joint_campaign	3500.00	2026-05-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	354	1996824	14895797	180766	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00336	employee	transfer_context	845000.00	2026-06-30	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	356	1996824	15212127	180928	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00337	employee	joint_whole	19000.00	2026-05-18	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	373	1996950	14895957	2148	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00338	employee	joint_campaign	3500.00	2026-05-26	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	357	1996824	15212130	180953	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00339	employee	joint_campaign	3500.00	2026-05-26	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	358	1996824	15212131	181039	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00340	employee	joint_whole	1000.00	2026-06-06	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	368	1996950	14960483	1099	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00341	employee	joint_campaign	1000.00	2026-06-08	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	360	1996824	15212454	181326	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00342	employee	joint_whole	9999.00	2026-06-03	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	370	1996950	14960417	2040	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00343	employee	joint_campaign	3500.00	2026-06-08	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	363	1996824	15212188	181700	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00344	employee	joint_whole	1000.00	2026-05-21	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	375	1996950	14896029	2646	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00345	employee	joint_campaign	1000.00	2026-05-26	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	364	1996824	15212388	181702	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00346	employee	joint_whole	1000.00	2026-06-05	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	374	1996950	14960458	2442	https://docquery.fec.gov/dcdev/posted/1996950.fec
+V00347	employee	joint_campaign	1000.00	2026-06-08	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	365	1996824	15212439	181746	https://docquery.fec.gov/dcdev/posted/1996824.fec
+V00348	employee	transfer_context	982000.00	2026-07-31	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	918	2026660	15494091	404715	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00349	employee	joint_whole	3500.00	2026-07-20	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	985	2027182	15419532	1480	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00350	employee	joint_campaign	3500.00	2026-07-27	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	919	2026660	15494250	404757	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00351	employee	joint_whole	12000.00	2026-07-22	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	987	2027182	15419543	2145	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00352	employee	joint_campaign	3500.00	2026-07-27	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	920	2026660	15494251	404840	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00353	employee	joint_whole	12000.00	2026-07-24	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	984	2027182	15419511	753	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00354	employee	joint_campaign	3500.00	2026-07-27	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	921	2026660	15494252	404916	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00355	employee	joint_whole	13500.00	2026-07-23	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	990	2027182	15419495	3730	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00356	employee	joint_campaign	3500.00	2026-07-27	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	922	2026660	15494253	404993	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00357	employee	joint_whole	16000.00	2026-07-20	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	983	2027182	15419560	399	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00358	employee	joint_campaign	3500.00	2026-07-27	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	923	2026660	15494254	405077	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00359	employee	joint_whole	13500.00	2026-07-17	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	989	2027182	15343965	3497	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00360	employee	joint_campaign	3500.00	2026-07-20	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	924	2026660	15494255	405159	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00361	employee	joint_whole	3500.00	2026-07-20	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	988	2027182	15419525	3300	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00362	employee	joint_campaign	3500.00	2026-07-27	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	925	2026660	15494256	405244	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00363	employee	direct_campaign	3500.00	2026-08-17	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	917	2026660	15606849	380607	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00364	employee	direct_campaign	2000.00	2026-09-18	C00718866	Jon Ossoff for Senate	S46B635EC4CB18CB	915	2026660	15894603	123940	https://docquery.fec.gov/dcdev/posted/2026660.fec
+V00365	employee	transfer_context	45000.00	2026-05-27	C00769109	Health Jobs Justice	S46B635EC4CB18CB	182	1985877	14894924	4	https://docquery.fec.gov/dcdev/posted/1985877.fec
+V00366	employee	joint_leadership	2500.00	2026-05-18	C00769109	Health Jobs Justice	S46B635EC4CB18CB	183	1985877	14895893	16	https://docquery.fec.gov/dcdev/posted/1985877.fec
+V00367	employee	joint_leadership	2500.00	2026-05-18	C00769109	Health Jobs Justice	S46B635EC4CB18CB	184	1985877	14895896	22	https://docquery.fec.gov/dcdev/posted/1985877.fec
+V00368	employee	joint_leadership	2500.00	2026-05-18	C00769109	Health Jobs Justice	S46B635EC4CB18CB	185	1985877	14895897	24	https://docquery.fec.gov/dcdev/posted/1985877.fec
+V00369	employee	joint_leadership	2500.00	2026-05-18	C00769109	Health Jobs Justice	S46B635EC4CB18CB	186	1985877	14895898	26	https://docquery.fec.gov/dcdev/posted/1985877.fec
+V00370	employee	transfer_context	61000.00	2026-06-30	C00769109	Health Jobs Justice	S46B635EC4CB18CB	435	1999828	15212126	5	https://docquery.fec.gov/dcdev/posted/1999828.fec
+V00371	employee	joint_leadership	2000.00	2026-05-26	C00769109	Health Jobs Justice	S46B635EC4CB18CB	436	1999828	15213203	28	https://docquery.fec.gov/dcdev/posted/1999828.fec
+V00372	employee	transfer_context	57000.00	2026-07-31	C00769109	Health Jobs Justice	S46B635EC4CB18CB	520	2008617	15494210	11	https://docquery.fec.gov/dcdev/posted/2008617.fec
+V00373	employee	joint_leadership	2500.00	2026-07-27	C00769109	Health Jobs Justice	S46B635EC4CB18CB	521	2008617	15494224	21	https://docquery.fec.gov/dcdev/posted/2008617.fec
+V00374	employee	transfer_context	83000.00	2026-09-30	C00769109	Health Jobs Justice	S46B635EC4CB18CB	1168	2032691	16037070	41	https://docquery.fec.gov/dcdev/posted/2032691.fec
+V00375	employee	joint_whole	13500.00	2026-09-21	C00750919	Ossoff Victory Fund	S46B635EC4CB18CB	986	2027182	15894752	1614	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00376	employee	joint_leadership	500.00	2026-09-28	C00769109	Health Jobs Justice	S46B635EC4CB18CB	1169	2032691	16037631	78	https://docquery.fec.gov/dcdev/posted/2032691.fec
+V00377	employee	joint_party	500.00	2026-05-18	C00042366	DSCC	S46B635EC4CB18CB	189	1985956	29618085	60161	https://docquery.fec.gov/dcdev/posted/1985956.fec
+V00378	employee	joint_party	10000.00	2026-05-18	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	181	1984914	19767876	731	https://docquery.fec.gov/dcdev/posted/1984914.fec
+V00379	employee	joint_party	500.00	2026-05-18	C00042366	DSCC	S46B635EC4CB18CB	187	1985956	29618086	60152	https://docquery.fec.gov/dcdev/posted/1985956.fec
+V00380	employee	joint_party	10000.00	2026-05-18	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	179	1984914	19767877	689	https://docquery.fec.gov/dcdev/posted/1984914.fec
+V00381	employee	joint_party	500.00	2026-05-18	C00042366	DSCC	S46B635EC4CB18CB	190	1985956	29618068	60203	https://docquery.fec.gov/dcdev/posted/1985956.fec
+V00382	employee	joint_party	10000.00	2026-05-18	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	178	1984914	19767873	643	https://docquery.fec.gov/dcdev/posted/1984914.fec
+V00383	employee	joint_party	500.00	2026-05-18	C00042366	DSCC	S46B635EC4CB18CB	188	1985956	29618087	60158	https://docquery.fec.gov/dcdev/posted/1985956.fec
+V00384	employee	joint_party	10000.00	2026-05-18	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	180	1984914	19767878	718	https://docquery.fec.gov/dcdev/posted/1984914.fec
+V00385	employee	joint_party	10000.00	2026-05-26	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	519	2008573	19926424	975	https://docquery.fec.gov/dcdev/posted/2008573.fec
+V00386	employee	joint_party	6499.00	2026-06-08	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	518	2008573	19926455	830	https://docquery.fec.gov/dcdev/posted/2008573.fec
+V00387	employee	joint_party	8500.00	2026-07-27	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	541	2013246	20005308	880	https://docquery.fec.gov/dcdev/posted/2013246.fec
+V00388	employee	joint_party	8500.00	2026-07-27	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	540	2013246	20005307	863	https://docquery.fec.gov/dcdev/posted/2013246.fec
+V00389	employee	joint_party	10000.00	2026-07-27	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	539	2013246	20005305	832	https://docquery.fec.gov/dcdev/posted/2013246.fec
+V00390	employee	joint_party	10000.00	2026-07-27	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	542	2013246	20005302	883	https://docquery.fec.gov/dcdev/posted/2013246.fec
+V00391	employee	joint_party	10000.00	2026-07-20	C00041269	Georgia Federal Elections Committee	S46B635EC4CB18CB	543	2013246	20005269	887	https://docquery.fec.gov/dcdev/posted/2013246.fec
+V00392	employee	joint_party	13000.00	2026-09-28	C00042366	DSCC	S46B635EC4CB18CB	1252	2038862	30558962	81418	https://docquery.fec.gov/dcdev/posted/2038862.fec
+V00393	employee	outside_joint_whole	13500.00	2026-09-25	C00750919	Ossoff Victory Fund	S865895BB73DF6F7	9	2027182	15894762	1675	https://docquery.fec.gov/dcdev/posted/2027182.fec
+V00394	employee	outside_committee	1800.00	2026-09-28	C00042366	DSCC	S46B635EC4CB18CB	1250	2038862	30558955	81364	https://docquery.fec.gov/dcdev/posted/2038862.fec
+V00395	employee	outside_committee	11700.00	2026-09-28	C00042366	DSCC	S46B635EC4CB18CB	1251	2038862	30558963	81417	https://docquery.fec.gov/dcdev/posted/2038862.fec
+V00396	employee	conduit	20000.00	2026-05-15	C00401224	ActBlue	SCAC3898317595C9	354	2034262	SA11AI_800147613	4756699	https://docquery.fec.gov/dcdev/posted/2034262.fec
+V00397	employee	conduit	100.00	2026-08-09	C00401224	ActBlue	SCAC3898317595C9	311	2034271	SA11AI_823601036	2948811	https://docquery.fec.gov/dcdev/posted/2034271.fec
+V00398	employee	conduit	200.00	2026-09-12	C00401224	ActBlue	SCAC3898317595C9	382	2033365	SA11AI_834377813	7849369	https://docquery.fec.gov/dcdev/posted/2033365.fec
+V00399	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00400	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00401	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00402	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00403	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00404	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00405	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00406	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00407	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00408	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

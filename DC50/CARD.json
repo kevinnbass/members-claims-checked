@@ -1,0 +1,27 @@
+{
+  "amount": "$55,500",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   R–NC",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Ted Budd",
+  "note": "All $55,500 came from joint allocations before costs. The count excludes $14,000 without a confirmed allocation.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $28,000 allocated",
+      "value": "$28,000"
+    },
+    {
+      "label": "To the leadership PAC, including $27,500 allocated",
+      "value": "$27,500"
+    },
+    {
+      "label": "Separate · AnthroPAC payments to the campaign\nPayments dated Jan. 1, 2025 to Nov. 23, 2026",
+      "value": "$2,500"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$500"
+    }
+  ],
+  "source": "$0 direct and $55,500 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.",
+  "subtitle": "Campaign reports end Sept. 30, 2026. Leadership PAC reports end Nov. 23."
+}

@@ -1,0 +1,24 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00052	employee	transfer_context	36292.53	2026-08-27	C00377143	Build America PAC	S46B635EC4CB18CB	535	2013052	10653428	6	https://docquery.fec.gov/dcdev/posted/2013052.fec
+V00053	employee	joint_whole	8000.00	2026-06-29	C00833319	Meeks Victory	S46B635EC4CB18CB	790	2025484	10317266	68	https://docquery.fec.gov/dcdev/posted/2025484.fec
+V00054	employee	joint_leadership	4500.00	2026-07-01	C00377143	Build America PAC	S46B635EC4CB18CB	536	2013052	10654622	11	https://docquery.fec.gov/dcdev/posted/2013052.fec
+V00055	employee	joint_whole	8500.00	2026-06-29	C00833319	Meeks Victory	S46B635EC4CB18CB	791	2025484	10317265	72	https://docquery.fec.gov/dcdev/posted/2025484.fec
+V00056	employee	joint_leadership	5000.00	2026-07-01	C00377143	Build America PAC	S46B635EC4CB18CB	537	2013052	10654618	13	https://docquery.fec.gov/dcdev/posted/2013052.fec
+V00057	employee	joint_whole	8500.00	2026-06-29	C00833319	Meeks Victory	S46B635EC4CB18CB	792	2025484	10317267	84	https://docquery.fec.gov/dcdev/posted/2025484.fec
+V00058	employee	joint_leadership	5000.00	2026-07-01	C00377143	Build America PAC	S46B635EC4CB18CB	538	2013052	10654619	15	https://docquery.fec.gov/dcdev/posted/2013052.fec
+V00059	employee	direct_campaign	3500.00	2025-10-10	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	57	1939817	9132739	14	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00060	employee	direct_campaign	3500.00	2025-10-10	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	58	1939817	9146288	16	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00061	employee	direct_campaign	3500.00	2025-10-13	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	63	1939817	9145469	64	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00062	employee	direct_campaign	3500.00	2025-10-13	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	64	1939817	9146289	66	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00063	employee	direct_campaign	3500.00	2025-10-25	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	61	1939817	9170617	30	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00064	employee	direct_campaign	3500.00	2025-10-25	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	62	1939817	9243673	32	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00065	employee	direct_campaign	3500.00	2025-10-28	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	59	1939817	9180187	22	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00066	employee	direct_campaign	3500.00	2025-10-28	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	60	1939817	9243675	24	https://docquery.fec.gov/dcdev/posted/1939817.fec
+V00067	employee	transfer_context	74245.13	2026-08-27	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	1277	2046473	10653427	474	https://docquery.fec.gov/dcdev/posted/2046473.fec
+V00068	employee	joint_campaign	3500.00	2026-07-01	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	1278	2046473	10655241	507	https://docquery.fec.gov/dcdev/posted/2046473.fec
+V00069	employee	joint_campaign	3500.00	2026-07-01	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	1279	2046473	10655242	509	https://docquery.fec.gov/dcdev/posted/2046473.fec
+V00070	employee	joint_campaign	3500.00	2026-07-01	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	1280	2046473	10655243	518	https://docquery.fec.gov/dcdev/posted/2046473.fec
+V00071	employee	conduit	7000.00	2025-10-25	C00401224	ActBlue	SCAC3898317595C9	180	1953256	SA11AI_751257465	14519825	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00072	pac	payment	2500.00	2026-06-29	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	430	1999114	22735696	95	https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00073	pac	receipt	2500.00	2026-07-14	C00430991	Friends for Gregory Meeks	S46B635EC4CB18CB	1276	2046473	10483638	389	https://docquery.fec.gov/dcdev/posted/2046473.fec
+V00074	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

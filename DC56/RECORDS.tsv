@@ -1,0 +1,25 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00112	employee	direct_campaign	3500.00	2026-08-13	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	928	2026761	11394069	52	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00113	employee	direct_campaign	3500.00	2026-08-19	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	929	2026761	11477539	57	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00114	employee	direct_campaign	1500.00	2026-08-19	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	930	2026761	11501308	58	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00115	employee	direct_campaign	3500.00	2026-09-10	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	931	2026761	11473976	81	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00116	employee	direct_campaign	3500.00	2026-09-10	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	932	2026761	11500777	82	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00117	employee	refund_campaign	1500.00	2026-09-30	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	934	2026761	500612663	568	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00118	employee	refund_campaign	3500.00	2026-09-30	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	935	2026761	500612525	569	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00119	employee	transfer_context	12254.55	2026-11-03	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	1410	2058957	11587448	144	https://docquery.fec.gov/dcdev/posted/2058957.fec
+V00120	employee	joint_whole	8500.00	2026-09-18	C00888156	Troy Carter Victory Fund	S46B635EC4CB18CB	882	2026536	11455001	8	https://docquery.fec.gov/dcdev/posted/2026536.fec
+V00121	employee	joint_campaign	3500.00	2026-11-03	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	1411	2058957	11587452	145	https://docquery.fec.gov/dcdev/posted/2058957.fec
+V00122	employee	joint_whole	8500.00	2026-09-05	C00888156	Troy Carter Victory Fund	S46B635EC4CB18CB	883	2026536	11424006	20	https://docquery.fec.gov/dcdev/posted/2026536.fec
+V00123	employee	joint_campaign	3500.00	2026-11-03	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	1412	2058957	11587449	146	https://docquery.fec.gov/dcdev/posted/2058957.fec
+V00124	employee	joint_whole	8500.00	2026-09-06	C00888156	Troy Carter Victory Fund	S46B635EC4CB18CB	884	2026536	11424007	61	https://docquery.fec.gov/dcdev/posted/2026536.fec
+V00125	employee	joint_campaign	3500.00	2026-11-03	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	1413	2058957	11587450	147	https://docquery.fec.gov/dcdev/posted/2058957.fec
+V00126	employee	joint_whole	8500.00	2026-09-13	C00888156	Troy Carter Victory Fund	S46B635EC4CB18CB	885	2026536	11463226	99	https://docquery.fec.gov/dcdev/posted/2026536.fec
+V00127	employee	joint_campaign	3500.00	2026-11-03	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	1414	2058957	11587451	148	https://docquery.fec.gov/dcdev/posted/2058957.fec
+V00128	employee	transfer_context	24412.99	2026-11-03	C00794198	Build the Bench PAC	S46B635EC4CB18CB	1403	2058624	11584102	4	https://docquery.fec.gov/dcdev/posted/2058624.fec
+V00129	employee	joint_leadership	5000.00	2026-11-03	C00794198	Build the Bench PAC	S46B635EC4CB18CB	1404	2058624	11584107	5	https://docquery.fec.gov/dcdev/posted/2058624.fec
+V00130	employee	joint_leadership	5000.00	2026-11-03	C00794198	Build the Bench PAC	S46B635EC4CB18CB	1405	2058624	11584104	6	https://docquery.fec.gov/dcdev/posted/2058624.fec
+V00131	employee	joint_leadership	5000.00	2026-11-03	C00794198	Build the Bench PAC	S46B635EC4CB18CB	1406	2058624	11584105	8	https://docquery.fec.gov/dcdev/posted/2058624.fec
+V00132	employee	joint_leadership	5000.00	2026-11-03	C00794198	Build the Bench PAC	S46B635EC4CB18CB	1407	2058624	11584106	10	https://docquery.fec.gov/dcdev/posted/2058624.fec
+V00133	pac	payment	2500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1090	2031402	23345089	115	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00134	pac	receipt	2500.00	2026-09-30	C00763649	Troy Carter for Congress	S46B635EC4CB18CB	933	2026761	11482987	247	https://docquery.fec.gov/dcdev/posted/2026761.fec
+V00135	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

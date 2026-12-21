@@ -1,0 +1,32 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00081	employee	direct_campaign	7000.00	2026-05-20	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	291	1995918	19761064	433	https://docquery.fec.gov/dcdev/posted/1995918.fec
+V00082	employee	adjustment_campaign	-3500.00	2026-05-24	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	292	1995918	19821579	435	https://docquery.fec.gov/dcdev/posted/1995918.fec
+V00083	employee	adjustment_campaign	3500.00	2026-05-24	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	293	1995918	19821580	436	https://docquery.fec.gov/dcdev/posted/1995918.fec
+V00084	employee	direct_campaign	250.00	2026-08-09	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	522	2008735	20004895	39	https://docquery.fec.gov/dcdev/posted/2008735.fec
+V00085	employee	transfer_context	63000.00	2026-09-30	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	1009	2027406	20211929	203	https://docquery.fec.gov/dcdev/posted/2027406.fec
+V00086	employee	joint_whole	8500.00	2026-09-30	C00806620	JAKE AUCHINCLOSS VICTORY FUND	S46B635EC4CB18CB	579	2018059	20195275	12	https://docquery.fec.gov/dcdev/posted/2018059.fec
+V00087	employee	joint_campaign	3500.00	2026-09-30	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	1010	2027406	20233828	213	https://docquery.fec.gov/dcdev/posted/2027406.fec
+V00088	employee	joint_whole	8500.00	2026-09-18	C00806620	JAKE AUCHINCLOSS VICTORY FUND	S46B635EC4CB18CB	580	2018059	20134453	14	https://docquery.fec.gov/dcdev/posted/2018059.fec
+V00089	employee	joint_campaign	3500.00	2026-09-20	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	1011	2027406	20233816	214	https://docquery.fec.gov/dcdev/posted/2027406.fec
+V00090	employee	joint_whole	8500.00	2026-09-29	C00806620	JAKE AUCHINCLOSS VICTORY FUND	S46B635EC4CB18CB	581	2018059	20195273	29	https://docquery.fec.gov/dcdev/posted/2018059.fec
+V00091	employee	joint_campaign	3500.00	2026-09-30	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	1012	2027406	20233827	227	https://docquery.fec.gov/dcdev/posted/2027406.fec
+V00092	employee	joint_whole	8500.00	2026-09-13	C00806620	JAKE AUCHINCLOSS VICTORY FUND	S46B635EC4CB18CB	582	2018059	20107355	31	https://docquery.fec.gov/dcdev/posted/2018059.fec
+V00093	employee	joint_campaign	3500.00	2026-09-13	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	1013	2027406	20233808	228	https://docquery.fec.gov/dcdev/posted/2027406.fec
+V00094	employee	direct_leadership	5000.00	2026-02-07	C00786392	Beyond Thoughts and Prayers PAC	S46B635EC4CB18CB	100	1952710	19611650	11	https://docquery.fec.gov/dcdev/posted/1952710.fec
+V00095	employee	transfer_context	44000.00	2026-09-30	C00786392	Beyond Thoughts and Prayers PAC	S46B635EC4CB18CB	1071	2029929	20296178	12	https://docquery.fec.gov/dcdev/posted/2029929.fec
+V00096	employee	joint_leadership	5000.00	2026-09-30	C00786392	Beyond Thoughts and Prayers PAC	S46B635EC4CB18CB	1072	2029929	20296191	16	https://docquery.fec.gov/dcdev/posted/2029929.fec
+V00097	employee	joint_leadership	5000.00	2026-09-20	C00786392	Beyond Thoughts and Prayers PAC	S46B635EC4CB18CB	1073	2029929	20296185	17	https://docquery.fec.gov/dcdev/posted/2029929.fec
+V00098	employee	joint_leadership	5000.00	2026-09-30	C00786392	Beyond Thoughts and Prayers PAC	S46B635EC4CB18CB	1074	2029929	20296190	18	https://docquery.fec.gov/dcdev/posted/2029929.fec
+V00099	employee	joint_leadership	5000.00	2026-09-13	C00786392	Beyond Thoughts and Prayers PAC	S46B635EC4CB18CB	1075	2029929	20296182	19	https://docquery.fec.gov/dcdev/posted/2029929.fec
+V00100	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00101	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00102	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00103	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00104	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00105	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00106	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00107	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00108	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00109	lobbyist	ld203_item	1500.00	2026-03-02		JAKE AUCHINCLOSS FOR CONGRESS	S22BD136F0B97784	results/11/contribution_items/8	b030ac64-ec03-4ba4-915c-8deda99a9aaa	LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-009		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+V00110	lobbyist	ld2_quarter		2026-04-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/6/lobbying_activities/0/lobbyists/1/lobbyist	c6733db4-0079-4046-9e73-2755bb4f4879	10838		https://lda.gov/api/v1/filings/c6733db4-0079-4046-9e73-2755bb4f4879/
+V00111	lobbyist	direct_receipt_check	1500.00	2026-03-02	C00721449	Jake Auchincloss for Congress	S46B635EC4CB18CB	118	1964568	19584461	353	https://docquery.fec.gov/dcdev/posted/1964568.fec

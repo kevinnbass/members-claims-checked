@@ -1,0 +1,40 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00075	employee	direct_leadership	5000.00	2026-01-27	C00165548	SAC PAC	S46B635EC4CB18CB	91	1946343	9438126	3	https://docquery.fec.gov/dcdev/posted/1946343.fec
+V00076	employee	direct_leadership	5000.00	2026-01-27	C00165548	SAC PAC	S46B635EC4CB18CB	92	1946343	9438127	5	https://docquery.fec.gov/dcdev/posted/1946343.fec
+V00077	employee	transfer_context	12739.23	2026-11-17	C00165548	SAC PAC	S46B635EC4CB18CB	1343	2054011	11947683	14	https://docquery.fec.gov/dcdev/posted/2054011.fec
+V00078	employee	joint_whole	17500.00	2026-09-29	C00957605	Matsui Victory Fund	S46B635EC4CB18CB	627	2023263	6763233	15	https://docquery.fec.gov/dcdev/posted/2023263.fec
+V00079	employee	joint_leadership	5000.00	2026-09-30	C00165548	SAC PAC	S46B635EC4CB18CB	1344	2054011	11947680	15	https://docquery.fec.gov/dcdev/posted/2054011.fec
+V00080	employee	joint_whole	17500.00	2026-10-07	C00957605	Matsui Victory Fund	S46B635EC4CB18CB	1201	2036071	6786002	3	https://docquery.fec.gov/dcdev/posted/2036071.fec
+V00081	employee	joint_leadership	4000.00	2026-10-11	C00165548	SAC PAC	S46B635EC4CB18CB	1345	2054011	11947681	16	https://docquery.fec.gov/dcdev/posted/2054011.fec
+V00082	employee	direct_campaign	3500.00	2026-01-27	C00409219	Matsui For Congress	S46B635EC4CB18CB	139	1965880	9449231	60	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00083	employee	direct_campaign	3500.00	2026-01-27	C00409219	Matsui For Congress	S46B635EC4CB18CB	140	1965880	9449015	204	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00084	employee	direct_campaign	3500.00	2026-01-27	C00409219	Matsui For Congress	S46B635EC4CB18CB	141	1965880	9449216	234	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00085	employee	direct_campaign	3500.00	2026-01-27	C00409219	Matsui For Congress	S46B635EC4CB18CB	142	1965880	9449017	275	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00086	employee	direct_campaign	3000.00	2026-02-03	C00409219	Matsui For Congress	S46B635EC4CB18CB	143	1965880	9480537	294	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00087	employee	transfer_context	12290.87	2026-11-17	C00409219	Matsui For Congress	S46B635EC4CB18CB	1378	2057242	11947694	136	https://docquery.fec.gov/dcdev/posted/2057242.fec
+V00088	employee	joint_campaign	3500.00	2026-09-30	C00409219	Matsui For Congress	S46B635EC4CB18CB	1379	2057242	11947691	137	https://docquery.fec.gov/dcdev/posted/2057242.fec
+V00089	employee	joint_campaign	3500.00	2026-10-11	C00409219	Matsui For Congress	S46B635EC4CB18CB	1380	2057242	11947692	138	https://docquery.fec.gov/dcdev/posted/2057242.fec
+V00090	employee	joint_party	8000.00	2026-10-21	C00105668	California Democratic Party	S46B635EC4CB18CB	1369	2057018	DA76620	1227	https://docquery.fec.gov/dcdev/posted/2057018.fec
+V00091	employee	joint_refund	1000.00	2026-11-16	C00957605	Matsui Victory Fund	SB4E55975289493C	2	2053904	500203626	17	https://docquery.fec.gov/dcdev/posted/2053904.fec
+V00092	employee	joint_party	10000.00	2026-10-21	C00105668	California Democratic Party	S46B635EC4CB18CB	1368	2057018	DA76621	1226	https://docquery.fec.gov/dcdev/posted/2057018.fec
+V00093	employee	conduit	1000.00	2025-11-17	C00401224	ActBlue	SCAC3898317595C9	166	1953256	SA11AI_756263500	25627422	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00094	employee	other_label	1000.00	2025-11-17	C00409219	Matsui For Congress	S46B635EC4CB18CB	79	1941879	9207275	112	https://docquery.fec.gov/dcdev/posted/1941879.fec
+V00095	employee	conduit_refund	1000.00	2026-01-27	C00401224	ActBlue	SC4A3724AA36016C	32	1949164	SB28A_756263500	8753106	https://docquery.fec.gov/dcdev/posted/1949164.fec
+V00096	employee	conduit	7000.00	2026-01-26	C00401224	ActBlue	SCAC3898317595C9	167	1949164	SA11AI_771894615	5030277	https://docquery.fec.gov/dcdev/posted/1949164.fec
+V00097	employee	other_label	3500.00	2026-01-26	C00409219	Matsui For Congress	S46B635EC4CB18CB	136	1965880	9449200	3	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00098	employee	other_label	3500.00	2026-01-26	C00409219	Matsui For Congress	S46B635EC4CB18CB	138	1965880	9449011	47	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00099	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00100	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00101	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00102	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00103	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00104	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00105	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00106	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00107	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00108	lobbyist	ld203_item	500.00	2026-03-24		MATSUI FOR CONGRESS	SCC5D7FD13700C96	results/14/contribution_items/11	7e90fecf-ea3c-4510-8cd8-bfc75c333c27	LD203-7e90fecf-ea3c-4510-8cd8-bfc75c333c27-012		https://lda.gov/api/v1/contributions/7e90fecf-ea3c-4510-8cd8-bfc75c333c27/
+V00109	lobbyist	ld2_quarter		2026-04-20		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/4/lobbying_activities/0/lobbyists/0/lobbyist	2af89927-4a25-4f9b-86d4-d63de40bb85c	142331		https://lda.gov/api/v1/filings/2af89927-4a25-4f9b-86d4-d63de40bb85c/
+V00110	lobbyist	direct_receipt_check	500.00	2026-03-24	C00409219	Matsui For Congress	S46B635EC4CB18CB	137	1965880	9641810	9	https://docquery.fec.gov/dcdev/posted/1965880.fec
+V00111	lobbyist	ld203_item	1000.00	2026-03-30		MATSUI FOR CONGRESS	SA7FE93421B021C2	results/21/contribution_items/5	96bd95c3-b09a-487b-8f07-ed8841e236c0	LD203-96bd95c3-b09a-487b-8f07-ed8841e236c0-006		https://lda.gov/api/v1/contributions/96bd95c3-b09a-487b-8f07-ed8841e236c0/
+V00112	lobbyist	ld2_quarter		2026-04-18		THORN RUN PARTNERS	S78CD1AB7C64BE29	results/2/lobbying_activities/0/lobbyists/0/lobbyist	0bc9d5cf-72dd-4b5a-a252-d6401aff48dc	64036		https://lda.gov/api/v1/filings/0bc9d5cf-72dd-4b5a-a252-d6401aff48dc/
+V00113	lobbyist	direct_receipt_check	1000.00	2026-03-30	C00409219	Matsui For Congress	S46B635EC4CB18CB	144	1965880	9641878	356	https://docquery.fec.gov/dcdev/posted/1965880.fec

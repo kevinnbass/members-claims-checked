@@ -1,0 +1,41 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00335	employee	transfer_context	45800.00	2026-09-30	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1141	2031414	16378765	6	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00336	employee	joint_whole	12000.00	2026-09-26	C00487207	Van Hollen Victory Fund	S46B635EC4CB18CB	596	2022916	16340204	7	https://docquery.fec.gov/dcdev/posted/2022916.fec
+V00337	employee	joint_leadership	5000.00	2026-09-26	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1142	2031414	16388765	7	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00338	employee	joint_whole	12000.00	2026-09-29	C00487207	Van Hollen Victory Fund	S46B635EC4CB18CB	597	2022916	16349181	18	https://docquery.fec.gov/dcdev/posted/2022916.fec
+V00339	employee	joint_leadership	5000.00	2026-09-29	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1143	2031414	16388767	9	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00340	employee	joint_whole	12000.00	2026-09-29	C00487207	Van Hollen Victory Fund	S46B635EC4CB18CB	598	2022916	16349653	30	https://docquery.fec.gov/dcdev/posted/2022916.fec
+V00341	employee	joint_leadership	5000.00	2026-09-29	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1144	2031414	16388768	12	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00342	employee	joint_whole	12000.00	2026-09-29	C00487207	Van Hollen Victory Fund	S46B635EC4CB18CB	599	2022916	16347914	34	https://docquery.fec.gov/dcdev/posted/2022916.fec
+V00343	employee	joint_leadership	5000.00	2026-09-29	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1145	2031414	16388766	13	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00344	employee	joint_whole	12000.00	2026-08-24	C00487207	Van Hollen Victory Fund	S46B635EC4CB18CB	600	2022916	16251550	36	https://docquery.fec.gov/dcdev/posted/2022916.fec
+V00345	employee	joint_leadership	5000.00	2026-08-24	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1146	2031414	16388746	14	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00346	employee	joint_whole	12000.00	2026-09-30	C00487207	Van Hollen Victory Fund	S46B635EC4CB18CB	601	2022916	16355942	37	https://docquery.fec.gov/dcdev/posted/2022916.fec
+V00347	employee	joint_leadership	5000.00	2026-09-30	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1147	2031414	16388769	15	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00348	employee	joint_whole	12000.00	2026-08-24	C00487207	Van Hollen Victory Fund	S46B635EC4CB18CB	602	2022916	16251546	48	https://docquery.fec.gov/dcdev/posted/2022916.fec
+V00349	employee	joint_leadership	5000.00	2026-08-24	C00416743	Victory NOW PAC	S46B635EC4CB18CB	1148	2031414	16388745	16	https://docquery.fec.gov/dcdev/posted/2031414.fec
+V00350	employee	transfer_context	106000.00	2026-09-30	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1019	2027432	16378764	1355	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00351	employee	joint_campaign	3500.00	2026-09-26	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1020	2027432	16388546	1360	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00352	employee	joint_campaign	3500.00	2026-09-26	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1021	2027432	16388838	1361	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00353	employee	joint_campaign	3500.00	2026-09-29	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1022	2027432	16388548	1373	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00354	employee	joint_campaign	3500.00	2026-09-29	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1023	2027432	16388840	1374	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00355	employee	joint_campaign	3500.00	2026-09-29	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1024	2027432	16388549	1385	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00356	employee	joint_campaign	3500.00	2026-09-29	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1025	2027432	16388843	1386	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00357	employee	joint_campaign	3500.00	2026-09-29	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1026	2027432	16388547	1388	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00358	employee	joint_campaign	3500.00	2026-09-29	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1027	2027432	16388839	1389	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00359	employee	joint_campaign	3500.00	2026-08-24	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1028	2027432	16388527	1390	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00360	employee	joint_campaign	3500.00	2026-08-24	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1029	2027432	16388824	1391	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00361	employee	joint_campaign	3500.00	2026-09-30	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1030	2027432	16388550	1394	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00362	employee	joint_campaign	3500.00	2026-09-30	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1031	2027432	16388844	1395	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00363	employee	joint_campaign	3500.00	2026-08-24	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1032	2027432	16388526	1402	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00364	employee	joint_campaign	3500.00	2026-08-24	C00573758	Van Hollen for Senate	S46B635EC4CB18CB	1033	2027432	16388822	1403	https://docquery.fec.gov/dcdev/posted/2027432.fec
+V00365	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00366	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00367	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00368	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00369	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00370	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00371	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00372	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00373	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00374	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

@@ -1,0 +1,23 @@
+{
+  "amount": "$110,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   R–AK",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Dan Sullivan",
+  "note": "For $19,000 of those allocations, the filings leave more than one possible original gift.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $49,000 allocated",
+      "value": "$70,000"
+    },
+    {
+      "label": "To the leadership PAC, including $40,000 allocated",
+      "value": "$40,000"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$6,000"
+    }
+  ],
+  "source": "$21,000 direct and $89,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.",
+  "subtitle": "Direct gifts were $21,000. Joint fundraisers allocated $89,000 more."
+}

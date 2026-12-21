@@ -1,0 +1,29 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00054	employee	direct_leadership	5000.00	2026-07-23	C00368696	Responsibility and Freedom Work PAC (RFWPAC)	S46B635EC4CB18CB	823	2025716	A8FDB8FB842CB4B2F80C	11	https://docquery.fec.gov/dcdev/posted/2025716.fec
+V00055	employee	direct_leadership	5000.00	2026-07-23	C00368696	Responsibility and Freedom Work PAC (RFWPAC)	S46B635EC4CB18CB	824	2025716	AEC6901A2DC624179AAB	12	https://docquery.fec.gov/dcdev/posted/2025716.fec
+V00056	employee	direct_leadership	5000.00	2026-07-23	C00368696	Responsibility and Freedom Work PAC (RFWPAC)	S46B635EC4CB18CB	825	2025716	A408CEA5898D8446F8B7	13	https://docquery.fec.gov/dcdev/posted/2025716.fec
+V00057	employee	transfer_context	4500.00	2026-10-23	C00368696	Responsibility and Freedom Work PAC (RFWPAC)	S46B635EC4CB18CB	1370	2057044	AB844BF6AAF3B4954906	22	https://docquery.fec.gov/dcdev/posted/2057044.fec
+V00058	employee	joint_whole	75000.00	2026-09-29	C00572099	Wicker Victory Committee	S46B635EC4CB18CB	1263	2039608	SA11AI.4936	3	https://docquery.fec.gov/dcdev/posted/2039608.fec
+V00059	employee	joint_leadership	5000.00	2026-09-29	C00368696	Responsibility and Freedom Work PAC (RFWPAC)	S46B635EC4CB18CB	1371	2057044	AA9D662F2A6C74393802	23	https://docquery.fec.gov/dcdev/posted/2057044.fec
+V00060	employee	direct_campaign	3500.00	2026-07-23	C00443218	Wicker for Senate	S46B635EC4CB18CB	830	2025759	A3225C25A95154873909	11	https://docquery.fec.gov/dcdev/posted/2025759.fec
+V00061	employee	direct_campaign	3500.00	2026-07-23	C00443218	Wicker for Senate	S46B635EC4CB18CB	831	2025759	AC063C0EC4E7C49D495A	12	https://docquery.fec.gov/dcdev/posted/2025759.fec
+V00062	employee	direct_campaign	3500.00	2026-07-23	C00443218	Wicker for Senate	S46B635EC4CB18CB	832	2025759	A6F167C7E2C1E4360954	13	https://docquery.fec.gov/dcdev/posted/2025759.fec
+V00063	employee	direct_campaign	3500.00	2026-07-23	C00443218	Wicker for Senate	S46B635EC4CB18CB	833	2025759	AC32FC33DA46D4063A50	14	https://docquery.fec.gov/dcdev/posted/2025759.fec
+V00064	employee	direct_campaign	3500.00	2026-07-23	C00443218	Wicker for Senate	S46B635EC4CB18CB	834	2025759	AA10D9D07DF1341F78E3	15	https://docquery.fec.gov/dcdev/posted/2025759.fec
+V00065	employee	direct_campaign	3500.00	2026-07-23	C00443218	Wicker for Senate	S46B635EC4CB18CB	835	2025759	ADE8F2E37ED1945789BE	16	https://docquery.fec.gov/dcdev/posted/2025759.fec
+V00066	employee	direct_campaign	1000.00	2026-07-23	C00443218	Wicker for Senate	S46B635EC4CB18CB	836	2025759	AC544C6B19AAB46F495C	20	https://docquery.fec.gov/dcdev/posted/2025759.fec
+V00067	employee	joint_party	44300.00	2026-09-29	C00027466	NRSC	S46B635EC4CB18CB	1372	2057124	SA12.31278465	92576	https://docquery.fec.gov/dcdev/posted/2057124.fec
+V00068	employee	joint_party	25700.00	2026-09-29	C00027466	NRSC	S46B635EC4CB18CB	1376	2057124	SA17.31278466	94086	https://docquery.fec.gov/dcdev/posted/2057124.fec
+V00069	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00070	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00071	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00072	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00073	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00074	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00075	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00076	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00077	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00078	lobbyist	ld203_item	1000.00	2025-11-18		RFW PAC	S4FDCDA0C6F30DC3	results/23/contribution_items/10	ba020b2e-be93-437f-acf8-a927925bbceb	LD203-ba020b2e-be93-437f-acf8-a927925bbceb-011		https://lda.gov/api/v1/contributions/ba020b2e-be93-437f-acf8-a927925bbceb/
+V00079	lobbyist	ld2_quarter		2026-01-20		FIERCE GOVERNMENT RELATIONS	S9B2502D711C62E1	results/17/lobbying_activities/0/lobbyists/4/lobbyist	b0e6f976-3cb6-499d-885e-9ae42150c81e	62662		https://lda.gov/api/v1/filings/b0e6f976-3cb6-499d-885e-9ae42150c81e/
+V00080	lobbyist	direct_receipt_check	1000.00	2025-11-21	C00368696	Responsibility and Freedom Work PAC (RFWPAC)	S46B635EC4CB18CB	76	1941516	A9F83EA9DF8C04615950	73	https://docquery.fec.gov/dcdev/posted/1941516.fec
+V00255	employee	distribution_context	4500.00	2026-10-14	C00572099	Wicker Victory Committee	SF65A5F309161158	2	2039615	SB22.4952	6	https://docquery.fec.gov/dcdev/posted/2039615.fec
