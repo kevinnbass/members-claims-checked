@@ -1,0 +1,25 @@
+place	bioguide	name	party	state	role	own_usd	direct_usd	allocated_usd
+1	R000605	Mike Rounds	R	SD	member	161600.00	61600.00	100000.00
+2	R000618	Pete Ricketts	R	NE	member	101500.00	500.00	101000.00
+3	W000805	Mark Warner	D	VA	member	96000.00	61000.00	35000.00
+4	M001243	Dave McCormick	R	PA	member	91000.00	0.00	91000.00
+5	V000128	Chris Van Hollen	D	MD	member	84000.00	0.00	84000.00
+6	R000122	Jack Reed	D	RI	member	52000.00	52000.00	0.00
+7	W000790	Raphael Warnock	D	GA	member	40000.00	40000.00	0.00
+8	B001299	Jim Banks	R	IN	member	15000.00	7000.00	8000.00
+9	B001319	Katie Britt	R	AL	member	15000.00	15000.00	0.00
+10	C001113	Catherine Cortez Masto	D	NV	member	10000.00	10000.00	0.00
+11	H000601	Bill Hagerty	R	TN	member	7000.00	0.00	7000.00
+12	C001096	Kevin Cramer	R	ND	member	7000.00	7000.00	0.00
+13	B001303	Lisa Blunt Rochester	D	DE	member	5000.00	5000.00	0.00
+14	K000394	Andy Kim	D	NJ	member	500.00	0.00	500.00
+15	A000382	Angela Alsobrooks	D	MD	member	0.00	0.00	0.00
+16	M001242	Bernie Moreno	R	OH	member	0.00	0.00	0.00
+17	L000571	Cynthia Lummis	R	WY	member	0.00	0.00	0.00
+18	W000817	Elizabeth Warren	D	MA	ranking	0.00	0.00	0.00
+19	K000393	John Kennedy	R	LA	member	0.00	0.00	0.00
+20	C000880	Mike Crapo	R	ID	member	0.00	0.00	0.00
+21	G000574	Ruben Gallego	D	AZ	member	0.00	0.00	0.00
+22	T000476	Thom Tillis	R	NC	member	0.00	0.00	0.00
+23	S001184	Tim Scott	R	SC	chair	0.00	0.00	0.00
+24	S001203	Tina Smith	D	MN	member	0.00	0.00	0.00

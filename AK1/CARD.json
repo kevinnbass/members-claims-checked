@@ -1,0 +1,37 @@
+{
+  "amount": "$500",
+  "amount_label": "in gifts listing Anthropic as the employer",
+  "kicker": "Campaign and PAC gifts to senators   /   Since Jan. 1, 2025",
+  "limits": "To the senators’ own campaigns and leadership PACs. Joint fundraising shares count before shared costs.",
+  "mark": "Andy Kim",
+  "measure": "The five highest on the Senate Banking Committee, and Andy Kim",
+  "name": "Andy Kim",
+  "principle": "Gifts from people, not the company.",
+  "rows": [
+    {
+      "label": "Mike Rounds",
+      "value": "$161,600"
+    },
+    {
+      "label": "Pete Ricketts",
+      "value": "$101,500"
+    },
+    {
+      "label": "Mark Warner",
+      "value": "$96,000"
+    },
+    {
+      "label": "Dave McCormick",
+      "value": "$91,000"
+    },
+    {
+      "label": "Chris Van Hollen",
+      "value": "$84,000"
+    },
+    {
+      "label": "Andy Kim",
+      "value": "$500"
+    }
+  ],
+  "source": "FEC filings received through Dec. 9, 2026."
+}

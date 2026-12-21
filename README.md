@@ -116,6 +116,7 @@ Each card adds up the members' own campaign committees and leadership PACs on th
 - [Senate Armed Services Committee](CM3/) · 19 of 27 members · $913,100
 - [House Select Committee on China](CM2/) · 12 of 24 members · $316,218
 - [House Energy and Commerce Committee](CM1/) · 30 of 54 members · $862,187
+- [Andy Kim and the five highest on the Senate Banking Committee](AK1/) · $500 beside $161,600, $101,500, $96,000, $91,000 and $84,000
 
 ## TV time billed to the name Public First Action
 

@@ -1,0 +1,4 @@
+source_id	public_url	sha256	locator
+gift_lines	https://docquery.fec.gov/dcdev/	ae33e36947d4bbd33c283ef7baae15136831a8d29060a91d552aba3c53e80d44	each line of GIFT_LINES.tsv names its own filing and line
+senate_sban	https://www.senate.gov/general/committee_membership/committee_memberships_SSBK.xml	382db76e2e47dc03d55988c46e0234e3e5af578ce8780370599ee38f5c0013ab	committees/members, server date Dec. 21, 2026
+senators	https://www.senate.gov/general/contact_information/senators_cfm.xml	22665303ee9602e06ac6e09e307b4afa1f4e1305c2313ec910b71d9732ccb548	whole list, server date Dec. 15, 2026
