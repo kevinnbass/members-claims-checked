@@ -1,0 +1,52 @@
+{
+  "amount": "$240,640",
+  "bars": true,
+  "crop_label": "KETK station form for this ad, page 1",
+  "dates": "Flight dates July 11 to July 24, 2026, across the July 21 announcement",
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "gifts": [
+    {
+      "label": "from donors listing Anthropic as employer, $29,500 of it allocated before shared costs",
+      "value": "$60,500"
+    },
+    {
+      "label": "from AnthroPAC",
+      "value": "$2,500"
+    },
+    {
+      "label": "from Anthropic’s lobbyists, personal gifts through June 30, 2026",
+      "value": "$1,500"
+    }
+  ],
+  "gifts_head": "Separate from the TV time: gifts to Moran’s committees since Jan. 1, 2025",
+  "kicker": "U.S. Rep. Nathaniel Moran   /   Texas   /   2026",
+  "label": "Five TV invoices labeled Public First Action · gross",
+  "name": "TV time labeled TX-01,\nMoran’s seat",
+  "note": "All five invoices print TX-01. Three station forms name Nathaniel Moran.",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "KLTV and KTRE",
+      "value": "$123,420"
+    },
+    {
+      "label": "KSLA",
+      "value": "$43,930"
+    },
+    {
+      "label": "KTAL",
+      "value": "$38,900"
+    },
+    {
+      "label": "KETK",
+      "value": "$33,150"
+    },
+    {
+      "label": "KMSS",
+      "value": "$1,240"
+    }
+  ],
+  "source": "Gross includes agency commissions. FCC station files through Dec. 19, 2026, FEC and LD-203 filings.",
+  "tag": "BILLED",
+  "tracing": "Neither announcement links funds to this TV time. The files do not establish who paid or a position on Moran. KETK, KMSS and KTAL print the advertiser as POL/Public First Action PAC."
+}

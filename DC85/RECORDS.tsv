@@ -1,0 +1,185 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00312	employee	direct_campaign	5000.00	2026-03-11	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	115	1964260	A463DCAAA8093414B844	6989	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00313	employee	adjustment_campaign	-1500.00	2026-03-19	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	116	1964260	A09D70E478C1A461FA4E	6991	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00314	employee	adjustment_campaign	1500.00	2026-03-19	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	117	1964260	A1102BAEB4C374540B8F	6992	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00315	employee	transfer_context	16860.84	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	899	2026655	SA12.162267	11575	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00316	employee	additional_joint_source	20500.00	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	699	2024256	SA11A.907934	7	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00317	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	900	2026655	SA12.18764	11579	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00318	employee	additional_joint_source	20500.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	703	2024256	SA11A.907992	12	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00319	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	901	2026655	SA12.42213	11580	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00320	employee	transfer_context	10204.04	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	902	2026655	SA12.244734	11581	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00321	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	903	2026655	SA12.228661	11583	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00322	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	904	2026655	SA12.174571	11584	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00323	employee	transfer_context	13423.12	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	905	2026655	SA12.58018	11589	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00324	employee	additional_joint_source	70247.93	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	708	2024256	SA11A.908025	19	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00325	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	906	2026655	SA12.155840	11590	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00326	employee	additional_joint_source	12396.69	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	709	2024256	SA11A.908022	20	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00327	employee	additional_joint_source	49070.25	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	710	2024256	SA11A.908024	21	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00328	employee	additional_joint_source	12396.69	2026-07-23	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	718	2024256	SA11A.925839	32	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00329	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	907	2026655	SA12.243992	11591	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00330	employee	additional_joint_source	36000.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	702	2024256	SA11A.907993	11	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00331	employee	additional_joint_source	35500.00	2026-07-15	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	714	2024256	SA11A.908037	26	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00332	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	908	2026655	SA12.184375	11592	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00333	employee	additional_joint_source	48000.00	2026-07-15	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	700	2024256	SA11A.908012	8	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00334	employee	additional_joint_source	20000.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	704	2024256	SA11A.907991	13	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00335	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	909	2026655	SA12.91479	11593	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00336	employee	transfer_context	13417.95	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	910	2026655	SA12.87194	11594	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00337	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	911	2026655	SA12.149915	11595	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00338	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	912	2026655	SA12.91833	11596	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00339	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	913	2026655	SA12.107680	11597	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00340	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	914	2026655	SA12.107437	11598	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00341	employee	transfer_context	458533.59	2026-10-12	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1237	2038472	SA12.252837	1769	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00342	employee	additional_joint_source	12000.00	2026-08-03	C00896332	ASHLEY MOODY VICTORY FUND	S46B635EC4CB18CB	888	2026647	SA11A.215115	31	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00343	employee	additional_campaign_share	3500.00	2026-07-24	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1238	2038472	SA.215115.1.1011	1824	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00344	employee	additional_joint_source	12000.00	2026-08-10	C00896332	ASHLEY MOODY VICTORY FUND	S46B635EC4CB18CB	889	2026647	SA11A.120871	48	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00345	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1239	2038472	SA.120871.1.1011	1854	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00346	employee	additional_joint_source	12000.00	2026-07-27	C00896332	ASHLEY MOODY VICTORY FUND	S46B635EC4CB18CB	887	2026647	SA11A.99880	16	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00347	employee	additional_campaign_share	3500.00	2026-07-22	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1240	2038472	SA.99880.1.1011	1860	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00348	employee	transfer_context	301941.07	2026-10-12	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1241	2038472	SA12.252838	2115	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00349	employee	additional_campaign_share	3500.00	2026-07-24	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1242	2038472	SA.215115.2.1011	2157	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00350	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1243	2038472	SA.120871.2.1011	2177	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00351	employee	additional_campaign_share	3500.00	2026-07-22	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1244	2038472	SA.99880.2.1011	2181	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00352	employee	transfer_context	24611.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	890	2026650	SA12.245163	26	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00353	employee	additional_leadership_share	5000.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	891	2026650	SA12.224335	28	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00354	employee	additional_leadership_share	5000.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	892	2026650	SA12.223260	29	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00355	employee	transfer_context	19346.33	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	893	2026650	SA12.243832	37	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00356	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	894	2026650	SA12.224929	38	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00357	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	895	2026650	SA12.244192	39	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00358	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	896	2026650	SA12.244191	40	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00359	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	897	2026650	SA12.245161	41	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00360	employee	transfer_context	176106.40	2026-10-12	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1232	2038470	SA12.252839	5	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00361	employee	additional_leadership_share	5000.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1233	2038470	SA.120871.3.1011	8	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00362	employee	additional_leadership_share	5000.00	2026-07-24	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1234	2038470	SA.215115.3.1011	29	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00363	employee	additional_leadership_share	5000.00	2026-07-22	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1235	2038470	SA.99880.3.1011	38	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00364	employee	outside_split	12000.00	2026-07-27	C00896332	ASHLEY MOODY VICTORY FUND	S5DB4F2D77D7FCB7	2	2026647	SA11C.155872	13	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00365	employee	outside_split	12000.00	2026-07-27	C00896332	ASHLEY MOODY VICTORY FUND	S5DB4F2D77D7FCB7	3	2026647	SA11A.41743	14	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00366	employee	outside_split	42957.64	2026-10-13	C00896332	ASHLEY MOODY VICTORY FUND	S5DB4F2D77D7FCB7	4	2038465	SB22.I2566	39	https://docquery.fec.gov/dcdev/posted/2038465.fec
+V00367	employee	outside_split	42957.64	2026-10-13	C00027466	NRSC	S5DB4F2D77D7FCB7	5	2038496	SA17.31250435	52765	https://docquery.fec.gov/dcdev/posted/2038496.fec
+V00368	employee	outside_split	12000.00	2026-07-17	C00027466	NRSC	S5DB4F2D77D7FCB7	6	2038496	SA17.31252009	52767	https://docquery.fec.gov/dcdev/posted/2038496.fec
+V00369	pac	payment	2000.00	2026-08-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	567	2013792	23212604	113	https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00370	pac	receipt	2000.00	2026-09-15	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	898	2026655	SA11C.115161	11501	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00371	lobbyist	ld203_item	500.00	2026-03-31		MOODY FOR FLORIDA	S5E5ABBFE8140A46	results/14/contribution_items/14	0e625f27-dafe-4513-89b1-dd4ec66b087f	LD203-0e625f27-dafe-4513-89b1-dd4ec66b087f-015		https://lda.gov/api/v1/contributions/0e625f27-dafe-4513-89b1-dd4ec66b087f/
+V00372	lobbyist	ld2_quarter		2026-04-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/7/lobbying_activities/0/lobbyists/0/lobbyist	2797e93c-4d13-4570-aee7-d61488b3023e	32310		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+V00373	lobbyist	direct_receipt_check	500.00	2026-03-31	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	114	1964260	AFD12183D388240C6AC8	988	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00374	lobbyist	ld203_item	500.00	2026-03-31		MOODY FOR FLORIDA	SE569330FC1D5035	results/14/contribution_items/3	9e957f22-97a4-456e-be64-55c273abeb38	LD203-9e957f22-97a4-456e-be64-55c273abeb38-004		https://lda.gov/api/v1/contributions/9e957f22-97a4-456e-be64-55c273abeb38/
+V00375	lobbyist	ld2_quarter		2026-04-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/7/lobbying_activities/0/lobbyists/2/lobbyist	2797e93c-4d13-4570-aee7-d61488b3023e	70436		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+V00376	lobbyist	direct_receipt_check	500.00	2026-03-31	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	113	1964260	A8222B260AE7547DFB83	278	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00377	lobbyist	ld203_item	3500.00	2026-06-06		ASHLEY MOODY FOR US SENATE	S8A094DE1BB5D779	results/22/contribution_items/15	3a724b44-a4ba-4771-a080-760be0ef3d0a	LD203-3a724b44-a4ba-4771-a080-760be0ef3d0a-016		https://lda.gov/api/v1/contributions/3a724b44-a4ba-4771-a080-760be0ef3d0a/
+V00378	lobbyist	ld2_quarter		2026-07-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/15/lobbying_activities/0/lobbyists/2/lobbyist	9389667a-a5ea-4572-bf77-a71207627990	62605		https://lda.gov/api/v1/filings/9389667a-a5ea-4572-bf77-a71207627990/
+V00379	lobbyist	direct_receipt_check	3500.00	2026-06-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	345	1996683	AC0A5366A0D824A2E988	1054	https://docquery.fec.gov/dcdev/posted/1996683.fec
+V00380	ads	exclusion	50900.00			Political Issues (1082)	SF04D8DF17FEE99C	L8			L8	https://files.fcc.gov/download/4329defe-2fb1-4432-aa67-577212445a31.pdf
+V00381	ads	control	43265.00	2026-08-26			S6A0576FA58F4CF7	L12			L12	https://files.fcc.gov/download/ed23baba-44ff-4365-9fe7-8c57b4034780.pdf
+V00382	ads	invoice	44900.00	2026-08-30		Political Issues (1082)	SF9695826240D6BE	L109		236796	L109	https://files.fcc.gov/download/13a4fbb8-e326-4fe5-9f7a-280e5e853cd2.pdf
+V00383	ads	control	6735.00	2026-08-30		Political Issues (1082)	SF9695826240D6BE	L110		236796	L110	https://files.fcc.gov/download/13a4fbb8-e326-4fe5-9f7a-280e5e853cd2.pdf
+V00384	ads	control	38165.00	2026-08-30		Political Issues (1082)	SF9695826240D6BE	L113		236796	L113	https://files.fcc.gov/download/13a4fbb8-e326-4fe5-9f7a-280e5e853cd2.pdf
+V00385	ads	exclusion	30000.00			Political Issue (National: US Senate)	SDE3341FBE551302	L37			L37	https://files.fcc.gov/download/4df99291-84eb-4215-815f-9af2c68a8b10.pdf
+V00386	ads	invoice	30000.00	2026-08-30		Political Issue (National: US Senate)	S2489E82028CCDF2	L31		550049107	L31	https://files.fcc.gov/download/e96b4825-96d4-4581-a6ae-600515e3a830.pdf
+V00387	ads	control	4500.00	2026-08-30		Political Issue (National: US Senate)	S2489E82028CCDF2	L32		550049107	L32	https://files.fcc.gov/download/e96b4825-96d4-4581-a6ae-600515e3a830.pdf
+V00388	ads	control	25500.00	2026-08-30		Political Issue (National: US Senate)	S2489E82028CCDF2	L33		550049107	L33	https://files.fcc.gov/download/e96b4825-96d4-4581-a6ae-600515e3a830.pdf
+V00389	ads	exclusion	3750.00			Public First Action	SB74B118AE76581E	L33			L33	https://files.fcc.gov/download/375268ae-d7f9-4573-b106-52cc9922e538.pdf
+V00390	ads	invoice	3750.00	2026-08-30		Public First Action	S7617BD7BDE9DB3E	L49		741314-1	L49	https://files.fcc.gov/download/6543d3f5-2a85-4353-88ba-c02ebc421d05.pdf
+V00391	ads	control	562.50	2026-08-30		Public First Action	S7617BD7BDE9DB3E	L51		741314-1	L51	https://files.fcc.gov/download/6543d3f5-2a85-4353-88ba-c02ebc421d05.pdf
+V00392	ads	control	3187.50	2026-08-30		Public First Action	S7617BD7BDE9DB3E	L53		741314-1	L53	https://files.fcc.gov/download/6543d3f5-2a85-4353-88ba-c02ebc421d05.pdf
+V00393	ads	exclusion	231300.00			FL-Moody	SDE7E57A9C5A70AD	L283			L283	https://files.fcc.gov/download/168c47b8-c8dc-4b0d-8628-f45fee4746cd.pdf
+V00394	ads	exclusion	231300.00			FL-Moody	SFF5A5812A256CAF	L305			L305	https://files.fcc.gov/download/1afa74f9-b3f3-471b-8a37-8dc179d3e59f.pdf
+V00395	ads	exclusion	231300.00			FL-Moody	S9AE3433BFA6B2F1	L345			L345	https://files.fcc.gov/download/74bf7ff2-e110-4e84-9c5a-2369f37d12cf.pdf
+V00396	ads	invoice	191900.00	2026-08-30		FL-Moody	SCD44DD8F556DE28	L715		4455392-1	L715	https://files.fcc.gov/download/ac044fb3-a28f-4e1b-b3a6-12bb762e4d6c.pdf
+V00397	ads	control	28785.00	2026-08-30		FL-Moody	SCD44DD8F556DE28	L717		4455392-1	L717	https://files.fcc.gov/download/ac044fb3-a28f-4e1b-b3a6-12bb762e4d6c.pdf
+V00398	ads	control	163115.00	2026-08-30		FL-Moody	SCD44DD8F556DE28	L719		4455392-1	L719	https://files.fcc.gov/download/ac044fb3-a28f-4e1b-b3a6-12bb762e4d6c.pdf
+V00399	ads	invoice	39400.00	2026-09-06		FL-Moody	SC2D8DD2F603118C	L265		4455392-2	L265	https://files.fcc.gov/download/2ed70159-d8aa-4bc2-8e8c-d5ee570ba894.pdf
+V00400	ads	control	5910.00	2026-09-06		FL-Moody	SC2D8DD2F603118C	L267		4455392-2	L267	https://files.fcc.gov/download/2ed70159-d8aa-4bc2-8e8c-d5ee570ba894.pdf
+V00401	ads	control	33490.00	2026-09-06		FL-Moody	SC2D8DD2F603118C	L269		4455392-2	L269	https://files.fcc.gov/download/2ed70159-d8aa-4bc2-8e8c-d5ee570ba894.pdf
+V00402	ads	exclusion	262600.00			FL-Moody	S287309BB6FAEAFA	L289			L289	https://files.fcc.gov/download/125508de-f366-44e3-a376-af60c32fbc51.pdf
+V00403	ads	exclusion	175950.00			Political Issue (National: US Senate)	S58CE9E1CCF56F9D	L292			L292	https://files.fcc.gov/download/39f7f23c-56f1-41cf-98c3-f7e40200b30b.pdf
+V00404	ads	exclusion	175950.00			Political Issue (National: US Senate)	S63397685F1FB423	L300			L300	https://files.fcc.gov/download/a68c01b2-1ccc-46ee-a6af-a2882753453e.pdf
+V00405	ads	exclusion	175950.00			Political Issue (National: US Senate)	S9BB7023F0D18EB4	L338			L338	https://files.fcc.gov/download/4fd16adf-b544-47b3-b487-7d41e8220038.pdf
+V00406	ads	invoice	157500.00	2026-08-30		Political Issue (National: US Senate)	S6E0496C33D4CB45	L604		210046307	L604	https://files.fcc.gov/download/ed4757a0-c580-46cc-89ac-8f2d401664d9.pdf
+V00407	ads	control	23625.00	2026-08-30		Political Issue (National: US Senate)	S6E0496C33D4CB45	L605		210046307	L605	https://files.fcc.gov/download/ed4757a0-c580-46cc-89ac-8f2d401664d9.pdf
+V00408	ads	control	133875.00	2026-08-30		Political Issue (National: US Senate)	S6E0496C33D4CB45	L606		210046307	L606	https://files.fcc.gov/download/ed4757a0-c580-46cc-89ac-8f2d401664d9.pdf
+V00409	ads	invoice	18450.00	2026-09-06		Political Issue (National: US Senate)	S1B90D9CC7567DF6	L149		210046413	L149	https://files.fcc.gov/download/b0790a6d-6c55-4c7a-a2de-94bfec9741a7.pdf
+V00410	ads	control	2767.50	2026-09-06		Political Issue (National: US Senate)	S1B90D9CC7567DF6	L150		210046413	L150	https://files.fcc.gov/download/b0790a6d-6c55-4c7a-a2de-94bfec9741a7.pdf
+V00411	ads	control	15682.50	2026-09-06		Political Issue (National: US Senate)	S1B90D9CC7567DF6	L151		210046413	L151	https://files.fcc.gov/download/b0790a6d-6c55-4c7a-a2de-94bfec9741a7.pdf
+V00412	ads	exclusion	85720.00			FL-Moody	SEBE48F5BF61A291	L34			L34	https://files.fcc.gov/download/1512b97d-894f-4ff3-9b8a-2009c0025d70.pdf
+V00413	ads	exclusion	271200.00			Public First Action/ FL-Moody	S87FBEF64B148119	L451			L451	https://files.fcc.gov/download/4e1ac5e1-f3f1-473a-b1d8-1fa0b5edb318.pdf
+V00414	ads	exclusion	271200.00			Public First Action/ FL-Moody	S59A95DDEF2245D2	L458			L458	https://files.fcc.gov/download/2d4bde62-ef70-46b8-820f-fed0e6335517.pdf
+V00415	ads	invoice	86950.00	2026-08-23		Public First Action/ FL-Moody	SB5CC1808AE6203A	L490		1299098-1	L490	https://files.fcc.gov/download/05112a0a-5aec-4846-987c-8e137d4fc0cf.pdf
+V00416	ads	control	13042.50	2026-08-23		Public First Action/ FL-Moody	SB5CC1808AE6203A	L492		1299098-1	L492	https://files.fcc.gov/download/05112a0a-5aec-4846-987c-8e137d4fc0cf.pdf
+V00417	ads	control	73907.50	2026-08-23		Public First Action/ FL-Moody	SB5CC1808AE6203A	L494		1299098-1	L494	https://files.fcc.gov/download/05112a0a-5aec-4846-987c-8e137d4fc0cf.pdf
+V00418	ads	invoice	152350.00	2026-08-30		Public First Action/ FL-Moody	SCFF0C0A640779BF	L696		1299098-2	L696	https://files.fcc.gov/download/6ca898fc-2308-4e1f-8f5f-37c01fec0289.pdf
+V00419	ads	control	22852.50	2026-08-30		Public First Action/ FL-Moody	SCFF0C0A640779BF	L698		1299098-2	L698	https://files.fcc.gov/download/6ca898fc-2308-4e1f-8f5f-37c01fec0289.pdf
+V00420	ads	control	129497.50	2026-08-30		Public First Action/ FL-Moody	SCFF0C0A640779BF	L700		1299098-2	L700	https://files.fcc.gov/download/6ca898fc-2308-4e1f-8f5f-37c01fec0289.pdf
+V00421	ads	exclusion	61250.00			Public First Action	S2E6A599F945E7AD	L34			L34	https://files.fcc.gov/download/6f69f34d-aba1-4319-8841-ac7476abab70.pdf
+V00422	ads	invoice	49400.00	2026-08-30		Public First Action	SFB6181A4DC5B95C	L961		741306-1	L961	https://files.fcc.gov/download/cf293893-9033-4504-bd7c-b00943c712d1.pdf
+V00423	ads	control	7410.00	2026-08-30		Public First Action	SFB6181A4DC5B95C	L992		741306-1	L992	https://files.fcc.gov/download/cf293893-9033-4504-bd7c-b00943c712d1.pdf
+V00424	ads	control	41990.00	2026-08-30		Public First Action	SFB6181A4DC5B95C	L994		741306-1	L994	https://files.fcc.gov/download/cf293893-9033-4504-bd7c-b00943c712d1.pdf
+V00425	ads	invoice	11850.00	2026-09-06		Public First Action	SC42A5AA1BB3FCCF	L278		741306-2	L278	https://files.fcc.gov/download/77698d2c-4484-422f-b6e3-8fb4307b1352.pdf
+V00426	ads	control	1777.50	2026-09-06		Public First Action	SC42A5AA1BB3FCCF	L280		741306-2	L280	https://files.fcc.gov/download/77698d2c-4484-422f-b6e3-8fb4307b1352.pdf
+V00427	ads	control	10072.50	2026-09-06		Public First Action	SC42A5AA1BB3FCCF	L282		741306-2	L282	https://files.fcc.gov/download/77698d2c-4484-422f-b6e3-8fb4307b1352.pdf
+V00428	ads	exclusion	13190.00			FL-Moody	S449C643773AC591	L177			L177	https://files.fcc.gov/download/5a5fe5e4-670e-40b5-9642-742421d458d5.pdf
+V00429	ads	exclusion	62000.00			FL-Moody	SEAD9B8C7A0CD5F4	L181			L181	https://files.fcc.gov/download/52ebcfac-f472-4ac4-a29b-fc8aa907df10.pdf
+V00430	ads	exclusion	62000.00			FL-Moody	S0D13CCB05B12825	L266			L266	https://files.fcc.gov/download/db34eef1-5a99-4d62-ab29-4645ac7a0d55.pdf
+V00431	ads	exclusion	62000.00			FL-Moody	SED83A6C549E680F	L266			L266	https://files.fcc.gov/download/11e96838-d2fb-4427-8bc1-a14ac53f9abf.pdf
+V00432	ads	invoice	55400.00	2026-08-30		FL-Moody	S87A20EA51949FAD	L406		4455346-1	L406	https://files.fcc.gov/download/09b23b73-4d9d-49b5-980a-404afd9ec6c5.pdf
+V00433	ads	control	8310.00	2026-08-30		FL-Moody	S87A20EA51949FAD	L408		4455346-1	L408	https://files.fcc.gov/download/09b23b73-4d9d-49b5-980a-404afd9ec6c5.pdf
+V00434	ads	control	47090.00	2026-08-30		FL-Moody	S87A20EA51949FAD	L410		4455346-1	L410	https://files.fcc.gov/download/09b23b73-4d9d-49b5-980a-404afd9ec6c5.pdf
+V00435	ads	invoice	6600.00	2026-09-06		FL-Moody	S2D08EF1C13DE658	L152		4455346-2	L152	https://files.fcc.gov/download/94856cdb-925f-4894-8c85-15369a40bf5d.pdf
+V00436	ads	control	990.00	2026-09-06		FL-Moody	S2D08EF1C13DE658	L170		4455346-2	L170	https://files.fcc.gov/download/94856cdb-925f-4894-8c85-15369a40bf5d.pdf
+V00437	ads	control	5610.00	2026-09-06		FL-Moody	S2D08EF1C13DE658	L172		4455346-2	L172	https://files.fcc.gov/download/94856cdb-925f-4894-8c85-15369a40bf5d.pdf
+V00438	ads	exclusion	62000.00			FL-Moody	S85597610F91DE35	L313			L313	https://files.fcc.gov/download/ea299b3e-de9e-432b-b9df-e3c7d7ffde42.pdf
+V00439	ads	exclusion	114475.00			Public First Action	S4B0CC9C71B6DAFC	L34			L34	https://files.fcc.gov/download/113ba4db-10ab-47e4-8cd8-fbe07135eba3.pdf
+V00440	ads	invoice	95025.00	2026-08-30		Public First Action	SD83C837B39E248A	L1038		741322-1	L1038	https://files.fcc.gov/download/a883e38c-c222-4a82-b794-5b903c629333.pdf
+V00441	ads	control	14253.75	2026-08-30		Public First Action	SD83C837B39E248A	L1040		741322-1	L1040	https://files.fcc.gov/download/a883e38c-c222-4a82-b794-5b903c629333.pdf
+V00442	ads	control	80771.25	2026-08-30		Public First Action	SD83C837B39E248A	L1042		741322-1	L1042	https://files.fcc.gov/download/a883e38c-c222-4a82-b794-5b903c629333.pdf
+V00443	ads	invoice	19450.00	2026-09-06		Public First Action	SBBD526724A97040	L288		741322-2	L288	https://files.fcc.gov/download/e4ef3cce-0c10-4396-a507-997726c4bdc5.pdf
+V00444	ads	control	2917.50	2026-09-06		Public First Action	SBBD526724A97040	L290		741322-2	L290	https://files.fcc.gov/download/e4ef3cce-0c10-4396-a507-997726c4bdc5.pdf
+V00445	ads	control	16532.50	2026-09-06		Public First Action	SBBD526724A97040	L292		741322-2	L292	https://files.fcc.gov/download/e4ef3cce-0c10-4396-a507-997726c4bdc5.pdf
+V00446	ads	exclusion	10400.00			FL-Moody	SA80BA1F5FD1D210	L105			L105	https://files.fcc.gov/download/986eda65-0aab-4142-ac27-84a9d0506c0f.pdf
+V00447	ads	invoice	8320.00	2026-08-30		FL-Moody	SD2C6F93B36D4C20	L211		4455364-1	L211	https://files.fcc.gov/download/7aac51b9-a1ef-465a-ae9e-ee33d97fd901.pdf
+V00448	ads	control	1248.00	2026-08-30		FL-Moody	SD2C6F93B36D4C20	L213		4455364-1	L213	https://files.fcc.gov/download/7aac51b9-a1ef-465a-ae9e-ee33d97fd901.pdf
+V00449	ads	control	7072.00	2026-08-30		FL-Moody	SD2C6F93B36D4C20	L215		4455364-1	L215	https://files.fcc.gov/download/7aac51b9-a1ef-465a-ae9e-ee33d97fd901.pdf
+V00450	ads	invoice	2080.00	2026-09-06		FL-Moody	SEE8995616372578	L126		4455364-2	L126	https://files.fcc.gov/download/c21b6eb8-4409-4a07-adf6-6642d7918bdd.pdf
+V00451	ads	control	312.00	2026-09-06		FL-Moody	SEE8995616372578	L128		4455364-2	L128	https://files.fcc.gov/download/c21b6eb8-4409-4a07-adf6-6642d7918bdd.pdf
+V00452	ads	control	1768.00	2026-09-06		FL-Moody	SEE8995616372578	L130		4455364-2	L130	https://files.fcc.gov/download/c21b6eb8-4409-4a07-adf6-6642d7918bdd.pdf
+V00453	ads	exclusion	56010.00			FL-Moody	S7D82F1AFCA43713	L178			L178	https://files.fcc.gov/download/5b6e4397-a708-4ca5-8f81-faa46cd1f7bc.pdf
+V00454	ads	exclusion	55510.00			FL-Moody	S9FCE7DA56898251	L178			L178	https://files.fcc.gov/download/2d1fccdb-983c-41e1-9f53-914cce374b26.pdf
+V00455	ads	exclusion	55510.00			FL-Moody	SFA5AF42F1A83726	L178			L178	https://files.fcc.gov/download/21dee833-144d-47e9-84e1-0ce004320f7f.pdf
+V00456	ads	exclusion	55510.00			FL-Moody	S4A6CC403819B9D5	L205			L205	https://files.fcc.gov/download/1ca6f0fb-1b7c-4102-baa2-fc3b44fdb134.pdf
+V00457	ads	exclusion	55510.00			FL-Moody	S437AEE982F67EF4	L209			L209	https://files.fcc.gov/download/b30e433e-e3cd-442c-b29e-6e7c259cbebf.pdf
+V00458	ads	invoice	47140.00	2026-08-30		FL-Moody	SB85BD9477B724B5	L422		1982316-1	L422	https://files.fcc.gov/download/d3853b80-75ea-4d1c-b30b-a471962bd499.pdf
+V00459	ads	control	7071.00	2026-08-30		FL-Moody	SB85BD9477B724B5	L423		1982316-1	L423	https://files.fcc.gov/download/d3853b80-75ea-4d1c-b30b-a471962bd499.pdf
+V00460	ads	control	40069.00	2026-08-30		FL-Moody	SB85BD9477B724B5	L424		1982316-1	L424	https://files.fcc.gov/download/d3853b80-75ea-4d1c-b30b-a471962bd499.pdf
+V00461	ads	invoice	8370.00	2026-09-27		FL-Moody	SBA50AF65B34FE85	L103		1982316-2	L103	https://files.fcc.gov/download/a5f84a0d-91a9-40fd-9778-bd2db8d8a140.pdf
+V00462	ads	control	1255.50	2026-09-27		FL-Moody	SBA50AF65B34FE85	L135		1982316-2	L135	https://files.fcc.gov/download/a5f84a0d-91a9-40fd-9778-bd2db8d8a140.pdf
+V00463	ads	control	7114.50	2026-09-27		FL-Moody	SBA50AF65B34FE85	L136		1982316-2	L136	https://files.fcc.gov/download/a5f84a0d-91a9-40fd-9778-bd2db8d8a140.pdf
+V00464	ads	exclusion	180600.00			Public First Action WPLG, INC.	S079FFE0D6808E40	L136			L136	https://files.fcc.gov/download/8095c81f-0051-455e-b05d-747d2233b305.pdf
+V00465	ads	exclusion	10150.00			Public First Action/ FL-Moody	SB9A9480D6064C7C	L134			L134	https://files.fcc.gov/download/ff0d21a0-1ce5-42ce-a49f-fc091bbafcfb.pdf
+V00466	ads	exclusion	166650.00			Political Issues (1082)	S95D4AE51B73CD0F	L8			L8	https://files.fcc.gov/download/1a57a943-9af1-4fd3-8cbb-9bd90935799c.pdf
+V00467	ads	control	153977.50	2026-08-26			S19BA8CCD78D4CE9	L12			L12	https://files.fcc.gov/download/5685db79-2a9d-410f-8792-4dc681d31f07.pdf
+V00468	ads	invoice	147675.00	2026-08-30		Political Issues (1082)	SCC09C89C6D9F6FF	L376		236795	L376	https://files.fcc.gov/download/61bed2c3-0236-465c-b6d6-8353e7702b01.pdf
+V00469	ads	control	22151.25	2026-08-30		Political Issues (1082)	SCC09C89C6D9F6FF	L377		236795	L377	https://files.fcc.gov/download/61bed2c3-0236-465c-b6d6-8353e7702b01.pdf
+V00470	ads	control	125523.75	2026-08-30		Political Issues (1082)	SCC09C89C6D9F6FF	L380		236795	L380	https://files.fcc.gov/download/61bed2c3-0236-465c-b6d6-8353e7702b01.pdf
+V00471	ads	exclusion	64800.00			FL-Moody	SE034B1B4C05A1B8	L183			L183	https://files.fcc.gov/download/7f9eb139-ef0d-4882-a800-5e28f1e98345.pdf
+V00472	ads	exclusion	101700.00			FL-Moody	S913CCD7432A4F82	L186			L186	https://files.fcc.gov/download/1bf417a5-6128-4b2b-8114-63fcee8993b1.pdf
+V00473	ads	exclusion	116700.00			FL-Moody	S25CF0F848A6F5D0	L186			L186	https://files.fcc.gov/download/ab3fd668-3428-47c5-90a1-d2dad4142fac.pdf
+V00474	ads	exclusion	116700.00			FL-Moody	S87C4FD7E764DE9C	L186			L186	https://files.fcc.gov/download/8be4ad70-3f1a-4933-b603-2b6ce977ab4f.pdf
+V00475	ads	exclusion	22000.00			FL-Moody	S8A7326D33E17ABD	L160			L160	https://files.fcc.gov/download/340f5349-5e3b-4876-843c-0209f63b76b9.pdf
+V00476	ads	exclusion	129080.00			FL-Moody	S808B9DA2BAA3902	L224			L224	https://files.fcc.gov/download/7000b0fa-364c-4d9f-8485-91b6173b07ca.pdf
+V00477	ads	invoice	102980.00	2026-08-30		FL-Moody	SC42832FE97D7D40	L639		MI26080096	L639	https://files.fcc.gov/download/c740c742-da5a-47a4-a16c-219fa6a95235.pdf
+V00478	ads	control	105554.50	2026-08-30		FL-Moody	SC42832FE97D7D40	L638		MI26080096	L638	https://files.fcc.gov/download/c740c742-da5a-47a4-a16c-219fa6a95235.pdf
+V00479	ads	control	15447.00	2026-08-30		FL-Moody	SC42832FE97D7D40	L640		MI26080096	L640	https://files.fcc.gov/download/c740c742-da5a-47a4-a16c-219fa6a95235.pdf
+V00480	ads	control	87533.00	2026-08-30		FL-Moody	SC42832FE97D7D40	L642		MI26080096	L642	https://files.fcc.gov/download/c740c742-da5a-47a4-a16c-219fa6a95235.pdf
+V00481	ads	invoice	26100.00	2026-09-27		FL-Moody	SC5A24F657008C1B	L143		MI26090248	L143	https://files.fcc.gov/download/bbb30f1a-6a10-494b-b48c-3cf0549a9456.pdf
+V00482	ads	control	26752.50	2026-09-27		FL-Moody	SC5A24F657008C1B	L142		MI26090248	L142	https://files.fcc.gov/download/bbb30f1a-6a10-494b-b48c-3cf0549a9456.pdf
+V00483	ads	control	3915.00	2026-09-27		FL-Moody	SC5A24F657008C1B	L144		MI26090248	L144	https://files.fcc.gov/download/bbb30f1a-6a10-494b-b48c-3cf0549a9456.pdf
+V00484	ads	control	22185.00	2026-09-27		FL-Moody	SC5A24F657008C1B	L146		MI26090248	L146	https://files.fcc.gov/download/bbb30f1a-6a10-494b-b48c-3cf0549a9456.pdf
+V00485	ads	exclusion	297400.00			FL-Moody	S53CDB205D804AE7	L189			L189	https://files.fcc.gov/download/3fe2314f-dffb-4023-a3e8-70197752ee98.pdf
+V00486	ads	exclusion	297400.00			FL-Moody	SAC39F6ADCFB5FC4	L247			L247	https://files.fcc.gov/download/30463e05-29b3-46a0-a139-5daa636d121d.pdf
+V00487	ads	exclusion	297400.00			FL-Moody	S07005AD89264373	L189			L189	https://files.fcc.gov/download/d18ce8fa-11ff-4df9-9ae8-2d4f35a83047.pdf
+V00488	ads	invoice	246200.00	2026-08-30		FL-Moody	S1DE38BFDB60A18C	L498		1982308-1	L498	https://files.fcc.gov/download/68f8c56b-7a3c-4894-933d-772d8a520e59.pdf
+V00489	ads	control	36930.00	2026-08-30		FL-Moody	S1DE38BFDB60A18C	L499		1982308-1	L499	https://files.fcc.gov/download/68f8c56b-7a3c-4894-933d-772d8a520e59.pdf
+V00490	ads	control	209270.00	2026-08-30		FL-Moody	S1DE38BFDB60A18C	L500		1982308-1	L500	https://files.fcc.gov/download/68f8c56b-7a3c-4894-933d-772d8a520e59.pdf
+V00491	ads	control	90107.50	2026-08-30		FL-Moody	SC42832FE97D7D40	L641		MI26080096	L641	https://files.fcc.gov/download/c740c742-da5a-47a4-a16c-219fa6a95235.pdf
+V00492	ads	control	22837.50	2026-09-27		FL-Moody	SC5A24F657008C1B	L145		MI26090248	L145	https://files.fcc.gov/download/bbb30f1a-6a10-494b-b48c-3cf0549a9456.pdf
+V00493	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00494	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00495	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action

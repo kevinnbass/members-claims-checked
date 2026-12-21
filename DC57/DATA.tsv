@@ -1,0 +1,3 @@
+category	since	cutoff	reporting_side	reported_usd	direct_campaign_usd	direct_leadership_usd	joint_whole_usd	joint_campaign_usd	joint_leadership_usd	joint_party_usd	joint_other_usd	joint_pending_usd	additional_campaign_share_usd	additional_leadership_share_usd	payer_only_usd	own_campaign_usd	own_leadership_usd	own_usd	recipient_ids	joint_ids	other_ids	source_rows
+pac	2025-01-01	2026-11-23	AnthroPAC reports checked against the receiving committee	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00				V00001,V00002,V00003,V00004,V00005,V00006,V00007,V00008,V00009
+lobbyist	2025-01-01	2026-06-30	Personal LD-203 items, with quarterly client and receipt checks	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00	0.00				V00010

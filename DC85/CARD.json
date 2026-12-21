@@ -1,0 +1,88 @@
+{
+  "amount": "$1,551,790",
+  "bars": true,
+  "crop_label": "WTVT invoice 1982308-1, page 1",
+  "dates": "Flight dates Aug. 19 to Sept. 1, 2026, after both announcements",
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "gifts": [
+    {
+      "label": "from donors listing Anthropic as employer, $108,000 of it allocated before shared costs",
+      "value": "$113,000"
+    },
+    {
+      "label": "from AnthroPAC",
+      "value": "$2,000"
+    },
+    {
+      "label": "from Anthropic’s lobbyists, personal gifts through June 30, 2026",
+      "value": "$4,500"
+    }
+  ],
+  "gifts_head": "Separate from the TV time: gifts to Moody’s committees since Jan. 1, 2025",
+  "kicker": "U.S. Senator Ashley Moody   /   Florida   /   2026",
+  "label": "23 TV invoices labeled Public First Action · gross",
+  "name": "TV time labeled FL-Moody",
+  "note": "Thirteen invoices print FL-Moody. The other ten have the same estimate and ad code.",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "WTVT",
+      "value": "$246,200"
+    },
+    {
+      "label": "WFTV",
+      "value": "$239,300"
+    },
+    {
+      "label": "WESH",
+      "value": "$231,300"
+    },
+    {
+      "label": "WFOR",
+      "value": "$175,950"
+    },
+    {
+      "label": "WSVN",
+      "value": "$147,675"
+    },
+    {
+      "label": "WTVJ",
+      "value": "$129,080"
+    },
+    {
+      "label": "WKMG",
+      "value": "$114,475"
+    },
+    {
+      "label": "WKCF",
+      "value": "$62,000"
+    },
+    {
+      "label": "WJXT",
+      "value": "$61,250"
+    },
+    {
+      "label": "WOFL",
+      "value": "$55,510"
+    },
+    {
+      "label": "ASVN",
+      "value": "$44,900"
+    },
+    {
+      "label": "WBFS",
+      "value": "$30,000"
+    },
+    {
+      "label": "WMOR",
+      "value": "$10,400"
+    },
+    {
+      "label": "WCWJ",
+      "value": "$3,750"
+    }
+  ],
+  "source": "Gross includes agency commissions. FCC station files through Dec. 19, 2026, FEC and LD-203 filings.",
+  "tag": "BILLED",
+  "tracing": "Neither announcement links funds to this TV time. The files do not establish who paid or a position on Moody. WTVJ counts at its check price. At its card price the total is $1,555,017."
+}

@@ -1,0 +1,10 @@
+station	invoice_no	advertiser_as_printed	product_as_printed	label_match	flight_start	flight_end	gross_usd	record_id	page	public_url
+WESH	4443605-1	Public First Action	FL-Donalds	printed label	2026-07-11	2026-07-24	236300.00	V00016	10	https://files.fcc.gov/download/71989447-71e3-40b6-a995-50fb86b65262.pdf
+WFOR	210046025	PUBLIC FIRST ACTION	Political Issue	estimate and ad code	2026-07-11	2026-07-24	95350.00	V00024	8	https://files.fcc.gov/download/7960e879-80c7-4ecd-bf8c-13b8ebfa576a.pdf
+WJXT	739803-1	POL/ISS/Public First Action	FL-Donalds	printed label	2026-07-11	2026-07-24	66700.00	V00031	17	https://files.fcc.gov/download/b348415f-09e5-4080-8905-f0352f5607eb.pdf
+WKCF	4443636-1	Public First Action	FL-Donalds	printed label	2026-07-12	2026-07-24	35700.00	V00037	5	https://files.fcc.gov/download/5848e27f-a3d2-44b3-a77f-d9bc61b277ba.pdf
+WKMG	739806-1	POL/ISS/Public First Action	FL-Donalds	printed label	2026-07-14	2026-07-24	118575.00	V00041	17	https://files.fcc.gov/download/c33ee4a1-2c3f-441b-b676-d507a4453193.pdf
+WMOR	4443632-1	Public First Action	FL-Donalds	printed label	2026-07-13	2026-07-24	9750.00	V00046	3	https://files.fcc.gov/download/4000ae7b-103f-445d-a083-4f56ff996494.pdf
+WRDQ	1294138-1	ISS/Public First Action-A	FL-Donalds	printed label	2026-07-13	2026-07-24	14100.00	V00059	7	https://files.fcc.gov/download/29c5f985-fd5d-42e5-8587-62243bcbd136.pdf
+WTSP	3309224-1	ISS/ Public First Action	FL-Donalds	printed label	2026-07-11	2026-07-24	131000.00	V00065	7	https://files.fcc.gov/download/4667dfd6-bb7f-45bc-86c9-807958c09101.pdf
+WTVT	1960516-1	Public First Action	FL-Donalds	printed label	2026-07-12	2026-07-24	215700.00	V00072	9	https://files.fcc.gov/download/ae0e23d2-44ae-4a7d-b590-0329e2d81f99.pdf

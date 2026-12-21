@@ -1,0 +1,524 @@
+[
+  {
+    "box": [
+      135,
+      135,
+      2016,
+      196
+    ],
+    "text": "U.S. SENATOR ASHLEY MOODY   /   FLORIDA   /   2026"
+  },
+  {
+    "box": [
+      135,
+      260,
+      2067,
+      409
+    ],
+    "text": "TV time labeled FL-Moody"
+  },
+  {
+    "box": [
+      239,
+      439,
+      2029,
+      517
+    ],
+    "text": "23 TV invoices labeled Public First Action · gross"
+  },
+  {
+    "box": [
+      239,
+      538,
+      1848,
+      815
+    ],
+    "text": "$1,551,790"
+  },
+  {
+    "box": [
+      1904,
+      694,
+      2279,
+      769
+    ],
+    "text": "BILLED"
+  },
+  {
+    "box": [
+      239,
+      836,
+      2137,
+      915
+    ],
+    "text": "Anthropic announced $20 million for Public First Action"
+  },
+  {
+    "box": [
+      239,
+      933,
+      2016,
+      1012
+    ],
+    "text": "on Feb. 12, 2026, and another $20 million on July 21."
+  },
+  {
+    "box": [
+      135,
+      1042,
+      2104,
+      1110
+    ],
+    "text": "Flight dates Aug. 19 to Sept. 1, 2026, after both announcements"
+  },
+  {
+    "box": [
+      135,
+      1159,
+      338,
+      1212
+    ],
+    "text": "WTVT"
+  },
+  {
+    "box": [
+      620,
+      1151,
+      965,
+      1222
+    ],
+    "text": "$246,200"
+  },
+  {
+    "box": [
+      135,
+      1295,
+      334,
+      1348
+    ],
+    "text": "WFTV"
+  },
+  {
+    "box": [
+      620,
+      1287,
+      965,
+      1358
+    ],
+    "text": "$239,300"
+  },
+  {
+    "box": [
+      135,
+      1430,
+      340,
+      1484
+    ],
+    "text": "WESH"
+  },
+  {
+    "box": [
+      620,
+      1423,
+      965,
+      1494
+    ],
+    "text": "$231,300"
+  },
+  {
+    "box": [
+      135,
+      1566,
+      342,
+      1620
+    ],
+    "text": "WFOR"
+  },
+  {
+    "box": [
+      620,
+      1559,
+      965,
+      1630
+    ],
+    "text": "$175,950"
+  },
+  {
+    "box": [
+      135,
+      1702,
+      346,
+      1756
+    ],
+    "text": "WSVN"
+  },
+  {
+    "box": [
+      620,
+      1695,
+      965,
+      1766
+    ],
+    "text": "$147,675"
+  },
+  {
+    "box": [
+      1085,
+      1159,
+      1276,
+      1212
+    ],
+    "text": "WTVJ"
+  },
+  {
+    "box": [
+      1570,
+      1151,
+      1915,
+      1222
+    ],
+    "text": "$129,080"
+  },
+  {
+    "box": [
+      1085,
+      1294,
+      1313,
+      1348
+    ],
+    "text": "WKMG"
+  },
+  {
+    "box": [
+      1570,
+      1287,
+      1915,
+      1358
+    ],
+    "text": "$114,475"
+  },
+  {
+    "box": [
+      1085,
+      1430,
+      1288,
+      1484
+    ],
+    "text": "WKCF"
+  },
+  {
+    "box": [
+      1617,
+      1423,
+      1915,
+      1494
+    ],
+    "text": "$62,000"
+  },
+  {
+    "box": [
+      1085,
+      1567,
+      1278,
+      1620
+    ],
+    "text": "WJXT"
+  },
+  {
+    "box": [
+      1617,
+      1559,
+      1915,
+      1630
+    ],
+    "text": "$61,250"
+  },
+  {
+    "box": [
+      1085,
+      1702,
+      1284,
+      1756
+    ],
+    "text": "WOFL"
+  },
+  {
+    "box": [
+      1617,
+      1695,
+      1915,
+      1766
+    ],
+    "text": "$55,510"
+  },
+  {
+    "box": [
+      2035,
+      1158,
+      2224,
+      1212
+    ],
+    "text": "ASVN"
+  },
+  {
+    "box": [
+      2567,
+      1151,
+      2865,
+      1222
+    ],
+    "text": "$44,900"
+  },
+  {
+    "box": [
+      2035,
+      1294,
+      2233,
+      1348
+    ],
+    "text": "WBFS"
+  },
+  {
+    "box": [
+      2567,
+      1287,
+      2865,
+      1358
+    ],
+    "text": "$30,000"
+  },
+  {
+    "box": [
+      2035,
+      1430,
+      2265,
+      1484
+    ],
+    "text": "WMOR"
+  },
+  {
+    "box": [
+      2567,
+      1423,
+      2865,
+      1494
+    ],
+    "text": "$10,400"
+  },
+  {
+    "box": [
+      2035,
+      1566,
+      2256,
+      1620
+    ],
+    "text": "WCWJ"
+  },
+  {
+    "box": [
+      2613,
+      1559,
+      2865,
+      1630
+    ],
+    "text": "$3,750"
+  },
+  {
+    "box": [
+      135,
+      1836,
+      1554,
+      1903
+    ],
+    "text": "Thirteen invoices print FL-Moody. The other"
+  },
+  {
+    "box": [
+      135,
+      1928,
+      1462,
+      1981
+    ],
+    "text": "ten have the same estimate and ad code."
+  },
+  {
+    "box": [
+      135,
+      2015,
+      2446,
+      2083
+    ],
+    "text": "Separate from the TV time: gifts to Moody’s committees since Jan. 1, 2025"
+  },
+  {
+    "box": [
+      135,
+      2098,
+      566,
+      2188
+    ],
+    "text": "$113,000"
+  },
+  {
+    "box": [
+      135,
+      2198,
+      1097,
+      2263
+    ],
+    "text": "from donors listing Anthropic as"
+  },
+  {
+    "box": [
+      135,
+      2280,
+      870,
+      2353
+    ],
+    "text": "employer, $108,000 of it"
+  },
+  {
+    "box": [
+      135,
+      2378,
+      1028,
+      2430
+    ],
+    "text": "allocated before shared costs"
+  },
+  {
+    "box": [
+      1291,
+      2098,
+      1606,
+      2188
+    ],
+    "text": "$2,000"
+  },
+  {
+    "box": [
+      1291,
+      2198,
+      1785,
+      2251
+    ],
+    "text": "from AnthroPAC"
+  },
+  {
+    "box": [
+      1925,
+      2098,
+      2240,
+      2188
+    ],
+    "text": "$4,500"
+  },
+  {
+    "box": [
+      1925,
+      2198,
+      2720,
+      2263
+    ],
+    "text": "from Anthropic’s lobbyists,"
+  },
+  {
+    "box": [
+      1925,
+      2288,
+      2584,
+      2353
+    ],
+    "text": "personal gifts through"
+  },
+  {
+    "box": [
+      1925,
+      2377,
+      2372,
+      2439
+    ],
+    "text": "June 30, 2026"
+  },
+  {
+    "box": [
+      2123,
+      2573,
+      2568,
+      2625
+    ],
+    "text": "WTVT invoice"
+  },
+  {
+    "box": [
+      2123,
+      2663,
+      2695,
+      2728
+    ],
+    "text": "1982308-1, page 1"
+  },
+  {
+    "box": [
+      135,
+      2863,
+      2303,
+      2928
+    ],
+    "text": "Anthropic says both donations were for public education and policy"
+  },
+  {
+    "box": [
+      135,
+      2953,
+      2201,
+      3018
+    ],
+    "text": "only and could not be used to influence any candidate’s election."
+  },
+  {
+    "box": [
+      135,
+      3033,
+      2822,
+      3098
+    ],
+    "text": "Neither announcement links funds to this TV time. The files do not establish who paid"
+  },
+  {
+    "box": [
+      135,
+      3123,
+      1688,
+      3188
+    ],
+    "text": "or a position on Moody. WTVJ counts at its check"
+  },
+  {
+    "box": [
+      135,
+      3205,
+      1523,
+      3278
+    ],
+    "text": "price. At its card price the total is $1,555,017."
+  },
+  {
+    "box": [
+      135,
+      3293,
+      1634,
+      3359
+    ],
+    "text": "Gross includes agency commissions. FCC station"
+  },
+  {
+    "box": [
+      135,
+      3383,
+      1699,
+      3449
+    ],
+    "text": "files through Dec. 19, 2026, FEC and LD-203 filings."
+  }
+]

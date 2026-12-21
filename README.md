@@ -113,3 +113,11 @@ Each card adds up the members' own campaign committees and leadership PACs on th
 - [Senate Armed Services Committee](CM3/) · 19 of 27 members · $913,100
 - [House Select Committee on China](CM2/) · 12 of 24 members · $316,218
 - [House Energy and Commerce Committee](CM1/) · 30 of 54 members · $862,187
+
+## TV time billed to the name Public First Action
+
+Each entry adds up station invoices from the FCC's public files. The label ties the time to the member. The files do not say who paid, and Anthropic's announcements do not link its money to this TV time.
+
+- [TV time labeled FL-Moody](DC85/) · 23 station invoices, $1,551,790 gross, Aug. 19 to Sept. 1, 2026
+- [TV time labeled FL-Donalds](DC57/) · nine station invoices, $923,175 gross, July 11 to 24, 2026
+- [TV time labeled TX-01, Nathaniel Moran's seat](DC81/) · five station invoices, $240,640 gross, July 11 to 24, 2026

@@ -1,0 +1,24 @@
+station	invoice_no	advertiser_as_printed	product_as_printed	label_match	flight_start	flight_end	gross_usd	record_id	page	public_url
+ASVN	236796	ISS/ Public First Action (5916)	Political Issues (1082)	estimate and ad code	2026-08-20	2026-08-30	44900.00	V00382	2	https://files.fcc.gov/download/13a4fbb8-e326-4fe5-9f7a-280e5e853cd2.pdf
+WBFS	550049107	PUBLIC FIRST ACTION	Political Issue (National: US Senate)	estimate and ad code	2026-08-29	2026-08-29	30000.00	V00386	1	https://files.fcc.gov/download/e96b4825-96d4-4581-a6ae-600515e3a830.pdf
+WCWJ	741314-1	POL/ISS/Public First Action	Public First Action	estimate and ad code	2026-08-29	2026-08-29	3750.00	V00390	1	https://files.fcc.gov/download/6543d3f5-2a85-4353-88ba-c02ebc421d05.pdf
+WESH	4455392-1	Public First Action	FL-Moody	printed label	2026-08-19	2026-08-30	191900.00	V00396	10	https://files.fcc.gov/download/ac044fb3-a28f-4e1b-b3a6-12bb762e4d6c.pdf
+WESH	4455392-2	Public First Action	FL-Moody	printed label	2026-08-31	2026-09-01	39400.00	V00399	4	https://files.fcc.gov/download/2ed70159-d8aa-4bc2-8e8c-d5ee570ba894.pdf
+WFOR	210046307	PUBLIC FIRST ACTION	Political Issue (National: US Senate)	estimate and ad code	2026-08-19	2026-08-30	157500.00	V00406	11	https://files.fcc.gov/download/ed4757a0-c580-46cc-89ac-8f2d401664d9.pdf
+WFOR	210046413	PUBLIC FIRST ACTION	Political Issue (National: US Senate)	estimate and ad code	2026-08-31	2026-09-01	18450.00	V00409	3	https://files.fcc.gov/download/b0790a6d-6c55-4c7a-a2de-94bfec9741a7.pdf
+WFTV	1299098-1	ISS/Public First Action-A	Public First Action/ FL-Moody	printed label	2026-08-19	2026-08-23	86950.00	V00415	7	https://files.fcc.gov/download/05112a0a-5aec-4846-987c-8e137d4fc0cf.pdf
+WFTV	1299098-2	ISS/Public First Action-A	Public First Action/ FL-Moody	printed label	2026-08-24	2026-08-30	152350.00	V00418	9	https://files.fcc.gov/download/6ca898fc-2308-4e1f-8f5f-37c01fec0289.pdf
+WJXT	741306-1	POL/ISS/Public First Action	Public First Action	estimate and ad code	2026-08-19	2026-08-30	49400.00	V00422	12	https://files.fcc.gov/download/cf293893-9033-4504-bd7c-b00943c712d1.pdf
+WJXT	741306-2	POL/ISS/Public First Action	Public First Action	estimate and ad code	2026-08-31	2026-09-01	11850.00	V00425	4	https://files.fcc.gov/download/77698d2c-4484-422f-b6e3-8fb4307b1352.pdf
+WKCF	4455346-1	Public First Action	FL-Moody	printed label	2026-08-19	2026-08-30	55400.00	V00432	6	https://files.fcc.gov/download/09b23b73-4d9d-49b5-980a-404afd9ec6c5.pdf
+WKCF	4455346-2	Public First Action	FL-Moody	printed label	2026-08-31	2026-09-01	6600.00	V00435	2	https://files.fcc.gov/download/94856cdb-925f-4894-8c85-15369a40bf5d.pdf
+WKMG	741322-1	POL/ISS/Public First Action	Public First Action	estimate and ad code	2026-08-19	2026-08-30	95025.00	V00440	13	https://files.fcc.gov/download/a883e38c-c222-4a82-b794-5b903c629333.pdf
+WKMG	741322-2	POL/ISS/Public First Action	Public First Action	estimate and ad code	2026-08-31	2026-09-01	19450.00	V00443	4	https://files.fcc.gov/download/e4ef3cce-0c10-4396-a507-997726c4bdc5.pdf
+WMOR	4455364-1	Public First Action	FL-Moody	printed label	2026-08-19	2026-08-28	8320.00	V00447	3	https://files.fcc.gov/download/7aac51b9-a1ef-465a-ae9e-ee33d97fd901.pdf
+WMOR	4455364-2	Public First Action	FL-Moody	printed label	2026-08-31	2026-09-01	2080.00	V00450	2	https://files.fcc.gov/download/c21b6eb8-4409-4a07-adf6-6642d7918bdd.pdf
+WOFL	1982316-1	Public First Action	FL-Moody	printed label	2026-08-19	2026-08-30	47140.00	V00458	8	https://files.fcc.gov/download/d3853b80-75ea-4d1c-b30b-a471962bd499.pdf
+WOFL	1982316-2	Public First Action	FL-Moody	printed label	2026-08-31	2026-09-01	8370.00	V00461	2	https://files.fcc.gov/download/a5f84a0d-91a9-40fd-9778-bd2db8d8a140.pdf
+WSVN	236795	ISS/ Public First Action (5916)	Political Issues (1082)	estimate and ad code	2026-08-20	2026-08-30	147675.00	V00468	4	https://files.fcc.gov/download/61bed2c3-0236-465c-b6d6-8353e7702b01.pdf
+WTVJ	MI26080096	PUBLIC FIRST ACTION	FL-Moody	printed label	2026-08-19	2026-08-30	102980.00	V00477	11	https://files.fcc.gov/download/c740c742-da5a-47a4-a16c-219fa6a95235.pdf
+WTVJ	MI26090248	PUBLIC FIRST ACTION	FL-Moody	printed label	2026-08-31	2026-09-01	26100.00	V00481	3	https://files.fcc.gov/download/bbb30f1a-6a10-494b-b48c-3cf0549a9456.pdf
+WTVT	1982308-1	Public First Action	FL-Moody	printed label	2026-08-19	2026-08-30	246200.00	V00488	9	https://files.fcc.gov/download/68f8c56b-7a3c-4894-933d-772d8a520e59.pdf

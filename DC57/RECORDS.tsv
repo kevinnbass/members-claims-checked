@@ -1,0 +1,84 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00002	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00003	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00004	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00005	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00006	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00007	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00008	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00009	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00010	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv
+V00011	ads	exclusion	231150.00			FL-Donalds	SE0819AF3B2CEB1C	L261			L261	https://files.fcc.gov/download/bfb426d6-16c7-40f0-8005-7a19e3762c76.pdf
+V00012	ads	exclusion	228300.00			FL-Donalds	S4E6A223FC5F7E43	L287			L287	https://files.fcc.gov/download/9af52a4f-f7a5-4378-98cb-4b61ead0ed2d.pdf
+V00013	ads	exclusion	227550.00			FL-Donalds	S0890D6E2BE994D9	L282			L282	https://files.fcc.gov/download/3a2c3c2b-c4ff-478a-a4d2-6c672ceea886.pdf
+V00014	ads	exclusion	236300.00			FL-Donalds	S131013E0F445938	L359			L359	https://files.fcc.gov/download/03e5cc22-31d6-496d-b3b6-4827812eb38b.pdf
+V00015	ads	exclusion	236300.00			FL-Donalds	S35154EB21B4E881	L359			L359	https://files.fcc.gov/download/7dd32957-6499-4662-8de4-e4b457e3dab6.pdf
+V00016	ads	invoice	236300.00	2026-07-26		FL-Donalds	S166B03175565CE2	L700		4443605-1	L700	https://files.fcc.gov/download/71989447-71e3-40b6-a995-50fb86b65262.pdf
+V00017	ads	control	35445.00	2026-07-26		FL-Donalds	S166B03175565CE2	L702		4443605-1	L702	https://files.fcc.gov/download/71989447-71e3-40b6-a995-50fb86b65262.pdf
+V00018	ads	control	200855.00	2026-07-26		FL-Donalds	S166B03175565CE2	L704		4443605-1	L704	https://files.fcc.gov/download/71989447-71e3-40b6-a995-50fb86b65262.pdf
+V00019	ads	exclusion	194700.00			FL-Donalds	SCCDB7DAC8CC2A81	L277			L277	https://files.fcc.gov/download/12b0c1c1-d923-4bd5-8773-883bccab5a44.pdf
+V00020	ads	exclusion	194700.00			FL-Donalds	S4CAA07B4CF6133E	L173			L173	https://files.fcc.gov/download/054c83ac-3ed7-4f2e-b506-4062d1018e5d.pdf
+V00021	ads	exclusion	95350.00			Political Issue	S828D953D25B7434	L124			L124	https://files.fcc.gov/download/f5b1904d-1624-4f2a-bbe6-9807e6dd67be.pdf
+V00022	ads	exclusion	95350.00			Political Issue	SEFC7BF36C0A0338	L124			L124	https://files.fcc.gov/download/9a7cb336-e7c8-42d5-92bb-dfe7b0de14aa.pdf
+V00023	ads	exclusion	95350.00			Political Issue	S23E843535FF3A39	L124			L124	https://files.fcc.gov/download/95330289-e4ef-4347-8773-7aded39cb84f.pdf
+V00024	ads	invoice	95350.00	2026-07-26		Political Issue	SFF484300AC6A002	L438		210046025	L438	https://files.fcc.gov/download/7960e879-80c7-4ecd-bf8c-13b8ebfa576a.pdf
+V00025	ads	control	14302.50	2026-07-26		Political Issue	SFF484300AC6A002	L439		210046025	L439	https://files.fcc.gov/download/7960e879-80c7-4ecd-bf8c-13b8ebfa576a.pdf
+V00026	ads	control	81047.50	2026-07-26		Political Issue	SFF484300AC6A002	L440		210046025	L440	https://files.fcc.gov/download/7960e879-80c7-4ecd-bf8c-13b8ebfa576a.pdf
+V00027	ads	exclusion	96600.00			FL-Donalds	S8FED0D9E2B1F6D9	L33			L33	https://files.fcc.gov/download/03b14f5f-6744-461a-a1b5-0fe77d2da9d7.pdf
+V00028	ads	exclusion	264550.00			FL-Donalds	S4764D28B6271A84	L525			L525	https://files.fcc.gov/download/3adf30da-fcd7-4e52-85d5-efc21e3e19a7.pdf
+V00029	ads	exclusion	264550.00			FL-Donalds	SF03DDAF1991F857	L525			L525	https://files.fcc.gov/download/5ebc9a6b-620a-4fb7-b8ed-290a7fcc3242.pdf
+V00030	ads	exclusion	66700.00			FL-Donalds	SE416DF637753E32	L33			L33	https://files.fcc.gov/download/0057989e-494a-4a45-993a-6b6cb1569c7f.pdf
+V00031	ads	invoice	66700.00	2026-07-26		FL-Donalds	S482299B50BF9514	L1372		739803-1	L1372	https://files.fcc.gov/download/b348415f-09e5-4080-8905-f0352f5607eb.pdf
+V00032	ads	control	10005.00	2026-07-26		FL-Donalds	S482299B50BF9514	L1402		739803-1	L1402	https://files.fcc.gov/download/b348415f-09e5-4080-8905-f0352f5607eb.pdf
+V00033	ads	control	56695.00	2026-07-26		FL-Donalds	S482299B50BF9514	L1404		739803-1	L1404	https://files.fcc.gov/download/b348415f-09e5-4080-8905-f0352f5607eb.pdf
+V00034	ads	exclusion	10100.00			FL-Donalds	S40A534A07005EC6	L105			L105	https://files.fcc.gov/download/03cd6d73-c973-4125-b5f0-32a4bbc26636.pdf
+V00035	ads	exclusion	35700.00			FL-Donalds	S7E44605CFBE22D7	L33			L33	https://files.fcc.gov/download/30307fb2-5dc8-40e7-aa93-0fd3255babcf.pdf
+V00036	ads	exclusion	35700.00			FL-Donalds	SC7115D0159CF4EF	L33			L33	https://files.fcc.gov/download/ab29dcf9-b70f-49f5-ba77-339a5a091397.pdf
+V00037	ads	invoice	35700.00	2026-07-26		FL-Donalds	S5EA84AD43D8D9AC	L364		4443636-1	L364	https://files.fcc.gov/download/5848e27f-a3d2-44b3-a77f-d9bc61b277ba.pdf
+V00038	ads	control	5355.00	2026-07-26		FL-Donalds	S5EA84AD43D8D9AC	L366		4443636-1	L366	https://files.fcc.gov/download/5848e27f-a3d2-44b3-a77f-d9bc61b277ba.pdf
+V00039	ads	control	30345.00	2026-07-26		FL-Donalds	S5EA84AD43D8D9AC	L368		4443636-1	L368	https://files.fcc.gov/download/5848e27f-a3d2-44b3-a77f-d9bc61b277ba.pdf
+V00040	ads	exclusion	118575.00			FL-Donalds	S2DC03DD45EFEC11	L33			L33	https://files.fcc.gov/download/ce362c7b-1191-43c1-88be-2489a720bfa7.pdf
+V00041	ads	invoice	118575.00	2026-07-26		FL-Donalds	S36B5C7955FB7699	L1330		739806-1	L1330	https://files.fcc.gov/download/c33ee4a1-2c3f-441b-b676-d507a4453193.pdf
+V00042	ads	control	17786.25	2026-07-26		FL-Donalds	S36B5C7955FB7699	L1332		739806-1	L1332	https://files.fcc.gov/download/c33ee4a1-2c3f-441b-b676-d507a4453193.pdf
+V00043	ads	control	100788.75	2026-07-26		FL-Donalds	S36B5C7955FB7699	L1334		739806-1	L1334	https://files.fcc.gov/download/c33ee4a1-2c3f-441b-b676-d507a4453193.pdf
+V00044	ads	exclusion	9750.00			FL-Donalds	S8C417E60BB2DF84	L104			L104	https://files.fcc.gov/download/b97df492-fae1-43f1-8f9b-c516d443eb2b.pdf
+V00045	ads	exclusion	9750.00			FL-Donalds	S323691E488060EC	L125			L125	https://files.fcc.gov/download/e176a620-f412-445f-a733-abfdfc81899b.pdf
+V00046	ads	invoice	9750.00	2026-07-26		FL-Donalds	S9D09C4AB3E29387	L209		4443632-1	L209	https://files.fcc.gov/download/4000ae7b-103f-445d-a083-4f56ff996494.pdf
+V00047	ads	control	1462.50	2026-07-26		FL-Donalds	S9D09C4AB3E29387	L211		4443632-1	L211	https://files.fcc.gov/download/4000ae7b-103f-445d-a083-4f56ff996494.pdf
+V00048	ads	control	8287.50	2026-07-26		FL-Donalds	S9D09C4AB3E29387	L213		4443632-1	L213	https://files.fcc.gov/download/4000ae7b-103f-445d-a083-4f56ff996494.pdf
+V00049	ads	exclusion	96450.00			FL-Donalds	S9D39EEDF6E28F7C	L131			L131	https://files.fcc.gov/download/120b84b3-8235-45df-845d-8c4b7ef32bb4.pdf
+V00050	ads	exclusion	96385.00			FL-Donalds	S2DEBF39D4102EC2	L278			L278	https://files.fcc.gov/download/934a6cac-c299-46a7-bc3a-6c5fee2626f2.pdf
+V00051	ads	exclusion	96385.00			FL-Donalds	S24E35B8E58BF080	L278			L278	https://files.fcc.gov/download/6241341a-ef20-464b-9584-8e313e8e36a3.pdf
+V00052	ads	exclusion	96450.00			FL-Donalds	S4768A0F0EC89D31	L218			L218	https://files.fcc.gov/download/e2aa1246-6df7-42a0-a180-5428eef793ae.pdf
+V00053	ads	exclusion	96450.00			FL-Donalds	S4EDC7B928EFA4FF	L218			L218	https://files.fcc.gov/download/2b5b48ef-df7c-4ca6-8ecd-e39b68d84b58.pdf
+V00054	ads	exclusion	96450.00			FL-Donalds	SAC79F9E423F93C6	L218			L218	https://files.fcc.gov/download/24f2c091-22e6-4e9d-ac21-2424768e8128.pdf
+V00055	ads	exclusion	170200.00			FL-Donalds WPLG, INC.	S9B9111BC5D30BBA	L136			L136	https://files.fcc.gov/download/8ad54409-cb2b-4e3e-a6a2-e95991e37080.pdf
+V00056	ads	exclusion	170200.00			FL-Donalds WPLG, INC.	S580DFD6128990A6	L136			L136	https://files.fcc.gov/download/e61cf9d8-ceb1-4192-915e-cf2281f0e62a.pdf
+V00057	ads	exclusion	14100.00			FL-Donalds	S30032484AE325F0	L219			L219	https://files.fcc.gov/download/779fbdd1-cab8-4d0e-818f-17598325a8a8.pdf
+V00058	ads	exclusion	14100.00			FL-Donalds	S95254E5BDEF4FC9	L219			L219	https://files.fcc.gov/download/6a0ddc81-c6e1-408a-829f-31a0e6a530f9.pdf
+V00059	ads	invoice	14100.00	2026-07-26		FL-Donalds	S95155C87B5F6DD0	L509		1294138-1	L509	https://files.fcc.gov/download/29c5f985-fd5d-42e5-8587-62243bcbd136.pdf
+V00060	ads	control	2115.00	2026-07-26		FL-Donalds	S95155C87B5F6DD0	L511		1294138-1	L511	https://files.fcc.gov/download/29c5f985-fd5d-42e5-8587-62243bcbd136.pdf
+V00061	ads	control	11985.00	2026-07-26		FL-Donalds	S95155C87B5F6DD0	L513		1294138-1	L513	https://files.fcc.gov/download/29c5f985-fd5d-42e5-8587-62243bcbd136.pdf
+V00062	ads	exclusion	50250.00			FL-Donalds	SAB9F0CCB7454080	L145			L145	https://files.fcc.gov/download/bb7f5fc6-572a-413b-a123-3672539b38f8.pdf
+V00063	ads	exclusion	131000.00			FL-Donalds	S2D3A8D04CE92FB3	L136			L136	https://files.fcc.gov/download/89c0095e-d185-4607-9451-87d23b294782.pdf
+V00064	ads	exclusion	131000.00			FL-Donalds	S3EE071846B6646D	L181			L181	https://files.fcc.gov/download/8d247e55-5978-42eb-9953-fcec494b72ed.pdf
+V00065	ads	invoice	131000.00	2026-07-26		FL-Donalds	SF8EA03F53D0C1FB	L483		3309224-1	L483	https://files.fcc.gov/download/4667dfd6-bb7f-45bc-86c9-807958c09101.pdf
+V00066	ads	control	19650.00	2026-07-26		FL-Donalds	SF8EA03F53D0C1FB	L485		3309224-1	L485	https://files.fcc.gov/download/4667dfd6-bb7f-45bc-86c9-807958c09101.pdf
+V00067	ads	control	111350.00	2026-07-26		FL-Donalds	SF8EA03F53D0C1FB	L487		3309224-1	L487	https://files.fcc.gov/download/4667dfd6-bb7f-45bc-86c9-807958c09101.pdf
+V00068	ads	exclusion	125350.00			FL-Donalds	S4E5D7CC1199330D	L201			L201	https://files.fcc.gov/download/b0444533-6818-45f8-8fba-67ac5a4a58ba.pdf
+V00069	ads	exclusion	215700.00			FL-Donalds	SE5B7746619B626D	L175			L175	https://files.fcc.gov/download/810c4c59-02cf-4220-b33f-1a35f9a14ca3.pdf
+V00070	ads	exclusion	215700.00			FL-Donalds	S175F689372DEFF9	L242			L242	https://files.fcc.gov/download/357c9fc9-c896-46e3-a75d-0be18d0960c4.pdf
+V00071	ads	exclusion	215700.00			FL-Donalds	S3D134555DDAFF10	L249			L249	https://files.fcc.gov/download/f4ca1159-83de-46ba-b50d-9dac5e15bd83.pdf
+V00072	ads	invoice	215700.00	2026-07-26		FL-Donalds	S543FFB9320FBE35	L494		1960516-1	L494	https://files.fcc.gov/download/ae0e23d2-44ae-4a7d-b590-0329e2d81f99.pdf
+V00073	ads	control	32355.00	2026-07-26		FL-Donalds	S543FFB9320FBE35	L495		1960516-1	L495	https://files.fcc.gov/download/ae0e23d2-44ae-4a7d-b590-0329e2d81f99.pdf
+V00074	ads	control	183345.00	2026-07-26		FL-Donalds	S543FFB9320FBE35	L496		1960516-1	L496	https://files.fcc.gov/download/ae0e23d2-44ae-4a7d-b590-0329e2d81f99.pdf
+V00075	ads	exclusion	215700.00			FL-Donalds	S8D13084709EA6F6	L249			L249	https://files.fcc.gov/download/4ad191f6-7424-4175-80bc-28e49f20475e.pdf
+V00076	ads	exclusion	215700.00			FL-Donalds	S6E458F369F1F660	L249			L249	https://files.fcc.gov/download/f48256fa-2948-4116-9686-763832eb6ad8.pdf
+V00077	ads	exclusion	44200.00				S0849241BE2E11B3	"p.1 L6 (pdftotext -layout) ""Grand Total: 48 $44,200.00""; contract 89458 ASVN, ISS/Public First Action, Product Political Issues, entered 07/10/26 (repeated p.1-9 L6)"				https://files.fcc.gov/download/e771bcc1-6b49-4087-9ab3-e18155e73824.pdf
+V00078	ads	exclusion	37570.00				SA07FBF0B59E5175	"p.1 L15 ""Grand Total: $37,570.00"" (Billing Payments - Detailed, as of 07/31/26; L14 ""Total for: 89458"")"				https://files.fcc.gov/download/bfa896d6-bc47-40c8-9aff-b8dd50419b16.pdf
+V00079	ads	exclusion	339900.00				SD0A15F6AA55A265	"p.1 L6 ""Grand Total: 133 $339,900.00""; contract 89457 WSVN, ISS/Public First Action, Product Political Issues, entered 07/10/26 (repeated p.1-23 L6)"				https://files.fcc.gov/download/288fc280-8d2d-42e0-badb-d2d9a39a448f.pdf
+V00080	ads	exclusion	288915.00				S735EB01BE8F8B74	"p.1 L15 ""Grand Total: $288,915.00"" (Billing Payments - Detailed, as of 07/31/26; L14 ""Total for: 89457"")"				https://files.fcc.gov/download/486962f5-0511-4e26-b0d6-0f4b569a178c.pdf
+V00081	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00082	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00083	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action

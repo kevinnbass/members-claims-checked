@@ -1,0 +1,90 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00223	employee	direct_campaign	3500.00	2026-05-07	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	287	1995891	AFAE7F2663E7E4D40981	338	https://docquery.fec.gov/dcdev/posted/1995891.fec
+V00224	employee	direct_campaign	3500.00	2026-05-21	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	288	1995891	A91176EC78FC14585B0B	559	https://docquery.fec.gov/dcdev/posted/1995891.fec
+V00225	employee	direct_campaign	3500.00	2026-05-28	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	289	1995891	A98D21735A2DF46108D0	668	https://docquery.fec.gov/dcdev/posted/1995891.fec
+V00226	employee	direct_campaign	3500.00	2026-05-28	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	290	1995891	A6CB763CED6354F85B0C	669	https://docquery.fec.gov/dcdev/posted/1995891.fec
+V00227	employee	direct_campaign	3500.00	2026-08-13	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	674	2023958	AB40AA44DD56548C1B55	1985	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00228	employee	direct_campaign	3500.00	2026-08-20	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	675	2023958	A03793C6FF62244E7A60	2088	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00229	employee	transfer_context	25085.43	2026-09-30	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	678	2023958	AC9693310284345638FA	3548	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00230	employee	joint_whole	8500.00	2026-09-14	C00814129	MORAN VICTORY FUND	S46B635EC4CB18CB	729	2024287	A221F02283B064B4EB89	10	https://docquery.fec.gov/dcdev/posted/2024287.fec
+V00231	employee	joint_campaign	3500.00	2026-09-14	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	679	2023958	AE8558F58D6BA4A7C928	3550	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00232	employee	joint_whole	4500.00	2026-09-11	C00814129	MORAN VICTORY FUND	S46B635EC4CB18CB	725	2024287	AA0B441D716A1497C9FD	4	https://docquery.fec.gov/dcdev/posted/2024287.fec
+V00233	employee	joint_whole	4000.00	2026-09-18	C00814129	MORAN VICTORY FUND	S46B635EC4CB18CB	726	2024287	A327297C5E8764E26B8B	5	https://docquery.fec.gov/dcdev/posted/2024287.fec
+V00234	employee	joint_campaign	3500.00	2026-09-11	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	680	2023958	A3DFE4FA6E8144D1486D	3559	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00235	employee	joint_whole	4000.00	2026-09-18	C00814129	MORAN VICTORY FUND	S46B635EC4CB18CB	727	2024287	A02D54CD696EB4453A60	6	https://docquery.fec.gov/dcdev/posted/2024287.fec
+V00236	employee	joint_campaign	3500.00	2026-09-18	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	681	2023958	ACE57FC7D9CC84033AF0	3560	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00237	employee	joint_whole	8500.00	2026-09-11	C00814129	MORAN VICTORY FUND	S46B635EC4CB18CB	728	2024287	A750ADB9A950543F5A7E	7	https://docquery.fec.gov/dcdev/posted/2024287.fec
+V00238	employee	joint_campaign	3500.00	2026-09-11	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	682	2023958	AF1BE79A51CD441B7B92	3561	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00239	employee	direct_leadership	5000.00	2026-08-20	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1352	2055243	A0156B63DEBF942CF8F8	8	https://docquery.fec.gov/dcdev/posted/2055243.fec
+V00240	employee	direct_leadership	5000.00	2026-08-27	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1351	2055243	A6360DFFDBF4C4A21BAE	7	https://docquery.fec.gov/dcdev/posted/2055243.fec
+V00241	employee	transfer_context	20447.07	2026-09-30	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1353	2055257	AA0BB9D94EB0F4CCCAB5	7	https://docquery.fec.gov/dcdev/posted/2055257.fec
+V00242	employee	joint_leadership	5000.00	2026-09-14	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1354	2055257	AAD041F90FBED44DEA3B	9	https://docquery.fec.gov/dcdev/posted/2055257.fec
+V00243	employee	joint_leadership	1000.00	2026-09-11	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1355	2055257	AAFA80D6448EF4C7E803	12	https://docquery.fec.gov/dcdev/posted/2055257.fec
+V00244	employee	joint_leadership	4000.00	2026-09-18	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1356	2055257	A667242BDE6B442FE849	13	https://docquery.fec.gov/dcdev/posted/2055257.fec
+V00245	employee	joint_leadership	500.00	2026-09-18	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1357	2055257	AB803999AA8CC4F7E980	14	https://docquery.fec.gov/dcdev/posted/2055257.fec
+V00246	employee	joint_leadership	5000.00	2026-09-11	C00812586	FIRST IN TEXAS PAC	S46B635EC4CB18CB	1358	2055257	A4D7BDE992F9545F0B09	15	https://docquery.fec.gov/dcdev/posted/2055257.fec
+V00247	pac	payment	2500.00	2026-09-30	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1124	2031402	23350797	149	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00248	pac	receipt	2500.00	2026-09-30	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	677	2023958	A4DC2AB67608B48BD8AC	3531	https://docquery.fec.gov/dcdev/posted/2023958.fec
+V00249	lobbyist	ld203_item	1000.00	2025-12-18		NATHANIEL MORAN FOR CONGRESS	S3CB7E6A2960B215	results/10/contribution_items/8	234d5d75-ab81-4b7c-be16-2a9e3ad19f44	LD203-234d5d75-ab81-4b7c-be16-2a9e3ad19f44-009		https://lda.gov/api/v1/contributions/234d5d75-ab81-4b7c-be16-2a9e3ad19f44/
+V00250	lobbyist	ld2_quarter		2026-01-20		AQUIA GROUP INC.	S9B2502D711C62E1	results/21/lobbying_activities/0/lobbyists/1/lobbyist	7d16065c-e4c6-465e-8b1b-1dc1e0bd3105	69148		https://lda.gov/api/v1/filings/7d16065c-e4c6-465e-8b1b-1dc1e0bd3105/
+V00251	lobbyist	direct_receipt_check	1000.00	2025-12-17	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	93	1947817	A98E5ED5A7A2C47E9995	1119	https://docquery.fec.gov/dcdev/posted/1947817.fec
+V00252	lobbyist	ld203_item	500.00	2026-04-23		NATHANIEL MORAN FOR CONGRESS	S3FA2F92AF5A2E51	results/19/contribution_items/4	ff110fbc-d808-4e26-911b-5b8635042b88	LD203-ff110fbc-d808-4e26-911b-5b8635042b88-005		https://lda.gov/api/v1/contributions/ff110fbc-d808-4e26-911b-5b8635042b88/
+V00253	lobbyist	ld2_quarter		2026-07-17		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/11/lobbying_activities/1/lobbyists/3/lobbyist	038ace8c-a981-4a85-91b2-a1bc556ab8dd	65235		https://lda.gov/api/v1/filings/038ace8c-a981-4a85-91b2-a1bc556ab8dd/
+V00254	lobbyist	direct_receipt_check	500.00	2026-04-23	C00796086	NATHANIEL MORAN FOR CONGRESS	S46B635EC4CB18CB	286	1995891	AAFA8568B3DAB476B9CC	228	https://docquery.fec.gov/dcdev/posted/1995891.fec
+V00255	ads	exclusion	33150.00			TX-01	S28E41D195A67C7F	L163			L163	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00256	ads	exclusion	33150.00			TX-01	SE201FDE7CCA267A	L163			L163	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00257	ads	invoice	33150.00	2026-07-26		TX-01	S5574C5E68319EF0	L379		5337411-1	L379	https://files.fcc.gov/download/ee57f6bf-7ee0-4c79-beb2-fe2be67de203.pdf
+V00258	ads	control	4972.50	2026-07-26		TX-01	S5574C5E68319EF0	L380		5337411-1	L380	https://files.fcc.gov/download/ee57f6bf-7ee0-4c79-beb2-fe2be67de203.pdf
+V00259	ads	control	28177.50	2026-07-26		TX-01	S5574C5E68319EF0	L381		5337411-1	L381	https://files.fcc.gov/download/ee57f6bf-7ee0-4c79-beb2-fe2be67de203.pdf
+V00260	ads	exclusion	33150.00			TX-01	S88AA61F1BC2B1A7	L379		5337411-1	L379	https://files.fcc.gov/download/abab2f53-2a73-4c9b-b527-752004237054.pdf
+V00261	ads	exclusion	1375.00			TX-01	SE4A3EF619F384AC	L163			L163	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00262	ads	exclusion	123420.00			TX-01	SD2828CC10704C0E	L210			L210	https://files.fcc.gov/download/6040f8d7-27b8-4803-9bad-1a98bd1c780d.pdf
+V00263	ads	exclusion	123420.00			TX-01	S2559D0C69E0B147	L210			L210	https://files.fcc.gov/download/6af9ccda-f8c1-4ead-b573-f31b1408fec4.pdf
+V00264	ads	invoice	123420.00	2026-07-26		TX-01	S5306B7662EB3071	L724		PQ4483530-1	L724	https://files.fcc.gov/download/1c2694e6-0347-4b6f-8589-cf8432acf77f.pdf
+V00265	ads	control	18513.00	2026-07-26		TX-01	S5306B7662EB3071	L726		PQ4483530-1	L726	https://files.fcc.gov/download/1c2694e6-0347-4b6f-8589-cf8432acf77f.pdf
+V00266	ads	control	104907.00	2026-07-26		TX-01	S5306B7662EB3071	L728		PQ4483530-1	L728	https://files.fcc.gov/download/1c2694e6-0347-4b6f-8589-cf8432acf77f.pdf
+V00267	ads	invoice	1240.00	2026-07-26		TX-01	S7B2D9CEBCFAC254	L43		5337426-1	L43	https://files.fcc.gov/download/e5b2e2c2-6e86-44d2-a42c-a94fcf723a89.pdf
+V00268	ads	control	186.00	2026-07-26		TX-01	S7B2D9CEBCFAC254	L44		5337426-1	L44	https://files.fcc.gov/download/e5b2e2c2-6e86-44d2-a42c-a94fcf723a89.pdf
+V00269	ads	control	1054.00	2026-07-26		TX-01	S7B2D9CEBCFAC254	L45		5337426-1	L45	https://files.fcc.gov/download/e5b2e2c2-6e86-44d2-a42c-a94fcf723a89.pdf
+V00270	ads	exclusion	43930.00			TX-01	S2574CDC62997607	L33			L33	https://files.fcc.gov/download/6ddad3af-a098-4818-8650-991883313bc9.pdf
+V00271	ads	invoice	43930.00	2026-07-26		TX-01	SA8A44E000C6C417	L501		4483657-1	L501	https://files.fcc.gov/download/492797d3-b5e0-4d35-8cd8-ef373b938e80.pdf
+V00272	ads	control	6589.50	2026-07-26		TX-01	SA8A44E000C6C417	L503		4483657-1	L503	https://files.fcc.gov/download/492797d3-b5e0-4d35-8cd8-ef373b938e80.pdf
+V00273	ads	control	37340.50	2026-07-26		TX-01	SA8A44E000C6C417	L505		4483657-1	L505	https://files.fcc.gov/download/492797d3-b5e0-4d35-8cd8-ef373b938e80.pdf
+V00274	ads	exclusion	38900.00			TX-01	SE4897011B467C88	L33			L33	https://files.fcc.gov/download/7c0cf0f3-8099-4d68-82ac-be34918a6afb.pdf
+V00275	ads	invoice	38900.00	2026-07-26		TX-01	S84B75F3B04EE9CE	L553		5337436-1	L553	https://files.fcc.gov/download/84d2515b-e6e3-474f-bc18-9c0470e18d21.pdf
+V00276	ads	control	5835.00	2026-07-26		TX-01	S84B75F3B04EE9CE	L554		5337436-1	L554	https://files.fcc.gov/download/84d2515b-e6e3-474f-bc18-9c0470e18d21.pdf
+V00277	ads	control	33065.00	2026-07-26		TX-01	S84B75F3B04EE9CE	L555		5337436-1	L555	https://files.fcc.gov/download/84d2515b-e6e3-474f-bc18-9c0470e18d21.pdf
+V00278	ads	exclusion	29520.00			TX-01	S12BD94F20412AE5	L33			L33	https://files.fcc.gov/download/0b77b5fe-afff-4be7-a0cd-aebfab0a3a05.pdf
+V00279	ads	identity					S28E41D195A67C7F	L41			L41	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00280	ads	identity					S28E41D195A67C7F	L43			L43	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00281	ads	identity					S28E41D195A67C7F	L45			L45	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00282	ads	identity					S28E41D195A67C7F	L93			L93	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00283	ads	identity					S28E41D195A67C7F	L96			L96	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00284	ads	identity					S28E41D195A67C7F	L105			L105	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00285	ads	identity					S28E41D195A67C7F	L107			L107	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00286	ads	identity					S28E41D195A67C7F	L138			L138	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00287	ads	identity					S28E41D195A67C7F	L96			L96	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00288	ads	identity					S28E41D195A67C7F	L105			L105	https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf
+V00289	ads	identity					SE201FDE7CCA267A	L41			L41	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00290	ads	identity					SE201FDE7CCA267A	L43			L43	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00291	ads	identity					SE201FDE7CCA267A	L45			L45	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00292	ads	identity					SE201FDE7CCA267A	L93			L93	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00293	ads	identity					SE201FDE7CCA267A	L96			L96	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00294	ads	identity					SE201FDE7CCA267A	L105			L105	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00295	ads	identity					SE201FDE7CCA267A	L107			L107	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00296	ads	identity					SE201FDE7CCA267A	L138			L138	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00297	ads	identity					SE201FDE7CCA267A	L96			L96	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00298	ads	identity					SE201FDE7CCA267A	L105			L105	https://files.fcc.gov/download/2ee24879-80b2-40fc-a5b7-bd25fc831e6b.pdf
+V00299	ads	identity					SE4A3EF619F384AC	L41			L41	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00300	ads	identity					SE4A3EF619F384AC	L43			L43	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00301	ads	identity					SE4A3EF619F384AC	L45			L45	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00302	ads	identity					SE4A3EF619F384AC	L93			L93	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00303	ads	identity					SE4A3EF619F384AC	L96			L96	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00304	ads	identity					SE4A3EF619F384AC	L105			L105	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00305	ads	identity					SE4A3EF619F384AC	L107			L107	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00306	ads	identity					SE4A3EF619F384AC	L138			L138	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00307	ads	identity					SE4A3EF619F384AC	L96			L96	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00308	ads	identity					SE4A3EF619F384AC	L105			L105	https://files.fcc.gov/download/1b89a564-c965-4bd4-b97f-f603f79d745b.pdf
+V00309	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00310	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00311	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
