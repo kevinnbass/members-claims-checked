@@ -124,3 +124,9 @@ Each entry adds up station invoices from the FCC's public files. The label ties 
 - [TV time labeled FL-Moody](DC85/) · 23 station invoices, $1,551,790 gross, Aug. 19 to Sept. 1, 2026
 - [TV time labeled FL-Donalds](DC57/) · nine station invoices, $923,175 gross, July 11 to 24, 2026
 - [TV time labeled TX-01, Nathaniel Moran's seat](DC81/) · five station invoices, $240,640 gross, July 11 to 24, 2026
+
+## Employers compared
+
+How many sitting members of Congress have $40,000 or more from people who list the same employer, for every employer in the filings, by one rule. The money is from people, not from the companies.
+
+- [45 members, Anthropic. No other company has more than 18.](LD1/) · 532 members, gifts since Jan. 1, 2025, reports received through Dec. 9, 2026

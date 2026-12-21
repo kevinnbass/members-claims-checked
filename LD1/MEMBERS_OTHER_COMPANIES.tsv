@@ -1,0 +1,75 @@
+company	bioguide	name	party	state	chamber	own_usd
+Blackstone	C001035	Susan Collins	R	ME	Senate	105000.00
+Blackstone	B001282	Andy Barr	R	KY	House	103837.89
+Blackstone	T000486	Ritchie Torres	D	NY	House	93900.00
+Blackstone	G000583	Josh Gottheimer	D	NJ	House	79500.00
+Blackstone	K000392	David Kustoff	R	TN	House	78500.00
+Blackstone	K000391	Raja Krishnamoorthi	D	IL	House	75600.00
+Blackstone	D000618	Steve Daines	R	MT	Senate	65100.00
+Blackstone	W000805	Mark Warner	D	VA	Senate	59800.00
+Blackstone	O000174	Jon Ossoff	D	GA	Senate	57100.00
+Blackstone	C001095	Tom Cotton	R	AR	Senate	56200.00
+Blackstone	M001244	Ashley Moody	R	FL	Senate	51000.00
+Blackstone	C001056	John Cornyn	R	TX	Senate	50500.00
+Blackstone	S001184	Tim Scott	R	SC	Senate	50400.00
+Blackstone	G000608	Darline Graham Nordone	R	SC	Senate	47143.56
+Blackstone	J000294	Hakeem Jeffries	D	NY	House	45000.00
+Blackstone	L000599	Mike Lawler	R	NY	House	44500.00
+Blackstone	S001198	Dan Sullivan	R	AK	Senate	44250.00
+Blackstone	H001091	Ashley Hinson	R	IA	House	40000.00
+Apollo	S001198	Dan Sullivan	R	AK	Senate	75000.00
+Apollo	W000805	Mark Warner	D	VA	Senate	74900.00
+Apollo	C001035	Susan Collins	R	ME	Senate	70000.00
+Apollo	L000599	Mike Lawler	R	NY	House	66500.00
+Apollo	F000450	Virginia Foxx	R	NC	House	58300.00
+Apollo	B001288	Cory Booker	D	NJ	Senate	55200.00
+Apollo	C001056	John Cornyn	R	TX	Senate	53069.73
+Apollo	B001261	John Barrasso	R	WY	Senate	50143.56
+Apollo	C001088	Christopher Coons	D	DE	Senate	50000.00
+Apollo	C001113	Catherine Cortez Masto	D	NV	Senate	50000.00
+Apollo	H000273	John Hickenlooper	D	CO	Senate	50000.00
+Apollo	N000193	Zach Nunn	R	IA	House	49800.00
+Apollo	H001072	French Hill	R	AR	House	48500.00
+Apollo	C001075	Bill Cassidy	R	LA	Senate	48100.00
+Apollo	H001091	Ashley Hinson	R	IA	House	46500.00
+Apollo	H000601	Bill Hagerty	R	TN	Senate	45000.00
+Apollo	E000294	Tom Emmer	R	MN	House	43632.23
+Apollo	B001282	Andy Barr	R	KY	House	43500.00
+KKR	C001035	Susan Collins	R	ME	Senate	152840.91
+KKR	K000389	Ro Khanna	D	CA	House	128000.00
+KKR	S001198	Dan Sullivan	R	AK	Senate	87340.91
+KKR	H000601	Bill Hagerty	R	TN	Senate	73500.00
+KKR	H001072	French Hill	R	AR	House	70500.00
+KKR	W000805	Mark Warner	D	VA	Senate	67500.00
+KKR	S001195	Jason Smith	R	MO	House	66500.00
+KKR	H001066	Steven Horsford	D	NV	House	63250.00
+KKR	G000583	Josh Gottheimer	D	NJ	House	57250.00
+KKR	W000812	Ann Wagner	R	MO	House	53250.00
+KKR	F000466	Brian Fitzpatrick	R	PA	House	49000.00
+KKR	M001244	Ashley Moody	R	FL	Senate	46189.55
+KKR	H001091	Ashley Hinson	R	IA	House	44050.00
+KKR	T000476	Thom Tillis	R	NC	Senate	43435.35
+KKR	C001095	Tom Cotton	R	AR	Senate	42500.00
+Jane Street	C001047	Shelley Moore Capito	R	WV	Senate	70000.00
+Jane Street	L000599	Mike Lawler	R	NY	House	64000.00
+Jane Street	H001091	Ashley Hinson	R	IA	House	53000.00
+Jane Street	O000174	Jon Ossoff	D	GA	Senate	52500.00
+Jane Street	C001035	Susan Collins	R	ME	Senate	51700.00
+Jane Street	S001198	Dan Sullivan	R	AK	Senate	51400.00
+Jane Street	N000193	Zach Nunn	R	IA	House	49500.00
+Jane Street	P000614	Chris Pappas	D	NH	House	49238.10
+Jane Street	C001133	Juan Ciscomani	R	AZ	House	46000.00
+Jane Street	D000230	Don Davis	D	NC	House	45500.00
+Jane Street	S001213	Bryan Steil	R	WI	House	44500.00
+Jane Street	G000597	Andrew Garbarino	R	NY	House	44000.00
+Google (Alphabet)	K000389	Ro Khanna	D	CA	House	198140.00
+Google (Alphabet)	O000174	Jon Ossoff	D	GA	Senate	141018.59
+Google (Alphabet)	L000607	Sam Liccardo	D	CA	House	104000.00
+Google (Alphabet)	B000944	Sherrod Brown	D	OH	Senate	67537.48
+Google (Alphabet)	W000805	Mark Warner	D	VA	Senate	65950.00
+Google (Alphabet)	O000172	Alexandria Ocasio-Cortez	D	NY	House	57671.25
+Google (Alphabet)	G000558	Brett Guthrie	R	KY	House	54500.00
+Google (Alphabet)	L000582	Ted Lieu	D	CA	House	51540.00
+Google (Alphabet)	R000605	Mike Rounds	R	SD	Senate	49400.00
+Google (Alphabet)	L000397	Zoe Lofgren	D	CA	House	45750.00
+Google (Alphabet)	S001195	Jason Smith	R	MO	House	40250.00

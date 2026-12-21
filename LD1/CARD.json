@@ -1,0 +1,40 @@
+{
+  "apart": [
+    {
+      "label": "Nvidia",
+      "value": "0"
+    }
+  ],
+  "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+  "limits": "Retired, self-employed and unnamed employers are left out. Subsidiaries and misspellings are counted with their company.",
+  "measure": "Members at $40,000 or more, by the giver’s employer",
+  "name": "45 members of Congress have\n$40,000 or more from people who\nlist Anthropic as their employer",
+  "principle": "Gifts from people, not companies. No PAC or ad money.",
+  "rows": [
+    {
+      "label": "Anthropic",
+      "value": "45"
+    },
+    {
+      "label": "Blackstone",
+      "value": "18"
+    },
+    {
+      "label": "Apollo",
+      "value": "18"
+    },
+    {
+      "label": "KKR",
+      "value": "15"
+    },
+    {
+      "label": "Jane Street",
+      "value": "12"
+    },
+    {
+      "label": "Google",
+      "value": "11"
+    }
+  ],
+  "source": "FEC reports of 532 sitting members, received through Dec. 9, 2026."
+}

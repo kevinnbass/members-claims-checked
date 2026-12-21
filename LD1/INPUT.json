@@ -1,0 +1,46 @@
+{
+  "apart": "Nvidia",
+  "bars": 6,
+  "card": {
+    "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+    "limits": "Retired, self-employed and unnamed employers are left out. Subsidiaries and misspellings are counted with their company.",
+    "measure": "Members at ${size} or more, by the giver’s employer",
+    "name": "{n} members of Congress have\n${size} or more from people who\nlist Anthropic as their employer",
+    "principle": "Gifts from people, not companies. No PAC or ad money.",
+    "source": "FEC reports of {members} sitting members, received through Dec. 9, 2026."
+  },
+  "first_day": "20250101",
+  "labels": {
+    "Google (Alphabet)": "Google"
+  },
+  "last_received": "20261209",
+  "leader": "Anthropic",
+  "lobbyist": "POWELL, JARED",
+  "lobbyist_gifts": {
+    "G000558": "500.00",
+    "O000019": "500.00"
+  },
+  "looks_like": {
+    "Anthropic": "(?<!PHIL)ANTHROP|ANTRHOP|ANTROP|ANTHROIC|ANTHRPIC",
+    "Apollo": "APOLLO|APPOLLO|(?<!P)ATHENE",
+    "Blackstone": "BLACKSTON|BLACKTONE|BLAKSTON",
+    "Google (Alphabet)": "GOOGL|GOOGEL|ALPHABET|YOUTUBE|WAYMO|DEEPMIND|VERILY",
+    "Jane Street": "JANEST|JAINEST",
+    "KKR": "KKR|KOHLBERGK|GLOBALATLANTIC",
+    "Nvidia": "NVIDIA|NVIDEA|NVDA"
+  },
+  "members": 532,
+  "other_firms": [
+    "ANTHROPOCENE INSTITUTE",
+    "BLACKSTONE CONSTRUCTION LLC",
+    "BLACKSTONE TRIAL GROUP PLLC",
+    "APOLLO FUELS",
+    "APOLLO GOVERNMENT RELATIONS",
+    "TYTO ATHENE",
+    "ACCEL KKR",
+    "WAYMON LYNCH & ASSOCIATES INC",
+    "MATHENEY MOTOR TRUCK CO",
+    "KORSHAK KRACOFF KONG & SUGANO LLP"
+  ],
+  "size_usd": 40000
+}
