@@ -1,0 +1,31 @@
+{
+  "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+  "limits": "Own state is the address on the filing. Each company’s own state is left out.",
+  "mark": "Anthropic",
+  "measure": "From people who list Anthropic as their employer: $2,182,850.\nBars: senators with a gift from their own state, by employer.",
+  "name": "57 senators from outside\nCalifornia. Not one gift\nfrom home.",
+  "principle": "Gifts from people, not companies.",
+  "rows": [
+    {
+      "label": "Amazon",
+      "of": "41",
+      "value": "16"
+    },
+    {
+      "label": "Google",
+      "of": "50",
+      "value": "13"
+    },
+    {
+      "label": "Microsoft",
+      "of": "57",
+      "value": "10"
+    },
+    {
+      "label": "Anthropic",
+      "of": "57",
+      "value": "0"
+    }
+  ],
+  "source": "Gifts listed by name on FEC reports received through Dec. 9, 2026."
+}

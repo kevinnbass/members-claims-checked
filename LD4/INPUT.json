@@ -1,0 +1,15 @@
+{
+  "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+  "leader": "Anthropic",
+  "limits": "Own state is the address on the filing. Each company’s own state is left out.",
+  "measure": "From people who list Anthropic as their employer: {total}.\nBars: senators with a gift from their own state, by employer.",
+  "name": "{n} senators from outside\nCalifornia. Not one gift\nfrom home.",
+  "principle": "Gifts from people, not companies.",
+  "shown": [
+    "Google",
+    "Amazon",
+    "Microsoft",
+    "Anthropic"
+  ],
+  "source": "Gifts listed by name on FEC reports received through Dec. 9, 2026."
+}
