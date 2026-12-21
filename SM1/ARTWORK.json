@@ -1,0 +1,119 @@
+[
+  {
+    "box": [
+      229,
+      130,
+      1281,
+      255
+    ],
+    "text": "ANTHROPIC"
+  },
+  {
+    "box": [
+      134,
+      542,
+      1376,
+      1252
+    ],
+    "text": "45"
+  },
+  {
+    "box": [
+      1939,
+      130,
+      2552,
+      253
+    ],
+    "text": "NVIDIA"
+  },
+  {
+    "box": [
+      1935,
+      545,
+      2556,
+      1248
+    ],
+    "text": "0"
+  },
+  {
+    "box": [
+      130,
+      1557,
+      2853,
+      1668
+    ],
+    "text": "Members of Congress with $40,000 or more in campaign"
+  },
+  {
+    "box": [
+      130,
+      1702,
+      2809,
+      1802
+    ],
+    "text": "gifts from people who list the company as their employer"
+  },
+  {
+    "box": [
+      130,
+      1938,
+      1723,
+      2030
+    ],
+    "text": "All gifts to members since Jan. 1, 2025"
+  },
+  {
+    "box": [
+      130,
+      2139,
+      645,
+      2244
+    ],
+    "text": "Anthropic"
+  },
+  {
+    "box": [
+      1905,
+      2108,
+      2870,
+      2275
+    ],
+    "text": "$5,512,771"
+  },
+  {
+    "box": [
+      130,
+      2434,
+      458,
+      2518
+    ],
+    "text": "Nvidia"
+  },
+  {
+    "box": [
+      784,
+      2392,
+      1596,
+      2559
+    ],
+    "text": "$256,543"
+  },
+  {
+    "box": [
+      130,
+      2672,
+      1492,
+      2756
+    ],
+    "text": "Gifts from people, not companies."
+  },
+  {
+    "box": [
+      130,
+      2790,
+      1708,
+      2870
+    ],
+    "text": "FEC reports received through Dec. 9, 2026."
+  }
+]

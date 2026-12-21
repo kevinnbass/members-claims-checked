@@ -1,0 +1,26 @@
+{
+  "counts": "Members of Congress with $40,000 or more in campaign gifts from people who list the company as their employer",
+  "measure": "All gifts to members since Jan. 1, 2025",
+  "pair": [
+    {
+      "label": "Anthropic",
+      "value": "45"
+    },
+    {
+      "label": "Nvidia",
+      "value": "0"
+    }
+  ],
+  "principle": "Gifts from people, not companies.",
+  "rows": [
+    {
+      "label": "Anthropic",
+      "value": "$5,512,771"
+    },
+    {
+      "label": "Nvidia",
+      "value": "$256,543"
+    }
+  ],
+  "source": "FEC reports received through Dec. 9, 2026."
+}

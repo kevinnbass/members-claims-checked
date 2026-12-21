@@ -1,0 +1,139 @@
+"""Two companies: members of Congress at $40,000 or more, and all gifts, counted from the gift lines beside this file."""
+from collections import defaultdict
+from decimal import Decimal, ROUND_HALF_UP
+from io import BytesIO
+
+import duel_art
+from common import cents, finish, need, read, table, text, usd
+
+ALSO = ("duel_art.py",)
+TABLES = {"COMPANIES.tsv": "rank company members_40000 members_any total_usd",
+          "THRESHOLDS.tsv": "company at_1000 at_5000 at_10000 at_20000 at_30000 at_40000 at_50000 at_75000 at_100000",
+          "NAME_RULES.tsv": "company employer_as_filed usd",
+          "LINES.tsv": "company bioguide committee_id filing filing_line kind donor employer signed_usd date transaction_id public_url"}
+TEXTS = ()
+LEVELS = (1000, 5000, 10000, 20000, 30000, 40000, 50000, 75000, 100000)
+
+
+def subset(raw, case):
+    """The rows of the two companies, byte for byte, from the full tables of the public entry on the 45 members."""
+    out = {}
+    for name, source, column in (("COMPANIES.tsv", "COMPANIES.tsv", 1), ("THRESHOLDS.tsv", "THRESHOLDS.tsv", 0),
+                                 ("NAME_RULES.tsv", "NAME_RULES.tsv", 0), ("LINES.tsv", "LINES_TOP_COMPANIES.tsv", 0)):
+        head, *rows = raw[source].decode("utf-8").splitlines(keepends=True)
+        out[name] = "".join([head] + [r for r in rows if r.split("\t")[column] in case["companies"]]).encode()
+    return out
+
+
+def recount(t, case):
+    rules = {(r["company"], r["employer_as_filed"]): cents(r["usd"]) for r in t["NAME_RULES.tsv"]}
+    member, spelled, seen, lines = defaultdict(int), defaultdict(int), set(), defaultdict(int)
+    for l in t["LINES.tsv"]:
+        c = cents(l["signed_usd"])
+        need(l["company"] in case["companies"] and (l["company"], l["employer"]) in rules, "an employer outside the name rules")
+        need(c and l["date"] >= "20250101", "a line outside the count")
+        need((l["filing"], l["filing_line"]) not in seen, "a line appears twice")
+        seen.add((l["filing"], l["filing_line"]))
+        member[l["company"], l["bioguide"]] += c
+        spelled[l["company"], l["employer"]] += c
+        lines[l["company"]] += 1
+    need(dict(spelled) == rules, "the spellings do not add up")
+    found = {}
+    need([r["company"] for r in t["COMPANIES.tsv"]] == case["companies"] == [r["company"] for r in t["THRESHOLDS.tsv"]], "exactly the two companies, in order")
+    for r, level in zip(t["COMPANIES.tsv"], t["THRESHOLDS.tsv"]):
+        own = sorted((v for (c, _), v in member.items() if c == r["company"] and v > 0), reverse=True)
+        at = {n: sum(v >= n * 100 for v in own) for n in LEVELS}
+        total = sum(v for (c, _), v in member.items() if c == r["company"])
+        need((at[case["level"]], len(own), total) == (int(r["members_40000"]), int(r["members_any"]), cents(r["total_usd"])), "the lines differ for " + r["company"])
+        need(all(int(level[f"at_{n}"]) == at[n] for n in LEVELS), "the levels differ for " + r["company"])
+        found[r["company"]] = dict(at=at, any=len(own), total=total, top=own[0], lines=lines[r["company"]])
+    return found
+
+
+def whole(c):
+    """Whole dollars, rounded to the nearest."""
+    return usd(int((Decimal(c) / 100).quantize(Decimal(1), ROUND_HALF_UP)) * 100)
+
+
+def spec(t, case):
+    n = recount(t, case)
+    return dict(pair=[dict(label=c, value=str(n[c]["at"][case["level"]])) for c in case["companies"]],
+                rows=[dict(label=c, value=whole(n[c]["total"])) for c in case["companies"]],
+                **{k: case[k] for k in ("counts", "measure", "principle", "source")})
+
+
+def labels(s):
+    """Every text on the card once, in card order, from CARD.json."""
+    return ("\n".join([f"{r['label']} · {r['value']}" for r in s["pair"]] + [s["counts"], s["measure"]] +
+                      [f"{r['label']} · {r['value']}" for r in s["rows"]] + [s["principle"], s["source"]]) + "\n").encode()
+
+
+def readme(t, case, n):
+    a, b = case["companies"]
+    rows = "\n".join(f"| {c} | {n[c]['at'][case['level']]} | {n[c]['any']} | {usd(n[c]['total'])} | {usd(n[c]['top'])} |" for c in case["companies"])
+    levels = "\n".join(f"| ${v:,} | {n[a]['at'][v]} | {n[b]['at'][v]} |" for v in LEVELS)
+    rules = "\n".join(f"| {r['company']} | {r['employer_as_filed']} | {usd(cents(r['usd']))} |" for r in t["NAME_RULES.tsv"])
+    return finish(f"""# {a} {n[a]['at'][case['level']]}, {b} {n[b]['at'][case['level']]}
+
+{n[a]['at'][case['level']]} members of Congress have $40,000 or more in campaign gifts from people who list {a} as their employer. For {b} it is {'no member' if not n[b]['at'][case['level']] else n[b]['at'][case['level']]}. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+
+| Company the givers list | Members at $40,000 or more | Members with any such gift | All gifts | Highest member |
+| --- | ---: | ---: | ---: | ---: |
+{rows}
+
+The card rounds the two sums to whole dollars.
+
+## At other amounts
+
+| Members at or above | {a} | {b} |
+| ---: | ---: | ---: |
+{levels}
+
+## Where the numbers come from
+
+There is no new count here. The rows are those of the two companies in the [entry on the 45 members](../LD1/), byte for byte: COMPANIES.tsv, THRESHOLDS.tsv and NAME_RULES.tsv from the files of the same name, LINES.tsv from ../LD1/LINES_TOP_COMPANIES.tsv. To take them out again:
+
+    head -1 ../LD1/COMPANIES.tsv; awk -F'\\t' '$2=="{a}" || $2=="{b}"' ../LD1/COMPANIES.tsv
+    head -1 ../LD1/LINES_TOP_COMPANIES.tsv; awk -F'\\t' '$1=="{a}" || $1=="{b}"' ../LD1/LINES_TOP_COMPANIES.tsv
+
+LINES.tsv holds {len(t['LINES.tsv']):,} filing lines, {n[a]['lines']:,} for {a} and {n[b]['lines']:,} for {b}, each with its filing, line and address. The script below adds them up by member and gets every number above.
+
+## Name rules
+
+| Company | Employer as filed | Gifts |
+| --- | --- | ---: |
+{rules}
+
+## What counts
+
+- Personal gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
+- Shares from joint fundraising committees as allocated, before shared costs. Refunds are taken off.
+- No PAC or ad money.
+""").encode()
+
+
+def limits(case, n):
+    a, b = case["companies"]
+    return f"""# Limits
+
+- These are personal gifts of people who list the company as their employer. They are not gifts of the company.
+- The count does not show why the gifts were made.
+- The gap is about large sums. {b} is not at zero below $40,000: {n[b]['any']} members have gifts from people who list it, {n[b]['at'][1000]} of them $1,000 or more and {n[b]['at'][20000]} of them $20,000 or more. The highest has {usd(n[b]['top'])}.
+- Raphael Warnock stands at exactly $40,000 for {a}. Bill Foster stands at $53,000, and another $3,500 to him is marked for refund and left out.
+- Gifts that a committee only flags for a possible refund or reattribution stay in, as in ../LD1.
+- An employee who lists another employer, or none, is not counted.
+- Joint fundraising shares count as allocated. What a member keeps after shared costs is not known.
+- The reports end on different dates. Most run through Nov. 23, 2026, and some end Sept. 30. All were received by Dec. 9, 2026.
+""".encode()
+
+
+def files(raw, case, fonts):
+    t = read(raw, TABLES, TEXTS)
+    s, n = spec(t, case), recount(t, case)
+    image, boxes = duel_art.render(s, fonts)
+    png = BytesIO()
+    image.save(png, format="PNG")
+    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": labels(s),
+            "README.md": readme(t, case, n), "LIMITS.md": limits(case, n), "INPUT.json": text(case),
+            "RECOUNT.tsv": table(["company", "members_40000", "total_usd"], [dict(company=c, members_40000=n[c]["at"][case["level"]],
+                                 total_usd=f"{Decimal(n[c]['total']) / 100:.2f}") for c in case["companies"]])}

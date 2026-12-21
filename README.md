@@ -148,6 +148,7 @@ Each entry adds up spending lines from FEC reports, or one station affidavit, fo
 How many sitting members of Congress have $40,000 or more from people who list the same employer, for every employer in the filings, by one rule. The money is from people, not from the companies.
 
 - [45 members, Anthropic. No other company has more than 18.](LD1/) · 532 members, gifts since Jan. 1, 2025, reports received through Dec. 9, 2026
+- [Anthropic 45, Nvidia 0.](SM1/) · the two companies alone, from LD1's tables
 - [62 people gave the 45 members $3.1 million.](LD2/) · each giver by name, beside Anthropic's staff of about 5,300
 - [57 senators from outside California, no gift from their own state.](LD4/) · where the givers live, by the address on the filing
 - [56 members, no employer's people gave more than Anthropic's.](LD3/) · the leading employers of all 532 members
