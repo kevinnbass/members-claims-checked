@@ -1,0 +1,41 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	direct_campaign	3500.00	2025-12-06	C00540500	Cory Booker for Senate	S21921776A00D22D	6	1987363	3199491	21165	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00002	employee	direct_campaign	1500.00	2025-12-06	C00540500	Cory Booker for Senate	S21921776A00D22D	7	1987363	3204333	21167	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00003	employee	transfer_context	15000.00	2025-12-31	C00540500	Cory Booker for Senate	S21921776A00D22D	8	1987363	3174481	21258	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00004	employee	joint_whole	7000.00	2025-10-28	C00734319	Booker Victory Fund	S21921776A00D22D	2	1940071	3153778	644	https://docquery.fec.gov/dcdev/posted/1940071.fec
+V00005	employee	joint_campaign	3500.00	2025-10-28	C00540500	Cory Booker for Senate	S21921776A00D22D	9	1987363	3174545	21320	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00006	employee	joint_campaign	3500.00	2025-10-28	C00540500	Cory Booker for Senate	S21921776A00D22D	10	1987363	3174579	21321	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00007	employee	joint_whole	7000.00	2025-11-24	C00734319	Booker Victory Fund	S21921776A00D22D	3	1940071	3184347	662	https://docquery.fec.gov/dcdev/posted/1940071.fec
+V00008	employee	joint_campaign	3500.00	2025-11-24	C00540500	Cory Booker for Senate	S21921776A00D22D	11	1987363	3206986	21324	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00009	employee	joint_campaign	3500.00	2025-11-24	C00540500	Cory Booker for Senate	S21921776A00D22D	12	1987363	3206987	21325	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00010	employee	joint_whole	7000.00	2025-10-25	C00734319	Booker Victory Fund	S21921776A00D22D	4	1940071	3150514	701	https://docquery.fec.gov/dcdev/posted/1940071.fec
+V00011	employee	joint_campaign	3500.00	2025-10-25	C00540500	Cory Booker for Senate	S21921776A00D22D	13	1987363	3174540	21330	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00012	employee	joint_campaign	3500.00	2025-10-25	C00540500	Cory Booker for Senate	S21921776A00D22D	14	1987363	3174578	21331	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00013	employee	joint_whole	7000.00	2025-11-19	C00734319	Booker Victory Fund	S21921776A00D22D	5	1940071	3179962	1122	https://docquery.fec.gov/dcdev/posted/1940071.fec
+V00014	employee	joint_campaign	3500.00	2025-11-19	C00540500	Cory Booker for Senate	S21921776A00D22D	15	1987363	3206984	21382	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00015	employee	joint_campaign	3500.00	2025-11-19	C00540500	Cory Booker for Senate	S21921776A00D22D	16	1987363	3206985	21383	https://docquery.fec.gov/dcdev/posted/1987363.fec
+V00016	employee	transfer_context	250000.00	2026-10-14	C00540500	Cory Booker for Senate	S21921776A00D22D	17	2038131	3521338	5724	https://docquery.fec.gov/dcdev/posted/2038131.fec
+V00017	employee	joint_whole	3500.00	2026-10-13	C00734319	Booker Victory Fund	S21921776A00D22D	20	2038754	3521112	19	https://docquery.fec.gov/dcdev/posted/2038754.fec
+V00018	employee	joint_campaign	3500.00	2026-10-13	C00540500	Cory Booker for Senate	S21921776A00D22D	18	2038131	3521662	5748	https://docquery.fec.gov/dcdev/posted/2038131.fec
+V00019	employee	joint_whole	3500.00	2026-10-13	C00734319	Booker Victory Fund	S21921776A00D22D	21	2038754	3521099	151	https://docquery.fec.gov/dcdev/posted/2038754.fec
+V00020	employee	joint_campaign	3500.00	2026-10-13	C00540500	Cory Booker for Senate	S21921776A00D22D	19	2038131	3521661	5894	https://docquery.fec.gov/dcdev/posted/2038131.fec
+V00021	employee	transfer_context	300000.00	2026-11-20	C00540500	Cory Booker for Senate	S21921776A00D22D	27	2057345	3566849	8343	https://docquery.fec.gov/dcdev/posted/2057345.fec
+V00022	employee	joint_whole	3500.00	2026-10-15	C00734319	Booker Victory Fund	S21921776A00D22D	25	2055641	3526803	34	https://docquery.fec.gov/dcdev/posted/2055641.fec
+V00023	employee	joint_campaign	3500.00	2026-10-15	C00540500	Cory Booker for Senate	S21921776A00D22D	28	2057345	3566862	8372	https://docquery.fec.gov/dcdev/posted/2057345.fec
+V00024	employee	joint_whole	1000.00	2026-10-17	C00734319	Booker Victory Fund	S21921776A00D22D	26	2055641	3528840	73	https://docquery.fec.gov/dcdev/posted/2055641.fec
+V00025	employee	joint_campaign	1000.00	2026-10-17	C00540500	Cory Booker for Senate	S21921776A00D22D	29	2057345	3566926	8419	https://docquery.fec.gov/dcdev/posted/2057345.fec
+V00026	employee	joint_whole	3500.00	2026-10-14	C00734319	Booker Victory Fund	S21921776A00D22D	22	2038754	3522999	230	https://docquery.fec.gov/dcdev/posted/2038754.fec
+V00027	employee	joint_campaign	3500.00	2026-10-14	C00540500	Cory Booker for Senate	S21921776A00D22D	30	2057345	3566857	8530	https://docquery.fec.gov/dcdev/posted/2057345.fec
+V00028	employee	refunded_joint_gift	3500.00	2026-10-13	C00734319	Booker Victory Fund	S21921776A00D22D	23	2038754	3521108	261	https://docquery.fec.gov/dcdev/posted/2038754.fec
+V00029	employee	refunded_joint_gift	3500.00	2026-10-14	C00734319	Booker Victory Fund	S21921776A00D22D	24	2038754	500063459	314	https://docquery.fec.gov/dcdev/posted/2038754.fec
+V00030	employee	conduit_only	50.00	2025-04-01	C00401224	ActBlue	S51CA10396069714	92	1909062	SA11AI_703867028	2236662	https://docquery.fec.gov/dcdev/posted/1909062.fec
+V00031	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00032	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00033	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00034	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00035	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00036	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00037	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00038	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00039	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00040	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

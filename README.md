@@ -111,6 +111,7 @@ For joint fundraisers, the figures use each member's allocated shares before sha
 - [Henry Cuellar](GM4/) · House · D-TX
 - [Katherine Clark](GM5/) · House · D-MA
 - [Dave McCormick](GM7/) · Senate · R-PA
+- [Cory Booker](GM8/) · Senate · D-NJ
 
 ## Committees, gifts with Anthropic listed as the employer
 
