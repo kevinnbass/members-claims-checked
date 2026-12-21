@@ -1,0 +1,8 @@
+measure	station	order_no	invoice_no	amount_usd	record_id	pdf_page	public_url
+gross_order	WTHR	3343036		79550.00	273bf8ee-861b-4371-8e8d-27462ff1274f	1	https://files.fcc.gov/download/273bf8ee-861b-4371-8e8d-27462ff1274f.pdf
+gross_order	WXIN	5419853		74100.00	bb8ca7f7-cec6-490f-be07-31fe915370e3	1	https://files.fcc.gov/download/bb8ca7f7-cec6-490f-be07-31fe915370e3.pdf
+gross_order	WPTA	4577465		37700.00	7b66908f-8777-4654-b0d3-80ad0c5df4b9	1	https://files.fcc.gov/download/7b66908f-8777-4654-b0d3-80ad0c5df4b9.pdf
+gross_order	WTTV	5419864		30685.00	1ef5cc29-e41c-4f2b-8959-d199f4eed7f6	1	https://files.fcc.gov/download/1ef5cc29-e41c-4f2b-8959-d199f4eed7f6.pdf
+gross_order	EPTA	4577446		20000.00	f3ed4ad2-c908-42ee-b443-50e24a4700de	1	https://files.fcc.gov/download/f3ed4ad2-c908-42ee-b443-50e24a4700de.pdf
+gross_order	WFFT	4577504		9450.00	a1c6d83b-9727-47e1-9be5-b27a11005b74	1	https://files.fcc.gov/download/a1c6d83b-9727-47e1-9be5-b27a11005b74.pdf
+matching_gross_invoice	WFFT	4577504	4577504-1	9450.00	fce3f7f3-f6a3-4c19-8aba-0adef930fd08	1	https://files.fcc.gov/download/fce3f7f3-f6a3-4c19-8aba-0adef930fd08.pdf

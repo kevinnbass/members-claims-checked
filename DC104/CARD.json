@@ -1,0 +1,39 @@
+{
+  "amount": "$251,485",
+  "crop_label": "WXIN and WTTV list POL/Public First Action PAC. WTHR lists ISS/ Public First Action. The other three list Public First Action.",
+  "dates": "Scheduled Sept. 30 to Oct. 27, 2026",
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "invoice": "$9,450 invoiced on file · WFFT only, included above",
+  "kicker": "U.S. Senator Jim Banks   /   Indiana   /   2026",
+  "label": "Six orders · Gross amounts include commissions",
+  "name": "TV time labeled IN-Banks",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "WTHR",
+      "value": "$79,550"
+    },
+    {
+      "label": "WXIN",
+      "value": "$74,100"
+    },
+    {
+      "label": "WPTA",
+      "value": "$37,700"
+    },
+    {
+      "label": "WTTV",
+      "value": "$30,685"
+    },
+    {
+      "label": "EPTA",
+      "value": "$20,000"
+    },
+    {
+      "label": "WFFT",
+      "value": "$9,450"
+    }
+  ],
+  "source": "FCC station files through Dec. 19, 2026 · Anthropic announcements",
+  "tracing": "Neither announcement links funds to these orders. The files do not establish a common legal payer or a position on Banks."
+}

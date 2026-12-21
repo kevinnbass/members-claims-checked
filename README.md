@@ -63,4 +63,6 @@ Three cards added on Dec. 21, 2026 are not about one member's post; each folder 
 - `nvidia_own_words_on_the_chip_bills_dec21_2026/`: Nvidia's own words on the chip bills: Jensen Huang's answers in the House interview of Dec. 1, 2026 (Nvidia supports many elements of two of the bills; some features, he said, can work against national security), shown as marked crops of the transcript, beside the passages on the bills in Nvidia's Form 10-Q filed Dec. 9, 2026.
 - `anthropic_40_million_for_public_first_action_dec21_2026/`: Anthropic's announced $40 million for Public First Action (Feb. 12 and July 21, 2026), a group that names no donors, with Anthropic's statement of July 21 on what the money may be used for and, separately, what seven political committees report receiving from Public First Action. The card does not trace Anthropic's money to any committee's receipts.
 
+- [TV orders labeled IN-Banks](DC104/). Six station orders total $251,485 before commissions are deducted. The $9,450 WFFT invoice covers one of those orders. The label alone tells us nothing about what the ads said or whether Senator Jim Banks asked for them.
+
 Made by scripts and AI models; not checked by a person.
