@@ -54,5 +54,7 @@ The eight cards added on Dec. 20, 2026 are drawn on a narrower basis than the do
 - `booker_binding_ai_safeguards_post_dec20_2026/`: Senator Cory Booker's post of Dec. 20, 2026 calling on Congress to put binding AI safeguards in place. A donations card on the own-committees basis.
 - `hickenlooper_act_on_ai_safety_without_delay_post_dec20_2026/`: Senator John Hickenlooper's post of Dec. 20, 2026 asking Congress to act on AI safety without delay. A donations card on the own-committees basis.
 - `liccardo_testing_and_verification_with_china_post_dec20_2026/`: Rep. Sam Liccardo's post of Dec. 20, 2026 on American and Chinese technical experts agreeing on approaches to testing and verification. A donations card on the own-committees basis.
+- `cotton_chip_security_act_in_senate_package_post_dec20_2026__with_the_funding_line/`: the Cotton card above with one line added to the picture under the amount: Anthropic's two announced donations to Public First Action (Feb. 12 and July 21, 2026). Every figure is unchanged.
+- `ricketts_house_should_act_on_match_act_post_dec20_2026__with_the_funding_line/`: the Ricketts card above with two lines added to the picture under the amount: Anthropic's two announced donations to Public First Action, and Public First Action's share of Defending Our Values PAC's receipts (93.73%). Every figure is unchanged.
 
 Made by scripts and AI models; not checked by a person.

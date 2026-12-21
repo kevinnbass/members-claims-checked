@@ -1,0 +1,28 @@
+{
+  "amount": "$552,535",
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "kicker": "U.S. Senate  /  R–AR  /  Issue ads",
+  "label": "Public First Action TV buys\nGross invoices grouped under Cotton",
+  "name": "Tom Cotton",
+  "note": "Gifts went to his campaign and leadership PAC. The employer figure includes $43,000 traced through a joint fund.",
+  "rows": [
+    {
+      "label": "Separate video first seen July 9, 2026. Audio urges a call on AI. The screen asks viewers to thank Cotton for S. 1705.",
+      "value": ""
+    },
+    {
+      "label": "Gifts from people whose employer was listed as Anthropic",
+      "value": "$81,500"
+    },
+    {
+      "label": "AnthroPAC by payment date · through Sept. 30, 2026",
+      "value": "$2,500"
+    },
+    {
+      "label": "Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026",
+      "value": "$11,500"
+    }
+  ],
+  "source": "FCC station files, FEC and LD-203 filings. Gifts since Jan. 1, 2025.\nEmployer labels from reports received through Dec. 9, 2026.",
+  "subtitle": "Arkansas flight dates · July 11–24, 2026.\nEleven invoices cover ten TV buys. The orders cover the same buys."
+}
