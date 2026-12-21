@@ -1,0 +1,23 @@
+{
+  "amount": "$96,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   D–VA",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Mark Warner",
+  "note": "The total excludes those gifts. It includes $35,000 allocated to his campaign and deducts a $3,500 refund.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $35,000 allocated",
+      "value": "$91,000"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$5,000"
+    },
+    {
+      "label": "Separate · AnthroPAC payments to the campaign\nPayments dated Jan. 1, 2025 to Nov. 23, 2026",
+      "value": "$2,500"
+    }
+  ],
+  "source": "$61,000 direct and $35,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings.",
+  "subtitle": "Warner’s committees listed Google for $12,000 from Steven Bills in 2025. ActBlue listed Anthropic."
+}

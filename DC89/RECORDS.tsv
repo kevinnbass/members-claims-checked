@@ -1,0 +1,55 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00150	employee	direct_campaign	3500.00	2026-04-04	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	452	2001226	12492978	27002	https://docquery.fec.gov/dcdev/posted/2001226.fec
+V00151	employee	direct_campaign	3500.00	2026-04-30	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	446	2001226	12614952	7633	https://docquery.fec.gov/dcdev/posted/2001226.fec
+V00152	employee	direct_campaign	3500.00	2026-04-30	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	449	2001226	12591687	23883	https://docquery.fec.gov/dcdev/posted/2001226.fec
+V00153	employee	direct_campaign	3500.00	2026-05-02	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	450	2001226	12556328	25351	https://docquery.fec.gov/dcdev/posted/2001226.fec
+V00154	employee	direct_campaign	3500.00	2026-05-02	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	453	2001226	12563379	30076	https://docquery.fec.gov/dcdev/posted/2001226.fec
+V00155	employee	direct_campaign	1000.00	2026-05-19	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	447	2001226	12632635	16211	https://docquery.fec.gov/dcdev/posted/2001226.fec
+V00156	employee	direct_campaign	3500.00	2026-08-07	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	528	2010001	12976673	7940	https://docquery.fec.gov/dcdev/posted/2010001.fec
+V00157	employee	direct_campaign	3500.00	2026-08-08	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	529	2010001	12976674	10052	https://docquery.fec.gov/dcdev/posted/2010001.fec
+V00158	employee	direct_campaign	3500.00	2026-08-08	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	530	2010001	12976675	12086	https://docquery.fec.gov/dcdev/posted/2010001.fec
+V00159	employee	direct_campaign	3500.00	2026-08-09	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	531	2010001	12976677	16107	https://docquery.fec.gov/dcdev/posted/2010001.fec
+V00160	employee	direct_campaign	3500.00	2026-08-17	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	969	2027053	12977265	21161	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00161	employee	direct_campaign	3500.00	2026-09-07	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	972	2027053	13052948	31876	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00162	employee	direct_campaign	3500.00	2026-09-07	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	973	2027053	13043858	32235	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00163	employee	direct_campaign	400.00	2026-09-12	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	967	2027053	13067800	231	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00164	employee	direct_campaign	3500.00	2026-09-21	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	968	2027053	13102103	11523	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00165	employee	direct_campaign	3500.00	2026-09-24	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	970	2027053	13119216	23408	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00166	employee	direct_campaign	3500.00	2026-09-25	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	971	2027053	13149857	28744	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00167	employee	transfer_context	200000.00	2026-09-25	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	974	2027053	13118794	37747	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00168	employee	joint_whole	10000.00	2026-09-03	C00878702	Chris Pappas Victory Fund	S46B635EC4CB18CB	980	2027166	13016432	115	https://docquery.fec.gov/dcdev/posted/2027166.fec
+V00169	employee	joint_campaign	3500.00	2026-09-08	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	975	2027053	13222520	37751	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00170	employee	joint_whole	10000.00	2026-09-01	C00878702	Chris Pappas Victory Fund	S46B635EC4CB18CB	981	2027166	13012853	180	https://docquery.fec.gov/dcdev/posted/2027166.fec
+V00171	employee	joint_campaign	3500.00	2026-09-04	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	976	2027053	13222511	37762	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00172	employee	joint_campaign	3500.00	2026-09-04	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	977	2027053	13222512	37773	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00173	employee	joint_campaign	3500.00	2026-09-08	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	979	2027053	13222518	37831	https://docquery.fec.gov/dcdev/posted/2027053.fec
+V00174	employee	refund_campaign	3500.00	2026-10-12	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	1206	2036889	500301838	15864	https://docquery.fec.gov/dcdev/posted/2036889.fec
+V00175	employee	joint_party	3000.00	2026-09-08	C00178038	New Hampshire Democratic Party	S46B635EC4CB18CB	1194	2033874	20309905	144	https://docquery.fec.gov/dcdev/posted/2033874.fec
+V00176	employee	joint_party	3000.00	2026-09-04	C00178038	New Hampshire Democratic Party	S46B635EC4CB18CB	1195	2033874	20309897	151	https://docquery.fec.gov/dcdev/posted/2033874.fec
+V00177	employee	conduit	250.00	2026-08-19	C00401224	ActBlue	SCAC3898317595C9	434	2034271	SA11AI_826410334	3895510	https://docquery.fec.gov/dcdev/posted/2034271.fec
+V00178	employee	other_gift_label	3500.00	2026-10-21	C00401224	ActBlue	SCAC3898317595C9	154	2058201	SA11AI_852156856	9672716	https://docquery.fec.gov/dcdev/posted/2058201.fec
+V00179	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00180	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00181	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00182	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00183	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00184	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00185	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00186	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00187	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00188	lobbyist	ld203_item	2500.00	2026-02-10		CHRIS PAPPAS FOR SENATE	S22BD136F0B97784	results/11/contribution_items/6	b030ac64-ec03-4ba4-915c-8deda99a9aaa	LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-007		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+V00189	lobbyist	ld2_quarter		2026-04-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/6/lobbying_activities/0/lobbyists/1/lobbyist	c6733db4-0079-4046-9e73-2755bb4f4879	10838		https://lda.gov/api/v1/filings/c6733db4-0079-4046-9e73-2755bb4f4879/
+V00190	lobbyist	direct_receipt_check	2500.00	2026-02-10	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	415	1997325	12309951	3116	https://docquery.fec.gov/dcdev/posted/1997325.fec
+V00191	lobbyist	ld203_item	500.00	2026-02-11		CHRIS PAPPAS FOR SENATE	SEBE16B8531D9965	results/22/contribution_items/1	49a8f046-da3d-46c8-b419-539eef48f49c	LD203-49a8f046-da3d-46c8-b419-539eef48f49c-002		https://lda.gov/api/v1/contributions/49a8f046-da3d-46c8-b419-539eef48f49c/
+V00192	lobbyist	ld2_quarter		2026-04-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/6/lobbying_activities/0/lobbyists/0/lobbyist	c6733db4-0079-4046-9e73-2755bb4f4879	63195		https://lda.gov/api/v1/filings/c6733db4-0079-4046-9e73-2755bb4f4879/
+V00193	lobbyist	direct_receipt_check	500.00	2026-02-11	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	417	1997325	12309957	15080	https://docquery.fec.gov/dcdev/posted/1997325.fec
+V00194	lobbyist	ld203_item	1000.00	2026-02-13		CHRIS PAPPAS FOR SENATE	S5BC0607F754BC63	results/15/contribution_items/14	010481c7-e826-4cdc-b788-08258b5a4d4d	LD203-010481c7-e826-4cdc-b788-08258b5a4d4d-015		https://lda.gov/api/v1/contributions/010481c7-e826-4cdc-b788-08258b5a4d4d/
+V00195	lobbyist	ld1_registration		2026-01-20		AVENUE SOLUTIONS	S9B2502D711C62E1	results/16/lobbying_activities/0/lobbyists/2/lobbyist	c252e4d1-6aa3-42e5-b21d-b4e6caf9c393	23462		https://lda.gov/api/v1/filings/c252e4d1-6aa3-42e5-b21d-b4e6caf9c393/
+V00196	lobbyist	direct_receipt_check	500.00	2026-02-13	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	414	1997325	12312901	2183	https://docquery.fec.gov/dcdev/posted/1997325.fec
+V00197	lobbyist	direct_receipt_check	500.00	2026-02-13	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	416	1997325	12309953	7125	https://docquery.fec.gov/dcdev/posted/1997325.fec
+V00198	lobbyist	ld203_item	1000.00	2026-06-03		CHRIS PAPPAS FOR SENATE	S5BC0607F754BC63	results/15/contribution_items/6	010481c7-e826-4cdc-b788-08258b5a4d4d	LD203-010481c7-e826-4cdc-b788-08258b5a4d4d-007		https://lda.gov/api/v1/contributions/010481c7-e826-4cdc-b788-08258b5a4d4d/
+V00199	lobbyist	ld2_quarter		2026-07-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/16/lobbying_activities/2/lobbyists/1/lobbyist	4ebe1bae-e70b-4df7-83d1-bd39890b565c	23462		https://lda.gov/api/v1/filings/4ebe1bae-e70b-4df7-83d1-bd39890b565c/
+V00200	lobbyist	direct_receipt_check	1000.00	2026-06-03	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	451	2001226	12817458	26179	https://docquery.fec.gov/dcdev/posted/2001226.fec
+V00201	lobbyist	ld203_item	2500.00	2026-06-23		CHRIS PAPPAS FOR SENATE	S22BD136F0B97784	results/11/contribution_items/23	b030ac64-ec03-4ba4-915c-8deda99a9aaa	LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-024		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+V00202	lobbyist	ld2_quarter		2026-07-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/16/lobbying_activities/0/lobbyists/1/lobbyist	4ebe1bae-e70b-4df7-83d1-bd39890b565c	10838		https://lda.gov/api/v1/filings/4ebe1bae-e70b-4df7-83d1-bd39890b565c/
+V00203	lobbyist	direct_receipt_check	2500.00	2026-06-23	C00660464	Chris Pappas for Senate	S46B635EC4CB18CB	448	2001226	12807127	22252	https://docquery.fec.gov/dcdev/posted/2001226.fec

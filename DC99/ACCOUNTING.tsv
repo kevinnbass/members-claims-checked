@@ -1,0 +1,14 @@
+allocation_id	member_key	bioguide	category	gift_key	donor	recipient_id	bucket	signed_usd	gross_record_ids	record_ids	treatment	tags	reason
+F00139	tokuda	T000487	employee	DC00813758-BILLSSTEVEN	Bills, Steven	C00813758	direct_campaign	3500.00	V00195	V00195	add		Count once under the employer shown in the recipient committee’s report.
+F00140	tokuda	T000487	employee	DC00813758-BILLSSTEVEN	Bills, Steven	C00813758	direct_campaign	3500.00	V00196	V00196	add		Count once under the employer shown in the recipient committee’s report.
+F00141	tokuda	T000487	employee	DC00813758-LINTAO	Lin, Tao	C00813758	direct_campaign	3500.00	V00197	V00197	add		Count once under the employer shown in the recipient committee’s report.
+F00142	tokuda	T000487	employee	DC00813758-LINTAO	Lin, Tao	C00813758	direct_campaign	3500.00	V00198	V00198	add		Count once under the employer shown in the recipient committee’s report.
+F00143	tokuda	T000487	employee	DC00813758-MARKOVTODOR	Markov, Todor	C00813758	direct_campaign	3500.00	V00199	V00199	add		Count once under the employer shown in the recipient committee’s report.
+F00144	tokuda	T000487	employee	DC00813758-THOMPSONMADELEINE	Thompson, Madeleine	C00813758	direct_campaign	3500.00	V00200	V00200	add		Count once under the employer shown in the recipient committee’s report.
+F00145	tokuda	T000487	employee	DC00813758-GUPTARISHI	Gupta, Rishi	C00813758	direct_campaign	3500.00	V00201	V00201	add		Count once under the employer shown in the recipient committee’s report.
+F00146	tokuda	T000487	employee	DC00903476-BILLSSTEVEN	Bills, Steven	C00903476	direct_leadership	5000.00	V00202	V00202	add		Count once under the employer shown in the recipient committee’s report.
+F00147	tokuda	T000487	employee	DC00903476-MARKOVTODOR	Markov, Todor	C00903476	direct_leadership	5000.00	V00203	V00203	add		Count once under the employer shown in the recipient committee’s report.
+F00148	tokuda	T000487	employee	DC00903476-THOMPSONMADELEINE	Thompson, Madeleine	C00903476	direct_leadership	5000.00	V00204	V00204	add		Count once under the employer shown in the recipient committee’s report.
+F00149	tokuda	T000487	employee	DC00903476-GUPTARISHI	Gupta, Rishi	C00903476	direct_leadership	5000.00	V00205	V00205	add		Count once under the employer shown in the recipient committee’s report.
+F00150	tokuda	T000487	pac	XV00206			excluded	0.00		V00206,V00207,V00208,V00209,V00210,V00211,V00212,V00213,V00214	exclude	zero_control	No AnthroPAC contribution to the listed committees in the payment series for T000487. A positive control is the Lieu payment at 2031402 line 118.
+F00151	tokuda	T000487	lobbyist	XV00215			excluded	0.00		V00215	exclude	zero_control	No dated personal item in the study's named-lobbyist LD-203 table for T000487 in this window. The same test finds a Lieu item at line 292. This is a table result only.

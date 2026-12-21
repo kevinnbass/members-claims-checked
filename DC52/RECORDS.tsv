@@ -1,0 +1,43 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00191	employee	transfer_context	31500.00	2026-11-03	C00489336	Wild and Wonderful PAC	S46B635EC4CB18CB	1340	2053955	SA12.110087	9	https://docquery.fec.gov/dcdev/posted/2053955.fec
+V00192	employee	joint_whole	8500.00	2026-09-24	C00905232	CAPITO VICTORY	S46B635EC4CB18CB	588	2020501	SA11AI.4182	4	https://docquery.fec.gov/dcdev/posted/2020501.fec
+V00193	employee	joint_leadership	5000.00	2026-09-24	C00489336	Wild and Wonderful PAC	S46B635EC4CB18CB	1341	2053955	SA12.112071	13	https://docquery.fec.gov/dcdev/posted/2053955.fec
+V00194	employee	joint_whole	41500.00	2026-09-24	C00905232	CAPITO VICTORY	S46B635EC4CB18CB	589	2020501	SA11AI.4180	5	https://docquery.fec.gov/dcdev/posted/2020501.fec
+V00195	employee	joint_leadership	5000.00	2026-09-24	C00489336	Wild and Wonderful PAC	S46B635EC4CB18CB	1342	2053955	SA12.112064	17	https://docquery.fec.gov/dcdev/posted/2053955.fec
+V00196	employee	direct_campaign	7000.00	2026-04-13	C00539825	Capito for West Virginia	S46B635EC4CB18CB	162	1971808	SA11A.96417	162	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00197	employee	direct_campaign	7000.00	2026-04-14	C00539825	Capito for West Virginia	S46B635EC4CB18CB	156	1971808	SA11A.96385	140	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00198	employee	direct_campaign	7000.00	2026-04-15	C00539825	Capito for West Virginia	S46B635EC4CB18CB	159	1971808	SA11A.96351	144	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00199	employee	adjustment_campaign	-3500.00	2026-04-20	C00539825	Capito for West Virginia	S46B635EC4CB18CB	157	1971808	SA11A.96790	141	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00200	employee	adjustment_campaign	3500.00	2026-04-20	C00539825	Capito for West Virginia	S46B635EC4CB18CB	158	1971808	SA11A.96791	142	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00201	employee	adjustment_campaign	-3500.00	2026-04-20	C00539825	Capito for West Virginia	S46B635EC4CB18CB	160	1971808	SA11A.96794	145	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00202	employee	adjustment_campaign	3500.00	2026-04-20	C00539825	Capito for West Virginia	S46B635EC4CB18CB	161	1971808	SA11A.96795	146	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00203	employee	adjustment_campaign	-3500.00	2026-04-20	C00539825	Capito for West Virginia	S46B635EC4CB18CB	163	1971808	SA11A.96782	163	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00204	employee	adjustment_campaign	3500.00	2026-04-20	C00539825	Capito for West Virginia	S46B635EC4CB18CB	164	1971808	SA11A.96783	164	https://docquery.fec.gov/dcdev/posted/1971808.fec
+V00205	employee	direct_campaign	3500.00	2026-04-27	C00539825	Capito for West Virginia	S46B635EC4CB18CB	248	1995539	SA11A.96805	8	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00206	employee	direct_campaign	1500.00	2026-04-27	C00539825	Capito for West Virginia	S46B635EC4CB18CB	249	1995539	SA11A.96806	9	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00207	employee	direct_campaign	7000.00	2026-05-02	C00539825	Capito for West Virginia	S46B635EC4CB18CB	250	1995539	SA11A.97488	109	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00208	employee	direct_campaign	7000.00	2026-05-02	C00539825	Capito for West Virginia	S46B635EC4CB18CB	253	1995539	SA11A.97490	117	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00209	employee	adjustment_campaign	-3500.00	2026-05-04	C00539825	Capito for West Virginia	S46B635EC4CB18CB	251	1995539	SA11A.97497	110	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00210	employee	adjustment_campaign	3500.00	2026-05-04	C00539825	Capito for West Virginia	S46B635EC4CB18CB	252	1995539	SA11A.97498	111	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00211	employee	adjustment_campaign	-3500.00	2026-05-04	C00539825	Capito for West Virginia	S46B635EC4CB18CB	254	1995539	SA11A.97495	118	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00212	employee	adjustment_campaign	3500.00	2026-05-04	C00539825	Capito for West Virginia	S46B635EC4CB18CB	255	1995539	SA11A.97496	119	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00213	employee	direct_campaign	7000.00	2026-05-11	C00539825	Capito for West Virginia	S46B635EC4CB18CB	256	1995539	SA11A.98637	174	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00214	employee	direct_campaign	7000.00	2026-05-11	C00539825	Capito for West Virginia	S46B635EC4CB18CB	259	1995539	SA11A.98667	192	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00215	employee	adjustment_campaign	-3500.00	2026-05-12	C00539825	Capito for West Virginia	S46B635EC4CB18CB	257	1995539	SA11A.100885	175	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00216	employee	adjustment_campaign	3500.00	2026-05-12	C00539825	Capito for West Virginia	S46B635EC4CB18CB	258	1995539	SA11A.100886	176	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00217	employee	adjustment_campaign	-3500.00	2026-05-12	C00539825	Capito for West Virginia	S46B635EC4CB18CB	260	1995539	SA11A.100883	193	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00218	employee	adjustment_campaign	3500.00	2026-05-12	C00539825	Capito for West Virginia	S46B635EC4CB18CB	261	1995539	SA11A.100884	194	https://docquery.fec.gov/dcdev/posted/1995539.fec
+V00219	employee	transfer_context	31500.00	2026-11-03	C00539825	Capito for West Virginia	S46B635EC4CB18CB	1338	2053954	SA12.112062	485	https://docquery.fec.gov/dcdev/posted/2053954.fec
+V00220	employee	joint_campaign	3500.00	2026-09-24	C00539825	Capito for West Virginia	S46B635EC4CB18CB	1339	2053954	SA12.112075	490	https://docquery.fec.gov/dcdev/posted/2053954.fec
+V00221	employee	joint_party	36500.00	2026-09-24	C00027466	NRSC	S46B635EC4CB18CB	1373	2057124	SA17.31381869	93086	https://docquery.fec.gov/dcdev/posted/2057124.fec
+V00222	pac	payment	3500.00	2026-08-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	562	2013792	23212538	108	https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00223	pac	receipt	3500.00	2026-09-18	C00489336	Wild and Wonderful PAC	S46B635EC4CB18CB	1162	2031714	SA11C.104776	11	https://docquery.fec.gov/dcdev/posted/2031714.fec
+V00224	lobbyist	ld203_item	1000.00	2026-03-31		CAPITO FOR WEST VIRGINIA	S5E5ABBFE8140A46	results/14/contribution_items/10	0e625f27-dafe-4513-89b1-dd4ec66b087f	LD203-0e625f27-dafe-4513-89b1-dd4ec66b087f-011		https://lda.gov/api/v1/contributions/0e625f27-dafe-4513-89b1-dd4ec66b087f/
+V00225	lobbyist	ld2_quarter		2026-04-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/7/lobbying_activities/0/lobbyists/0/lobbyist	2797e93c-4d13-4570-aee7-d61488b3023e	32310		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+V00226	lobbyist	direct_receipt_check	1000.00	2026-03-31	C00539825	Capito for West Virginia	S46B635EC4CB18CB	121	1965139	SA11A.95808	746	https://docquery.fec.gov/dcdev/posted/1965139.fec
+V00227	lobbyist	ld203_item	1000.00	2026-03-31		CAPITO FOR WEST VIRGINIA	SE569330FC1D5035	results/14/contribution_items/4	9e957f22-97a4-456e-be64-55c273abeb38	LD203-9e957f22-97a4-456e-be64-55c273abeb38-005		https://lda.gov/api/v1/contributions/9e957f22-97a4-456e-be64-55c273abeb38/
+V00228	lobbyist	ld2_quarter		2026-04-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/7/lobbying_activities/0/lobbyists/2/lobbyist	2797e93c-4d13-4570-aee7-d61488b3023e	70436		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+V00229	lobbyist	direct_receipt_check	1000.00	2026-03-31	C00539825	Capito for West Virginia	S46B635EC4CB18CB	120	1965139	SA11A.95809	743	https://docquery.fec.gov/dcdev/posted/1965139.fec
+V00230	lobbyist	ld203_item	2000.00	2026-06-15		WILD AND WONDERFUL PAC	S47F0CE09BDA865C	results/21/contribution_items/13	8aa234bf-7fa3-4534-a2a4-1fca4a3292be	LD203-8aa234bf-7fa3-4534-a2a4-1fca4a3292be-014		https://lda.gov/api/v1/contributions/8aa234bf-7fa3-4534-a2a4-1fca4a3292be/
+V00231	lobbyist	ld2_quarter		2026-07-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/17/lobbying_activities/0/lobbyists/1/lobbyist	e9f20834-c97d-47da-bf85-890683dca9f1	65212		https://lda.gov/api/v1/filings/e9f20834-c97d-47da-bf85-890683dca9f1/
+V00232	lobbyist	direct_receipt_check	2000.00	2026-06-25	C00489336	Wild and Wonderful PAC	S46B635EC4CB18CB	434	1999564	SA11A.102522	8	https://docquery.fec.gov/dcdev/posted/1999564.fec

@@ -1,0 +1,22 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	direct_campaign	3500.00	2026-05-21	C00238907	The Reed Committee	S46B635EC4CB18CB	474	2005024	14402595	24	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00002	employee	direct_campaign	3500.00	2026-05-21	C00238907	The Reed Committee	S46B635EC4CB18CB	475	2005024	14506904	25	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00003	employee	direct_campaign	3500.00	2026-06-15	C00238907	The Reed Committee	S46B635EC4CB18CB	482	2005024	14569499	193	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00004	employee	direct_campaign	3000.00	2026-06-15	C00238907	The Reed Committee	S46B635EC4CB18CB	483	2005024	14616370	195	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00005	employee	direct_campaign	3500.00	2026-06-15	C00238907	The Reed Committee	S46B635EC4CB18CB	486	2005024	14569498	293	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00006	employee	direct_campaign	3000.00	2026-06-15	C00238907	The Reed Committee	S46B635EC4CB18CB	487	2005024	14616369	295	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00007	employee	direct_campaign	3500.00	2026-06-15	C00238907	The Reed Committee	S46B635EC4CB18CB	488	2005024	14569497	528	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00008	employee	direct_campaign	3000.00	2026-06-15	C00238907	The Reed Committee	S46B635EC4CB18CB	489	2005024	14616365	530	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00009	employee	direct_campaign	3500.00	2026-06-16	C00238907	The Reed Committee	S46B635EC4CB18CB	478	2005024	14569502	57	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00010	employee	direct_campaign	3000.00	2026-06-16	C00238907	The Reed Committee	S46B635EC4CB18CB	479	2005024	14616382	59	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00011	employee	direct_campaign	3500.00	2026-06-18	C00238907	The Reed Committee	S46B635EC4CB18CB	476	2005024	14569522	49	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00012	employee	direct_campaign	3500.00	2026-06-18	C00238907	The Reed Committee	S46B635EC4CB18CB	477	2005024	14582557	51	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00013	employee	direct_campaign	3500.00	2026-06-22	C00238907	The Reed Committee	S46B635EC4CB18CB	484	2005024	14590779	227	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00014	employee	direct_campaign	3500.00	2026-06-22	C00238907	The Reed Committee	S46B635EC4CB18CB	485	2005024	14590833	229	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00015	employee	direct_leadership	5000.00	2026-02-17	C00403592	Narragansett Bay PAC	S46B635EC4CB18CB	103	1954800	14069227	3	https://docquery.fec.gov/dcdev/posted/1954800.fec
+V00016	employee	conduit	6500.00	2026-06-16	C00401224	ActBlue	SCAC3898317595C9	450	2034264	SA11AI_808378679	1320895	https://docquery.fec.gov/dcdev/posted/2034264.fec
+V00017	employee	other_label	3500.00	2026-06-16	C00238907	The Reed Committee	S46B635EC4CB18CB	480	2005024	14569501	127	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00018	employee	other_label	3000.00	2026-06-16	C00238907	The Reed Committee	S46B635EC4CB18CB	481	2005024	14616379	129	https://docquery.fec.gov/dcdev/posted/2005024.fec
+V00019	pac	payment	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1100	2031402	23345099	125	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00020	pac	receipt	3500.00	2026-10-05	C00238907	The Reed Committee	S46B635EC4CB18CB	1216	2037713	14991123	81	https://docquery.fec.gov/dcdev/posted/2037713.fec
+V00021	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

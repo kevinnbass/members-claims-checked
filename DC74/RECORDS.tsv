@@ -1,0 +1,34 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00270	employee	direct_campaign	3500.00	2026-08-27	C00443689	People for Ben	S46B635EC4CB18CB	998	2027329	16290912	1464	https://docquery.fec.gov/dcdev/posted/2027329.fec
+V00271	employee	direct_campaign	3500.00	2026-09-09	C00443689	People for Ben	S46B635EC4CB18CB	1000	2027329	16319914	2893	https://docquery.fec.gov/dcdev/posted/2027329.fec
+V00272	employee	direct_campaign	3500.00	2026-09-10	C00443689	People for Ben	S46B635EC4CB18CB	1003	2027329	16303636	4434	https://docquery.fec.gov/dcdev/posted/2027329.fec
+V00273	employee	direct_campaign	3500.00	2026-09-11	C00443689	People for Ben	S46B635EC4CB18CB	999	2027329	16319913	2166	https://docquery.fec.gov/dcdev/posted/2027329.fec
+V00274	employee	direct_campaign	3500.00	2026-09-13	C00443689	People for Ben	S46B635EC4CB18CB	1002	2027329	16319916	4322	https://docquery.fec.gov/dcdev/posted/2027329.fec
+V00275	employee	direct_campaign	3500.00	2026-09-25	C00443689	People for Ben	S46B635EC4CB18CB	1004	2027329	16340346	4520	https://docquery.fec.gov/dcdev/posted/2027329.fec
+V00276	employee	direct_campaign	3500.00	2026-09-30	C00443689	People for Ben	S46B635EC4CB18CB	997	2027329	16416671	1162	https://docquery.fec.gov/dcdev/posted/2027329.fec
+V00277	employee	direct_campaign	3500.00	2026-10-20	C00443689	People for Ben	S46B635EC4CB18CB	1417	2058965	16464784	770	https://docquery.fec.gov/dcdev/posted/2058965.fec
+V00278	employee	direct_campaign	3500.00	2026-10-21	C00443689	People for Ben	S46B635EC4CB18CB	1415	2058965	16465491	303	https://docquery.fec.gov/dcdev/posted/2058965.fec
+V00279	employee	direct_campaign	3500.00	2026-10-21	C00443689	People for Ben	S46B635EC4CB18CB	1416	2058965	16464684	768	https://docquery.fec.gov/dcdev/posted/2058965.fec
+V00280	employee	direct_campaign	1500.00	2026-10-21	C00443689	People for Ben	S46B635EC4CB18CB	1418	2058965	16484086	1068	https://docquery.fec.gov/dcdev/posted/2058965.fec
+V00281	employee	direct_campaign	2000.00	2026-10-21	C00443689	People for Ben	S46B635EC4CB18CB	1419	2058965	16465496	1084	https://docquery.fec.gov/dcdev/posted/2058965.fec
+V00282	employee	direct_campaign	3500.00	2026-10-23	C00443689	People for Ben	S46B635EC4CB18CB	1420	2058965	16465448	1342	https://docquery.fec.gov/dcdev/posted/2058965.fec
+V00283	employee	direct_leadership	5000.00	2026-08-27	C00517235	Turquoise PAC	S46B635EC4CB18CB	570	2014353	16290343	5	https://docquery.fec.gov/dcdev/posted/2014353.fec
+V00284	employee	direct_leadership	5000.00	2026-09-09	C00517235	Turquoise PAC	S46B635EC4CB18CB	1189	2033430	16320918	23	https://docquery.fec.gov/dcdev/posted/2033430.fec
+V00285	employee	direct_leadership	5000.00	2026-09-10	C00517235	Turquoise PAC	S46B635EC4CB18CB	1188	2033430	16301687	22	https://docquery.fec.gov/dcdev/posted/2033430.fec
+V00286	employee	direct_leadership	5000.00	2026-09-11	C00517235	Turquoise PAC	S46B635EC4CB18CB	1191	2033430	16320919	27	https://docquery.fec.gov/dcdev/posted/2033430.fec
+V00287	employee	direct_leadership	5000.00	2026-09-13	C00517235	Turquoise PAC	S46B635EC4CB18CB	1184	2033430	16320920	3	https://docquery.fec.gov/dcdev/posted/2033430.fec
+V00288	employee	direct_leadership	4000.00	2026-09-24	C00517235	Turquoise PAC	S46B635EC4CB18CB	1190	2033430	16340358	25	https://docquery.fec.gov/dcdev/posted/2033430.fec
+V00289	employee	direct_leadership	5000.00	2026-09-30	C00517235	Turquoise PAC	S46B635EC4CB18CB	1185	2033430	16369502	5	https://docquery.fec.gov/dcdev/posted/2033430.fec
+V00290	employee	conduit	3500.00	2026-10-21	C00401224	ActBlue	SCAC3898317595C9	154	2058201	SA11AI_852156856	9672716	https://docquery.fec.gov/dcdev/posted/2058201.fec
+V00291	employee	conduit	3500.00	2026-10-21	C00401224	ActBlue	SCAC3898317595C9	158	2058201	SA11AI_852191286	10829464	https://docquery.fec.gov/dcdev/posted/2058201.fec
+V00292	pac	payment	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1099	2031402	23345098	124	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00293	pac	receipt	3500.00	2026-10-27	C00443689	People for Ben	S46B635EC4CB18CB	1421	2058965	16486432	1585	https://docquery.fec.gov/dcdev/posted/2058965.fec
+V00294	lobbyist	ld203_item	1000.00	2025-03-04		PEOPLE FOR BEN	S9D5C801EFFA391F	results/13/contribution_items/0	d951452e-2f1f-47d1-a899-91868835805f	LD203-d951452e-2f1f-47d1-a899-91868835805f-001		https://lda.gov/api/v1/contributions/d951452e-2f1f-47d1-a899-91868835805f/
+V00295	lobbyist	ld2_quarter		2025-04-21		TOWER 19	S939822BF10F9090	results/24/lobbying_activities/0/lobbyists/0/lobbyist	6b66df89-98f9-4c32-9547-c833a1246308	96834		https://lda.gov/api/v1/filings/6b66df89-98f9-4c32-9547-c833a1246308/
+V00296	lobbyist	direct_receipt_check	1000.00	2025-03-04	C00443689	People for Ben	S46B635EC4CB18CB	10	1887899	14900710	19	https://docquery.fec.gov/dcdev/posted/1887899.fec
+V00297	lobbyist	ld203_item	1500.00	2026-02-23		PEOPLE FOR BEN	S22BD136F0B97784	results/11/contribution_items/29	b030ac64-ec03-4ba4-915c-8deda99a9aaa	LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-030		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+V00298	lobbyist	ld2_quarter		2026-04-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/6/lobbying_activities/0/lobbyists/1/lobbyist	c6733db4-0079-4046-9e73-2755bb4f4879	10838		https://lda.gov/api/v1/filings/c6733db4-0079-4046-9e73-2755bb4f4879/
+V00299	lobbyist	direct_receipt_check	1500.00	2026-05-14	C00443689	People for Ben	S46B635EC4CB18CB	886	2026614	16052893	1963	https://docquery.fec.gov/dcdev/posted/2026614.fec
+V00300	lobbyist	ld203_item	1000.00	2026-03-30		PEOPLE FOR BEN	SA7FE93421B021C2	results/21/contribution_items/2	96bd95c3-b09a-487b-8f07-ed8841e236c0	LD203-96bd95c3-b09a-487b-8f07-ed8841e236c0-003		https://lda.gov/api/v1/contributions/96bd95c3-b09a-487b-8f07-ed8841e236c0/
+V00301	lobbyist	ld2_quarter		2026-04-18		THORN RUN PARTNERS	S78CD1AB7C64BE29	results/2/lobbying_activities/0/lobbyists/0/lobbyist	0bc9d5cf-72dd-4b5a-a252-d6401aff48dc	64036		https://lda.gov/api/v1/filings/0bc9d5cf-72dd-4b5a-a252-d6401aff48dc/
+V00302	lobbyist	direct_receipt_check	1000.00	2026-03-30	C00443689	People for Ben	S46B635EC4CB18CB	879	2026501	15868250	364	https://docquery.fec.gov/dcdev/posted/2026501.fec

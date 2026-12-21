@@ -1,0 +1,14 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00242	employee	direct_leadership	5000.00	2026-10-06	C00767871	Rev Up PAC	S46B635EC4CB18CB	1225	2038118	10416243	7	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00243	employee	direct_leadership	5000.00	2026-10-06	C00767871	Rev Up PAC	S46B635EC4CB18CB	1226	2038118	10416244	9	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00244	employee	direct_leadership	5000.00	2026-10-07	C00767871	Rev Up PAC	S46B635EC4CB18CB	1228	2038118	10416246	14	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00245	employee	direct_leadership	5000.00	2026-10-08	C00767871	Rev Up PAC	S46B635EC4CB18CB	1229	2038118	10416247	16	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00246	employee	direct_leadership	5000.00	2026-10-12	C00767871	Rev Up PAC	S46B635EC4CB18CB	1230	2038118	10416539	18	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00247	employee	direct_leadership	5000.00	2026-10-13	C00767871	Rev Up PAC	S46B635EC4CB18CB	1224	2038118	10416541	5	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00248	employee	direct_leadership	5000.00	2026-10-21	C00767871	Rev Up PAC	S46B635EC4CB18CB	1408	2058894	10421143	3	https://docquery.fec.gov/dcdev/posted/2058894.fec
+V00249	employee	direct_leadership	5000.00	2026-11-22	C00767871	Rev Up PAC	S46B635EC4CB18CB	1409	2058894	10424626	13	https://docquery.fec.gov/dcdev/posted/2058894.fec
+V00250	employee	conduit	5000.00	2026-10-12	C00401224	ActBlue	SCAC3898317595C9	578	2038132	SA11AI_847371696	2621275	https://docquery.fec.gov/dcdev/posted/2038132.fec
+V00251	employee	other_label	5000.00	2026-10-12	C00767871	Rev Up PAC	S46B635EC4CB18CB	1223	2038118	10416540	3	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00252	employee	conduit	5000.00	2026-10-07	C00401224	ActBlue	SCAC3898317595C9	579	2038132	SA11AI_845025973	2680695	https://docquery.fec.gov/dcdev/posted/2038132.fec
+V00253	employee	other_label	5000.00	2026-10-07	C00767871	Rev Up PAC	S46B635EC4CB18CB	1227	2038118	10416245	12	https://docquery.fec.gov/dcdev/posted/2038118.fec
+V00254	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

@@ -1,0 +1,23 @@
+{
+  "amount": "$49,500",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   D–WA",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Patty Murray",
+  "note": "The campaign reports here end Sept. 30, 2026. The leadership PAC reports end Nov. 23.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$44,500"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$5,000"
+    },
+    {
+      "label": "Separate · AnthroPAC payments to the campaign\nPayments dated Jan. 1, 2025 to Nov. 23, 2026",
+      "value": "$3,500"
+    }
+  ],
+  "source": "FEC filings.",
+  "subtitle": "The campaign listed Anthropic for Todor Markov’s $2,500. ActBlue listed OpenAI. Without it the total is $47,000."
+}

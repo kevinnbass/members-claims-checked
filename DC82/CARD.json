@@ -1,0 +1,19 @@
+{
+  "amount": "$54,500",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House   /   D–VA",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Jennifer McClellan",
+  "note": "The count uses the employer each committee listed for its individual donors.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$24,500"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$30,000"
+    }
+  ],
+  "source": "FEC filings.",
+  "subtitle": "These are direct gifts to McClellan’s campaign and leadership PAC."
+}

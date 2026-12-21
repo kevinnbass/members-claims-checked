@@ -1,0 +1,22 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00195	employee	direct_campaign	3500.00	2025-08-28	C00813758	Tokuda for Hawaii	S46B635EC4CB18CB	44	1921186	8478732	17	https://docquery.fec.gov/dcdev/posted/1921186.fec
+V00196	employee	direct_campaign	3500.00	2025-10-21	C00813758	Tokuda for Hawaii	S46B635EC4CB18CB	72	1941319	8769840	22	https://docquery.fec.gov/dcdev/posted/1941319.fec
+V00197	employee	direct_campaign	3500.00	2025-10-25	C00813758	Tokuda for Hawaii	S46B635EC4CB18CB	73	1941319	8769838	385	https://docquery.fec.gov/dcdev/posted/1941319.fec
+V00198	employee	direct_campaign	3500.00	2025-10-25	C00813758	Tokuda for Hawaii	S46B635EC4CB18CB	74	1941319	8769839	441	https://docquery.fec.gov/dcdev/posted/1941319.fec
+V00199	employee	direct_campaign	3500.00	2026-09-11	C00813758	Tokuda for Hawaii	S46B635EC4CB18CB	591	2022548	10812386	230	https://docquery.fec.gov/dcdev/posted/2022548.fec
+V00200	employee	direct_campaign	3500.00	2026-09-13	C00813758	Tokuda for Hawaii	S46B635EC4CB18CB	592	2022548	10812387	381	https://docquery.fec.gov/dcdev/posted/2022548.fec
+V00201	employee	direct_campaign	3500.00	2026-09-16	C00813758	Tokuda for Hawaii	S46B635EC4CB18CB	590	2022548	10881895	93	https://docquery.fec.gov/dcdev/posted/2022548.fec
+V00202	employee	direct_leadership	5000.00	2026-02-07	C00903476	OHANA PAC	S46B635EC4CB18CB	105	1955128	SA11AI.4106	3	https://docquery.fec.gov/dcdev/posted/1955128.fec
+V00203	employee	direct_leadership	5000.00	2026-09-11	C00903476	Ohana PAC	S46B635EC4CB18CB	1166	2032145	11374279	5	https://docquery.fec.gov/dcdev/posted/2032145.fec
+V00204	employee	direct_leadership	5000.00	2026-09-13	C00903476	Ohana PAC	S46B635EC4CB18CB	1167	2032145	11374275	7	https://docquery.fec.gov/dcdev/posted/2032145.fec
+V00205	employee	direct_leadership	5000.00	2026-09-16	C00903476	Ohana PAC	S46B635EC4CB18CB	1165	2032145	11374283	3	https://docquery.fec.gov/dcdev/posted/2032145.fec
+V00206	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00207	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00208	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00209	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00210	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00211	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00212	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00213	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00214	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00215	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

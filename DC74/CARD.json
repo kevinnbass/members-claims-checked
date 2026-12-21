@@ -1,0 +1,27 @@
+{
+  "amount": "$76,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   D–NM",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Ben Ray Luján",
+  "note": "That $5,000 includes $3,500 from Adly Templeton. The campaign listed Anthropic and ActBlue listed Facebook.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$42,000"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$34,000"
+    },
+    {
+      "label": "Separate · AnthroPAC payments to the campaign\nPayments dated Jan. 1, 2025 to Nov. 23, 2026",
+      "value": "$3,500"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$3,500"
+    }
+  ],
+  "source": "FEC filings and LD-203 filings.",
+  "subtitle": "The campaign flagged $5,000 for refund or reattribution. Leaving it out gives $71,000."
+}

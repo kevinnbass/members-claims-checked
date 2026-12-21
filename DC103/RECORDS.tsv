@@ -1,0 +1,52 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00001	employee	direct_leadership	5000.00	2026-02-17	C00412791	Forward Together PAC	S46B635EC4CB18CB	108	1955564	7503415	4	https://docquery.fec.gov/dcdev/posted/1955564.fec
+V00002	employee	direct_campaign	3500.00	2025-10-18	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	130	1965606	7200272	4137	https://docquery.fec.gov/dcdev/posted/1965606.fec
+V00003	employee	direct_campaign	3500.00	2025-10-18	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	131	1965606	7208803	4586	https://docquery.fec.gov/dcdev/posted/1965606.fec
+V00004	employee	direct_campaign	3500.00	2026-05-11	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	326	1996381	7849665	10116	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00005	employee	direct_campaign	3500.00	2026-05-11	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	328	1996381	7849666	11974	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00006	employee	direct_campaign	3500.00	2026-05-21	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	321	1996381	7895640	764	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00007	employee	direct_campaign	3500.00	2026-05-21	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	325	1996381	7981083	6905	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00008	employee	direct_campaign	3500.00	2026-05-21	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	327	1996381	7981085	10513	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00009	employee	direct_campaign	3500.00	2026-05-21	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	329	1996381	7981086	12350	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00010	employee	direct_campaign	3500.00	2026-05-21	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	330	1996381	7895638	15056	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00011	employee	direct_campaign	3500.00	2026-05-21	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	333	1996381	7895639	16840	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00012	employee	direct_campaign	3500.00	2026-05-28	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	324	1996381	7969873	6820	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00013	employee	direct_campaign	3500.00	2026-05-28	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	331	1996381	7981078	15882	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00014	employee	direct_campaign	3500.00	2026-06-04	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	322	1996381	8071291	3461	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00015	employee	direct_campaign	3500.00	2026-06-04	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	323	1996381	8116803	5469	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00016	employee	direct_campaign	3500.00	2026-06-04	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	332	1996381	8071288	16010	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00017	employee	transfer_context	609000.00	2026-06-30	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	334	1996381	8116373	18489	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00018	employee	joint_whole	10000.00	2026-06-30	C00895219	Mark Warner Victory Fund	S46B635EC4CB18CB	271	1995645	8076024	372	https://docquery.fec.gov/dcdev/posted/1995645.fec
+V00019	employee	joint_campaign	3500.00	2026-06-30	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	335	1996381	8116430	18502	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00020	employee	joint_whole	10000.00	2026-06-30	C00895219	Mark Warner Victory Fund	S46B635EC4CB18CB	267	1995645	8076020	30	https://docquery.fec.gov/dcdev/posted/1995645.fec
+V00021	employee	joint_campaign	3500.00	2026-06-30	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	336	1996381	8116431	18541	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00022	employee	joint_whole	10000.00	2026-06-23	C00895219	Mark Warner Victory Fund	S46B635EC4CB18CB	269	1995645	8060072	250	https://docquery.fec.gov/dcdev/posted/1995645.fec
+V00023	employee	joint_campaign	3500.00	2026-06-29	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	337	1996381	8116513	18609	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00024	employee	joint_whole	10000.00	2026-06-23	C00895219	Mark Warner Victory Fund	S46B635EC4CB18CB	268	1995645	8060071	165	https://docquery.fec.gov/dcdev/posted/1995645.fec
+V00025	employee	joint_campaign	3500.00	2026-06-29	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	338	1996381	8116514	18648	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00026	employee	joint_whole	10000.00	2026-06-24	C00895219	Mark Warner Victory Fund	S46B635EC4CB18CB	270	1995645	8060073	326	https://docquery.fec.gov/dcdev/posted/1995645.fec
+V00027	employee	joint_campaign	3500.00	2026-06-29	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	339	1996381	8116515	18685	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00028	employee	joint_campaign	3500.00	2026-06-29	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	340	1996381	8116425	18688	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00029	employee	joint_campaign	3500.00	2026-06-29	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	341	1996381	8116426	18725	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00030	employee	joint_campaign	3500.00	2026-06-30	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	342	1996381	8116517	18761	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00031	employee	joint_campaign	3500.00	2026-06-29	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	343	1996381	8116427	18765	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00032	employee	joint_campaign	3500.00	2026-06-30	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	344	1996381	8116518	18800	https://docquery.fec.gov/dcdev/posted/1996381.fec
+V00033	employee	direct_campaign	7000.00	2026-08-06	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	936	2026770	8314909	15579	https://docquery.fec.gov/dcdev/posted/2026770.fec
+V00034	employee	refund_campaign	3500.00	2026-10-05	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	1257	2039443	500084756	3109	https://docquery.fec.gov/dcdev/posted/2039443.fec
+V00035	employee	joint_party	3000.00	2026-06-30	C00155952	Democratic Party of Virginia	S46B635EC4CB18CB	1272	2044449	16185768	355	https://docquery.fec.gov/dcdev/posted/2044449.fec
+V00036	employee	joint_party	3000.00	2026-06-30	C00155952	Democratic Party of Virginia	S46B635EC4CB18CB	1274	2044449	16185769	378	https://docquery.fec.gov/dcdev/posted/2044449.fec
+V00037	employee	joint_party	3000.00	2026-06-29	C00155952	Democratic Party of Virginia	S46B635EC4CB18CB	1271	2044449	16185764	340	https://docquery.fec.gov/dcdev/posted/2044449.fec
+V00038	employee	joint_party	3000.00	2026-06-29	C00155952	Democratic Party of Virginia	S46B635EC4CB18CB	1273	2044449	16185765	375	https://docquery.fec.gov/dcdev/posted/2044449.fec
+V00039	employee	joint_party	3000.00	2026-06-29	C00155952	Democratic Party of Virginia	S46B635EC4CB18CB	1275	2044449	16185766	390	https://docquery.fec.gov/dcdev/posted/2044449.fec
+V00040	employee	conduit	7000.00	2025-10-10	C00401224	ActBlue	SCAC3898317595C9	559	1953256	SA11AI_747508749	1873361	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00041	employee	other_label	3500.00	2025-10-10	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	129	1965606	7191900	90	https://docquery.fec.gov/dcdev/posted/1965606.fec
+V00042	employee	other_label	3500.00	2025-10-10	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	134	1965606	7190956	10085	https://docquery.fec.gov/dcdev/posted/1965606.fec
+V00043	employee	conduit	15000.00	2025-10-18	C00401224	ActBlue	SCAC3898317595C9	560	1953256	SA11AI_749413451	1873363	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00044	employee	other_label	5000.00	2025-10-20	C00412791	Forward Together PAC	S46B635EC4CB18CB	52	1937973	7250286	116	https://docquery.fec.gov/dcdev/posted/1937973.fec
+V00045	employee	outside_committee	10000.00	2025-10-20	C00155952	Democratic Party of Virginia	S46B635EC4CB18CB	51	1929141	15577599	546	https://docquery.fec.gov/dcdev/posted/1929141.fec
+V00046	employee	conduit	7000.00	2025-10-17	C00401224	ActBlue	SCAC3898317595C9	574	1953256	SA11AI_749152366	25627410	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00047	employee	other_label	3500.00	2025-10-17	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	132	1965606	7200275	8766	https://docquery.fec.gov/dcdev/posted/1965606.fec
+V00048	employee	other_label	3500.00	2025-10-17	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	133	1965606	7208806	9231	https://docquery.fec.gov/dcdev/posted/1965606.fec
+V00049	employee	conduit	100.00	2026-10-24	C00401224	ActBlue	SCAC3898317595C9	572	2058201	SA11AI_854138447	7337768	https://docquery.fec.gov/dcdev/posted/2058201.fec
+V00050	pac	payment	2500.00	2026-07-07	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	503	2007147	22761047	106	https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00051	pac	receipt	2500.00	2026-07-21	C00438713	Friends of Mark Warner	S46B635EC4CB18CB	937	2026770	8176897	17259	https://docquery.fec.gov/dcdev/posted/2026770.fec

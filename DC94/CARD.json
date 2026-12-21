@@ -1,0 +1,27 @@
+{
+  "amount": "$65,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House   /   D–WA",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Adam Smith",
+  "note": "Without that gift the count is $60,000. The PAC’s $5,000 downward adjustment is already included.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$50,000"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$15,000"
+    },
+    {
+      "label": "Separate · AnthroPAC payments to the campaign\nPayments dated Jan. 1, 2025 to Nov. 23, 2026",
+      "value": "$2,000"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$500"
+    }
+  ],
+  "source": "FEC filings and LD-203 filings.",
+  "subtitle": "For Daniel Ziegler’s $5,000 gift, the leadership PAC listed Anthropic and ActBlue listed MIT."
+}

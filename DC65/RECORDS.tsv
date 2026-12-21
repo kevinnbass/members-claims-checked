@@ -1,0 +1,61 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00032	employee	lobbyist_overlap	500.00	2025-12-08	C00445023	Guthrie for Congress	S46B635EC4CB18CB	89	1944128	A-141557	158	https://docquery.fec.gov/dcdev/posted/1944128.fec
+V00033	employee	direct_campaign	3500.00	2026-01-26	C00445023	Guthrie for Congress	S46B635EC4CB18CB	149	1967348	A-141938	304	https://docquery.fec.gov/dcdev/posted/1967348.fec
+V00034	employee	direct_campaign	3500.00	2026-01-26	C00445023	Guthrie for Congress	S46B635EC4CB18CB	150	1967348	A-142665	306	https://docquery.fec.gov/dcdev/posted/1967348.fec
+V00035	employee	direct_campaign	3500.00	2026-01-27	C00445023	Guthrie for Congress	S46B635EC4CB18CB	147	1967348	A-141930	218	https://docquery.fec.gov/dcdev/posted/1967348.fec
+V00036	employee	direct_campaign	3500.00	2026-02-02	C00445023	Guthrie for Congress	S46B635EC4CB18CB	148	1967348	A-142666	220	https://docquery.fec.gov/dcdev/posted/1967348.fec
+V00037	employee	direct_campaign	3500.00	2026-08-10	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1034	2027623	A-143569	11	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00038	employee	direct_campaign	3500.00	2026-08-23	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1037	2027623	A-143646	36	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00039	employee	direct_campaign	3500.00	2026-08-23	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1038	2027623	A-143647	47	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00040	employee	direct_campaign	3500.00	2026-09-01	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1036	2027623	A-143659	26	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00041	employee	direct_campaign	3500.00	2026-09-01	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1039	2027623	A-143660	49	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00042	employee	transfer_context	292704.18	2026-09-30	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1048	2027623	A-144070	400	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00043	employee	joint_whole	7000.00	2026-05-01	C00871152	Guthrie Victory Fund	SCCFD85793E2257B	2	2052504	A-142736	6	https://docquery.fec.gov/dcdev/posted/2052504.fec
+V00044	employee	joint_campaign	3500.00	2026-05-01	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1041	2027623	A-144163	276	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00045	employee	transfer_context	252858.80	2026-09-30	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1049	2027623	A-144213	403	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00046	employee	joint_campaign	3500.00	2026-05-01	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1042	2027623	A-144274	277	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00047	employee	joint_whole	12500.00	2026-06-29	C00871152	Guthrie Victory Fund	S46B635EC4CB18CB	693	2024138	A-142799	19	https://docquery.fec.gov/dcdev/posted/2024138.fec
+V00048	employee	joint_campaign	3500.00	2026-06-29	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1043	2027623	A-144229	294	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00049	employee	joint_whole	7000.00	2026-05-03	C00871152	Guthrie Victory Fund	SCCFD85793E2257B	3	2052504	A-142735	16	https://docquery.fec.gov/dcdev/posted/2052504.fec
+V00050	employee	joint_campaign	3500.00	2026-05-03	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1044	2027623	A-144192	323	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00051	employee	joint_campaign	3500.00	2026-05-03	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1045	2027623	A-144286	324	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00052	employee	joint_whole	25000.00	2026-06-24	C00871152	Guthrie Victory Fund	SCCFD85793E2257B	5	2052504	A-142786	22	https://docquery.fec.gov/dcdev/posted/2052504.fec
+V00053	employee	joint_campaign	3500.00	2026-06-24	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1046	2027623	A-144357	338	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00054	employee	joint_whole	12500.00	2026-06-30	C00871152	Guthrie Victory Fund	S46B635EC4CB18CB	694	2024138	A-142798	50	https://docquery.fec.gov/dcdev/posted/2024138.fec
+V00055	employee	joint_campaign	3500.00	2026-06-30	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1047	2027623	A-144257	395	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00056	employee	joint_whole	7000.00	2026-05-16	C00871152	Guthrie Victory Fund	SCCFD85793E2257B	6	2052504	A-142745	40	https://docquery.fec.gov/dcdev/posted/2052504.fec
+V00057	employee	joint_campaign	3500.00	2026-05-16	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1050	2027623	A-144146	452	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00058	employee	joint_campaign	3500.00	2026-05-16	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1051	2027623	A-144313	453	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00059	employee	joint_whole	7000.00	2026-05-01	C00871152	Guthrie Victory Fund	SCCFD85793E2257B	7	2052504	A-142731	42	https://docquery.fec.gov/dcdev/posted/2052504.fec
+V00060	employee	joint_campaign	3500.00	2026-05-01	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1052	2027623	A-144088	454	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00061	employee	joint_campaign	3500.00	2026-05-01	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1053	2027623	A-144288	455	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00062	employee	direct_leadership	5000.00	2026-01-27	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1329	2053212	A-74118	19	https://docquery.fec.gov/dcdev/posted/2053212.fec
+V00063	employee	direct_leadership	5000.00	2026-08-23	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1331	2053266	A-74434	31	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00064	employee	direct_leadership	5000.00	2026-08-23	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1332	2053266	A-74435	34	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00065	employee	direct_leadership	5000.00	2026-09-01	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1333	2053266	A-74451	36	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00066	employee	direct_leadership	5000.00	2026-09-09	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1330	2053266	A-74452	25	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00067	employee	transfer_context	105517.06	2026-09-30	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1337	2053266	A-74715	85	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00068	employee	joint_leadership	5000.00	2026-06-29	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1334	2053266	A-74722	64	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00069	employee	joint_leadership	5000.00	2026-06-24	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1335	2053266	A-74742	71	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00070	employee	joint_leadership	5000.00	2026-06-30	C00483487	BrettPAC - The Leadership PAC of US Representative Brett Guthrie	S46B635EC4CB18CB	1336	2053266	A-74752	80	https://docquery.fec.gov/dcdev/posted/2053266.fec
+V00071	employee	joint_party	4000.00	2026-06-29	C00075820	NRCC	S46B635EC4CB18CB	1253	2039287	SA12.30009339	26615	https://docquery.fec.gov/dcdev/posted/2039287.fec
+V00072	employee	joint_party	16500.00	2026-06-24	C00075820	NRCC	S46B635EC4CB18CB	1255	2039287	SA12.30009334	26617	https://docquery.fec.gov/dcdev/posted/2039287.fec
+V00073	employee	joint_party	4000.00	2026-06-30	C00075820	NRCC	S46B635EC4CB18CB	1256	2039287	SA12.30009340	26619	https://docquery.fec.gov/dcdev/posted/2039287.fec
+V00074	employee	outside_joint_whole	12913.22	2026-06-23	C00871152	Guthrie Victory Fund	SCCFD85793E2257B	4	2052504	A-142789	20	https://docquery.fec.gov/dcdev/posted/2052504.fec
+V00075	employee	outside_committee	4413.22	2026-06-23	C00075820	NRCC	S46B635EC4CB18CB	1254	2039287	SA12.30009338	26616	https://docquery.fec.gov/dcdev/posted/2039287.fec
+V00076	employee	conduit	7000.00	2026-01-27	C00694323	WinRed	SCAC3898317595C9	92	1965426	A83CB9F6D8F0C48CF8BA	1873320	https://docquery.fec.gov/dcdev/posted/1965426.fec
+V00077	pac	payment	3500.00	2026-08-06	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	561	2013792	23136885	107	https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00078	pac	receipt	3500.00	2026-08-18	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1040	2027623	A-143415	141	https://docquery.fec.gov/dcdev/posted/2027623.fec
+V00079	lobbyist	ld203_item	2500.00	2025-03-19		BRETT GUTHRIE FOR CONGRESS	SF28E16B606C0CF4	results/1/contribution_items/1	0286762a-2ce9-4656-81a5-0aa2937f7470	LD203-0286762a-2ce9-4656-81a5-0aa2937f7470-002		https://lda.gov/api/v1/contributions/0286762a-2ce9-4656-81a5-0aa2937f7470/
+V00080	lobbyist	ld2_quarter		2025-04-21		AQUIA GROUP INC.	S9B2502D711C62E1	results/1/lobbying_activities/0/lobbyists/3/lobbyist	f2354091-a552-400f-a3e1-6da35cf3d3cb	151193		https://lda.gov/api/v1/filings/f2354091-a552-400f-a3e1-6da35cf3d3cb/
+V00081	lobbyist	direct_receipt_check	2500.00	2025-03-19	C00445023	Guthrie for Congress	S46B635EC4CB18CB	11	1888082	A-138018	291	https://docquery.fec.gov/dcdev/posted/1888082.fec
+V00082	lobbyist	ld203_item	2500.00	2025-04-29		GUTHRIE FOR CONGRESS	S3CB7E6A2960B215	results/9/contribution_items/17	907c5b82-5384-476f-a7d9-05b47de7dee4	LD203-907c5b82-5384-476f-a7d9-05b47de7dee4-018		https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+V00083	lobbyist	ld2_quarter		2025-07-21		AQUIA GROUP INC.	S9B2502D711C62E1	results/4/lobbying_activities/0/lobbyists/1/lobbyist	d6f37c84-ef4f-4422-bb98-419abaf28588	69148		https://lda.gov/api/v1/filings/d6f37c84-ef4f-4422-bb98-419abaf28588/
+V00084	lobbyist	direct_receipt_check	2500.00	2025-04-29	C00445023	Guthrie for Congress	S46B635EC4CB18CB	48	1921586	A-139394	301	https://docquery.fec.gov/dcdev/posted/1921586.fec
+V00085	lobbyist	ld203_item	500.00	2025-12-08		GUTHRIE FOR CONGRESS	S341AEA19EFE3C7F	results/1/contribution_items/1	6afdebeb-bb68-4a2b-b39a-25a64731df07	LD203-6afdebeb-bb68-4a2b-b39a-25a64731df07-002		https://lda.gov/api/v1/contributions/6afdebeb-bb68-4a2b-b39a-25a64731df07/
+V00086	lobbyist	ld2_quarter		2026-01-20		ANTHROPIC	S9B2502D711C62E1	results/20/lobbying_activities/0/lobbyists/3/lobbyist	f1f12efe-e53f-4396-886b-2fb674e4e22e	151129		https://lda.gov/api/v1/filings/f1f12efe-e53f-4396-886b-2fb674e4e22e/
+V00087	lobbyist	direct_receipt_check	500.00	2025-12-08	C00445023	Guthrie for Congress	S46B635EC4CB18CB	89	1944128	A-141557	158	https://docquery.fec.gov/dcdev/posted/1944128.fec
+V00088	lobbyist	ld203_item	2500.00	2026-04-23		GUTHRIE VICTORY FUND	S3FA2F92AF5A2E51	results/19/contribution_items/1	ff110fbc-d808-4e26-911b-5b8635042b88	LD203-ff110fbc-d808-4e26-911b-5b8635042b88-002		https://lda.gov/api/v1/contributions/ff110fbc-d808-4e26-911b-5b8635042b88/
+V00089	lobbyist	ld2_quarter		2026-07-17		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/11/lobbying_activities/1/lobbyists/3/lobbyist	038ace8c-a981-4a85-91b2-a1bc556ab8dd	65235		https://lda.gov/api/v1/filings/038ace8c-a981-4a85-91b2-a1bc556ab8dd/
+V00090	lobbyist	jfc_gross	2500.00	2026-04-23	C00871152	Guthrie Victory Fund	S46B635EC4CB18CB	1326	2052504	A-142699	60	https://docquery.fec.gov/dcdev/posted/2052504.fec
+V00091	lobbyist	joint_share	2500.00	2026-04-23	C00445023	Guthrie for Congress	S46B635EC4CB18CB	1055	2027623	A-144085	565	https://docquery.fec.gov/dcdev/posted/2027623.fec

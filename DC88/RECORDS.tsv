@@ -1,0 +1,40 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00082	employee	direct_campaign	3500.00	2025-10-09	C00226928	Pallone for Congress	S46B635EC4CB18CB	65	1940119	8705426	5	https://docquery.fec.gov/dcdev/posted/1940119.fec
+V00083	employee	direct_campaign	3500.00	2025-10-09	C00226928	Pallone for Congress	S46B635EC4CB18CB	66	1940119	9178504	7	https://docquery.fec.gov/dcdev/posted/1940119.fec
+V00084	employee	direct_campaign	3500.00	2025-10-11	C00226928	Pallone for Congress	S46B635EC4CB18CB	67	1940119	8705416	15	https://docquery.fec.gov/dcdev/posted/1940119.fec
+V00085	employee	direct_campaign	3500.00	2025-10-11	C00226928	Pallone for Congress	S46B635EC4CB18CB	68	1940119	9178498	17	https://docquery.fec.gov/dcdev/posted/1940119.fec
+V00086	employee	direct_campaign	3500.00	2025-10-13	C00226928	Pallone for Congress	S46B635EC4CB18CB	69	1940119	8763711	44	https://docquery.fec.gov/dcdev/posted/1940119.fec
+V00087	employee	direct_campaign	3500.00	2025-10-13	C00226928	Pallone for Congress	S46B635EC4CB18CB	70	1940119	9178472	46	https://docquery.fec.gov/dcdev/posted/1940119.fec
+V00088	employee	direct_campaign	3500.00	2026-07-14	C00226928	Pallone for Congress	S46B635EC4CB18CB	1062	2027684	10369997	5	https://docquery.fec.gov/dcdev/posted/2027684.fec
+V00089	employee	direct_campaign	3500.00	2026-07-16	C00226928	Pallone for Congress	S46B635EC4CB18CB	1063	2027684	10369973	9	https://docquery.fec.gov/dcdev/posted/2027684.fec
+V00090	employee	direct_campaign	3300.00	2026-10-14	C00226928	Pallone for Congress	S46B635EC4CB18CB	1248	2038569	11359833	66	https://docquery.fec.gov/dcdev/posted/2038569.fec
+V00091	employee	direct_campaign	3500.00	2026-10-14	C00226928	Pallone for Congress	S46B635EC4CB18CB	1249	2038569	11359813	70	https://docquery.fec.gov/dcdev/posted/2038569.fec
+V00092	employee	direct_campaign	3500.00	2026-10-15	C00226928	Pallone for Congress	S46B635EC4CB18CB	1402	2058532	11359898	10	https://docquery.fec.gov/dcdev/posted/2058532.fec
+V00093	employee	direct_leadership	5000.00	2025-10-13	C00410308	Shore PAC	S46B635EC4CB18CB	50	1926200	8763661	9	https://docquery.fec.gov/dcdev/posted/1926200.fec
+V00094	employee	direct_leadership	5000.00	2026-02-07	C00410308	Shore PAC	S46B635EC4CB18CB	106	1955256	9733277	5	https://docquery.fec.gov/dcdev/posted/1955256.fec
+V00095	employee	direct_leadership	5000.00	2026-07-14	C00410308	Shore PAC	S46B635EC4CB18CB	571	2014558	10369928	17	https://docquery.fec.gov/dcdev/posted/2014558.fec
+V00096	employee	direct_leadership	5000.00	2026-07-16	C00410308	Shore PAC	S46B635EC4CB18CB	572	2014558	10369922	21	https://docquery.fec.gov/dcdev/posted/2014558.fec
+V00097	employee	direct_leadership	5000.00	2026-09-07	C00410308	Shore PAC	S46B635EC4CB18CB	1192	2033636	11359804	9	https://docquery.fec.gov/dcdev/posted/2033636.fec
+V00098	employee	direct_leadership	5000.00	2026-09-09	C00410308	Shore PAC	S46B635EC4CB18CB	1193	2033636	11359811	15	https://docquery.fec.gov/dcdev/posted/2033636.fec
+V00099	employee	conduit	3500.00	2026-10-14	C00401224	ActBlue	SCAC3898317595C9	398	2038132	SA11AI_848565194	4148139	https://docquery.fec.gov/dcdev/posted/2038132.fec
+V00100	pac	payment	2500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1089	2031402	23345088	114	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00101	pac	receipt	2500.00	2026-09-30	C00226928	Pallone for Congress	S46B635EC4CB18CB	1064	2027684	11159760	431	https://docquery.fec.gov/dcdev/posted/2027684.fec
+V00102	lobbyist	ld203_item	3500.00	2026-01-12		SHORE PAC	S5BC0607F754BC63	results/15/contribution_items/18	010481c7-e826-4cdc-b788-08258b5a4d4d	LD203-010481c7-e826-4cdc-b788-08258b5a4d4d-019		https://lda.gov/api/v1/contributions/010481c7-e826-4cdc-b788-08258b5a4d4d/
+V00103	lobbyist	ld1_registration		2026-01-20		AVENUE SOLUTIONS	S9B2502D711C62E1	results/16/lobbying_activities/0/lobbyists/2/lobbyist	c252e4d1-6aa3-42e5-b21d-b4e6caf9c393	23462		https://lda.gov/api/v1/filings/c252e4d1-6aa3-42e5-b21d-b4e6caf9c393/
+V00104	lobbyist	direct_receipt_check	3500.00	2026-01-12	C00410308	Shore PAC	S46B635EC4CB18CB	98	1949411	9131860	15	https://docquery.fec.gov/dcdev/posted/1949411.fec
+V00105	lobbyist	ld203_item	3500.00	2026-01-15		PALLONE FOR CONGRESS	S3CB7E6A2960B215	results/11/contribution_items/5	4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0	LD203-4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0-006		https://lda.gov/api/v1/contributions/4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0/
+V00106	lobbyist	ld2_quarter		2026-04-19		AQUIA GROUP INC.	S78CD1AB7C64BE29	results/3/lobbying_activities/0/lobbyists/1/lobbyist	342832c2-08e4-49cf-99d3-8c0a79549a6c	69148		https://lda.gov/api/v1/filings/342832c2-08e4-49cf-99d3-8c0a79549a6c/
+V00107	lobbyist	direct_receipt_check	3500.00	2026-01-15	C00226928	Pallone for Congress	S46B635EC4CB18CB	151	1967561	9131886	33	https://docquery.fec.gov/dcdev/posted/1967561.fec
+V00108	lobbyist	ld203_item	500.00	2026-03-02		PALLONE FOR CONGRESS	SE72692267B848F7	results/14/contribution_items/6	397daa23-ea2e-4817-90f0-f7a6060c44b6	LD203-397daa23-ea2e-4817-90f0-f7a6060c44b6-007		https://lda.gov/api/v1/contributions/397daa23-ea2e-4817-90f0-f7a6060c44b6/
+V00109	lobbyist	ld2_quarter		2026-04-20		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/4/lobbying_activities/0/lobbyists/2/lobbyist	2af89927-4a25-4f9b-86d4-d63de40bb85c	70770		https://lda.gov/api/v1/filings/2af89927-4a25-4f9b-86d4-d63de40bb85c/
+V00110	lobbyist	direct_receipt_check	500.00	2026-03-02	C00226928	Pallone for Congress	S46B635EC4CB18CB	152	1967561	9708799	199	https://docquery.fec.gov/dcdev/posted/1967561.fec
+V00111	lobbyist	ld203_item	3500.00	2026-03-10		PALLONE FOR CONGRESS	SCC5D7FD13700C96	results/14/contribution_items/0	7e90fecf-ea3c-4510-8cd8-bfc75c333c27	LD203-7e90fecf-ea3c-4510-8cd8-bfc75c333c27-001		https://lda.gov/api/v1/contributions/7e90fecf-ea3c-4510-8cd8-bfc75c333c27/
+V00112	lobbyist	ld2_quarter		2026-04-20		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/4/lobbying_activities/0/lobbyists/0/lobbyist	2af89927-4a25-4f9b-86d4-d63de40bb85c	142331		https://lda.gov/api/v1/filings/2af89927-4a25-4f9b-86d4-d63de40bb85c/
+V00113	lobbyist	direct_receipt_check	2500.00	2026-03-10	C00226928	Pallone for Congress	S46B635EC4CB18CB	153	1967561	9740418	234	https://docquery.fec.gov/dcdev/posted/1967561.fec
+V00114	lobbyist	direct_receipt_check	1000.00	2026-03-10	C00226928	Pallone for Congress	S46B635EC4CB18CB	154	1967561	9878327	236	https://docquery.fec.gov/dcdev/posted/1967561.fec
+V00115	lobbyist	ld203_item	3500.00	2026-06-01		SHORE PAC	SCC5D7FD13700C96	results/14/contribution_items/32	7e90fecf-ea3c-4510-8cd8-bfc75c333c27	LD203-7e90fecf-ea3c-4510-8cd8-bfc75c333c27-033		https://lda.gov/api/v1/contributions/7e90fecf-ea3c-4510-8cd8-bfc75c333c27/
+V00116	lobbyist	ld2_quarter		2026-07-17		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/11/lobbying_activities/1/lobbyists/0/lobbyist	038ace8c-a981-4a85-91b2-a1bc556ab8dd	142331		https://lda.gov/api/v1/filings/038ace8c-a981-4a85-91b2-a1bc556ab8dd/
+V00117	lobbyist	direct_receipt_check	3500.00	2026-06-01	C00410308	Shore PAC	S46B635EC4CB18CB	443	2000929	10118799	5	https://docquery.fec.gov/dcdev/posted/2000929.fec
+V00118	lobbyist	ld203_item	3500.00	2026-06-30		SHORE PAC	SA7FE93421B021C2	results/21/contribution_items/12	96bd95c3-b09a-487b-8f07-ed8841e236c0	LD203-96bd95c3-b09a-487b-8f07-ed8841e236c0-013		https://lda.gov/api/v1/contributions/96bd95c3-b09a-487b-8f07-ed8841e236c0/
+V00119	lobbyist	ld2_quarter		2026-07-19		THORN RUN PARTNERS	S78CD1AB7C64BE29	results/13/lobbying_activities/0/lobbyists/0/lobbyist	049ae75f-8e37-4de2-8d0b-0010cef2fc17	64036		https://lda.gov/api/v1/filings/049ae75f-8e37-4de2-8d0b-0010cef2fc17/
+V00120	lobbyist	direct_receipt_check	3500.00	2026-06-30	C00410308	Shore PAC	S46B635EC4CB18CB	444	2000929	10256848	23	https://docquery.fec.gov/dcdev/posted/2000929.fec

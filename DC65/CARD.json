@@ -1,0 +1,27 @@
+{
+  "amount": "$110,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House   /   R–KY",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Brett Guthrie",
+  "note": "A $500 gift from Jared Powell counts only in the lobbyist figure.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $38,500 allocated",
+      "value": "$70,000"
+    },
+    {
+      "label": "To the leadership PAC, including $15,000 allocated",
+      "value": "$40,000"
+    },
+    {
+      "label": "Separate · AnthroPAC payments to the campaign\nPayments dated Jan. 1, 2025 to Nov. 23, 2026",
+      "value": "$3,500"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026\nIncludes $2,500 allocated before shared costs",
+      "value": "$8,000"
+    }
+  ],
+  "source": "$56,500 direct and $53,500 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.",
+  "subtitle": "Direct gifts were $56,500. Guthrie Victory Fund allocated $53,500 more."
+}

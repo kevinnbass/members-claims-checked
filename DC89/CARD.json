@@ -1,0 +1,19 @@
+{
+  "amount": "$64,400",
+  "kicker": "Campaign gifts   /   U.S. House   /   D–NH",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Chris Pappas",
+  "note": "It includes $14,000 in joint allocations. The campaign listed Anthropic for Adly Templeton. ActBlue listed Facebook on a different gift.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $14,000 allocated",
+      "value": "$64,400"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$7,500"
+    }
+  ],
+  "source": "$50,400 direct and $14,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.",
+  "subtitle": "The count includes $17,500 listed as in-kind technology services and deducts one $3,500 refund."
+}

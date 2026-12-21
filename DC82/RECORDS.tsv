@@ -1,0 +1,24 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00172	employee	direct_campaign	3500.00	2026-08-04	C00829812	McClellan for Congress	S46B635EC4CB18CB	1385	2057393	9025417	468	https://docquery.fec.gov/dcdev/posted/2057393.fec
+V00173	employee	direct_campaign	3500.00	2026-08-27	C00829812	McClellan for Congress	S46B635EC4CB18CB	1382	2057393	9071512	160	https://docquery.fec.gov/dcdev/posted/2057393.fec
+V00174	employee	direct_campaign	3500.00	2026-09-04	C00829812	McClellan for Congress	S46B635EC4CB18CB	1381	2057393	9071540	33	https://docquery.fec.gov/dcdev/posted/2057393.fec
+V00175	employee	direct_campaign	3500.00	2026-09-24	C00829812	McClellan for Congress	S46B635EC4CB18CB	1383	2057393	9100085	384	https://docquery.fec.gov/dcdev/posted/2057393.fec
+V00176	employee	direct_campaign	3500.00	2026-09-28	C00829812	McClellan for Congress	S46B635EC4CB18CB	1384	2057393	9115126	404	https://docquery.fec.gov/dcdev/posted/2057393.fec
+V00177	employee	direct_campaign	3500.00	2026-09-28	C00829812	McClellan for Congress	S46B635EC4CB18CB	1386	2057393	9115127	474	https://docquery.fec.gov/dcdev/posted/2057393.fec
+V00178	employee	direct_campaign	3500.00	2026-10-01	C00829812	McClellan for Congress	S46B635EC4CB18CB	1231	2038425	9160340	15	https://docquery.fec.gov/dcdev/posted/2038425.fec
+V00179	employee	direct_leadership	5000.00	2026-08-27	C00893388	Joyfully Mobilizing Action and Community PAC - JMAC PAC	S46B635EC4CB18CB	667	2023766	9149909	7	https://docquery.fec.gov/dcdev/posted/2023766.fec
+V00180	employee	direct_leadership	5000.00	2026-09-04	C00893388	Joyfully Mobilizing Action and Community PAC - JMAC PAC	S46B635EC4CB18CB	665	2023766	9149926	3	https://docquery.fec.gov/dcdev/posted/2023766.fec
+V00181	employee	direct_leadership	5000.00	2026-09-24	C00893388	Joyfully Mobilizing Action and Community PAC - JMAC PAC	S46B635EC4CB18CB	666	2023766	9137810	5	https://docquery.fec.gov/dcdev/posted/2023766.fec
+V00182	employee	direct_leadership	5000.00	2026-09-24	C00893388	Joyfully Mobilizing Action and Community PAC - JMAC PAC	S46B635EC4CB18CB	670	2023766	9137808	13	https://docquery.fec.gov/dcdev/posted/2023766.fec
+V00183	employee	direct_leadership	5000.00	2026-09-30	C00893388	Joyfully Mobilizing Action and Community PAC - JMAC PAC	S46B635EC4CB18CB	668	2023766	9137817	9	https://docquery.fec.gov/dcdev/posted/2023766.fec
+V00184	employee	direct_leadership	5000.00	2026-09-30	C00893388	Joyfully Mobilizing Action and Community PAC - JMAC PAC	S46B635EC4CB18CB	669	2023766	9137821	11	https://docquery.fec.gov/dcdev/posted/2023766.fec
+V00185	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00186	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00187	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00188	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00189	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00190	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00191	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00192	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00193	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00194	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

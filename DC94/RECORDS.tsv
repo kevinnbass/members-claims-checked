@@ -1,0 +1,33 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00022	employee	direct_campaign	7000.00	2026-04-17	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	465	2001287	14294315	637	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00023	employee	direct_campaign	7000.00	2026-04-18	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	470	2001287	14294975	1314	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00024	employee	adjustment_campaign	3500.00	2026-04-19	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	466	2001287	14305364	639	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00025	employee	adjustment_campaign	-3500.00	2026-04-19	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	467	2001287	14305363	640	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00026	employee	adjustment_campaign	3500.00	2026-04-19	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	471	2001287	14305355	1316	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00027	employee	adjustment_campaign	-3500.00	2026-04-19	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	472	2001287	14305354	1317	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00028	employee	direct_campaign	3500.00	2026-04-20	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	454	2001287	14343292	77	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00029	employee	direct_campaign	3500.00	2026-04-20	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	455	2001287	14358786	79	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00030	employee	direct_campaign	3500.00	2026-04-30	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	456	2001287	14329814	110	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00031	employee	direct_campaign	3500.00	2026-04-30	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	457	2001287	14358794	112	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00032	employee	direct_campaign	3500.00	2026-05-03	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	458	2001287	14339789	160	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00033	employee	direct_campaign	1500.00	2026-05-03	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	459	2001287	14358795	162	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00034	employee	direct_campaign	3500.00	2026-05-04	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	460	2001287	14342200	407	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00035	employee	direct_campaign	1500.00	2026-05-04	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	461	2001287	14373965	409	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00036	employee	direct_campaign	1500.00	2026-05-04	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	462	2001287	14342662	464	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00037	employee	direct_campaign	3500.00	2026-05-04	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	464	2001287	14373967	468	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00038	employee	direct_campaign	3500.00	2026-05-04	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	468	2001287	14340159	1297	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00039	employee	direct_campaign	1500.00	2026-05-04	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	469	2001287	14373970	1299	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00040	employee	direct_campaign	2000.00	2026-05-07	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	463	2001287	14352004	466	https://docquery.fec.gov/dcdev/posted/2001287.fec
+V00041	employee	direct_leadership	5000.00	2026-02-07	C00492025	American Defense and Military PAC (ADAM PAC)	S46B635EC4CB18CB	99	1952546	14148529	3	https://docquery.fec.gov/dcdev/posted/1952546.fec
+V00042	employee	direct_leadership	5000.00	2026-04-17	C00492025	American Defense and Military PAC (ADAM PAC)	S46B635EC4CB18CB	167	1976603	14303242	11	https://docquery.fec.gov/dcdev/posted/1976603.fec
+V00043	employee	direct_leadership	5000.00	2026-04-20	C00492025	American Defense and Military PAC (ADAM PAC)	S46B635EC4CB18CB	165	1976603	14342630	3	https://docquery.fec.gov/dcdev/posted/1976603.fec
+V00044	employee	direct_leadership	5000.00	2026-04-21	C00492025	American Defense and Military PAC (ADAM PAC)	S46B635EC4CB18CB	168	1976603	14342632	19	https://docquery.fec.gov/dcdev/posted/1976603.fec
+V00045	employee	adjustment_leadership	-5000.00	2026-04-27	C00492025	American Defense and Military PAC (ADAM PAC)	S46B635EC4CB18CB	166	1976603	14398527	5	https://docquery.fec.gov/dcdev/posted/1976603.fec
+V00046	employee	conduit	5000.00	2026-04-21	C00401224	ActBlue	SCAC3898317595C9	538	2034260	SA11AI_793874124	4399170	https://docquery.fec.gov/dcdev/posted/2034260.fec
+V00047	employee	unrelated_return	5000.00	2026-04-21	C00401224	ActBlue	SC4A3724AA36016C	68	2034260	SB28A_793868228	7717459	https://docquery.fec.gov/dcdev/posted/2034260.fec
+V00048	employee	other_label	5000.00	2026-04-27	C00492025	American Defense and Military PAC (ADAM PAC)	SCB4AF6146AFD155	5	1976603	14398528	6	https://docquery.fec.gov/dcdev/posted/1976603.fec
+V00049	pac	payment	2000.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1116	2031402	23345119	141	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00050	pac	receipt	2000.00	2026-10-09	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	1205	2036873	15002827	132	https://docquery.fec.gov/dcdev/posted/2036873.fec
+V00051	lobbyist	ld203_item	500.00	2025-04-28		ADAM SMITH FOR CONGRESS	S3CB7E6A2960B215	results/9/contribution_items/7	907c5b82-5384-476f-a7d9-05b47de7dee4	LD203-907c5b82-5384-476f-a7d9-05b47de7dee4-008		https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+V00052	lobbyist	ld2_quarter		2025-07-21		AQUIA GROUP INC.	S9B2502D711C62E1	results/4/lobbying_activities/0/lobbyists/1/lobbyist	d6f37c84-ef4f-4422-bb98-419abaf28588	69148		https://lda.gov/api/v1/filings/d6f37c84-ef4f-4422-bb98-419abaf28588/
+V00053	lobbyist	direct_receipt_check	500.00	2025-04-28	C00304709	Adam Smith for Congress Committee	S46B635EC4CB18CB	22	1903162	13023310	47	https://docquery.fec.gov/dcdev/posted/1903162.fec

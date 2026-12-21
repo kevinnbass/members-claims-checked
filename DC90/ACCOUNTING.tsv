@@ -1,0 +1,19 @@
+allocation_id	member_key	bioguide	category	gift_key	donor	recipient_id	bucket	signed_usd	gross_record_ids	record_ids	treatment	tags	reason
+F00001	reed	R000122	employee	DC00238907-BILLSSTEVEN	Bills, Steven	C00238907	direct_campaign	3500.00	V00001	V00001	add		Count once under the employer shown in the recipient committee’s report.
+F00002	reed	R000122	employee	DC00238907-BILLSSTEVEN	Bills, Steven	C00238907	direct_campaign	3500.00	V00002	V00002	add		Count once under the employer shown in the recipient committee’s report.
+F00003	reed	R000122	employee	DC00238907-GUPTARISHI	Gupta, Rishi	C00238907	direct_campaign	3500.00	V00003	V00003	add		Count once under the employer shown in the recipient committee’s report.
+F00004	reed	R000122	employee	DC00238907-GUPTARISHI	Gupta, Rishi	C00238907	direct_campaign	3000.00	V00004	V00004	add		Count once under the employer shown in the recipient committee’s report.
+F00005	reed	R000122	employee	DC00238907-LUCYMICHAEL	Lucy, Michael	C00238907	direct_campaign	3500.00	V00005	V00005	add		Count once under the employer shown in the recipient committee’s report.
+F00006	reed	R000122	employee	DC00238907-LUCYMICHAEL	Lucy, Michael	C00238907	direct_campaign	3000.00	V00006	V00006	add		Count once under the employer shown in the recipient committee’s report.
+F00007	reed	R000122	employee	DC00238907-ZIEGLERDANIEL	Ziegler, Daniel	C00238907	direct_campaign	3500.00	V00007	V00007	add		Count once under the employer shown in the recipient committee’s report.
+F00008	reed	R000122	employee	DC00238907-ZIEGLERDANIEL	Ziegler, Daniel	C00238907	direct_campaign	3000.00	V00008	V00008	add		Count once under the employer shown in the recipient committee’s report.
+F00009	reed	R000122	employee	DC00238907-CHENBRIAN	Chen, Brian	C00238907	direct_campaign	3500.00	V00009	V00009	add		Count once under the employer shown in the recipient committee’s report.
+F00010	reed	R000122	employee	DC00238907-CHENBRIAN	Chen, Brian	C00238907	direct_campaign	3000.00	V00010	V00010	add		Count once under the employer shown in the recipient committee’s report.
+F00011	reed	R000122	employee	DC00238907-CALLAHANANDREW	Callahan, Andrew	C00238907	direct_campaign	3500.00	V00011	V00011	add		Count once under the employer shown in the recipient committee’s report.
+F00012	reed	R000122	employee	DC00238907-CALLAHANANDREW	Callahan, Andrew	C00238907	direct_campaign	3500.00	V00012	V00012	add		Count once under the employer shown in the recipient committee’s report.
+F00013	reed	R000122	employee	DC00238907-HUBINGEREVAN	Hubinger, Evan	C00238907	direct_campaign	3500.00	V00013	V00013	add		Count once under the employer shown in the recipient committee’s report.
+F00014	reed	R000122	employee	DC00238907-HUBINGEREVAN	Hubinger, Evan	C00238907	direct_campaign	3500.00	V00014	V00014	add		Count once under the employer shown in the recipient committee’s report.
+F00015	reed	R000122	employee	DC00403592-BILLSSTEVEN	Bills, Steven	C00403592	direct_leadership	5000.00	V00015	V00015	add		Count once under the employer shown in the recipient committee’s report.
+F00016	reed	R000122	employee	XV00016	Edwards-Appell, Elizabeth	C00238907	excluded	0.00		V00016,V00017,V00018	exclude	other_employer	The two campaign entries and the ActBlue earmark are excluded. The recipient did not name Anthropic.
+F00017	reed	R000122	pac	P2031402-23345099	AnthroPAC	C00238907	direct_campaign	3500.00	V00019	V00019,V00020	include once	payment_and_receipt	AnthroPAC listed a payment dated 2026-09-25 to The Reed Committee (C00238907). The recipient listed the same amount dated 2026-10-05. These two reports support one amount.
+F00018	reed	R000122	lobbyist	XV00021			excluded	0.00		V00021	exclude	zero_control	No dated personal item in the study's named-lobbyist LD-203 table for R000122 in this window. The same test finds a Lieu item at line 292. This is a table result only.

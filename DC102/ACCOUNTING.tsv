@@ -1,0 +1,12 @@
+allocation_id	member_key	bioguide	category	gift_key	donor	recipient_id	bucket	signed_usd	gross_record_ids	record_ids	treatment	tags	reason
+F00173	warnock	W000790	employee	DC00767871-BOWMANSAMUEL	Bowman, Samuel	C00767871	direct_leadership	5000.00	V00242	V00242	add		Count once under the employer shown in the recipient committee’s report.
+F00174	warnock	W000790	employee	DC00767871-BALLINGERTHOMAS	Ballinger, Thomas	C00767871	direct_leadership	5000.00	V00243	V00243	add		Count once under the employer shown in the recipient committee’s report.
+F00175	warnock	W000790	employee	DC00767871-CALLAHANANDREW	Callahan, Andrew	C00767871	direct_leadership	5000.00	V00244	V00244	add		Count once under the employer shown in the recipient committee’s report.
+F00176	warnock	W000790	employee	DC00767871-NORDBYROSS	Nordby, Ross	C00767871	direct_leadership	5000.00	V00245	V00245	add		Count once under the employer shown in the recipient committee’s report.
+F00177	warnock	W000790	employee	DC00767871-RAIBLEREBECCA	Raible, Rebecca	C00767871	direct_leadership	5000.00	V00246	V00246	add		Count once under the employer shown in the recipient committee’s report.
+F00178	warnock	W000790	employee	DC00767871-THOMPSONMADELEINE	Thompson, Madeleine	C00767871	direct_leadership	5000.00	V00247	V00247	add		Count once under the employer shown in the recipient committee’s report.
+F00179	warnock	W000790	employee	DC00767871-NORELLTHOMAS	Norell, Thomas	C00767871	direct_leadership	5000.00	V00248	V00248	add		Count once under the employer shown in the recipient committee’s report.
+F00180	warnock	W000790	employee	DC00767871-SOHLDICKSTEINJASCHA	Sohl-Dickstein, Jascha	C00767871	direct_leadership	5000.00	V00249	V00249	add		Count once under the employer shown in the recipient committee’s report.
+F00181	warnock	W000790	employee	XV00250	Markov, Todor	C00767871	excluded	0.00		V00250,V00251	exclude	other_employer	The earmark goes to the leadership PAC itself. The recipient lists OpenAI. Exclude this gift.
+F00182	warnock	W000790	employee	XV00252	Maxwell, Timothy	C00767871	excluded	0.00		V00252,V00253	exclude	other_employer,conduit_only,identity_unresolved	Exclude both records. The recipient line lists Stripe. ActBlue lists Anthropic but that field alone does not qualify the earmark. The addresses differ.
+F00183	warnock	W000790	lobbyist	XV00254			excluded	0.00		V00254	exclude	zero_control	No dated personal item in the study's named-lobbyist LD-203 table for W000790 in this window. The same test finds a Lieu item at line 292. This is a table result only.

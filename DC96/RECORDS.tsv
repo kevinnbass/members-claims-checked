@@ -1,0 +1,36 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00047	employee	direct_campaign	3500.00	2026-09-01	C00343871	Schiff for Senate	S46B635EC4CB18CB	852	2026014	20124651	3942	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00048	employee	direct_campaign	3500.00	2026-09-02	C00343871	Schiff for Senate	S46B635EC4CB18CB	850	2026014	20124650	1498	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00049	employee	direct_campaign	3500.00	2026-09-03	C00343871	Schiff for Senate	S46B635EC4CB18CB	853	2026014	20124644	11091	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00050	employee	direct_campaign	3500.00	2026-09-03	C00343871	Schiff for Senate	S46B635EC4CB18CB	855	2026014	20124646	16146	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00051	employee	direct_campaign	3500.00	2026-09-07	C00343871	Schiff for Senate	S46B635EC4CB18CB	851	2026014	20171990	2414	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00052	employee	direct_campaign	3500.00	2026-09-11	C00343871	Schiff for Senate	S46B635EC4CB18CB	856	2026014	20171989	24742	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00053	employee	direct_campaign	3500.00	2026-09-22	C00343871	Schiff for Senate	S46B635EC4CB18CB	854	2026014	20221265	14164	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00054	employee	transfer_context	125000.00	2026-09-30	C00343871	Schiff for Senate	S46B635EC4CB18CB	862	2026014	20228896	25105	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00055	employee	joint_whole	25000.00	2026-07-15	C00838896	Schiff Victory Fund	S46B635EC4CB18CB	872	2026183	19981605	91	https://docquery.fec.gov/dcdev/posted/2026183.fec
+V00056	employee	joint_campaign	3500.00	2026-07-20	C00343871	Schiff for Senate	S46B635EC4CB18CB	863	2026014	20228990	25116	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00057	employee	joint_whole	12000.00	2026-07-24	C00838896	Schiff Victory Fund	S46B635EC4CB18CB	873	2026183	20004776	130	https://docquery.fec.gov/dcdev/posted/2026183.fec
+V00058	employee	joint_campaign	3500.00	2026-07-27	C00343871	Schiff for Senate	S46B635EC4CB18CB	865	2026014	20228993	25149	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00059	employee	joint_campaign	3500.00	2026-07-20	C00343871	Schiff for Senate	S46B635EC4CB18CB	866	2026014	20228984	25159	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00060	employee	joint_whole	13000.00	2026-08-10	C00838896	Schiff Victory Fund	S46B635EC4CB18CB	870	2026183	20060510	7	https://docquery.fec.gov/dcdev/posted/2026183.fec
+V00061	employee	joint_campaign	3500.00	2026-08-17	C00343871	Schiff for Senate	S46B635EC4CB18CB	867	2026014	20228995	25171	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00062	employee	joint_campaign	3500.00	2026-07-27	C00343871	Schiff for Senate	S46B635EC4CB18CB	868	2026014	20228987	25190	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00063	employee	joint_campaign	3500.00	2026-08-17	C00343871	Schiff for Senate	S46B635EC4CB18CB	869	2026014	20228989	25211	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00064	employee	direct_leadership	5000.00	2025-11-24	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	84	1943064	19429703	33	https://docquery.fec.gov/dcdev/posted/1943064.fec
+V00065	employee	direct_leadership	5000.00	2025-11-24	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	85	1943064	19440577	66	https://docquery.fec.gov/dcdev/posted/1943064.fec
+V00066	employee	direct_leadership	5000.00	2025-11-24	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	87	1943064	19440578	75	https://docquery.fec.gov/dcdev/posted/1943064.fec
+V00067	employee	direct_leadership	5000.00	2025-11-25	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	88	1943064	19440579	85	https://docquery.fec.gov/dcdev/posted/1943064.fec
+V00068	employee	transfer_context	56500.00	2026-09-30	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	1172	2033000	20228897	115	https://docquery.fec.gov/dcdev/posted/2033000.fec
+V00069	employee	joint_leadership	5000.00	2026-07-27	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	1173	2033000	20229011	119	https://docquery.fec.gov/dcdev/posted/2033000.fec
+V00070	employee	joint_leadership	5000.00	2026-08-17	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	1174	2033000	20229014	125	https://docquery.fec.gov/dcdev/posted/2033000.fec
+V00071	employee	joint_leadership	5000.00	2026-07-20	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	1175	2033000	20229008	134	https://docquery.fec.gov/dcdev/posted/2033000.fec
+V00072	employee	joint_party	13000.00	2026-07-20	C00042366	DSCC	S46B635EC4CB18CB	1176	2033001	30523973	149358	https://docquery.fec.gov/dcdev/posted/2033001.fec
+V00073	employee	joint_party	1000.00	2026-08-17	C00042366	DSCC	S46B635EC4CB18CB	1177	2033001	30523974	149360	https://docquery.fec.gov/dcdev/posted/2033001.fec
+V00074	employee	conduit	5000.00	2025-11-25	C00401224	ActBlue	SCAC3898317595C9	460	1953256	SA11AI_758151160	1873372	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00075	employee	other_label	5000.00	2025-11-25	C00422774	Advancing Democracy and Mobilization PAC	S46B635EC4CB18CB	83	1943064	19440581	19	https://docquery.fec.gov/dcdev/posted/1943064.fec
+V00076	employee	conduit	5000.00	2025-11-24	C00401224	ActBlue	SCAC3898317595C9	522	1953256	SA11AI_757772772	14519826	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00077	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv
+V00078	lobbyist	after_cutoff	1000.00	2026-07-21	C00838896	Schiff Victory Fund	S46B635EC4CB18CB	871	2026183	20004780	17	https://docquery.fec.gov/dcdev/posted/2026183.fec
+V00079	lobbyist	after_cutoff	1000.00	2026-07-27	C00343871	Schiff for Senate	S46B635EC4CB18CB	864	2026014	20228953	25145	https://docquery.fec.gov/dcdev/posted/2026014.fec
+V00080	lobbyist	after_cutoff	1000.00	2026-07-21	C00838896	Schiff Victory Fund	S951AA3AB9E5C6FB	15	2026183	20004781	36	https://docquery.fec.gov/dcdev/posted/2026183.fec
+V00081	lobbyist	after_cutoff	1000.00	2026-07-27	C00343871	Schiff for Senate	S951AA3AB9E5C6FB	14	2026014	20228952	25134	https://docquery.fec.gov/dcdev/posted/2026014.fec

@@ -1,0 +1,16 @@
+allocation_id	member_key	bioguide	category	gift_key	donor	recipient_id	bucket	signed_usd	gross_record_ids	record_ids	treatment	tags	reason
+F00124	mcclellan	M001227	employee	DC00829812-KINGSLANDNEERAV	Kingsland, Neerav	C00829812	direct_campaign	3500.00	V00172	V00172	add		Count once under the employer shown in the recipient committee’s report.
+F00125	mcclellan	M001227	employee	DC00829812-HUBINGEREVAN	Hubinger, Evan	C00829812	direct_campaign	3500.00	V00173	V00173	add		Count once under the employer shown in the recipient committee’s report.
+F00126	mcclellan	M001227	employee	DC00829812-BELLMATT	Bell, Matt	C00829812	direct_campaign	3500.00	V00174	V00174	add		Count once under the employer shown in the recipient committee’s report.
+F00127	mcclellan	M001227	employee	DC00829812-MARKOVTODOR	Markov, Todor	C00829812	direct_campaign	3500.00	V00175	V00175	add		Count once under the employer shown in the recipient committee’s report.
+F00128	mcclellan	M001227	employee	DC00829812-ROBERTSJOSIAH	Roberts, Josiah	C00829812	direct_campaign	3500.00	V00176	V00176	add		Count once under the employer shown in the recipient committee’s report.
+F00129	mcclellan	M001227	employee	DC00829812-GOLDMANWETZLERJACOB	Goldman-Wetzler, Jacob	C00829812	direct_campaign	3500.00	V00177	V00177	add		Count once under the employer shown in the recipient committee’s report.
+F00130	mcclellan	M001227	employee	DC00829812-NORELLTHOMAS	Norell, Thomas	C00829812	direct_campaign	3500.00	V00178	V00178	add		Count once under the employer shown in the recipient committee’s report.
+F00131	mcclellan	M001227	employee	DC00893388-HUBINGEREVAN	Hubinger, Evan	C00893388	direct_leadership	5000.00	V00179	V00179	add		Count once under the employer shown in the recipient committee’s report.
+F00132	mcclellan	M001227	employee	DC00893388-BELLMATT	Bell, Matt	C00893388	direct_leadership	5000.00	V00180	V00180	add		Count once under the employer shown in the recipient committee’s report.
+F00133	mcclellan	M001227	employee	DC00893388-GOLDMANWETZLERJACOB	Goldman-Wetzler, Jacob	C00893388	direct_leadership	5000.00	V00181	V00181	add		Count once under the employer shown in the recipient committee’s report.
+F00134	mcclellan	M001227	employee	DC00893388-MARKOVTODOR	Markov, Todor	C00893388	direct_leadership	5000.00	V00182	V00182	add		Count once under the employer shown in the recipient committee’s report.
+F00135	mcclellan	M001227	employee	DC00893388-LEEZAKERY	Lee, Zakery	C00893388	direct_leadership	5000.00	V00183	V00183	add		Count once under the employer shown in the recipient committee’s report.
+F00136	mcclellan	M001227	employee	DC00893388-LOFGRENPETER	Lofgren, Peter	C00893388	direct_leadership	5000.00	V00184	V00184	add		Count once under the employer shown in the recipient committee’s report.
+F00137	mcclellan	M001227	pac	XV00185			excluded	0.00		V00185,V00186,V00187,V00188,V00189,V00190,V00191,V00192,V00193	exclude	zero_control	No AnthroPAC contribution to the listed committees in the payment series for M001227. A positive control is the Lieu payment at 2031402 line 118.
+F00138	mcclellan	M001227	lobbyist	XV00194			excluded	0.00		V00194	exclude	zero_control	No dated personal item in the study's named-lobbyist LD-203 table for M001227 in this window. The same test finds a Lieu item at line 292. This is a table result only.

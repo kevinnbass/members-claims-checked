@@ -1,0 +1,38 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00298	employee	direct_campaign	3500.00	2025-06-07	C00588772	Maggie for NH	S46B635EC4CB18CB	17	1902380	6959775	1239	https://docquery.fec.gov/dcdev/posted/1902380.fec
+V00299	employee	direct_campaign	3500.00	2025-06-07	C00588772	Maggie for NH	S46B635EC4CB18CB	18	1902380	6959776	1241	https://docquery.fec.gov/dcdev/posted/1902380.fec
+V00300	employee	direct_campaign	3500.00	2025-06-10	C00588772	Maggie for NH	S46B635EC4CB18CB	15	1902380	6964683	195	https://docquery.fec.gov/dcdev/posted/1902380.fec
+V00301	employee	direct_campaign	3500.00	2025-06-10	C00588772	Maggie for NH	S46B635EC4CB18CB	16	1902380	6964807	197	https://docquery.fec.gov/dcdev/posted/1902380.fec
+V00302	employee	direct_campaign	3500.00	2026-05-11	C00588772	Maggie for NH	S46B635EC4CB18CB	230	1993838	7841784	3982	https://docquery.fec.gov/dcdev/posted/1993838.fec
+V00303	employee	direct_campaign	3500.00	2026-05-11	C00588772	Maggie for NH	S46B635EC4CB18CB	231	1993838	7841785	3983	https://docquery.fec.gov/dcdev/posted/1993838.fec
+V00304	employee	direct_campaign	3500.00	2026-06-11	C00588772	Maggie for NH	S46B635EC4CB18CB	228	1993838	7990299	1956	https://docquery.fec.gov/dcdev/posted/1993838.fec
+V00305	employee	direct_campaign	3500.00	2026-06-11	C00588772	Maggie for NH	S46B635EC4CB18CB	229	1993838	7990300	1957	https://docquery.fec.gov/dcdev/posted/1993838.fec
+V00306	employee	direct_campaign	3500.00	2026-08-06	C00588772	Maggie for NH	S46B635EC4CB18CB	635	2023640	8240644	5612	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00307	employee	direct_campaign	3500.00	2026-08-06	C00588772	Maggie for NH	S46B635EC4CB18CB	636	2023640	8240645	5613	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00308	employee	direct_campaign	3500.00	2026-08-13	C00588772	Maggie for NH	S46B635EC4CB18CB	630	2023640	8266561	3070	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00309	employee	direct_campaign	3500.00	2026-09-10	C00588772	Maggie for NH	S46B635EC4CB18CB	631	2023640	8421044	3584	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00310	employee	direct_campaign	3500.00	2026-09-10	C00588772	Maggie for NH	S46B635EC4CB18CB	632	2023640	8421045	3585	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00311	employee	direct_campaign	3500.00	2026-09-10	C00588772	Maggie for NH	S46B635EC4CB18CB	633	2023640	8421046	3748	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00312	employee	direct_campaign	3500.00	2026-09-10	C00588772	Maggie for NH	S46B635EC4CB18CB	634	2023640	8421047	3749	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00313	employee	direct_campaign	3500.00	2026-09-17	C00588772	Maggie for NH	S46B635EC4CB18CB	628	2023640	8467651	790	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00314	employee	direct_campaign	3500.00	2026-09-17	C00588772	Maggie for NH	S46B635EC4CB18CB	629	2023640	8467652	791	https://docquery.fec.gov/dcdev/posted/2023640.fec
+V00315	employee	direct_leadership	5000.00	2026-02-17	C00629311	Granite Values PAC	S46B635EC4CB18CB	104	1955027	7491478	3	https://docquery.fec.gov/dcdev/posted/1955027.fec
+V00316	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00317	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00318	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00319	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00320	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00321	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00322	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00323	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00324	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00325	lobbyist	ld203_item	2000.00	2026-01-30		MAGGIE FOR NH	S5BC0607F754BC63	results/15/contribution_items/13	010481c7-e826-4cdc-b788-08258b5a4d4d	LD203-010481c7-e826-4cdc-b788-08258b5a4d4d-014		https://lda.gov/api/v1/contributions/010481c7-e826-4cdc-b788-08258b5a4d4d/
+V00326	lobbyist	ld1_registration		2026-01-20		AVENUE SOLUTIONS	S9B2502D711C62E1	results/16/lobbying_activities/0/lobbyists/2/lobbyist	c252e4d1-6aa3-42e5-b21d-b4e6caf9c393	23462		https://lda.gov/api/v1/filings/c252e4d1-6aa3-42e5-b21d-b4e6caf9c393/
+V00327	lobbyist	direct_receipt_check	1500.00	2026-01-30	C00588772	Maggie for NH	S46B635EC4CB18CB	110	1963996	7444486	2700	https://docquery.fec.gov/dcdev/posted/1963996.fec
+V00328	lobbyist	direct_receipt_check	500.00	2026-01-30	C00588772	Maggie for NH	S46B635EC4CB18CB	111	1963996	7447096	2702	https://docquery.fec.gov/dcdev/posted/1963996.fec
+V00329	lobbyist	ld203_item	2000.00	2026-02-06		MAGGIE FOR NH	S22BD136F0B97784	results/11/contribution_items/27	b030ac64-ec03-4ba4-915c-8deda99a9aaa	LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-028		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+V00330	lobbyist	ld2_quarter		2026-04-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/6/lobbying_activities/0/lobbyists/1/lobbyist	c6733db4-0079-4046-9e73-2755bb4f4879	10838		https://lda.gov/api/v1/filings/c6733db4-0079-4046-9e73-2755bb4f4879/
+V00331	lobbyist	direct_receipt_check	2000.00	2026-02-06	C00588772	Maggie for NH	S46B635EC4CB18CB	112	1963996	7467943	2857	https://docquery.fec.gov/dcdev/posted/1963996.fec
+V00332	lobbyist	ld203_item	2000.00	2026-06-01		GRANITE VALUE	SCC5D7FD13700C96	results/14/contribution_items/27	7e90fecf-ea3c-4510-8cd8-bfc75c333c27	LD203-7e90fecf-ea3c-4510-8cd8-bfc75c333c27-028		https://lda.gov/api/v1/contributions/7e90fecf-ea3c-4510-8cd8-bfc75c333c27/
+V00333	lobbyist	ld2_quarter		2026-07-17		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/11/lobbying_activities/1/lobbyists/0/lobbyist	038ace8c-a981-4a85-91b2-a1bc556ab8dd	142331		https://lda.gov/api/v1/filings/038ace8c-a981-4a85-91b2-a1bc556ab8dd/
+V00334	lobbyist	direct_receipt_check	2000.00	2026-06-01	C00629311	Granite Values PAC	S46B635EC4CB18CB	431	1999525	7981071	5	https://docquery.fec.gov/dcdev/posted/1999525.fec

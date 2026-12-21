@@ -1,0 +1,15 @@
+{
+  "amount": "$40,000",
+  "kicker": "Leadership PAC gifts   /   U.S. Senate   /   D–GA",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Raphael Warnock",
+  "note": "ActBlue listed Anthropic for both names. The two Maxwell records have different addresses. Both names are excluded.",
+  "rows": [
+    {
+      "label": "To the leadership PAC",
+      "value": "$40,000"
+    }
+  ],
+  "source": "FEC filings.",
+  "subtitle": "REV UP PAC listed Anthropic on eight $5,000 gifts. It listed OpenAI for Markov and Stripe for Maxwell."
+}

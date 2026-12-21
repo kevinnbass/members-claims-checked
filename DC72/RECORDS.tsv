@@ -1,0 +1,37 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00136	employee	direct_campaign	250.00	2025-03-05	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	7	1886959	12507781	425	https://docquery.fec.gov/dcdev/posted/1886959.fec
+V00137	employee	adjustment_campaign	3500.00	2025-05-14	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	12	1901934	13148552	586	https://docquery.fec.gov/dcdev/posted/1901934.fec
+V00138	employee	adjustment_campaign	3500.00	2025-05-14	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	13	1901934	13148553	587	https://docquery.fec.gov/dcdev/posted/1901934.fec
+V00139	employee	direct_campaign	2500.00	2025-06-30	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	14	1901934	13179802	607	https://docquery.fec.gov/dcdev/posted/1901934.fec
+V00140	employee	direct_campaign	3500.00	2025-09-15	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	35	1920491	13469421	482	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00141	employee	direct_campaign	3500.00	2025-09-15	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	36	1920491	13469272	1037	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00142	employee	direct_campaign	3500.00	2025-09-15	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	38	1920491	13502856	2444	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00143	employee	direct_campaign	3500.00	2025-09-15	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	41	1920491	13502859	3543	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00144	employee	direct_campaign	3500.00	2025-09-16	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	34	1920491	13502860	249	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00145	employee	direct_campaign	3500.00	2025-09-16	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	37	1920491	13470663	1350	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00146	employee	direct_campaign	500.00	2025-09-16	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	39	1920491	13502868	3191	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00147	employee	direct_campaign	3500.00	2025-09-16	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	40	1920491	13470219	3365	https://docquery.fec.gov/dcdev/posted/1920491.fec
+V00148	employee	direct_campaign	3500.00	2026-08-19	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	794	2025567	14797107	3880	https://docquery.fec.gov/dcdev/posted/2025567.fec
+V00149	employee	direct_campaign	3500.00	2026-08-19	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	795	2025567	14968179	3881	https://docquery.fec.gov/dcdev/posted/2025567.fec
+V00150	employee	direct_campaign	3500.00	2026-09-20	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	797	2025567	14899724	7383	https://docquery.fec.gov/dcdev/posted/2025567.fec
+V00151	employee	direct_campaign	3500.00	2026-09-20	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	798	2025567	14899750	9210	https://docquery.fec.gov/dcdev/posted/2025567.fec
+V00152	employee	direct_campaign	3500.00	2026-09-23	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	796	2025567	14933288	4759	https://docquery.fec.gov/dcdev/posted/2025567.fec
+V00153	employee	direct_campaign	3500.00	2026-09-25	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	793	2025567	14933759	3702	https://docquery.fec.gov/dcdev/posted/2025567.fec
+V00154	employee	refund_campaign	3500.00	2026-10-16	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	1350	2055012	501376721	3086	https://docquery.fec.gov/dcdev/posted/2055012.fec
+V00155	employee	original_other_label	7000.00	2025-03-14	C00503185	Ro for Congress Inc	SCB4AF6146AFD155	2	1886959	12873891	443	https://docquery.fec.gov/dcdev/posted/1886959.fec
+V00156	employee	original_memo	7000.00	2025-03-14	C00503185	Ro for Congress Inc	SCB4AF6146AFD155	3	1901934	12873891	584	https://docquery.fec.gov/dcdev/posted/1901934.fec
+V00157	employee	other_label_transfer	-7000.00	2025-05-14	C00503185	Ro for Congress Inc	SCB4AF6146AFD155	4	1901934	13148551	585	https://docquery.fec.gov/dcdev/posted/1901934.fec
+V00158	employee	other_label	3100.00	2025-01-14	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	8	1886959	12395734	1004	https://docquery.fec.gov/dcdev/posted/1886959.fec
+V00159	employee	other_label	3500.00	2025-01-14	C00503185	Ro for Congress Inc	S46B635EC4CB18CB	9	1886959	12366816	1378	https://docquery.fec.gov/dcdev/posted/1886959.fec
+V00160	employee	other_label	400.00	2026-07-30	C00503185	Ro for Congress Inc	S951AA3AB9E5C6FB	13	2025567	14955304	6127	https://docquery.fec.gov/dcdev/posted/2025567.fec
+V00161	employee	conduit	50.00	2025-06-13	C00401224	ActBlue	SCAC3898317595C9	115	1909062	SA11AI_718970028	7732356	https://docquery.fec.gov/dcdev/posted/1909062.fec
+V00162	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00163	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00164	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00165	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00166	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00167	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00168	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00169	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00170	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00171	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

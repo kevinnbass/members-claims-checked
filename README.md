@@ -66,3 +66,28 @@ Three cards added on Dec. 21, 2026 are not about one member's post; each folder 
 - [TV orders labeled IN-Banks](DC104/). Six station orders total $251,485 before commissions are deducted. The $9,450 WFFT invoice covers one of those orders. The label alone tells us nothing about what the ads said or whether Senator Jim Banks asked for them.
 
 Made by scripts and AI models; not checked by a person.
+
+## Gifts with Anthropic listed as the employer
+
+These entries follow the receiving committees' records. The amount for each member covers campaign and leadership committees from Jan. 1, 2025, using filings received through Dec. 9, 2026. Reporting periods vary. See the individual entries for employer conflicts, adjustments and refunds.
+
+For joint fundraisers, the figures use each member's allocated shares before shared expenses. The amount left from an individual gift after expenses may be unknown. Separate lines for PAC payments and lobbyists' personal gifts have their own dates. An omitted category should not be read as zero.
+
+- [Shelley Moore Capito](DC52/) · Senate · R-WV
+- [Brett Guthrie](DC65/) · House · R-KY
+- [Maggie Hassan](DC67/) · Senate · D-NH
+- [Ro Khanna](DC72/) · House · D-CA
+- [Ted Lieu](DC75/) · House · D-CA
+- [Ben Ray Luján](DC74/) · Senate · D-NM
+- [Jennifer McClellan](DC82/) · House · D-VA
+- [Patty Murray](DC78/) · Senate · D-WA
+- [Frank Pallone Jr.](DC88/) · House · D-NJ
+- [Chris Pappas](DC89/) · House · D-NH
+- [Jack Reed](DC90/) · Senate · D-RI
+- [Mike Rounds](DC92/) · Senate · R-SD
+- [Brian Schatz](DC97/) · Senate · D-HI
+- [Adam Schiff](DC96/) · Senate · D-CA
+- [Adam Smith](DC94/) · House · D-WA
+- [Jill Tokuda](DC99/) · House · D-HI
+- [Mark Warner](DC103/) · Senate · D-VA
+- [Raphael Warnock](DC102/) · Senate · D-GA

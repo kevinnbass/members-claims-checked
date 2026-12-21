@@ -1,0 +1,21 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00303	employee	direct_campaign	2500.00	2025-12-12	C00257642	People for Patty Murray	S46B635EC4CB18CB	80	1941892	23768787	2185	https://docquery.fec.gov/dcdev/posted/1941892.fec
+V00304	employee	direct_campaign	3500.00	2026-07-17	C00257642	People for Patty Murray	S46B635EC4CB18CB	747	2024646	25328425	697	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00305	employee	direct_campaign	3500.00	2026-07-17	C00257642	People for Patty Murray	S46B635EC4CB18CB	748	2024646	25328426	699	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00306	employee	direct_campaign	3500.00	2026-07-17	C00257642	People for Patty Murray	S46B635EC4CB18CB	755	2024646	25328427	3315	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00307	employee	direct_campaign	3500.00	2026-07-17	C00257642	People for Patty Murray	S46B635EC4CB18CB	756	2024646	25328428	3317	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00308	employee	direct_campaign	3500.00	2026-07-19	C00257642	People for Patty Murray	S46B635EC4CB18CB	745	2024646	25328429	357	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00309	employee	direct_campaign	3500.00	2026-07-19	C00257642	People for Patty Murray	S46B635EC4CB18CB	746	2024646	25328430	359	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00310	employee	direct_campaign	3500.00	2026-07-22	C00257642	People for Patty Murray	S46B635EC4CB18CB	744	2024646	25364184	289	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00311	employee	direct_campaign	3500.00	2026-07-23	C00257642	People for Patty Murray	S46B635EC4CB18CB	752	2024646	25364185	1930	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00312	employee	direct_campaign	3500.00	2026-07-23	C00257642	People for Patty Murray	S46B635EC4CB18CB	753	2024646	25364182	2425	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00313	employee	direct_campaign	3500.00	2026-07-23	C00257642	People for Patty Murray	S46B635EC4CB18CB	754	2024646	25364183	2427	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00314	employee	direct_campaign	3500.00	2026-08-10	C00257642	People for Patty Murray	S46B635EC4CB18CB	750	2024646	25483842	900	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00315	employee	direct_campaign	3500.00	2026-08-10	C00257642	People for Patty Murray	S46B635EC4CB18CB	751	2024646	25484770	902	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00316	employee	direct_leadership	5000.00	2026-02-13	C00365270	M-PAC	S46B635EC4CB18CB	101	1953818	24633360	4	https://docquery.fec.gov/dcdev/posted/1953818.fec
+V00317	employee	conduit	2500.00	2025-12-12	C00401224	ActBlue	SCAC3898317595C9	197	1953256	SA11AI_761770872	14519828	https://docquery.fec.gov/dcdev/posted/1953256.fec
+V00318	pac	payment	3500.00	2026-06-29	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	426	1999114	22735692	91	https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00319	pac	receipt	3500.00	2026-07-13	C00257642	People for Patty Murray	S46B635EC4CB18CB	758	2024646	25303913	5720	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00320	pac	receipt_offset_pair	3500.00	2026-07-13	C00257642	People for Patty Murray	S46B635EC4CB18CB	759	2024646	25330972	5721	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00321	pac	receipt_offset_pair	3500.00	2026-07-14	C00257642	People for Patty Murray	S46B635EC4CB18CB	760	2024646	500666057	6209	https://docquery.fec.gov/dcdev/posted/2024646.fec
+V00322	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

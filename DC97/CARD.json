@@ -1,0 +1,27 @@
+{
+  "amount": "$62,500",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   D–HI",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Brian Schatz",
+  "note": "All gifts in the employer count went directly to the two committees.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$57,500"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$5,000"
+    },
+    {
+      "label": "Separate · AnthroPAC payments to the campaign\nPayments dated Jan. 1, 2025 to Nov. 23, 2026",
+      "value": "$3,500"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$1,500"
+    }
+  ],
+  "source": "FEC filings and LD-203 filings.",
+  "subtitle": "The campaign reports cover gifts through Sept. 30, 2026. The leadership PAC reports run through Nov. 23."
+}

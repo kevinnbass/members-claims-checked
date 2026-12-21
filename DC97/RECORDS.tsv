@@ -1,0 +1,27 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00216	employee	direct_campaign	3000.00	2025-08-28	C00540732	Schatz for Senate	S46B635EC4CB18CB	31	1920399	13437243	224	https://docquery.fec.gov/dcdev/posted/1920399.fec
+V00217	employee	direct_campaign	3500.00	2025-08-28	C00540732	Schatz for Senate	S46B635EC4CB18CB	32	1920399	13437246	453	https://docquery.fec.gov/dcdev/posted/1920399.fec
+V00218	employee	direct_campaign	3500.00	2025-08-28	C00540732	Schatz for Senate	S46B635EC4CB18CB	33	1920399	13437247	528	https://docquery.fec.gov/dcdev/posted/1920399.fec
+V00219	employee	direct_campaign	3500.00	2026-05-07	C00540732	Schatz for Senate	S46B635EC4CB18CB	303	1996041	14543968	479	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00220	employee	direct_campaign	3500.00	2026-05-07	C00540732	Schatz for Senate	S46B635EC4CB18CB	305	1996041	14543969	531	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00221	employee	direct_campaign	3500.00	2026-05-11	C00540732	Schatz for Senate	S46B635EC4CB18CB	294	1996041	14543970	39	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00222	employee	direct_campaign	3500.00	2026-05-11	C00540732	Schatz for Senate	S46B635EC4CB18CB	296	1996041	14543971	91	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00223	employee	direct_campaign	3500.00	2026-05-21	C00540732	Schatz for Senate	S46B635EC4CB18CB	295	1996041	14543980	46	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00224	employee	direct_campaign	3500.00	2026-05-21	C00540732	Schatz for Senate	S46B635EC4CB18CB	297	1996041	14543981	100	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00225	employee	direct_campaign	3500.00	2026-05-21	C00540732	Schatz for Senate	S46B635EC4CB18CB	304	1996041	14543978	482	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00226	employee	direct_campaign	3500.00	2026-05-21	C00540732	Schatz for Senate	S46B635EC4CB18CB	306	1996041	14543979	534	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00227	employee	direct_campaign	3500.00	2026-05-28	C00540732	Schatz for Senate	S46B635EC4CB18CB	298	1996041	14543982	161	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00228	employee	direct_campaign	3500.00	2026-05-28	C00540732	Schatz for Senate	S46B635EC4CB18CB	299	1996041	14543983	219	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00229	employee	direct_campaign	3500.00	2026-06-04	C00540732	Schatz for Senate	S46B635EC4CB18CB	300	1996041	14543985	332	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00230	employee	direct_campaign	3500.00	2026-06-04	C00540732	Schatz for Senate	S46B635EC4CB18CB	301	1996041	14543986	390	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00231	employee	direct_campaign	3500.00	2026-06-04	C00540732	Schatz for Senate	S46B635EC4CB18CB	302	1996041	14543987	440	https://docquery.fec.gov/dcdev/posted/1996041.fec
+V00232	employee	direct_campaign	2000.00	2026-07-08	C00540732	Schatz for Senate	S46B635EC4CB18CB	786	2025087	14745486	426	https://docquery.fec.gov/dcdev/posted/2025087.fec
+V00233	employee	direct_leadership	5000.00	2026-02-13	C00567693	Hawaii PAC	S46B635EC4CB18CB	107	1955531	14078606	13	https://docquery.fec.gov/dcdev/posted/1955531.fec
+V00234	pac	payment	3500.00	2026-08-06	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	554	2013792	23134223	100	https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00235	pac	receipt	3500.00	2026-08-18	C00540732	Schatz for Senate	S46B635EC4CB18CB	787	2025087	14777799	661	https://docquery.fec.gov/dcdev/posted/2025087.fec
+V00236	lobbyist	ld203_item	500.00	2026-03-10		SCHATZ FOR SENATE	SCC5D7FD13700C96	results/14/contribution_items/1	7e90fecf-ea3c-4510-8cd8-bfc75c333c27	LD203-7e90fecf-ea3c-4510-8cd8-bfc75c333c27-002		https://lda.gov/api/v1/contributions/7e90fecf-ea3c-4510-8cd8-bfc75c333c27/
+V00237	lobbyist	ld2_quarter		2026-04-20		KOUNTOUPES DENHAM CARR & REID, LLC	S78CD1AB7C64BE29	results/4/lobbying_activities/0/lobbyists/0/lobbyist	2af89927-4a25-4f9b-86d4-d63de40bb85c	142331		https://lda.gov/api/v1/filings/2af89927-4a25-4f9b-86d4-d63de40bb85c/
+V00238	lobbyist	direct_receipt_check	500.00	2026-03-10	C00540732	Schatz for Senate	S46B635EC4CB18CB	128	1965576	14174258	496	https://docquery.fec.gov/dcdev/posted/1965576.fec
+V00239	lobbyist	ld203_item	1000.00	2026-03-31		SCHATZ FOR SENATE	S22BD136F0B97784	results/11/contribution_items/18	b030ac64-ec03-4ba4-915c-8deda99a9aaa	LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-019		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+V00240	lobbyist	ld2_quarter		2026-04-20		AVENUE SOLUTIONS	S78CD1AB7C64BE29	results/6/lobbying_activities/0/lobbyists/1/lobbyist	c6733db4-0079-4046-9e73-2755bb4f4879	10838		https://lda.gov/api/v1/filings/c6733db4-0079-4046-9e73-2755bb4f4879/
+V00241	lobbyist	direct_receipt_check	1000.00	2026-03-31	C00540732	Schatz for Senate	S46B635EC4CB18CB	127	1965576	14238364	266	https://docquery.fec.gov/dcdev/posted/1965576.fec
