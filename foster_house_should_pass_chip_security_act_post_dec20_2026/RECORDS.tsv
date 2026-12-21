@@ -1,0 +1,28 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+P0049	pac	scope_zero	0.00	2026-09-30			P_PAC	all				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropac_gifts.tsv
+P0108	employee	corroboration	3500.00	2026-10-16	C00435099	Bill Foster for Congress	E2F2056307	353	2056307	29316379	353	https://docquery.fec.gov/dcdev/posted/2056307.fec
+P0109	employee	corroboration	3500.00	2026-10-15	C00435099	Bill Foster for Congress	E2F2056307	272	2056307	29316377	272	https://docquery.fec.gov/dcdev/posted/2056307.fec
+P0110	employee	corroboration	3500.00	2026-10-17	C00435099	Bill Foster for Congress	E2F2056307	32	2056307	29316380	32	https://docquery.fec.gov/dcdev/posted/2056307.fec
+P0111	employee	corroboration	3500.00	2026-10-16	C00435099	Bill Foster for Congress	E2F2056307	312	2056307	29316378	312	https://docquery.fec.gov/dcdev/posted/2056307.fec
+P0112	employee	corroboration	3500.00	2026-10-20	C00435099	Bill Foster for Congress	E2F2056307	318	2056307	29343298	318	https://docquery.fec.gov/dcdev/posted/2056307.fec
+P0113	employee	refund_promised	3500.00	2026-10-20	C00435099	Bill Foster for Congress	P_NOTE	76	2056307	29343298	318	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PN3-note-on-the-members-table-corrected-on-dec-18/NOTE.md#L76-L79
+EPN0290	employee	direct_leadership	5000.00	2026-02-26	C00571943	FOSTERING PROGRESS PAC	EPN3	290	1955187	28121675	3	https://docquery.fec.gov/dcdev/posted/1955187.fec
+EPN0291	employee	direct_campaign	3500.00	2026-03-12	C00435099	BILL FOSTER FOR CONGRESS	EPN3	291	1966195	28090274	219	https://docquery.fec.gov/dcdev/posted/1966195.fec
+EPN0292	employee	direct_campaign	3500.00	2026-03-12	C00435099	BILL FOSTER FOR CONGRESS	EPN3	292	1966195	28090275	249	https://docquery.fec.gov/dcdev/posted/1966195.fec
+EPN0293	employee	direct_campaign	3500.00	2026-05-07	C00435099	BILL FOSTER FOR CONGRESS	EPN3	293	1995834	28456457	810	https://docquery.fec.gov/dcdev/posted/1995834.fec
+EPN0294	employee	direct_campaign	3500.00	2026-05-11	C00435099	BILL FOSTER FOR CONGRESS	EPN3	294	1995834	28456458	882	https://docquery.fec.gov/dcdev/posted/1995834.fec
+EPN0295	employee	direct_campaign	3500.00	2026-10-18	C00435099	BILL FOSTER FOR CONGRESS	EPN3	295	2032672	29316379	3	https://docquery.fec.gov/dcdev/posted/2032672.fec
+EPN0296	employee	direct_campaign	3500.00	2026-10-18	C00435099	BILL FOSTER FOR CONGRESS	EPN3	296	2032672	29316377	6	https://docquery.fec.gov/dcdev/posted/2032672.fec
+EPN0297	employee	direct_campaign	3500.00	2026-10-18	C00435099	BILL FOSTER FOR CONGRESS	EPN3	297	2032672	29316380	7	https://docquery.fec.gov/dcdev/posted/2032672.fec
+EPN0298	employee	direct_campaign	3500.00	2026-10-18	C00435099	BILL FOSTER FOR CONGRESS	EPN3	298	2032672	29316378	8	https://docquery.fec.gov/dcdev/posted/2032672.fec
+EPN0299	employee	direct_campaign	3500.00	2026-10-25	C00435099	BILL FOSTER FOR CONGRESS	EPN3	299	2042660	29343298	9	https://docquery.fec.gov/dcdev/posted/2042660.fec
+EPN1331	employee	direct_leadership	5000.00	2026-10-15	C00571943	FOSTERING PROGRESS PAC	EPN3	1331	2055914	29497412	5	https://docquery.fec.gov/dcdev/posted/2055914.fec
+EPN1332	employee	direct_leadership	5000.00	2026-10-16	C00571943	FOSTERING PROGRESS PAC	EPN3	1332	2055914	29497410	3	https://docquery.fec.gov/dcdev/posted/2055914.fec
+EPN1333	employee	direct_leadership	5000.00	2026-10-16	C00571943	FOSTERING PROGRESS PAC	EPN3	1333	2055914	29497411	4	https://docquery.fec.gov/dcdev/posted/2055914.fec
+EPN1334	employee	direct_leadership	5000.00	2026-10-17	C00571943	FOSTERING PROGRESS PAC	EPN3	1334	2055914	29497409	7	https://docquery.fec.gov/dcdev/posted/2055914.fec
+P0097	lobbyist	scope_zero	0.00	2026-06-30			P_LOB	all				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv
+L2SR011	lobbyist	positive_control		2025-04-07			P_LOB	99				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv#L99
+L2SR012	lobbyist	after_cutoff_receipt	500.00	2026-09-16	C00435099	BILL FOSTER FOR CONGRESS	L2F2052903	253	2052903	29106351	253	https://docquery.fec.gov/dcdev/posted/2052903.fec
+L2SR013	lobbyist	conduit_reference	500.00	2026-09-20	C00435099	BILL FOSTER FOR CONGRESS	L2F2052903	254	2052903	29106351E	254	https://docquery.fec.gov/dcdev/posted/2052903.fec
+L2SR014	lobbyist	ld2_quarter		2026-10-19			L2Q4	results/0/lobbying_activities/0/lobbyists/0/lobbyist		LD2-d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7-64036		https://lda.gov/api/v1/filings/d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7/
+L2SR015	lobbyist	ld2_index		2026-09-16	C00435099	BILL FOSTER FOR CONGRESS	P_RECEIPT	545		LD2-d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7-64036		https://lda.gov/api/v1/filings/d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7/

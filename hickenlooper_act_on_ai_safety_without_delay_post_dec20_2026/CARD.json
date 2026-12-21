@@ -1,0 +1,27 @@
+{
+  "amount": "$91,000",
+  "kicker": "U.S. Senate  /  D–CO  /  Committee filings",
+  "label": "Gifts his committees reported with Anthropic as the employer",
+  "name": "John W. Hickenlooper",
+  "note": "The $91,000 includes $60,000 traced through a joint fundraiser.",
+  "rows": [
+    {
+      "label": "Reported by the campaign",
+      "value": "$46,000"
+    },
+    {
+      "label": "Reported by Giddy Up PAC",
+      "value": "$45,000"
+    },
+    {
+      "label": "AnthroPAC by payment date · through Sept. 30, 2026",
+      "value": "$0"
+    },
+    {
+      "label": "Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026",
+      "value": "$1,000"
+    }
+  ],
+  "source": "FEC and LD-203 filings. Gifts since Jan. 1, 2025.\nEmployer labels from reports received through Dec. 9, 2026.",
+  "subtitle": "For $12,000 from Markov, the recipients list Anthropic as the employer. ActBlue lists OpenAI."
+}

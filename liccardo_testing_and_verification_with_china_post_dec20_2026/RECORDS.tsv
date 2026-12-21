@@ -1,0 +1,17 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+P0118	employee	corroboration	9000.00	2026-07-02	C00893230	Liccardo Victory Fund	E2F2024494	7	2024494	11551867	7	https://docquery.fec.gov/dcdev/posted/2024494.fec
+P0119	employee	refund_already_applied	500.00	2026-09-02	C00893230	Liccardo Victory Fund	E2F2024494	23	2024494	500350469	23	https://docquery.fec.gov/dcdev/posted/2024494.fec
+EPN0593	employee	direct_campaign	3500.00	2026-05-06	C00858688	LICCARDO FOR CONGRESS	EPN3	593	1978536	10843417	28	https://docquery.fec.gov/dcdev/posted/1978536.fec
+EPN0594	employee	direct_campaign	3500.00	2026-05-06	C00858688	LICCARDO FOR CONGRESS	EPN3	594	1978536	10843418	32	https://docquery.fec.gov/dcdev/posted/1978536.fec
+EPN0595	employee	direct_campaign	3500.00	2026-05-06	C00858688	LICCARDO FOR CONGRESS	EPN3	595	1978536	10843414	15	https://docquery.fec.gov/dcdev/posted/1978536.fec
+EPN0596	employee	direct_campaign	3500.00	2026-05-06	C00858688	LICCARDO FOR CONGRESS	EPN3	596	1978536	10843415	20	https://docquery.fec.gov/dcdev/posted/1978536.fec
+EPN0597	employee	joint_whole	8000.00	2026-06-24	C00893230	LICCARDO VICTORY FUND	EPN3	597	1995433	11378886	8	https://docquery.fec.gov/dcdev/posted/1995433.fec
+EPN0598	employee	joint_whole	8000.00	2026-06-29	C00893230	LICCARDO VICTORY FUND	EPN3	598	1995433	11483517	9	https://docquery.fec.gov/dcdev/posted/1995433.fec
+EPN0599	employee	joint_whole	8500.00	2026-07-02	C00893230	LICCARDO VICTORY FUND	EPN3	599	2024494	11551867	7	https://docquery.fec.gov/dcdev/posted/2024494.fec
+EPN0600	employee	direct_leadership	5000.00	2026-07-22	C00892901	INNOVATION FOR GOOD PAC	EPN3	600	2008060	11603618	3	https://docquery.fec.gov/dcdev/posted/2008060.fec
+ESM0329	employee	joint_campaign	3500.00	2026-06-28	C00858688	LICCARDO FOR CONGRESS	ESH	329	2024472	12309096	202	https://docquery.fec.gov/dcdev/posted/2024472.fec
+ESM0330	employee	joint_leadership	4500.00	2026-06-28	C00892901	INNOVATION FOR GOOD PAC	ESH	330	2032116	12309109	16	https://docquery.fec.gov/dcdev/posted/2032116.fec
+ESM0331	employee	joint_campaign	3500.00	2026-06-30	C00858688	LICCARDO FOR CONGRESS	ESH	331	2024472	12309097	203	https://docquery.fec.gov/dcdev/posted/2024472.fec
+ESM0332	employee	joint_leadership	4500.00	2026-06-30	C00892901	INNOVATION FOR GOOD PAC	ESH	332	2032116	12309110	12	https://docquery.fec.gov/dcdev/posted/2032116.fec
+ESM0333	employee	joint_campaign	3500.00	2026-07-05	C00858688	LICCARDO FOR CONGRESS	ESH	333	2024472	12309098	204	https://docquery.fec.gov/dcdev/posted/2024472.fec
+ESM0334	employee	joint_leadership	5000.00	2026-07-05	C00892901	INNOVATION FOR GOOD PAC	ESH	334	2032116	12309111	13	https://docquery.fec.gov/dcdev/posted/2032116.fec

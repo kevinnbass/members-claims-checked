@@ -1,0 +1,27 @@
+{
+  "amount": "$56,500",
+  "kicker": "U.S. House  /  D–IL  /  Committee filings",
+  "label": "Gifts from people whose employer was listed as Anthropic",
+  "name": "Bill Foster",
+  "note": "Excluding that gift would bring the employee figure to $53,000.",
+  "rows": [
+    {
+      "label": "Employee gifts to campaign",
+      "value": "$31,500"
+    },
+    {
+      "label": "Employee gifts to leadership PAC",
+      "value": "$25,000"
+    },
+    {
+      "label": "AnthroPAC by payment date · through Sept. 30, 2026",
+      "value": "$0"
+    },
+    {
+      "label": "Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026",
+      "value": "$0"
+    }
+  ],
+  "source": "FEC and LD-203 filings. Gifts since Jan. 1, 2025.\nEmployer labels from reports received through Dec. 9, 2026.",
+  "subtitle": "Includes $3,500 the campaign said it would refund.\nReports received by Dec. 9 showed no refund for that gift."
+}

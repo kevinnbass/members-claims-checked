@@ -1,0 +1,37 @@
+source_key	sha256	public_url
+P_PAC	09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropac_gifts.tsv
+P_BOTH	5cd6048cd5ce051f63cd2d7ad4fcbc3015150874e2f8593c8d7941a96b585a5b	
+AMEM	c06d971adfbe74cbea7ff3edd95911b4e80d4ec0caf8d3eea5a3a9c90def24dc	https://github.com/kevinnbass/capitol-ledger/blob/6f8af862fcc7c249762ca1c5e212bb9d248b9715/docs/data/tables/members.csv
+AFORM9	7e1553a444cf74e88b02d06f06c0d92a86da59a3453a3360ef2fddba7f2c265b	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/fec_notice.tsv
+AANNC	52eb982ca66cfc0cd9af44d998c6cac616c733da4c0c11b3e45d8448ef185784	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/SG2-the-sponsor-of-new-yorks-ai-safety-law-and-the-money/record/quotes.tsv
+ALABEL	f77d2d3ddfc7641f36de97f013aac4ebfde194b6059849e3e4beb1b8928716ab	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/label_to_member.tsv
+ASUM	de7fce2d1cffa00cbb933b425de38a8fd2d8e4c94e6fda705d7575210511c73e	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/tv_by_label.tsv
+ALIMIT	1a092066934385b9635d35b19a961f6c8bc10be93a692d98d3cad89b6a825035	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/LIMITS.md
+ABUY	f6ffde21a103f8a2b4745fef729f8e4f202142c6174dadd19e8a7ea1094553e9	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/tv_buys.tsv
+ADOC	35848de4eaa56bd8a24cd2ae040a949b2e511568220284085d28dabde8f1d323	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/tv_documents.tsv
+ACHECK	4ca61f10d1ba26689f450e789725e1587a995db654051542cafe15f0ea228032	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/tv_invoiced_second_sum.tsv
+AMATCH	d90ca475ab3dc67887c55f74225d42804130b979674005cc60eaac2b39835676	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/members_named.tsv
+AORIG	c24b9e2b850a5701744d7241540b58dcfa17c3230b1d6fa91818ff9d1ccc460d	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/record/originals.tsv
+AQUOTES	8f17f1670a608524e79ceb07a6212f4ee9e852efda0f3e1cb8f43749c47a19e1	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/quotes.tsv
+AVIDEO	7b7e8273750f0a822bd08be2bda14a54381728f387a4081b4d7b21912f236a50	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/ads.tsv
+AFRAME	d9f80aa9b483b25f22c01a2010934ff6d3e73032a21666fbf35cfcd22988f3ff	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/closing_frames.tsv
+E2F2057831	3b4ec7106fe7d90a818e06407f8771feaaeaa0be9aa1db53fbe6a7fe2f2b8e2b	https://docquery.fec.gov/dcdev/posted/2057831.fec
+EPN3	51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv
+ESH	adddfaecbcad752cce30dba7ba54902841fa67011399d4d8e0224e8e7b44fae8	
+P_LOB	094483200eb018163985e066a89c0ae394ac9e594c1bd9a57388115710c28c77	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv
+P_LD99	ca8db67d280f4204f6affd2ffe5c7ccb1d57f5c94c3bcae339e12bb5f7948f36	https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+L2F1908072	c06d14def5b05e22599bd309bb78b2f9301f7550dedd643f76a372c1cd296ed7	https://docquery.fec.gov/dcdev/posted/1908072.fec
+L2F1902604	62ddab7865121b1ce3ac98713c099536df2d4857a4165de1252fe056f5f1217d	https://docquery.fec.gov/dcdev/posted/1902604.fec
+P_LD100	0e703c25a48c480757c56be6c142303f9395cea0b063e8bdacec18f86c1d68cd	https://lda.gov/api/v1/contributions/234d5d75-ab81-4b7c-be16-2a9e3ad19f44/
+L2F1938051	2c77dd8bd77e79720627637256df9ac68bfd988a94792470f5c0c52f809cf39c	https://docquery.fec.gov/dcdev/posted/1938051.fec
+L2F1942040	24454a9083ec6c276ff3e64b595ce6ba674fa8420fc26da7d9514a19454d8208	https://docquery.fec.gov/dcdev/posted/1942040.fec
+P_LD101	64a59f9379b1cb05be7900333e734128d64d732522cad2e256ef6e668fd9dc6e	https://lda.gov/api/v1/contributions/675902ef-0909-42b8-97ef-05fd0010fe2c/
+L2F1963890	53322ce4576256a70481cfd186070b23e2d23bb2adf5db9661b978c86d7cd11d	https://docquery.fec.gov/dcdev/posted/1963890.fec
+L2F1964685	292d3c161b4d346a63c2d7858e37d20ff4d55ec4793082a80db172168721c924	https://docquery.fec.gov/dcdev/posted/1964685.fec
+P_LD102	e90d568084988990072cdc81a780f91251758a8dc0d5a30b0cc105054b3c4a5d	https://lda.gov/api/v1/contributions/4d21d0d8-2f23-4375-9ac4-61e3ec71c3f0/
+L2F1969109	829620acb9868855715e9ec4eeb1e1ab6752f5737af434e48cbb4dce94bc813f	https://docquery.fec.gov/dcdev/posted/1969109.fec
+P_LD103	8f22f829f130fe83b75e9b7558e6dcccc8783bc39a0a2cec75d3d061eed56479	https://lda.gov/api/v1/contributions/3a724b44-a4ba-4771-a080-760be0ef3d0a/
+L2F1995683	ed2667e7db70466dcccc2f2fc0041390c9cc47e9765a4275a50546eea2f5801f	https://docquery.fec.gov/dcdev/posted/1995683.fec
+L2Q2	31d62124230b2b5dcfd52061da10c90b04fe83bc1c8b6bc09046222c263bdef8	
+P_RECEIPT	4704bf59a725eee8ba6a7a64b6939cb7d7f2932a7cef456c45d035e2d01b5eb1	
+L2Q3	0d1d5cc63e54a7eef7213bab1765bd9a05c7ca0bc4742fab5aa4f938bf1e9559	

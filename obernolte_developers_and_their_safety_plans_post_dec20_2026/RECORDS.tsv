@@ -1,0 +1,56 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+P0047	pac	disbursement	3500.00	2026-06-29	C00720078	JAY OBERNOLTE FOR CONGRESS	P_PAC	3	1999114	22735683	85	https://docquery.fec.gov/dcdev/posted/1999114.fec
+P0048	pac	receipt_matching_payment	3500.00	2026-07-13	C00720078	JAY OBERNOLTE FOR CONGRESS	P_BOTH	68	2046400	SA11C.7094	128	https://docquery.fec.gov/dcdev/posted/2046400.fec
+P0115	employee	corroboration	287.12	2025-11-03	C00720078	Jay Obernolte for Congress	E2F1945887	71	1945887	SA11AI.5822	71	https://docquery.fec.gov/dcdev/posted/1945887.fec
+P0116	employee	corroboration	3643.56	2026-08-13	C00720078	Jay Obernolte for Congress	E2F2046400	96	2046400	SA11AI.7247	96	https://docquery.fec.gov/dcdev/posted/2046400.fec
+P0117	employee	adjustment_already_applied	-143.56	2026-09-10	C00720078	Jay Obernolte for Congress	E2F2046400	98	2046400	SA11AI.7419	98	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0825	employee	direct_campaign	143.56	2025-11-03	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	825	1945887	SA11AI.5818	67	https://docquery.fec.gov/dcdev/posted/1945887.fec
+EPN0826	employee	direct_campaign	287.12	2025-11-03	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	826	1945887	SA11AI.5822	71	https://docquery.fec.gov/dcdev/posted/1945887.fec
+EPN0827	employee	direct_campaign	3356.44	2025-11-03	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	827	1945887	SA11AI.5820	69	https://docquery.fec.gov/dcdev/posted/1945887.fec
+EPN0828	employee	direct_campaign	3500.00	2025-11-03	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	828	1945887	SA11AI.5815	65	https://docquery.fec.gov/dcdev/posted/1945887.fec
+EPN0829	employee	direct_campaign	3500.00	2026-05-01	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	829	1978495	SA11AI.6629	7	https://docquery.fec.gov/dcdev/posted/1978495.fec
+EPN0830	employee	direct_campaign	3500.00	2026-05-01	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	830	1978495	SA11AI.6632	9	https://docquery.fec.gov/dcdev/posted/1978495.fec
+EPN0831	employee	direct_campaign	3500.00	2026-05-01	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	831	1978495	SA11AI.6637	13	https://docquery.fec.gov/dcdev/posted/1978495.fec
+EPN0832	employee	direct_campaign	3500.00	2026-05-01	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	832	1978495	SA11AI.6640	15	https://docquery.fec.gov/dcdev/posted/1978495.fec
+EPN0833	employee	direct_campaign	3500.00	2026-05-01	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	833	1978495	SA11AI.6642	22	https://docquery.fec.gov/dcdev/posted/1978495.fec
+EPN0834	employee	direct_campaign	3500.00	2026-05-01	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	834	1978495	SA11AI.6645	24	https://docquery.fec.gov/dcdev/posted/1978495.fec
+EPN0835	employee	direct_campaign	3500.00	2026-05-31	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	835	1994775	SA11AI.6831	32	https://docquery.fec.gov/dcdev/posted/1994775.fec
+EPN0836	employee	direct_campaign	3500.00	2026-05-31	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	836	1994775	SA11AI.6834	34	https://docquery.fec.gov/dcdev/posted/1994775.fec
+EPN0837	employee	direct_campaign	3500.00	2026-07-16	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	837	2046400	SA11AI.7140	63	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0838	employee	direct_campaign	3500.00	2026-07-16	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	838	2046400	SA11AI.7142	66	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0839	employee	direct_campaign	3500.00	2026-07-17	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	839	2046400	SA11AI.7144	110	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0840	employee	joint_whole	10000.00	2026-07-22	C00812602	OBERNOLTE VICTORY FUND	EPN3	840	2023184	SA11AI.4230	4	https://docquery.fec.gov/dcdev/posted/2023184.fec
+EPN0841	employee	joint_whole	10000.00	2026-07-23	C00812602	OBERNOLTE VICTORY FUND	EPN3	841	2023184	SA11AI.4232	3	https://docquery.fec.gov/dcdev/posted/2023184.fec
+EPN0842	employee	direct_campaign	3500.00	2026-08-10	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	842	2046400	SA11AI.7267	14	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0843	employee	direct_campaign	3500.00	2026-08-11	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	843	2046400	SA11AI.7256	64	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0844	employee	direct_campaign	3500.00	2026-08-11	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	844	2046400	SA11AI.7259	51	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0845	employee	direct_campaign	2826.50	2026-08-13	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	845	2046400	SA11AI.7403	3	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0846	employee	direct_campaign	3500.00	2026-08-13	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	846	2023366	SA11AI.7247	96	https://docquery.fec.gov/dcdev/posted/2023366.fec
+EPN0847	employee	direct_campaign	2500.00	2026-09-11	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	847	2046400	SA11AI.7414	58	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0848	employee	joint_whole	10000.00	2026-09-11	C00812602	OBERNOLTE VICTORY FUND	EPN3	848	2023184	SA11AI.4241	5	https://docquery.fec.gov/dcdev/posted/2023184.fec
+EPN0849	employee	direct_campaign	3500.00	2026-09-14	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	849	2046400	SA11AI.7411	31	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN0850	employee	direct_campaign	3643.56	2026-10-02	C00720078	JAY OBERNOLTE FOR CONGRESS	EPN3	850	2037178	SA11AI.7619	15	https://docquery.fec.gov/dcdev/posted/2037178.fec
+ESM0436	employee	joint_campaign	3500.00	2026-07-22	C00720078	JAY OBERNOLTE FOR CONGRESS	ESH	436	2046400	SA12.7477.2	217	https://docquery.fec.gov/dcdev/posted/2046400.fec
+ESM0437	employee	joint_leadership	5000.00	2026-07-22	C00752790	JOBS AND THE ECONOMY PAC	ESH	437	2032633	SA12.4570.2	10	https://docquery.fec.gov/dcdev/posted/2032633.fec
+ESM0438	employee	joint_party	1500.00	2026-07-22	C00075820	NRCC	ESH	438	2039287	SA12.30024702	26682	https://docquery.fec.gov/dcdev/posted/2039287.fec
+ESM0439	employee	joint_campaign	3500.00	2026-07-23	C00720078	JAY OBERNOLTE FOR CONGRESS	ESH	439	2046400	SA12.7477.3	218	https://docquery.fec.gov/dcdev/posted/2046400.fec
+ESM0440	employee	joint_leadership	5000.00	2026-07-23	C00752790	JOBS AND THE ECONOMY PAC	ESH	440	2032633	SA12.4570.3	11	https://docquery.fec.gov/dcdev/posted/2032633.fec
+ESM0441	employee	joint_party	1500.00	2026-07-23	C00075820	NRCC	ESH	441	2039287	SA12.30024703	26681	https://docquery.fec.gov/dcdev/posted/2039287.fec
+ESM0442	employee	joint_campaign	3500.00	2026-09-11	C00720078	JAY OBERNOLTE FOR CONGRESS	ESH	442	2046400	SA12.7477.5	220	https://docquery.fec.gov/dcdev/posted/2046400.fec
+ESM0443	employee	joint_leadership	5000.00	2026-09-11	C00752790	JOBS AND THE ECONOMY PAC	ESH	443	2032633	SA12.4570.5	13	https://docquery.fec.gov/dcdev/posted/2032633.fec
+ESM0444	employee	joint_party	1500.00	2026-09-11	C00075820	NRCC	ESH	444	2039287	SA12.30024704	26683	https://docquery.fec.gov/dcdev/posted/2039287.fec
+P0088	lobbyist	ld203_item	500.00	2025-06-30	C00720078	OBERNOLTE FOR CONGRESS	P_LOB	360		LD203-907c5b82-5384-476f-a7d9-05b47de7dee4-004		https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+P0089	lobbyist	original_item_check	500.00	2025-06-30	C00720078	OBERNOLTE FOR CONGRESS	P_LD360	contribution_items/3		LD203-907c5b82-5384-476f-a7d9-05b47de7dee4-004		https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+P0090	lobbyist	direct_receipt_check	500.00	2025-06-30	C00720078	JAY OBERNOLTE FOR CONGRESS	L2F1901400	10	1901400	SA11AI.5098	10	https://docquery.fec.gov/dcdev/posted/1901400.fec
+P0091	lobbyist	ld203_item	500.00	2026-05-20	C00720078	JAY OBERNOLTE FOR CONGRESS	P_LOB	361		LD203-4929fffa-404d-4e30-bb36-da3e6ae73834-003		https://lda.gov/api/v1/contributions/4929fffa-404d-4e30-bb36-da3e6ae73834/
+P0092	lobbyist	original_item_check	500.00	2026-05-20	C00720078	JAY OBERNOLTE FOR CONGRESS	P_LD361	results/2/contribution_items/2		LD203-4929fffa-404d-4e30-bb36-da3e6ae73834-003		https://lda.gov/api/v1/contributions/4929fffa-404d-4e30-bb36-da3e6ae73834/
+P0093	lobbyist	direct_receipt_check	500.00	2026-05-20	C00720078	JAY OBERNOLTE FOR CONGRESS	L2F1994775	50	1994775	SA11AI.6745	50	https://docquery.fec.gov/dcdev/posted/1994775.fec
+P0094	lobbyist	ld203_item	2000.00	2026-06-15	C00720078	JAY OBERNOLTE FOR CONGRESS	P_LOB	362		LD203-8aa234bf-7fa3-4534-a2a4-1fca4a3292be-015		https://lda.gov/api/v1/contributions/8aa234bf-7fa3-4534-a2a4-1fca4a3292be/
+P0095	lobbyist	original_item_check	2000.00	2026-06-15	C00720078	JAY OBERNOLTE FOR CONGRESS	P_LD362	contribution_items/14		LD203-8aa234bf-7fa3-4534-a2a4-1fca4a3292be-015		https://lda.gov/api/v1/contributions/8aa234bf-7fa3-4534-a2a4-1fca4a3292be/
+P0096	lobbyist	direct_receipt_check	2000.00	2026-06-15	C00720078	JAY OBERNOLTE FOR CONGRESS	L2F1994775	36	1994775	SA11AI.6982	36	https://docquery.fec.gov/dcdev/posted/1994775.fec
+L2PR076	lobbyist	ld2_quarter		2025-07-21			L2Q2	results/4/lobbying_activities/0/lobbyists/1/lobbyist		LD2-d6f37c84-ef4f-4422-bb98-419abaf28588-69148		https://lda.gov/api/v1/filings/d6f37c84-ef4f-4422-bb98-419abaf28588/
+L2PR077	lobbyist	ld2_index		2025-06-30	C00720078	JAY OBERNOLTE FOR CONGRESS	P_RECEIPT	1465		LD2-d6f37c84-ef4f-4422-bb98-419abaf28588-69148		https://lda.gov/api/v1/filings/d6f37c84-ef4f-4422-bb98-419abaf28588/
+L2PR078	lobbyist	ld2_quarter		2026-07-20			L2Q3	results/18/lobbying_activities/0/lobbyists/2/lobbyist		LD2-812e5787-90df-48ef-a801-500468d63047-151129		https://lda.gov/api/v1/filings/812e5787-90df-48ef-a801-500468d63047/
+L2PR079	lobbyist	ld2_index		2026-05-20	C00720078	JAY OBERNOLTE FOR CONGRESS	P_RECEIPT	1468		LD2-812e5787-90df-48ef-a801-500468d63047-151129		https://lda.gov/api/v1/filings/812e5787-90df-48ef-a801-500468d63047/
+L2PR080	lobbyist	ld2_quarter		2026-07-20			L2Q3	results/17/lobbying_activities/0/lobbyists/1/lobbyist		LD2-e9f20834-c97d-47da-bf85-890683dca9f1-65212		https://lda.gov/api/v1/filings/e9f20834-c97d-47da-bf85-890683dca9f1/
+L2PR081	lobbyist	ld2_index		2026-06-15	C00720078	JAY OBERNOLTE FOR CONGRESS	P_RECEIPT	1470		LD2-e9f20834-c97d-47da-bf85-890683dca9f1-65212		https://lda.gov/api/v1/filings/e9f20834-c97d-47da-bf85-890683dca9f1/

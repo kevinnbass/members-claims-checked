@@ -1,0 +1,53 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+P0051	pac	scope_zero	0.00	2026-09-30			P_PAC	all				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropac_gifts.tsv
+P0124	employee	conflicting_employer	5000.00	2025-10-24	C00687582	GIDDY UP PAC	P_ALT	2	1953256	SA11AI_750798157	14519823	https://docquery.fec.gov/dcdev/posted/1953256.fec
+P0125	employee	conflicting_employer	7000.00	2025-10-24	C00716720	HICKENLOOPER FOR COLORADO	P_ALT	3	1953256	SA11AI_750795731	14519824	https://docquery.fec.gov/dcdev/posted/1953256.fec
+EPN0418	employee	direct_campaign	3500.00	2025-10-24	C00716720	HICKENLOOPER FOR COLORADO	EPN3	418	1941916	19363463	377	https://docquery.fec.gov/dcdev/posted/1941916.fec
+EPN0419	employee	direct_campaign	3500.00	2025-10-24	C00716720	HICKENLOOPER FOR COLORADO	EPN3	419	1941916	19367089	379	https://docquery.fec.gov/dcdev/posted/1941916.fec
+EPN0420	employee	direct_campaign	3500.00	2025-10-24	C00716720	HICKENLOOPER FOR COLORADO	EPN3	420	1941916	19363455	3209	https://docquery.fec.gov/dcdev/posted/1941916.fec
+EPN0421	employee	direct_campaign	3500.00	2025-10-24	C00716720	HICKENLOOPER FOR COLORADO	EPN3	421	1941916	19367092	3211	https://docquery.fec.gov/dcdev/posted/1941916.fec
+EPN0422	employee	direct_leadership	5000.00	2025-10-24	C00687582	GIDDY UP PAC	EPN3	422	1939486	19362584	12	https://docquery.fec.gov/dcdev/posted/1939486.fec
+EPN0423	employee	direct_leadership	5000.00	2025-10-24	C00687582	GIDDY UP PAC	EPN3	423	1939486	19362583	14	https://docquery.fec.gov/dcdev/posted/1939486.fec
+EPN0424	employee	direct_campaign	3500.00	2025-10-28	C00716720	HICKENLOOPER FOR COLORADO	EPN3	424	1941916	19371249	3012	https://docquery.fec.gov/dcdev/posted/1941916.fec
+EPN0425	employee	direct_campaign	3500.00	2025-10-28	C00716720	HICKENLOOPER FOR COLORADO	EPN3	425	1941916	19371250	3014	https://docquery.fec.gov/dcdev/posted/1941916.fec
+EPN0426	employee	joint_whole	500.00	2026-09-12	C00744599	HICKENLOOPER VICTORY FUND	EPN3	426	2025992	20107383	223	https://docquery.fec.gov/dcdev/posted/2025992.fec
+EPN0427	employee	joint_whole	8500.00	2026-09-13	C00744599	HICKENLOOPER VICTORY FUND	EPN3	427	2025992	20107385	295	https://docquery.fec.gov/dcdev/posted/2025992.fec
+EPN0428	employee	joint_whole	8500.00	2026-09-13	C00744599	HICKENLOOPER VICTORY FUND	EPN3	428	2025992	20107386	397	https://docquery.fec.gov/dcdev/posted/2025992.fec
+EPN0429	employee	joint_whole	8500.00	2026-09-18	C00744599	HICKENLOOPER VICTORY FUND	EPN3	429	2025992	20136740	32	https://docquery.fec.gov/dcdev/posted/2025992.fec
+EPN0430	employee	joint_whole	8500.00	2026-09-21	C00744599	HICKENLOOPER VICTORY FUND	EPN3	430	2025992	20177433	293	https://docquery.fec.gov/dcdev/posted/2025992.fec
+EPN0431	employee	joint_whole	8500.00	2026-09-23	C00744599	HICKENLOOPER VICTORY FUND	EPN3	431	2025992	20177437	253	https://docquery.fec.gov/dcdev/posted/2025992.fec
+EPN0432	employee	joint_whole	8500.00	2026-09-24	C00744599	HICKENLOOPER VICTORY FUND	EPN3	432	2025992	20177438	61	https://docquery.fec.gov/dcdev/posted/2025992.fec
+EPN0433	employee	joint_whole	8500.00	2026-09-30	C00744599	HICKENLOOPER VICTORY FUND	EPN3	433	2025992	20199843	130	https://docquery.fec.gov/dcdev/posted/2025992.fec
+ESM0232	employee	joint_campaign	500.00	2026-09-13	C00716720	Hickenlooper for Colorado	ESH	232	2026110	20149688	11484	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0233	employee	joint_campaign	3500.00	2026-09-13	C00716720	Hickenlooper for Colorado	ESH	233	2026110	20149672	11490	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0234	employee	joint_leadership	5000.00	2026-09-13	C00687582	Giddy Up PAC	ESH	234	2026247	20149709	20	https://docquery.fec.gov/dcdev/posted/2026247.fec
+ESM0235	employee	joint_campaign	3500.00	2026-09-13	C00716720	Hickenlooper for Colorado	ESH	235	2026110	20149671	11500	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0236	employee	joint_leadership	5000.00	2026-09-13	C00687582	Giddy Up PAC	ESH	236	2026247	20149708	21	https://docquery.fec.gov/dcdev/posted/2026247.fec
+ESM0237	employee	joint_campaign	3500.00	2026-09-20	C00716720	Hickenlooper for Colorado	ESH	237	2026110	20149673	11474	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0238	employee	joint_leadership	5000.00	2026-09-20	C00687582	Giddy Up PAC	ESH	238	2026247	20149710	19	https://docquery.fec.gov/dcdev/posted/2026247.fec
+ESM0239	employee	joint_campaign	3500.00	2026-09-27	C00716720	Hickenlooper for Colorado	ESH	239	2026110	20228728	11521	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0240	employee	joint_leadership	5000.00	2026-09-27	C00687582	Giddy Up PAC	ESH	240	2038721	20231972	11	https://docquery.fec.gov/dcdev/posted/2038721.fec
+ESM0241	employee	joint_campaign	3500.00	2026-09-27	C00716720	Hickenlooper for Colorado	ESH	241	2026110	20228727	11517	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0242	employee	joint_leadership	5000.00	2026-09-27	C00687582	Giddy Up PAC	ESH	242	2038721	20231971	10	https://docquery.fec.gov/dcdev/posted/2038721.fec
+ESM0243	employee	joint_campaign	3500.00	2026-09-27	C00716720	Hickenlooper for Colorado	ESH	243	2026110	20228726	11510	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0244	employee	joint_leadership	5000.00	2026-09-27	C00687582	Giddy Up PAC	ESH	244	2038721	20231970	8	https://docquery.fec.gov/dcdev/posted/2038721.fec
+ESM0245	employee	joint_campaign	3500.00	2026-09-30	C00716720	Hickenlooper for Colorado	ESH	245	2026110	20228740	11513	https://docquery.fec.gov/dcdev/posted/2026110.fec
+ESM0246	employee	joint_leadership	5000.00	2026-09-30	C00687582	Giddy Up PAC	ESH	246	2038721	20231973	9	https://docquery.fec.gov/dcdev/posted/2038721.fec
+P0099	lobbyist	ld203_member_share	500.00	2026-05-30	C00944579	COONS HICKENLOOPER VICTORY FUND	P_LOB	195		LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-021		https://lda.gov/filings/public/contribution/b030ac64-ec03-4ba4-915c-8deda99a9aaa/print/
+P0100	lobbyist	original_item_check	1000.00	2026-05-30	C00944579	COONS HICKENLOOPER VICTORY FUND	P_LD195	contribution_items/20		LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-021		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+P0101	lobbyist	receipt_of_allocated_share	500.00	2026-05-31	C00716720	HICKENLOOPER FOR COLORADO	L2F1985096	6637	1985096	19823497	6637	https://docquery.fec.gov/dcdev/posted/1985096.fec
+P0102	lobbyist	ld203_item	500.00	2026-06-29	C00716720	HICKENLOOPER FOR COLORADO	P_LOB	196		LD203-397daa23-ea2e-4817-90f0-f7a6060c44b6-002		https://lda.gov/api/v1/contributions/397daa23-ea2e-4817-90f0-f7a6060c44b6/
+P0103	lobbyist	original_item_check	500.00	2026-06-29	C00716720	HICKENLOOPER FOR COLORADO	P_LD196	contribution_items/1		LD203-397daa23-ea2e-4817-90f0-f7a6060c44b6-002		https://lda.gov/api/v1/contributions/397daa23-ea2e-4817-90f0-f7a6060c44b6/
+P0104	lobbyist	direct_receipt_check	500.00	2026-06-29	C00716720	HICKENLOOPER FOR COLORADO	L2F1996017	1088	1996017	19880909	1088	https://docquery.fec.gov/dcdev/posted/1996017.fec
+P0122	lobbyist	whole_shared_control	1000.00	2026-05-30	C00944579	Coons Hickenlooper Victory Fund	L2F1995333	17	1995333	6625692	17	https://docquery.fec.gov/dcdev/posted/1995333.fec
+P0123	lobbyist	other_member_excluded	500.00	2026-05-31	C00475392	Chris Coons for Delaware	L2F2016037	1272	2016037	25123373	1272	https://docquery.fec.gov/dcdev/posted/2016037.fec
+L2SR023	lobbyist	ld2_quarter		2026-07-20			L2Q3	results/16/lobbying_activities/0/lobbyists/1/lobbyist		LD2-4ebe1bae-e70b-4df7-83d1-bd39890b565c-10838		https://lda.gov/api/v1/filings/4ebe1bae-e70b-4df7-83d1-bd39890b565c/
+L2SR024	lobbyist	ld2_index		2026-05-31	C00716720	HICKENLOOPER FOR COLORADO	P_RECEIPT	769		LD2-4ebe1bae-e70b-4df7-83d1-bd39890b565c-10838		https://lda.gov/api/v1/filings/4ebe1bae-e70b-4df7-83d1-bd39890b565c/
+L2SR025	lobbyist	transfer_reference	17500.00	2026-06-10	C00716720	HICKENLOOPER FOR COLORADO	L2F1985096	6619	1985096	19823471	6619	https://docquery.fec.gov/dcdev/posted/1985096.fec
+L2SR026	lobbyist	conduit_reference	1000.00	2026-05-31	C00944579	Coons Hickenlooper Victory Fund	L2F1995333	18	1995333	6625692E	18	https://docquery.fec.gov/dcdev/posted/1995333.fec
+L2SR027	lobbyist	transfer_reference	17500.00	2026-06-10	C00475392	Chris Coons for Delaware	L2F2016037	1261	2016037	25123339	1261	https://docquery.fec.gov/dcdev/posted/2016037.fec
+L2SR028	lobbyist	split_index		2026-05-30	C00716720	HICKENLOOPER FOR COLORADO	P_SPLIT	62		LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-021		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+L2SR029	lobbyist	split_index		2026-05-30	C00475392	Chris Coons for Delaware	P_SPLIT	61		LD203-b030ac64-ec03-4ba4-915c-8deda99a9aaa-021		https://lda.gov/api/v1/contributions/b030ac64-ec03-4ba4-915c-8deda99a9aaa/
+L2SR030	lobbyist	ld2_quarter		2026-07-17			L2Q3	results/11/lobbying_activities/0/lobbyists/0/lobbyist		LD2-038ace8c-a981-4a85-91b2-a1bc556ab8dd-70770		https://lda.gov/api/v1/filings/038ace8c-a981-4a85-91b2-a1bc556ab8dd/
+L2SR031	lobbyist	ld2_index		2026-06-29	C00716720	HICKENLOOPER FOR COLORADO	P_RECEIPT	771		LD2-038ace8c-a981-4a85-91b2-a1bc556ab8dd-70770		https://lda.gov/api/v1/filings/038ace8c-a981-4a85-91b2-a1bc556ab8dd/
+L2SR032	lobbyist	conduit_reference	500.00	2026-06-29	C00716720	HICKENLOOPER FOR COLORADO	L2F1996017	1089	1996017	19880909E	1089	https://docquery.fec.gov/dcdev/posted/1996017.fec

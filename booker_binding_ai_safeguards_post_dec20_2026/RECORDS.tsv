@@ -1,0 +1,37 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+P0050	pac	scope_zero	0.00	2026-09-30			P_PAC	all				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropac_gifts.tsv
+P0120	employee	excluded_receipt	3500.00	2026-10-13	C00734319	Booker Victory Fund	E2F2038754	261	2038754	3521108	261	https://docquery.fec.gov/dcdev/posted/2038754.fec
+P0121	employee	excluded_refund	3500.00	2026-10-14	C00734319	Booker Victory Fund	E2F2038754	314	2038754	500063459	314	https://docquery.fec.gov/dcdev/posted/2038754.fec
+EPN0082	employee	conduit_only	50.00	2025-04-01	C00540500	CORY BOOKER FOR SENATE	EPN3	82	1909062	SA11AI_703867028	2236662	https://docquery.fec.gov/dcdev/posted/1909062.fec
+EPN0083	employee	joint_whole	7000.00	2025-10-25	C00734319	BOOKER VICTORY FUND	EPN3	83	1940071	3150514	701	https://docquery.fec.gov/dcdev/posted/1940071.fec
+EPN0084	employee	joint_whole	7000.00	2025-10-28	C00734319	BOOKER VICTORY FUND	EPN3	84	1940071	3153778	644	https://docquery.fec.gov/dcdev/posted/1940071.fec
+EPN0085	employee	joint_whole	7000.00	2025-11-19	C00734319	BOOKER VICTORY FUND	EPN3	85	1940071	3179962	1122	https://docquery.fec.gov/dcdev/posted/1940071.fec
+EPN0086	employee	joint_whole	7000.00	2025-11-24	C00734319	BOOKER VICTORY FUND	EPN3	86	1940071	3184347	662	https://docquery.fec.gov/dcdev/posted/1940071.fec
+EPN0087	employee	direct_campaign	1500.00	2025-12-06	C00540500	CORY BOOKER FOR SENATE	EPN3	87	1987363	3204333	21167	https://docquery.fec.gov/dcdev/posted/1987363.fec
+EPN0088	employee	direct_campaign	3500.00	2025-12-06	C00540500	CORY BOOKER FOR SENATE	EPN3	88	1987363	3199491	21165	https://docquery.fec.gov/dcdev/posted/1987363.fec
+EPN0089	employee	joint_whole	3500.00	2026-10-13	C00734319	BOOKER VICTORY FUND	EPN3	89	2038754	3521112	19	https://docquery.fec.gov/dcdev/posted/2038754.fec
+EPN0090	employee	joint_whole	3500.00	2026-10-13	C00734319	BOOKER VICTORY FUND	EPN3	90	2038754	3521099	151	https://docquery.fec.gov/dcdev/posted/2038754.fec
+EPN0091	employee	joint_whole	3500.00	2026-10-14	C00734319	BOOKER VICTORY FUND	EPN3	91	2038754	3522999	230	https://docquery.fec.gov/dcdev/posted/2038754.fec
+EPN1325	employee	joint_whole	3500.00	2026-10-15	C00734319	BOOKER VICTORY FUND	EPN3	1325	2055641	3526803	34	https://docquery.fec.gov/dcdev/posted/2055641.fec
+EPN1326	employee	joint_whole	1000.00	2026-10-17	C00734319	BOOKER VICTORY FUND	EPN3	1326	2055641	3528840	73	https://docquery.fec.gov/dcdev/posted/2055641.fec
+ESM0057	employee	joint_campaign	3500.00	2025-10-25	C00540500	CORY BOOKER FOR SENATE	ESH	57	1987363	3174540	21330	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0058	employee	joint_campaign	3500.00	2025-10-25	C00540500	CORY BOOKER FOR SENATE	ESH	58	1987363	3174578	21331	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0059	employee	joint_campaign	3500.00	2025-10-28	C00540500	CORY BOOKER FOR SENATE	ESH	59	1987363	3174545	21320	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0060	employee	joint_campaign	3500.00	2025-10-28	C00540500	CORY BOOKER FOR SENATE	ESH	60	1987363	3174579	21321	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0061	employee	joint_campaign	3500.00	2025-11-19	C00540500	CORY BOOKER FOR SENATE	ESH	61	1987363	3206984	21382	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0062	employee	joint_campaign	3500.00	2025-11-19	C00540500	CORY BOOKER FOR SENATE	ESH	62	1987363	3206985	21383	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0063	employee	joint_campaign	3500.00	2025-11-24	C00540500	CORY BOOKER FOR SENATE	ESH	63	1987363	3206986	21324	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0064	employee	joint_campaign	3500.00	2025-11-24	C00540500	CORY BOOKER FOR SENATE	ESH	64	1987363	3206987	21325	https://docquery.fec.gov/dcdev/posted/1987363.fec
+ESM0065	employee	joint_campaign	3500.00	2026-10-13	C00540500	CORY BOOKER FOR SENATE	ESH	65	2038131	3521662	5748	https://docquery.fec.gov/dcdev/posted/2038131.fec
+ESM0066	employee	joint_campaign	3500.00	2026-10-13	C00540500	CORY BOOKER FOR SENATE	ESH	66	2038131	3521661	5894	https://docquery.fec.gov/dcdev/posted/2038131.fec
+ESM0067	employee	joint_campaign	3500.00	2026-10-14	C00540500	CORY BOOKER FOR SENATE	ESH	67	2057345	3566857	8530	https://docquery.fec.gov/dcdev/posted/2057345.fec
+ESM0640	employee	joint_campaign	3500.00	2026-10-15	C00540500	CORY BOOKER FOR SENATE	ESH	640	2057345	3566862	8372	https://docquery.fec.gov/dcdev/posted/2057345.fec
+ESM0641	employee	joint_campaign	1000.00	2026-10-17	C00540500	CORY BOOKER FOR SENATE	ESH	641	2057345	3566926	8419	https://docquery.fec.gov/dcdev/posted/2057345.fec
+P0098	lobbyist	scope_zero	0.00	2026-06-30			P_LOB	all				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv
+L2SR016	lobbyist	positive_control		2025-04-07			P_LOB	99				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv#L99
+L2SR017	lobbyist	registration_boundary		2025-12-17			L2Q2	results/18/client/effective_date		LD2-a23d864d-a595-48b3-af91-50843bce1a6a		https://lda.gov/api/v1/filings/a23d864d-a595-48b3-af91-50843bce1a6a/
+L2SR018	lobbyist	ld2_quarter		2026-01-20			L2Q2	results/18/lobbying_activities/0/lobbyists/1/lobbyist		LD2-a23d864d-a595-48b3-af91-50843bce1a6a-142331		https://lda.gov/api/v1/filings/a23d864d-a595-48b3-af91-50843bce1a6a/
+L2SR019	lobbyist	pre_registration_receipt	500.00	2025-03-26	C00734319	BOOKER VICTORY FUND	L2F1913278	1095	1913278	2470016	1095	https://docquery.fec.gov/dcdev/posted/1913278.fec
+L2SR020	lobbyist	ld203_control_exclusion	1000.00	2025-03-31	C00104471	NEW JERSEY DEMOCRATIC STATE COMMITTEE	L2NJ	contribution_items/12		LD203-1de37230-d6c8-487d-90a3-d26118ff177c-013		https://lda.gov/api/v1/contributions/1de37230-d6c8-487d-90a3-d26118ff177c/
+L2SR021	lobbyist	party_receipt_excluded	1000.00	2025-03-31	C00104471	New Jersey Democratic State Committee	L2F1889609	46	1889609	8747696	46	https://docquery.fec.gov/dcdev/posted/1889609.fec
+L2SR022	lobbyist	conduit_reference	1000.00	2025-03-31	C00104471	New Jersey Democratic State Committee	L2F1889609	47	1889609	8747696E	47	https://docquery.fec.gov/dcdev/posted/1889609.fec

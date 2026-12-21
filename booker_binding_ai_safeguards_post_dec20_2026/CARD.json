@@ -1,0 +1,27 @@
+{
+  "amount": "$48,000",
+  "kicker": "U.S. Senate  /  D–NJ  /  Campaign filings",
+  "label": "Campaign gifts with Anthropic listed as the employer",
+  "name": "Cory A. Booker",
+  "note": "Booker Victory Fund refunded a separate $3,500 gift.",
+  "rows": [
+    {
+      "label": "Outside the joint fund",
+      "value": "$5,000"
+    },
+    {
+      "label": "Campaign share of joint gifts",
+      "value": "$43,000"
+    },
+    {
+      "label": "AnthroPAC by payment date · through Sept. 30, 2026",
+      "value": "$0"
+    },
+    {
+      "label": "Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026",
+      "value": "$0"
+    }
+  ],
+  "source": "FEC and LD-203 filings. Gifts since Jan. 1, 2025.\nEmployer labels from reports received through Dec. 9, 2026.",
+  "subtitle": "ActBlue alone itemized another $50. Delivery is unknown.\nThe campaign figure excludes that earmark."
+}

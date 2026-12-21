@@ -1,0 +1,63 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+P0043	pac	disbursement	2000.00	2026-09-25	C00851980	FRIENDS OF DAVE MCCORMICK	P_PAC	59	2031402	23345094	120	https://docquery.fec.gov/dcdev/posted/2031402.fec
+P0044	pac	receipt_matching_payment	2000.00	2026-09-30	C00851980	FRIENDS OF DAVE MCCORMICK	P_BOTH	57	2023986	SA11C.774694	1980	https://docquery.fec.gov/dcdev/posted/2023986.fec
+EPN0721	employee	joint_whole	7000.00	2026-06-16	C00852012	TEAM MCCORMICK	EPN3	721	1994328	SA11A.751973	123	https://docquery.fec.gov/dcdev/posted/1994328.fec
+EPN0722	employee	joint_whole	12000.00	2026-06-17	C00852012	TEAM MCCORMICK	EPN3	722	1994328	SA11A.753246	124	https://docquery.fec.gov/dcdev/posted/1994328.fec
+EPN0723	employee	joint_whole	12000.00	2026-06-23	C00852012	TEAM MCCORMICK	EPN3	723	1994328	SA11A.754511	133	https://docquery.fec.gov/dcdev/posted/1994328.fec
+EPN0724	employee	joint_whole	18200.00	2026-09-18	C00852012	TEAM MCCORMICK	EPN3	724	2023983	SA11A.770542	166	https://docquery.fec.gov/dcdev/posted/2023983.fec
+EPN0725	employee	joint_whole	18200.00	2026-09-21	C00852012	TEAM MCCORMICK	EPN3	725	2023983	SA11A.770897	168	https://docquery.fec.gov/dcdev/posted/2023983.fec
+EPN0726	employee	joint_whole	5400.00	2026-09-22	C00852012	TEAM MCCORMICK	EPN3	726	2023983	SA11A.770964	170	https://docquery.fec.gov/dcdev/posted/2023983.fec
+EPN0727	employee	joint_whole	18200.00	2026-09-27	C00852012	TEAM MCCORMICK	EPN3	727	2023983	SA11A.773240	178	https://docquery.fec.gov/dcdev/posted/2023983.fec
+ESM0378	employee	joint_campaign	2900.00	2026-06-16	C00800623	DAVE MCCORMICK FOR US SENATE	ESH	378	1994330	SA.751973.3.016	68	https://docquery.fec.gov/dcdev/posted/1994330.fec
+ESM0379	employee	joint_campaign	3300.00	2026-06-16	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	379	1994332	SA.751973.2.016	1599	https://docquery.fec.gov/dcdev/posted/1994332.fec
+ESM0380	employee	joint_leadership	800.00	2026-06-16	C00851998	PENNSYLVANIA HONOR	ESH	380	1999922	SA.751973.5.016	110	https://docquery.fec.gov/dcdev/posted/1999922.fec
+ESM0381	employee	joint_campaign	2900.00	2026-06-17	C00800623	DAVE MCCORMICK FOR US SENATE	ESH	381	1994330	SA.753246.3.016	50	https://docquery.fec.gov/dcdev/posted/1994330.fec
+ESM0382	employee	joint_campaign	3300.00	2026-06-17	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	382	1994332	SA.753246.2.016	1547	https://docquery.fec.gov/dcdev/posted/1994332.fec
+ESM0383	employee	joint_campaign	800.00	2026-06-17	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	383	1994332	SA.753246.23.016	1637	https://docquery.fec.gov/dcdev/posted/1994332.fec
+ESM0384	employee	joint_leadership	5000.00	2026-06-17	C00851998	PENNSYLVANIA HONOR	ESH	384	1999922	SA.753246.5.016	87	https://docquery.fec.gov/dcdev/posted/1999922.fec
+ESM0385	employee	joint_campaign	2900.00	2026-06-23	C00800623	DAVE MCCORMICK FOR US SENATE	ESH	385	2023982	SA.754511.3.17	16	https://docquery.fec.gov/dcdev/posted/2023982.fec
+ESM0386	employee	joint_campaign	3300.00	2026-06-23	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	386	2023986	SA.754511.2.17	1999	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0387	employee	joint_campaign	800.00	2026-06-23	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	387	2023986	SA.754511.23.17	2050	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0388	employee	joint_leadership	5000.00	2026-06-23	C00851998	PENNSYLVANIA HONOR	ESH	388	2014276	SA.754511.5.17	25	https://docquery.fec.gov/dcdev/posted/2014276.fec
+ESM0389	employee	joint_campaign	2900.00	2026-09-18	C00800623	DAVE MCCORMICK FOR US SENATE	ESH	389	2023982	SA.770542.50.0018	61	https://docquery.fec.gov/dcdev/posted/2023982.fec
+ESM0390	employee	joint_campaign	3300.00	2026-09-18	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	390	2023986	SA.770542.49.0018	2170	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0391	employee	joint_campaign	3500.00	2026-09-18	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	391	2023986	SA.770542.58.0018	2240	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0392	employee	joint_campaign	3500.00	2026-09-18	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	392	2023986	SA.770542.59.0018	2254	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0393	employee	joint_leadership	5000.00	2026-09-18	C00851998	PENNSYLVANIA HONOR	ESH	393	2032223	SA.770542.52.0018	41	https://docquery.fec.gov/dcdev/posted/2032223.fec
+ESM0394	employee	joint_campaign	2900.00	2026-09-21	C00800623	DAVE MCCORMICK FOR US SENATE	ESH	394	2023982	SA.770897.50.0018	77	https://docquery.fec.gov/dcdev/posted/2023982.fec
+ESM0395	employee	joint_campaign	3300.00	2026-09-21	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	395	2023986	SA.770897.49.0018	2224	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0396	employee	joint_campaign	3500.00	2026-09-21	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	396	2023986	SA.770897.58.0018	2247	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0397	employee	joint_campaign	3500.00	2026-09-21	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	397	2023986	SA.770897.59.0018	2259	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0398	employee	joint_leadership	5000.00	2026-09-21	C00851998	PENNSYLVANIA HONOR	ESH	398	2032223	SA.770897.52.0018	46	https://docquery.fec.gov/dcdev/posted/2032223.fec
+ESM0399	employee	joint_campaign	2100.00	2026-09-22	C00800623	DAVE MCCORMICK FOR US SENATE	ESH	399	2023982	SA.770964.50.0018	66	https://docquery.fec.gov/dcdev/posted/2023982.fec
+ESM0400	employee	joint_campaign	3300.00	2026-09-22	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	400	2023986	SA.770964.49.0018	2187	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0401	employee	joint_campaign	2900.00	2026-09-27	C00800623	DAVE MCCORMICK FOR US SENATE	ESH	401	2023982	SA.773240.50.0018	52	https://docquery.fec.gov/dcdev/posted/2023982.fec
+ESM0402	employee	joint_campaign	3300.00	2026-09-27	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	402	2023986	SA.773240.49.0018	2145	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0403	employee	joint_campaign	3500.00	2026-09-27	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	403	2023986	SA.773240.58.0018	2234	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0404	employee	joint_campaign	3500.00	2026-09-27	C00851980	FRIENDS OF DAVE MCCORMICK	ESH	404	2023986	SA.773240.59.0018	2249	https://docquery.fec.gov/dcdev/posted/2023986.fec
+ESM0405	employee	joint_leadership	5000.00	2026-09-27	C00851998	PENNSYLVANIA HONOR	ESH	405	2032223	SA.773240.52.0018	35	https://docquery.fec.gov/dcdev/posted/2032223.fec
+P0074	lobbyist	ld203_item	500.00	2025-12-31	C00851980	DAVE MCCORMICK FOR SENATE	P_LOB	317		LD203-22bef294-0e38-43cd-88d8-3b75d8107302-031		https://lda.gov/api/v1/contributions/22bef294-0e38-43cd-88d8-3b75d8107302/
+P0075	lobbyist	original_item_check	500.00	2025-12-31	C00851980	DAVE MCCORMICK FOR SENATE	P_LD317	contribution_items/30		LD203-22bef294-0e38-43cd-88d8-3b75d8107302-031		https://lda.gov/api/v1/contributions/22bef294-0e38-43cd-88d8-3b75d8107302/
+P0076	lobbyist	direct_receipt_check	200.00	2025-12-31	C00851980	FRIENDS OF DAVE MCCORMICK	L2F1942262	4075	1942262	SA11A.730759	4075	https://docquery.fec.gov/dcdev/posted/1942262.fec
+P0077	lobbyist	direct_receipt_check	300.00	2025-12-31	C00851980	FRIENDS OF DAVE MCCORMICK	L2F1942262	4076	1942262	SA11A.730760	4076	https://docquery.fec.gov/dcdev/posted/1942262.fec
+P0078	lobbyist	ld203_item	1000.00	2026-02-23	C00851998	PENNSYLVANIA HONOR	P_LOB	318		LD203-8aa234bf-7fa3-4534-a2a4-1fca4a3292be-005		https://lda.gov/api/v1/contributions/8aa234bf-7fa3-4534-a2a4-1fca4a3292be/
+P0079	lobbyist	original_item_check	1000.00	2026-02-23	C00851998	PENNSYLVANIA HONOR	P_LD318	contribution_items/4		LD203-8aa234bf-7fa3-4534-a2a4-1fca4a3292be-005		https://lda.gov/api/v1/contributions/8aa234bf-7fa3-4534-a2a4-1fca4a3292be/
+P0080	lobbyist	direct_receipt_check	1000.00	2026-02-23	C00851998	PENNSYLVANIA HONOR	L2F1955109	3	1955109	SA11A.735343	3	https://docquery.fec.gov/dcdev/posted/1955109.fec
+P0081	lobbyist	ld203_item	3500.00	2026-03-31	C00851980	MCCORMICK FOR SENATE	P_LOB	319		LD203-6800b722-3478-47ca-a7a2-d88bac90f179-024		https://lda.gov/api/v1/contributions/6800b722-3478-47ca-a7a2-d88bac90f179/
+P0082	lobbyist	original_item_check	3500.00	2026-03-31	C00851980	MCCORMICK FOR SENATE	P_LD319	contribution_items/23		LD203-6800b722-3478-47ca-a7a2-d88bac90f179-024		https://lda.gov/api/v1/contributions/6800b722-3478-47ca-a7a2-d88bac90f179/
+P0083	lobbyist	direct_receipt_check	200.00	2026-03-31	C00851980	FRIENDS OF DAVE MCCORMICK	L2F1964085	3990	1964085	SA11A.741456	3990	https://docquery.fec.gov/dcdev/posted/1964085.fec
+P0084	lobbyist	direct_receipt_check	3300.00	2026-03-31	C00851980	FRIENDS OF DAVE MCCORMICK	L2F1964085	3991	1964085	SA11A.741457	3991	https://docquery.fec.gov/dcdev/posted/1964085.fec
+L2PR064	lobbyist	ld2_quarter		2026-01-20			L2Q2	results/17/lobbying_activities/0/lobbyists/3/lobbyist		LD2-b0e6f976-3cb6-499d-885e-9ae42150c81e-61343		https://lda.gov/api/v1/filings/b0e6f976-3cb6-499d-885e-9ae42150c81e/
+L2PR065	lobbyist	ld2_index		2025-12-31	C00851980	FRIENDS OF DAVE MCCORMICK	P_RECEIPT	1291		LD2-b0e6f976-3cb6-499d-885e-9ae42150c81e-61343		https://lda.gov/api/v1/filings/b0e6f976-3cb6-499d-885e-9ae42150c81e/
+L2PR066	lobbyist	ld2_index		2025-12-31	C00851980	FRIENDS OF DAVE MCCORMICK	P_RECEIPT	1292		LD2-b0e6f976-3cb6-499d-885e-9ae42150c81e-61343		https://lda.gov/api/v1/filings/b0e6f976-3cb6-499d-885e-9ae42150c81e/
+L2PR067	lobbyist	conduit_reference	4301.90	2025-12-31	C00851980	FRIENDS OF DAVE MCCORMICK	L2F1942262	4064	1942262	SA11C.730629	4064	https://docquery.fec.gov/dcdev/posted/1942262.fec
+L2PR068	lobbyist	ld2_quarter		2026-04-20			L2Q3	results/7/lobbying_activities/0/lobbyists/1/lobbyist		LD2-2797e93c-4d13-4570-aee7-d61488b3023e-65212		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+L2PR069	lobbyist	ld2_index		2026-02-23	C00851998	PENNSYLVANIA HONOR	P_RECEIPT	1293		LD2-2797e93c-4d13-4570-aee7-d61488b3023e-65212		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+L2PR070	lobbyist	ld2_quarter		2026-04-20			L2Q3	results/5/lobbying_activities/0/lobbyists/3/lobbyist		LD2-8fa765f2-dcfb-4741-8fd7-9b0856c5b417-61343		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+L2PR071	lobbyist	ld2_index		2026-03-31	C00851980	FRIENDS OF DAVE MCCORMICK	P_RECEIPT	1294		LD2-8fa765f2-dcfb-4741-8fd7-9b0856c5b417-61343		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+L2PR072	lobbyist	ld2_index		2026-03-31	C00851980	FRIENDS OF DAVE MCCORMICK	P_RECEIPT	1295		LD2-8fa765f2-dcfb-4741-8fd7-9b0856c5b417-61343		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+L2PR073	lobbyist	conduit_reference	13873.59	2026-03-31	C00851980	FRIENDS OF DAVE MCCORMICK	L2F1964085	3979	1964085	SA11C.741024	3979	https://docquery.fec.gov/dcdev/posted/1964085.fec
+L2PR082	lobbyist	recipient_only_excluded	1000.00	2025-08-26	C00851998	PENNSYLVANIA HONOR	L2F1942257	15	1942257	SA11A.712761	15	https://docquery.fec.gov/dcdev/posted/1942257.fec
+L2PR083	lobbyist	ld2_quarter		2025-10-20			L2Q2	results/11/lobbying_activities/0/lobbyists/1/lobbyist		LD2-b1589260-954e-4ec1-a2e2-a576d12b3d2c-69148		https://lda.gov/api/v1/filings/b1589260-954e-4ec1-a2e2-a576d12b3d2c/
+L2PR084	lobbyist	ld2_index		2025-08-26	C00851998	PENNSYLVANIA HONOR	P_RECEIPT	1289		LD2-b1589260-954e-4ec1-a2e2-a576d12b3d2c-69148		https://lda.gov/api/v1/filings/b1589260-954e-4ec1-a2e2-a576d12b3d2c/
+L2PR085	lobbyist	ld203_absence_check		2026-01-30			P_LD100	contribution_items		LD203-234d5d75-ab81-4b7c-be16-2a9e3ad19f44		https://lda.gov/api/v1/contributions/234d5d75-ab81-4b7c-be16-2a9e3ad19f44/

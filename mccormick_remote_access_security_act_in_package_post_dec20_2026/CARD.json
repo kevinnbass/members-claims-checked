@@ -1,0 +1,27 @@
+{
+  "amount": "$91,000",
+  "kicker": "U.S. Senate  /  R–PA  /  Committee receipts",
+  "label": "Gifts from people whose employer was listed as Anthropic",
+  "name": "David McCormick",
+  "note": "The campaign shares include $42,600 marked for debt retirement.",
+  "rows": [
+    {
+      "label": "Employee gifts to two campaign committees",
+      "value": "$65,200"
+    },
+    {
+      "label": "Employee gifts to leadership PAC",
+      "value": "$25,800"
+    },
+    {
+      "label": "AnthroPAC by payment date · through Sept. 30, 2026",
+      "value": "$2,000"
+    },
+    {
+      "label": "Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026",
+      "value": "$5,000"
+    }
+  ],
+  "source": "FEC and LD-203 filings. Gifts since Jan. 1, 2025.\nEmployer labels from reports received through Dec. 9, 2026.",
+  "subtitle": "Team McCormick allocated the gifts to\ntwo campaign committees and Pennsylvania Honor."
+}

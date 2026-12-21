@@ -1,0 +1,19 @@
+{
+  "amount": "$43,500",
+  "kicker": "U.S. House  /  D–CA  /  Employee gifts only",
+  "label": "Gifts from people whose employer was listed as Anthropic",
+  "name": "Sam T. Liccardo",
+  "note": "Joint allocations account for $24,500 of the total. The $500 refund reduced one $9,000 gift to $8,500.",
+  "rows": [
+    {
+      "label": "Employee gifts to campaign",
+      "value": "$24,500"
+    },
+    {
+      "label": "Employee gifts to leadership PAC",
+      "value": "$19,000"
+    }
+  ],
+  "source": "FEC filings · Gifts since Jan. 1, 2025. Reports received through Dec. 9, 2026.",
+  "subtitle": "Gifts to the campaign and Innovation for Good PAC,\nnet of a $500 refund."
+}

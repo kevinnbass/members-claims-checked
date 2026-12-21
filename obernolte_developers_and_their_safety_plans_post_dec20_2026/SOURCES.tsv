@@ -1,0 +1,16 @@
+source_key	sha256	public_url
+P_PAC	09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropac_gifts.tsv
+P_BOTH	5cd6048cd5ce051f63cd2d7ad4fcbc3015150874e2f8593c8d7941a96b585a5b	
+E2F1945887	a7cc9643da96eb668cf0715352c1f67d0b7f96de3283407852c32d14c83f4830	https://docquery.fec.gov/dcdev/posted/1945887.fec
+E2F2046400	abb23172b1748521003bf7ae40d8cc9d0c3ebf89d44f1129f3a8c29ad878b9bd	https://docquery.fec.gov/dcdev/posted/2046400.fec
+EPN3	51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv
+ESH	adddfaecbcad752cce30dba7ba54902841fa67011399d4d8e0224e8e7b44fae8	
+P_LOB	094483200eb018163985e066a89c0ae394ac9e594c1bd9a57388115710c28c77	https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv
+P_LD360	ca8db67d280f4204f6affd2ffe5c7ccb1d57f5c94c3bcae339e12bb5f7948f36	https://lda.gov/api/v1/contributions/907c5b82-5384-476f-a7d9-05b47de7dee4/
+L2F1901400	75ea8150bbd815e9c67509015a4b54815789a9ea301013efeea75f3b4769ff60	https://docquery.fec.gov/dcdev/posted/1901400.fec
+P_LD361	548264d0285f1e8b005af7c699611262be1bed403308eddac2d09d8bc22fde2b	https://lda.gov/api/v1/contributions/4929fffa-404d-4e30-bb36-da3e6ae73834/
+L2F1994775	30267e94b695d43a5b7fbaccba128907eea90102ee07d9fb1e62925708cb0d9c	https://docquery.fec.gov/dcdev/posted/1994775.fec
+P_LD362	bf220bff56482d65962e777349dfa0e37788e56fb39934b59a4dca18698cf378	https://lda.gov/api/v1/contributions/8aa234bf-7fa3-4534-a2a4-1fca4a3292be/
+L2Q2	31d62124230b2b5dcfd52061da10c90b04fe83bc1c8b6bc09046222c263bdef8	
+P_RECEIPT	4704bf59a725eee8ba6a7a64b6939cb7d7f2932a7cef456c45d035e2d01b5eb1	
+L2Q3	0d1d5cc63e54a7eef7213bab1765bd9a05c7ca0bc4742fab5aa4f938bf1e9559	
