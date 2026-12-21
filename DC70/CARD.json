@@ -1,0 +1,29 @@
+{
+  "amount": "$51,100",
+  "bars": true,
+  "crop_label": "FCC affidavit, North Phoenix, page 1 of 4",
+  "dates": "Aired Aug. 6 to Aug. 25, 2026, after both announcements",
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "kicker": "U.S. Rep. Abraham J. Hamadeh   /   Arizona   /   2026",
+  "label": "194 spots charged on one station affidavit · gross",
+  "name": "TV time labeled Gets It- Hamadeh",
+  "note": "PUBLIC FIRST ACTION - AZ is the client printed on the affidavit. It names no payee and states no direction.",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "FXNC · 102 spots",
+      "value": "$42,590"
+    },
+    {
+      "label": "CNN · 46 spots",
+      "value": "$4,892"
+    },
+    {
+      "label": "MNOW · 46 spots",
+      "value": "$3,618"
+    }
+  ],
+  "source": "FCC station file through Dec. 19, 2026, and Anthropic’s announcements.",
+  "tag": "CHARGED",
+  "tracing": "No donation is traced to these ads."
+}

@@ -1,0 +1,19 @@
+{
+  "amount": "$104,964.75",
+  "bars": false,
+  "dates": "Disseminated March 9, 2026, before the July 21 announcement",
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "kicker": "U.S. Rep. Nikki Budzinski   /   Illinois   /   2026",
+  "label": "Reported TV electioneering communication · one Form 9 notice",
+  "name": "Public First Action Inc.\nTV ad naming Nikki Budzinski",
+  "note": "The Form 9 notice names Budzinski and states no direction.",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "TV ad, disbursed March 5, 2026",
+      "value": "$104,964.75"
+    }
+  ],
+  "source": "FEC Form 9 filing 1952561 and Anthropic’s announcements.",
+  "tracing": "No donation is traced to these ads."
+}

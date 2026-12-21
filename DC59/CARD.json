@@ -1,0 +1,38 @@
+{
+  "amount": "$101,050",
+  "bars": true,
+  "dates": "Disseminated June 12 to June 20, 2026, before the July 21 announcement",
+  "flow": [
+    {
+      "label": "From Public First Action",
+      "value": "$2,000,000"
+    },
+    {
+      "label": "All receipts, Jan. 1, 2025–Nov. 23, 2026",
+      "value": "$3,625,644.55"
+    }
+  ],
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "kicker": "U.S. Rep. Adriano Espaillat   /   New York   /   2026",
+  "label": "Reported spending in support of Espaillat · five FEC lines",
+  "name": "Latino Victory Fund ads for Adriano Espaillat",
+  "note": "55.16% of the fund’s reported receipts came from Public First Action",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "Digital ad buys · two lines",
+      "value": "$50,000"
+    },
+    {
+      "label": "Radio ads · two lines",
+      "value": "$50,000"
+    },
+    {
+      "label": "Digital ad production",
+      "value": "$1,050"
+    }
+  ],
+  "source": "FEC filings of Latino Victory Fund through Nov. 23, 2026, and Anthropic’s announcements.",
+  "tag": "IN SUPPORT",
+  "tracing": "No donation is traced to these ads."
+}

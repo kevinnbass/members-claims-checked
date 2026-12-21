@@ -1,0 +1,8 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00013	ads	f93	104964.75	2026-03-05	C30003586	Public First Action Inc.	S96DB978FA2F4A79	4	1952561	F93.000001	4	https://docquery.fec.gov/dcdev/posted/1952561.fec
+V00014	ads	f94		2026-03-09	C30003586	Public First Action Inc.	S96DB978FA2F4A79	5	1952561	F94.000002	5	https://docquery.fec.gov/dcdev/posted/1952561.fec
+V00015	ads	control	104964.75	2026-03-10	C30003586	Public First Action Inc.	S96DB978FA2F4A79	2	1952561		2	https://docquery.fec.gov/dcdev/posted/1952561.fec
+V00016	ads	identity		2026-11-28			SD49C7812DDAEBC8	cn.txt line 705				https://www.fec.gov/files/bulk-downloads/2026/cn26.zip
+V00017	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00018	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00019	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action

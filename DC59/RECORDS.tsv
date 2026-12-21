@@ -1,0 +1,104 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00011	ads	se	30000.00	2026-06-16	C00562777	Latino Victory Fund	SE8198D640D3C4B9	31	2000860	500130821	31	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00012	ads	se	20000.00	2026-06-16	C00562777	Latino Victory Fund	SE8198D640D3C4B9	32	2000860	500130819	32	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00013	ads	se	30000.00	2026-06-12	C00562777	Latino Victory Fund	SE8198D640D3C4B9	44	2000860	500130445	44	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00014	ads	se	1050.00	2026-06-18	C00562777	Latino Victory Fund	SE8198D640D3C4B9	45	2000860	500130838	45	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00015	ads	se	20000.00	2026-06-20	C00562777	Latino Victory Fund	SE8198D640D3C4B9	47	2000860	500130840	47	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00016	ads	exclusion	6000.00	2026-06-17	C00562777	Latino Victory Fund	SE8198D640D3C4B9	30	2000860	500130817	30	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00017	ads	exclusion	20000.00	2026-06-16	C00562777	Latino Victory Fund	SE8198D640D3C4B9	33	2000860	500130820	33	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00018	ads	exclusion	18000.00	2026-06-18	C00562777	Latino Victory Fund	SE8198D640D3C4B9	42	2000860	500130836	42	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00019	ads	exclusion	52000.00	2026-06-19	C00562777	Latino Victory Fund	SE8198D640D3C4B9	43	2000860	500130837	43	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00020	ads	exclusion	15000.00	2026-06-17	C00562777	Latino Victory Fund	SE8198D640D3C4B9	48	2000860	500130829	48	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00021	ads	exclusion	38595.00	2026-06-05	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	23	1986051	500130375	23	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00022	ads	exclusion	7905.00	2026-06-05	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	24	1986051	500130376	24	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00023	ads	exclusion	32000.00	2026-05-12	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	27	1986051	500130158	27	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00024	ads	exclusion	272890.00	2026-05-12	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	28	1986051	500130164	28	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00025	ads	exclusion	170110.00	2026-05-12	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	29	1986051	500130165	29	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00026	ads	exclusion	5000.00	2026-06-17	C00562777	Latino Victory Fund	SE8198D640D3C4B9	49	2000860	500130830	49	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00027	ads	exclusion	2905.00	2026-06-05	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	25	1986051	500130377	25	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00028	ads	exclusion	595.00	2026-06-05	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	26	1986051	500130378	26	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00029	ads	exclusion	450.00	2026-06-18	C00562777	Latino Victory Fund	SE8198D640D3C4B9	46	2000860	500130839	46	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00030	ads	notice	32000.00	2026-05-12	C00562777	Latino Victory Fund	SFDDE39CFDF77340	3	1975017	500130158	3	https://docquery.fec.gov/dcdev/posted/1975017.fec
+V00031	ads	notice	272890.00	2026-05-12	C00562777	Latino Victory Fund	SFDDE39CFDF77340	4	1975017	500130164	4	https://docquery.fec.gov/dcdev/posted/1975017.fec
+V00032	ads	notice	170110.00	2026-05-12	C00562777	Latino Victory Fund	SFDDE39CFDF77340	5	1975017	500130165	5	https://docquery.fec.gov/dcdev/posted/1975017.fec
+V00033	ads	notice	38595.00	2026-06-05	C00562777	Latino Victory Fund	S185E0185D4D4C36	3	1981612	500130375	3	https://docquery.fec.gov/dcdev/posted/1981612.fec
+V00034	ads	notice	7905.00	2026-06-05	C00562777	Latino Victory Fund	S185E0185D4D4C36	4	1981612	500130376	4	https://docquery.fec.gov/dcdev/posted/1981612.fec
+V00035	ads	notice	30000.00	2026-06-12	C00562777	Latino Victory Fund	SC324CCA9E758FBD	3	1983155	500130445	3	https://docquery.fec.gov/dcdev/posted/1983155.fec
+V00036	ads	notice	6000.00	2026-06-17	C00562777	Latino Victory Fund	S47B21EC9AA261F0	3	1983872	500130817	3	https://docquery.fec.gov/dcdev/posted/1983872.fec
+V00037	ads	notice	30000.00	2026-06-16	C00562777	Latino Victory Fund	SA4E432320884F8E	3	1984180	500130821	3	https://docquery.fec.gov/dcdev/posted/1984180.fec
+V00038	ads	notice	20000.00	2026-06-16	C00562777	Latino Victory Fund	SA4E432320884F8E	4	1984180	500130819	4	https://docquery.fec.gov/dcdev/posted/1984180.fec
+V00039	ads	notice	20000.00	2026-06-16	C00562777	Latino Victory Fund	SA4E432320884F8E	5	1984180	500130820	5	https://docquery.fec.gov/dcdev/posted/1984180.fec
+V00040	ads	notice	15000.00	2026-06-17	C00562777	Latino Victory Fund	S200FFCF7305AE2E	3	1985157	500130829	3	https://docquery.fec.gov/dcdev/posted/1985157.fec
+V00041	ads	notice	5000.00	2026-06-17	C00562777	Latino Victory Fund	S200FFCF7305AE2E	4	1985157	500130830	4	https://docquery.fec.gov/dcdev/posted/1985157.fec
+V00042	ads	notice	18000.00	2026-06-18	C00562777	Latino Victory Fund	S77AE27853BA070B	3	1985688	500130836	3	https://docquery.fec.gov/dcdev/posted/1985688.fec
+V00043	ads	notice	52000.00	2026-06-19	C00562777	Latino Victory Fund	S77AE27853BA070B	4	1985688	500130837	4	https://docquery.fec.gov/dcdev/posted/1985688.fec
+V00044	ads	notice	1050.00	2026-06-18	C00562777	Latino Victory Fund	S77AE27853BA070B	5	1985688	500130838	5	https://docquery.fec.gov/dcdev/posted/1985688.fec
+V00045	ads	notice	450.00	2026-06-18	C00562777	Latino Victory Fund	S77AE27853BA070B	6	1985688	500130839	6	https://docquery.fec.gov/dcdev/posted/1985688.fec
+V00046	ads	notice	20000.00	2026-06-20	C00562777	Latino Victory Fund	S77AE27853BA070B	7	1985688	500130840	7	https://docquery.fec.gov/dcdev/posted/1985688.fec
+V00047	ads	identity		2026-11-28			SD49C7812DDAEBC8	cn.txt line 949				https://www.fec.gov/files/bulk-downloads/2026/cn26.zip
+V00048	ads	receipt	1000000.00	2026-06-04	C00562777	Latino Victory Fund	SE8198D640D3C4B9	12	2000860	20349618	12	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00049	ads	receipt	1000000.00	2026-06-12	C00562777	Latino Victory Fund	SE8198D640D3C4B9	13	2000860	20349619	13	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00050	ads	control	10679.00	2025-02-20	C00562777	Latino Victory Fund	S52BC005AD7CD0C9	2	1877507		2	https://docquery.fec.gov/dcdev/posted/1877507.fec
+V00051	ads	control	11973.00	2025-03-20	C00562777	Latino Victory Fund	SA6480331D8D9D6E	2	1881752		2	https://docquery.fec.gov/dcdev/posted/1881752.fec
+V00052	ads	control	341.00	2025-04-18	C00562777	Latino Victory Fund	SBAB7DBFACAD948F	2	1889286		2	https://docquery.fec.gov/dcdev/posted/1889286.fec
+V00053	ads	control	272.00	2025-05-20	C00562777	Latino Victory Fund	S015994C933D7AD5	2	1893267		2	https://docquery.fec.gov/dcdev/posted/1893267.fec
+V00054	ads	control	1282.00	2025-06-18	C00562777	Latino Victory Fund	S477C54D4909A46D	2	1896043		2	https://docquery.fec.gov/dcdev/posted/1896043.fec
+V00055	ads	control	126974.00	2025-07-14	C00562777	Latino Victory Fund	S9677455A8CEDD33	2	1903903		2	https://docquery.fec.gov/dcdev/posted/1903903.fec
+V00056	ads	control	18229.00	2025-08-20	C00562777	Latino Victory Fund	SE0A7621EB231A9D	2	1912042		2	https://docquery.fec.gov/dcdev/posted/1912042.fec
+V00057	ads	control	45377.00	2025-09-19	C00562777	Latino Victory Fund	SA6F8E3394316268	2	1916003		2	https://docquery.fec.gov/dcdev/posted/1916003.fec
+V00058	ads	control	41627.00	2025-10-17	C00562777	Latino Victory Fund	S3F35688B9852094	2	1922262		2	https://docquery.fec.gov/dcdev/posted/1922262.fec
+V00059	ads	control	58562.00	2025-11-20	C00562777	Latino Victory Fund	S5957A48FCA9951E	2	1926320		2	https://docquery.fec.gov/dcdev/posted/1926320.fec
+V00060	ads	control	44497.00	2025-12-18	C00562777	Latino Victory Fund	S69225E31F8C274D	2	1929059		2	https://docquery.fec.gov/dcdev/posted/1929059.fec
+V00061	ads	control	17732.00	2026-01-20	C00562777	Latino Victory Fund	SB7583539DF92B34	2	1940262		2	https://docquery.fec.gov/dcdev/posted/1940262.fec
+V00062	ads	control	90420.00	2026-02-20	C00562777	Latino Victory Fund	S031660678E143E8	2	1949558		2	https://docquery.fec.gov/dcdev/posted/1949558.fec
+V00063	ads	control	51673.68	2026-04-17	C00562777	Latino Victory Fund	S69182DADD8E4C35	2	1968761		2	https://docquery.fec.gov/dcdev/posted/1968761.fec
+V00064	ads	control	78402.00	2026-04-20	C00562777	Latino Victory Fund	SA6CE6950F86B6FC	2	1968764		2	https://docquery.fec.gov/dcdev/posted/1968764.fec
+V00065	ads	control	142960.60	2026-05-20	C00562777	Latino Victory Fund	S2898F0E2911BDC2	2	1977816		2	https://docquery.fec.gov/dcdev/posted/1977816.fec
+V00066	ads	control	582886.99	2026-06-20	C00562777	Latino Victory Fund	SDDDE2AEA8A614E8	2	1986051		2	https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00067	ads	control	2121687.00	2026-07-20	C00562777	Latino Victory Fund	SE8198D640D3C4B9	2	2000860		2	https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00068	ads	control	422.00	2026-08-20	C00562777	Latino Victory Fund	S5DC2D546094B1B4	2	2007880		2	https://docquery.fec.gov/dcdev/posted/2007880.fec
+V00069	ads	control	15108.00	2026-09-18	C00562777	Latino Victory Fund	S34DC62D83654897	2	2012888		2	https://docquery.fec.gov/dcdev/posted/2012888.fec
+V00070	ads	control	46055.00	2026-10-20	C00562777	Latino Victory Fund	SF61C57DB98E9C98	2	2033546		2	https://docquery.fec.gov/dcdev/posted/2033546.fec
+V00071	ads	control	63230.55	2026-10-22	C00562777	Latino Victory Fund	SAF2C3701FAA7F6F	2	2036040		2	https://docquery.fec.gov/dcdev/posted/2036040.fec
+V00072	ads	control	55253.73	2026-12-03	C00562777	Latino Victory Fund	S987D1DD27BAD219	2	2058750		2	https://docquery.fec.gov/dcdev/posted/2058750.fec
+V00073	ads	receipt_total	3595573.44	2026-11-23	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; reports 1877507;1881752;1889286;1893267;1896043;1903903;1912042;1916003;1922262;1926320;1929059;1940262;1949558;1968761;1968764;1977816;1986051;2000860;2007880;2012888;2033546;2036040;2058750	1877507;1881752;1889286;1893267;1896043;1903903;1912042;1916003;1922262;1926320;1929059;1940262;1949558;1968761;1968764;1977816;1986051;2000860;2007880;2012888;2033546;2036040;2058750			https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00074	ads	receipt_total	3625644.55	2026-11-23	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; reports 1877507;1881752;1889286;1893267;1896043;1903903;1912042;1916003;1922262;1926320;1929059;1940262;1949558;1968761;1968764;1977816;1986051;2000860;2007880;2012888;2033546;2036040;2058750	1877507;1881752;1889286;1893267;1896043;1903903;1912042;1916003;1922262;1926320;1929059;1940262;1949558;1968761;1968764;1977816;1986051;2000860;2007880;2012888;2033546;2036040;2058750			https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00075	ads	receipt_total	3401273.45	2026-11-23	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; reports 1877507;1881752;1889286;1893267;1896043;1903903;1912042;1916003;1922262;1926320;1929059;1940262;1949558;1968761;1968764;1977816;1986051;2000860;2007880;2012888;2033546;2036040;2058750	1877507;1881752;1889286;1893267;1896043;1903903;1912042;1916003;1922262;1926320;1929059;1940262;1949558;1968761;1968764;1977816;1986051;2000860;2007880;2012888;2033546;2036040;2058750			https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00076	ads	receipt_total	1293899.93	2026-05-22	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260522; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00077	ads	receipt_total	1143174.94	2026-05-22	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260522; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00078	ads	receipt_total	2307233.27	2026-06-05	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260605; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00079	ads	receipt_total	2156508.28	2026-06-05	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260605; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00080	ads	receipt_total	1268899.93	2026-05-08	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260508; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00081	ads	receipt_total	1118174.94	2026-05-08	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260508; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00082	ads	receipt_total	1293899.93	2026-05-12	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260512; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00083	ads	receipt_total	1143174.94	2026-05-12	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260512; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00084	ads	receipt_total	3373899.93	2026-06-15	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260615; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00085	ads	receipt_total	3223174.94	2026-06-15	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260615; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00086	ads	receipt_total	3398899.93	2026-06-17	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260617; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00087	ads	receipt_total	3248174.94	2026-06-17	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260617; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00088	ads	receipt_total	3398899.93	2026-06-16	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260616; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00089	ads	receipt_total	3248174.94	2026-06-16	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260616; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00090	ads	receipt_total	3398899.93	2026-06-16	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260616; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00091	ads	receipt_total	3248174.94	2026-06-16	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260616; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00092	ads	receipt_total	3398899.93	2026-06-18	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260618; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00093	ads	receipt_total	3248174.94	2026-06-18	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260618; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00094	ads	receipt_total	3398899.93	2026-06-18	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260618; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00095	ads	receipt_total	3248174.94	2026-06-18	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260618; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00096	ads	receipt_total	3398899.93	2026-06-19	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260619; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00097	ads	receipt_total	3248174.94	2026-06-19	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260619; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00098	ads	receipt_total	3398899.93	2026-06-19	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260619; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00099	ads	receipt_total	3248174.94	2026-06-19	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260619; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00100	ads	receipt_total	3348899.93	2026-06-12	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260612; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00101	ads	receipt_total	3198174.94	2026-06-12	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260612; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00102	ads	receipt_total	3398899.93	2026-06-20	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260620; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00103	ads	receipt_total	3248174.94	2026-06-20	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; date<=20260620; ie/clocks.tsv				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00104	ads	control	249.99		C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; form=SA15				https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00105	ads	control	137.00		C00562777	Latino Victory Fund	S87F68324F63313B	iecheck/hdr_vs_item.tsv row LVF 1986051	1986051			https://docquery.fec.gov/dcdev/posted/1986051.fec
+V00106	ads	control	187.00		C00562777	Latino Victory Fund	S87F68324F63313B	iecheck/hdr_vs_item.tsv row LVF 2000860	2000860			https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00107	ads	control	370.22		C00562777	Latino Victory Fund	S87F68324F63313B	iecheck/hdr_vs_item.tsv row LVF 2058750	2058750			https://docquery.fec.gov/dcdev/posted/2058750.fec
+V00108	ads	receipt_total	2348899.93	2026-06-11	C00562777	Latino Victory Fund	S53ED86FD0BCF706	iecheck/denoms.tsv LVF 20260611				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00109	ads	receipt_total	3348899.93	2026-06-12	C00562777	Latino Victory Fund	S53ED86FD0BCF706	iecheck/denoms.tsv LVF 20260612				https://www.fec.gov/data/committee/C00562777/?cycle=2026
+V00110	ads	timing		2026-06-04	C00562777	Latino Victory Fund	SDB2969DEEB84429	committee=LVF; source_class=PFA_NONPROFIT				https://docquery.fec.gov/dcdev/posted/2000860.fec
+V00111	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00112	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00113	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action

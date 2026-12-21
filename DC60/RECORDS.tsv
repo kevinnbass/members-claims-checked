@@ -1,0 +1,60 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00035	ads	se	581445.00	2026-10-21	C00928374	Jobs and Democracy PAC	SD5FE2091EC7FEA5	30	2056692	SE.4634	30	https://docquery.fec.gov/dcdev/posted/2056692.fec
+V00036	ads	se	18000.00	2026-10-21	C00928374	Jobs and Democracy PAC	SD5FE2091EC7FEA5	31	2056692	SE.4637	31	https://docquery.fec.gov/dcdev/posted/2056692.fec
+V00037	ads	notice	581445.00	2026-10-21	C00928374	Jobs and Democracy PAC	SC203BCAF0DBBBF1	3	2037939	SE.4636	3	https://docquery.fec.gov/dcdev/posted/2037939.fec
+V00038	ads	notice	18000.00	2026-10-21	C00928374	Jobs and Democracy PAC	SC203BCAF0DBBBF1	4	2037939	SE.4639	4	https://docquery.fec.gov/dcdev/posted/2037939.fec
+V00039	ads	identity		2026-11-28			SD49C7812DDAEBC8	cn.txt line 1439				https://www.fec.gov/files/bulk-downloads/2026/cn26.zip
+V00040	ads	receipt	100000.00	2026-02-11	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	5	2020738	SA11C.4149	5	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00041	ads	receipt	40000.00	2026-02-17	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	6	2020738	SA11C.4150	6	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00042	ads	receipt	500000.00	2026-03-04	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	7	2020738	SA11C.4159	7	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00043	ads	receipt	100000.00	2026-03-05	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	8	2020738	SA11C.4160	8	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00044	ads	receipt	9000.00	2026-02-19	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	11	2020738	SA17.4591	11	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00045	ads	receipt	650000.00	2026-02-17	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	12	2020738	SA17.4153	12	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00046	ads	receipt	1500000.00	2026-02-23	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	13	2020738	SA17.4157	13	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00047	ads	receipt	500000.00	2026-02-24	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	14	2020738	SA17.4158	14	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00048	ads	receipt	100000.00	2026-10-21	C00928374	Jobs and Democracy PAC	SD5FE2091EC7FEA5	5	2056692	SA12.4641	5	https://docquery.fec.gov/dcdev/posted/2056692.fec
+V00049	ads	receipt	90000.00	2026-10-26	C00928374	Jobs and Democracy PAC	SD5FE2091EC7FEA5	6	2056692	SA12.4642	6	https://docquery.fec.gov/dcdev/posted/2056692.fec
+V00050	ads	receipt	750000.00	2026-05-22	C00928374	Jobs and Democracy PAC	S4F9598EE7A59BF0	6	2056808	SA11C.4290	6	https://docquery.fec.gov/dcdev/posted/2056808.fec
+V00051	ads	receipt	150000.00	2026-05-26	C00928374	Jobs and Democracy PAC	S4F9598EE7A59BF0	7	2056808	SA11C.4289	7	https://docquery.fec.gov/dcdev/posted/2056808.fec
+V00052	ads	receipt	400000.00	2026-06-03	C00928374	Jobs and Democracy PAC	S4F9598EE7A59BF0	8	2056808	SA11C.4288	8	https://docquery.fec.gov/dcdev/posted/2056808.fec
+V00053	ads	receipt	3000000.00	2026-04-15	C00928374	Jobs and Democracy PAC	S4F9598EE7A59BF0	11	2056808	SA17.4294	11	https://docquery.fec.gov/dcdev/posted/2056808.fec
+V00054	ads	receipt	2000000.00	2026-06-12	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	3	2056821	SA11C.4534	3	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00055	ads	receipt	415000.00	2026-06-09	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	4	2056821	SA17.4531	4	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00056	ads	receipt	3285000.00	2026-06-10	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	5	2056821	SA17.4532	5	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00057	ads	receipt	3000000.00	2026-06-12	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	6	2056821	SA17.4533	6	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00058	ads	receipt	3000000.00	2026-06-16	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	7	2056821	SA17.4535	7	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00059	ads	receipt	39985.04	2026-06-30	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	8	2056821	SA17.4573	8	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00060	ads	receipt	9000.00	2026-06-30	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	9	2056821	SA17.4575	9	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00061	ads	exclusion	750000.00	2026-05-22	C00928374	Jobs and Democracy PAC	SF01BAC72049B056	6	1982850	SA11C.4290	6	https://docquery.fec.gov/dcdev/posted/1982850.fec
+V00062	ads	exclusion	150000.00	2026-05-26	C00928374	Jobs and Democracy PAC	SF01BAC72049B056	7	1982850	SA11C.4289	7	https://docquery.fec.gov/dcdev/posted/1982850.fec
+V00063	ads	exclusion	400000.00	2026-06-03	C00928374	Jobs and Democracy PAC	SF01BAC72049B056	8	1982850	SA11C.4288	8	https://docquery.fec.gov/dcdev/posted/1982850.fec
+V00064	ads	exclusion	3000000.00	2026-04-15	C00928374	Jobs and Democracy PAC	SF01BAC72049B056	11	1982850	SA17.4294	11	https://docquery.fec.gov/dcdev/posted/1982850.fec
+V00065	ads	exclusion	2000000.00	2026-06-12	C00928374	Jobs and Democracy PAC	S35A8DDF5945B52D	3	1997879	SA11C.4534	3	https://docquery.fec.gov/dcdev/posted/1997879.fec
+V00066	ads	exclusion	415000.00	2026-06-09	C00928374	Jobs and Democracy PAC	S35A8DDF5945B52D	4	1997879	SA17.4531	4	https://docquery.fec.gov/dcdev/posted/1997879.fec
+V00067	ads	exclusion	3285000.00	2026-06-10	C00928374	Jobs and Democracy PAC	S35A8DDF5945B52D	5	1997879	SA17.4532	5	https://docquery.fec.gov/dcdev/posted/1997879.fec
+V00068	ads	exclusion	3000000.00	2026-06-12	C00928374	Jobs and Democracy PAC	S35A8DDF5945B52D	6	1997879	SA17.4533	6	https://docquery.fec.gov/dcdev/posted/1997879.fec
+V00069	ads	exclusion	3000000.00	2026-06-16	C00928374	Jobs and Democracy PAC	S35A8DDF5945B52D	7	1997879	SA17.4535	7	https://docquery.fec.gov/dcdev/posted/1997879.fec
+V00070	ads	exclusion	39985.04	2026-06-30	C00928374	Jobs and Democracy PAC	S35A8DDF5945B52D	8	1997879	SA17.4573	8	https://docquery.fec.gov/dcdev/posted/1997879.fec
+V00071	ads	exclusion	9000.00	2026-06-30	C00928374	Jobs and Democracy PAC	S35A8DDF5945B52D	9	1997879	SA17.4575	9	https://docquery.fec.gov/dcdev/posted/1997879.fec
+V00072	ads	control	4553408.33	2026-10-13	C00928374	Jobs and Democracy PAC	S3B667EC62AB1D90	2	2020738		2	https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00073	ads	control	1000.00	2026-10-15	C00928374	Jobs and Democracy PAC	S54ACD5F9F2C3A94	2	2027566		2	https://docquery.fec.gov/dcdev/posted/2027566.fec
+V00074	ads	control	290000.00	2026-12-03	C00928374	Jobs and Democracy PAC	SD5FE2091EC7FEA5	2	2056692		2	https://docquery.fec.gov/dcdev/posted/2056692.fec
+V00075	ads	control	4432320.00	2026-12-03	C00928374	Jobs and Democracy PAC	S4F9598EE7A59BF0	2	2056808		2	https://docquery.fec.gov/dcdev/posted/2056808.fec
+V00076	ads	control	11748995.04	2026-12-03	C00928374	Jobs and Democracy PAC	SECF75FA49E66289	2	2056821		2	https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00077	ads	receipt_total	21025613.37	2026-11-23	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; reports 2020738;2027566;2056692;2056808;2056821	2020738;2027566;2056692;2056808;2056821			https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00078	ads	receipt_total	21025723.37	2026-11-23	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; reports 2020738;2027566;2056692;2056808;2056821	2020738;2027566;2056692;2056808;2056821			https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00079	ads	receipt_total	19988485.04	2026-11-23	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; reports 2020738;2027566;2056692;2056808;2056821	2020738;2027566;2056692;2056808;2056821			https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00080	ads	receipt_total	20835613.37	2026-10-20	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; date<=20261020; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00081	ads	receipt_total	19798485.04	2026-10-20	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; date<=20261020; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00082	ads	receipt_total	20935613.37	2026-10-21	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; date<=20261021; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00083	ads	receipt_total	19898485.04	2026-10-21	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; date<=20261021; ie/clocks.tsv				https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00084	ads	control	1037128.33		C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; form=SA15				https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00085	ads	control	0.00		C00928374	Jobs and Democracy PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row JDP 2020738	2020738			https://docquery.fec.gov/dcdev/posted/2020738.fec
+V00086	ads	control	100.00		C00928374	Jobs and Democracy PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row JDP 2056808	2056808			https://docquery.fec.gov/dcdev/posted/2056808.fec
+V00087	ads	control	10.00		C00928374	Jobs and Democracy PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row JDP 2056821	2056821			https://docquery.fec.gov/dcdev/posted/2056821.fec
+V00088	ads	control	0.00		C00928374	Jobs and Democracy PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row JDP 2027566	2027566			https://docquery.fec.gov/dcdev/posted/2027566.fec
+V00089	ads	control	0.00		C00928374	Jobs and Democracy PAC	S87F68324F63313B	iecheck/hdr_vs_item.tsv row JDP 2056692	2056692			https://docquery.fec.gov/dcdev/posted/2056692.fec
+V00090	ads	timing		2026-02-17	C00928374	Jobs and Democracy PAC	SDB2969DEEB84429	committee=JDP; source_class=PFA_NONPROFIT				https://www.fec.gov/data/committee/C00928374/?cycle=2026
+V00091	ads	announcement	20000000.00	2026-02-12		Anthropic	S4C611DE4BD5F6C8	text.txt line 16				https://www.anthropic.com/news/donate-public-first-action
+V00092	ads	announcement	20000000.00	2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action
+V00093	ads	restriction		2026-07-21		Anthropic	S88E9CDB2D382CA1	text.txt line 11				https://www.anthropic.com/news/donation-public-first-action

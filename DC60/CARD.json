@@ -1,0 +1,34 @@
+{
+  "amount": "$599,445",
+  "bars": true,
+  "dates": "Disseminated Oct. 21, 2026, after both announcements",
+  "flow": [
+    {
+      "label": "From Public First Action",
+      "value": "$15,398,985.04"
+    },
+    {
+      "label": "All receipts, Jan. 1–Nov. 23, 2026",
+      "value": "$21,025,723.37"
+    }
+  ],
+  "funding": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "kicker": "U.S. Rep. Gabe Evans   /   Colorado   /   2026",
+  "label": "Reported spending against Evans · two FEC lines",
+  "name": "Jobs and Democracy PAC ads against Gabe Evans",
+  "note": "73.24% of the PAC’s reported receipts came from Public First Action",
+  "restriction": "Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.",
+  "rows": [
+    {
+      "label": "Digital ad buy",
+      "value": "$581,445"
+    },
+    {
+      "label": "Ad production",
+      "value": "$18,000"
+    }
+  ],
+  "source": "FEC filings of Jobs and Democracy PAC through Nov. 23, 2026, and Anthropic’s announcements.",
+  "tag": "AGAINST",
+  "tracing": "No donation is traced to these ads."
+}

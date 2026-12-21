@@ -1,0 +1,6 @@
+part	record_id	purpose_as_filed	payee	network	spots	disbursement_date	dissemination_date	usd	public_url	public_locator
+Digital ad buys	V00011	Digital Ad Buy, Non-Contribution Account	DMGSGD, LLC			2026-06-15	2026-06-16	30000.00	https://docquery.fec.gov/dcdev/posted/2000860.fec	FEC 2000860, line 31 (500130821)
+Digital ad buys	V00012	Digital Ad Buy, Non-Contribution Account	Jenga Strategies			2026-06-16	2026-06-16	20000.00	https://docquery.fec.gov/dcdev/posted/2000860.fec	FEC 2000860, line 32 (500130819)
+Radio ads	V00013	Non-Contribution Account, Advertising - Radio	Nueva Network			2026-06-15	2026-06-12	30000.00	https://docquery.fec.gov/dcdev/posted/2000860.fec	FEC 2000860, line 44 (500130445)
+Digital ad production	V00014	Digital Ad Production, Non-Contribution Account	Siskos Productions			2026-06-18	2026-06-18	1050.00	https://docquery.fec.gov/dcdev/posted/2000860.fec	FEC 2000860, line 45 (500130838)
+Radio ads	V00015	Advertising - Radio, Non-Contribution Account	Spanish Broadcasting System, Inc.			2026-06-19	2026-06-20	20000.00	https://docquery.fec.gov/dcdev/posted/2000860.fec	FEC 2000860, line 47 (500130840)

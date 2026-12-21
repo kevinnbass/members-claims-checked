@@ -125,6 +125,15 @@ Each entry adds up station invoices from the FCC's public files. The label ties 
 - [TV time labeled FL-Donalds](DC57/) · nine station invoices, $923,175 gross, July 11 to 24, 2026
 - [TV time labeled TX-01, Nathaniel Moran's seat](DC81/) · five station invoices, $240,640 gross, July 11 to 24, 2026
 
+## Ads by groups that Public First Action paid into, and its own
+
+Each entry adds up spending lines from FEC reports, or one station affidavit, for ads that name the member. The cards show what share of each PAC's receipts came from Public First Action. No donation by Anthropic is traced to these ads.
+
+- [Ads against Gabe Evans](DC60/) · Jobs and Democracy PAC, two FEC lines, $599,445 against, Oct. 21, 2026
+- [TV ad naming Nikki Budzinski](DC51/) · Public First Action Inc., one Form 9 notice, $104,964.75, no direction stated, March 9, 2026
+- [Ads for Adriano Espaillat](DC59/) · Latino Victory Fund, five FEC lines, $101,050 in support, June 12 to 20, 2026
+- [TV time labeled Gets It- Hamadeh](DC70/) · one station affidavit, 194 spots, $51,100 charged, Aug. 6 to 25, 2026
+
 ## Employers compared
 
 How many sitting members of Congress have $40,000 or more from people who list the same employer, for every employer in the filings, by one rule. The money is from people, not from the companies.
