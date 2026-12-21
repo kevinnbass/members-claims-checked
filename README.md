@@ -105,3 +105,11 @@ For joint fundraisers, the figures use each member's allocated shares before sha
 - [Mark Warner](DC103/) · Senate · D-VA
 - [Raphael Warnock](DC102/) · Senate · D-GA
 - [Roger Wicker](DC101/) · Senate · R-MS
+
+## Committees, gifts with Anthropic listed as the employer
+
+Each card adds up the members' own campaign committees and leadership PACs on the same measure as the member entries above, beside the average of the whole chamber. The money is from people, not from the company.
+
+- [Senate Armed Services Committee](CM3/) · 19 of 27 members · $913,100
+- [House Select Committee on China](CM2/) · 12 of 24 members · $316,218
+- [House Energy and Commerce Committee](CM1/) · 30 of 54 members · $862,187

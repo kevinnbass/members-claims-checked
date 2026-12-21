@@ -1,0 +1,61 @@
+{
+  "amount": "$316,218",
+  "compare": [
+    {
+      "head": "Members with such gifts",
+      "rows": [
+        {
+          "label": "China Select",
+          "value": "50%"
+        },
+        {
+          "label": "All of the House",
+          "value": "33%"
+        }
+      ]
+    },
+    {
+      "head": "Average per member",
+      "rows": [
+        {
+          "label": "China Select",
+          "value": "$13,176"
+        },
+        {
+          "label": "All of the House",
+          "value": "$7,448"
+        }
+      ]
+    }
+  ],
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "largest": [
+    {
+      "label": "Nathaniel Moran R-TX",
+      "value": "$60,500"
+    },
+    {
+      "label": "Ro Khanna D-CA",
+      "value": "$52,250"
+    },
+    {
+      "label": "Jill Tokuda D-HI",
+      "value": "$44,500"
+    },
+    {
+      "label": "Raja Krishnamoorthi D-IL",
+      "value": "$37,000"
+    },
+    {
+      "label": "John Moolenaar R-MI",
+      "value": "$31,750"
+    }
+  ],
+  "largest_head": "The five largest on the committee",
+  "limits": "Joint fundraising shares count as allocated, before shared costs. No PAC, ad or lobbyist money is in these figures.",
+  "name": "House China Select Committee",
+  "point": "Half of its 24 members have such gifts,\nagainst a third of the House.",
+  "principle": "Personal gifts from donors, not from the company.",
+  "source": "FEC filings. Roster from the House Clerk, Dec. 3, 2026."
+}

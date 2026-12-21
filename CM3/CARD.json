@@ -1,0 +1,61 @@
+{
+  "amount": "$913,100",
+  "compare": [
+    {
+      "head": "Members with such gifts",
+      "rows": [
+        {
+          "label": "Armed Services",
+          "value": "70%"
+        },
+        {
+          "label": "All of the Senate",
+          "value": "59%"
+        }
+      ]
+    },
+    {
+      "head": "Average per member",
+      "rows": [
+        {
+          "label": "Armed Services",
+          "value": "$33,819"
+        },
+        {
+          "label": "All of the Senate",
+          "value": "$22,934"
+        }
+      ]
+    }
+  ],
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "largest": [
+    {
+      "label": "Mike Rounds R-SD",
+      "value": "$161,600"
+    },
+    {
+      "label": "Ashley Moody R-FL",
+      "value": "$113,000"
+    },
+    {
+      "label": "Dan Sullivan R-AK",
+      "value": "$110,000"
+    },
+    {
+      "label": "Richard Blumenthal D-CT",
+      "value": "$100,000"
+    },
+    {
+      "label": "Tom Cotton R-AR",
+      "value": "$81,500"
+    }
+  ],
+  "largest_head": "The five largest on the committee",
+  "limits": "Joint fundraising shares count as allocated, before shared costs. No PAC, ad or lobbyist money is in these figures.",
+  "name": "Senate Armed Services",
+  "point": "19 of its 27 members have such gifts.\n$33,819 a member, against $22,934 across the Senate.",
+  "principle": "Personal gifts from donors, not from the company.",
+  "source": "FEC filings. Roster from the Senate, Dec. 21, 2026."
+}

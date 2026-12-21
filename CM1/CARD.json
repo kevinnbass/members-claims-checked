@@ -1,0 +1,61 @@
+{
+  "amount": "$862,187",
+  "compare": [
+    {
+      "head": "Members with such gifts",
+      "rows": [
+        {
+          "label": "Energy and Commerce",
+          "value": "56%"
+        },
+        {
+          "label": "All of the House",
+          "value": "33%"
+        }
+      ]
+    },
+    {
+      "head": "Average per member",
+      "rows": [
+        {
+          "label": "Energy and Commerce",
+          "value": "$15,966"
+        },
+        {
+          "label": "All of the House",
+          "value": "$7,448"
+        }
+      ]
+    }
+  ],
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "largest": [
+    {
+      "label": "Brett Guthrie R-KY",
+      "value": "$110,000"
+    },
+    {
+      "label": "Jay Obernolte R-CA",
+      "value": "$97,757"
+    },
+    {
+      "label": "Frank Pallone Jr. D-NJ",
+      "value": "$68,300"
+    },
+    {
+      "label": "Jennifer McClellan D-VA",
+      "value": "$54,500"
+    },
+    {
+      "label": "Jake Auchincloss D-MA",
+      "value": "$46,250"
+    }
+  ],
+  "largest_head": "The five largest on the committee",
+  "limits": "Joint fundraising shares count as allocated, before shared costs. No PAC, ad or lobbyist money is in these figures.",
+  "name": "House Energy and Commerce",
+  "point": "30 of its 54 members have such gifts.\nMore than twice the House average per member.",
+  "principle": "Personal gifts from donors, not from the company.",
+  "source": "FEC filings. Roster from the House Clerk, Dec. 3, 2026."
+}

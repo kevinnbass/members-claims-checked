@@ -1,0 +1,4 @@
+source_id	public_url	sha256	locator
+clerk	https://clerk.house.gov/xml/lists/MemberData.xml	9e86e5b543004ad7653c67c684f47ac4cdac1e9095f9534a61e375824f839152	MemberData publish-date December 3, 2026; committee-assignments of each member
+house_ranking	https://raw.githubusercontent.com/unitedstates/congress-legislators/c02ec2a4974f7c965b4cd2e3142fe384b000648f/committee-membership-current.json	d415a4f92f3b95fba02b1f35141a249214666f610281b61968022c66a7ed7af5	title Ranking Member of the House committees, which the Clerk file does not mark
+gift_lines	https://docquery.fec.gov/dcdev/	ae33e36947d4bbd33c283ef7baae15136831a8d29060a91d552aba3c53e80d44	each line of GIFT_LINES.tsv names its own filing and line
