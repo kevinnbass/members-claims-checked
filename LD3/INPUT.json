@@ -1,0 +1,15 @@
+{
+  "bars": 6,
+  "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+  "leader": "Anthropic",
+  "limits": "Retired, self-employed and unnamed employers are left out. Marquis is several firms of one name.",
+  "measure": "Members for whom each employer’s people gave the most",
+  "members": 532,
+  "name": "For {n} members of Congress,\nno other company’s people\ngave more than Anthropic’s",
+  "principle": "Gifts from people, by the employer they list, not from companies.",
+  "short": {
+    "Marquis (all firms of the name)": "Marquis",
+    "University of California": "Univ. of California"
+  },
+  "source": "FEC reports of 532 sitting members, received through Dec. 9, 2026."
+}

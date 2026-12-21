@@ -1,0 +1,35 @@
+{
+  "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+  "limits": "Retired, self-employed and unnamed employers are left out. Marquis is several firms of one name.",
+  "mark": "Anthropic",
+  "measure": "Members for whom each employer’s people gave the most",
+  "name": "For 56 members of Congress,\nno other company’s people\ngave more than Anthropic’s",
+  "principle": "Gifts from people, by the employer they list, not from companies.",
+  "rows": [
+    {
+      "label": "Anthropic",
+      "value": "56"
+    },
+    {
+      "label": "Jane Street",
+      "value": "19"
+    },
+    {
+      "label": "Apollo",
+      "value": "13"
+    },
+    {
+      "label": "Marquis",
+      "value": "12"
+    },
+    {
+      "label": "Blackstone",
+      "value": "11"
+    },
+    {
+      "label": "Univ. of California",
+      "value": "9"
+    }
+  ],
+  "source": "FEC reports of 532 sitting members, received through Dec. 9, 2026."
+}
