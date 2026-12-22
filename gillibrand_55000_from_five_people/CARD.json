@@ -1,0 +1,19 @@
+{
+  "amount": "$55,000",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. Senate   /   D–NY",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Kirsten Gillibrand",
+  "note": "Andrew Callahan, Evan Hubinger, Todor Markov and Ross Nordby gave $12,000 each, William Saunders $7,000.",
+  "rows": [
+    {
+      "label": "To the campaign committee, including $28,000 allocated",
+      "value": "$35,000"
+    },
+    {
+      "label": "To the leadership PAC, including $20,000 allocated",
+      "value": "$20,000"
+    }
+  ],
+  "source": "$7,000 direct and $48,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings.",
+  "subtitle": "Five people gave all of it, from September 26 to 29, 2026. The seat is up in 2030."
+}

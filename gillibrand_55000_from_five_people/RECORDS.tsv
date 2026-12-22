@@ -1,0 +1,31 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00268	employee	direct_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	839	2026010	1666769	4334	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00269	employee	direct_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	840	2026010	1666770	4336	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00270	employee	transfer_context	155000.00	2026-09-30	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	841	2026010	1666660	5631	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00271	employee	joint_whole	12000.00	2026-09-26	C00768762	Gillibrand Victory Fund	S46B635EC4CB18CB	826	2025748	1663889	19	https://docquery.fec.gov/dcdev/posted/2025748.fec
+V00272	employee	joint_campaign	3500.00	2026-09-27	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	842	2026010	1666716	5645	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00273	employee	joint_campaign	3500.00	2026-09-27	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	843	2026010	1666736	5646	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00274	employee	joint_whole	12000.00	2026-09-29	C00768762	Gillibrand Victory Fund	S46B635EC4CB18CB	827	2025748	1666031	53	https://docquery.fec.gov/dcdev/posted/2025748.fec
+V00275	employee	joint_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	844	2026010	1666720	5667	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00276	employee	joint_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	845	2026010	1666739	5668	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00277	employee	joint_whole	12000.00	2026-09-29	C00768762	Gillibrand Victory Fund	S46B635EC4CB18CB	828	2025748	1666032	75	https://docquery.fec.gov/dcdev/posted/2025748.fec
+V00278	employee	joint_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	846	2026010	1666721	5679	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00279	employee	joint_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	847	2026010	1666740	5680	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00280	employee	joint_whole	12000.00	2026-09-29	C00768762	Gillibrand Victory Fund	S46B635EC4CB18CB	829	2025748	1666030	83	https://docquery.fec.gov/dcdev/posted/2025748.fec
+V00281	employee	joint_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	848	2026010	1666719	5686	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00282	employee	joint_campaign	3500.00	2026-09-29	C00413914	Gillibrand for Senate	S46B635EC4CB18CB	849	2026010	1666743	5687	https://docquery.fec.gov/dcdev/posted/2026010.fec
+V00283	employee	transfer_context	23000.00	2026-09-30	C00525600	Off the Sidelines PAC	S46B635EC4CB18CB	1152	2031582	1666653	98	https://docquery.fec.gov/dcdev/posted/2031582.fec
+V00284	employee	joint_leadership	5000.00	2026-09-27	C00525600	Off the Sidelines PAC	S46B635EC4CB18CB	1153	2031582	1666655	100	https://docquery.fec.gov/dcdev/posted/2031582.fec
+V00285	employee	joint_leadership	5000.00	2026-09-29	C00525600	Off the Sidelines PAC	S46B635EC4CB18CB	1154	2031582	1666657	101	https://docquery.fec.gov/dcdev/posted/2031582.fec
+V00286	employee	joint_leadership	5000.00	2026-09-29	C00525600	Off the Sidelines PAC	S46B635EC4CB18CB	1155	2031582	1666658	103	https://docquery.fec.gov/dcdev/posted/2031582.fec
+V00287	employee	joint_leadership	5000.00	2026-09-29	C00525600	Off the Sidelines PAC	S46B635EC4CB18CB	1156	2031582	1666656	104	https://docquery.fec.gov/dcdev/posted/2031582.fec
+V00288	pac	report_scope		2026-04-30	C00946111	AnthroPAC	S854EB84C2C28383	4	1976505			https://docquery.fec.gov/dcdev/posted/1976505.fec
+V00289	pac	report_scope		2026-05-31	C00946111	AnthroPAC	S854EB84C2C28383	5	1983765			https://docquery.fec.gov/dcdev/posted/1983765.fec
+V00290	pac	report_scope		2026-06-30	C00946111	AnthroPAC	S854EB84C2C28383	6	1999114			https://docquery.fec.gov/dcdev/posted/1999114.fec
+V00291	pac	report_scope		2026-07-31	C00946111	AnthroPAC	S854EB84C2C28383	7	2007147			https://docquery.fec.gov/dcdev/posted/2007147.fec
+V00292	pac	report_scope		2026-08-31	C00946111	AnthroPAC	S854EB84C2C28383	8	2013792			https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00293	pac	report_scope		2026-10-14	C00946111	AnthroPAC	S854EB84C2C28383	10	2031405			https://docquery.fec.gov/dcdev/posted/2031405.fec
+V00294	pac	report_scope		2026-09-30	C00946111	AnthroPAC	S854EB84C2C28383	11	2031402			https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00295	pac	report_scope		2026-11-23	C00946111	AnthroPAC	S854EB84C2C28383	12	2055736			https://docquery.fec.gov/dcdev/posted/2055736.fec
+V00296	pac	positive_control	3500.00	2026-09-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	1093	2031402	23345092	118	https://docquery.fec.gov/dcdev/posted/2031402.fec
+V00297	lobbyist	series_check		2026-06-30			S094483200EB0181	all rows				https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/ffedcffee672c63c081a67e9cbb395da82952fb2/data/money/anthropic_lobbyist_gifts.tsv

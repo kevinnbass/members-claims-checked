@@ -37,6 +37,7 @@ Each card adds up the members' own campaign committees and leadership PACs on th
 
 - [House Energy and Commerce Committee](CM1/) · $862,186.55 · reports through Dec. 9, 2026
 - [House Select Committee on China](CM2/) · $316,218.26 · reports through Dec. 9, 2026
+- [House Foreign Affairs Committee](house-foreign-affairs-351250-in-gifts-listing-anthropic/) · $351,250 · 15 of 51 members, below the House average · reports through Dec. 9, 2026
 - [Senate Armed Services Committee](CM3/) · $913,100 · reports through Dec. 9, 2026
 
 ## Members, A to Z
@@ -65,7 +66,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Tom Emmer** (House, R-MN): [gifts](DC58/) $50,330.58
 - **Deb Fischer** (Senate, R-NE): [gifts](DC62/) $60,000
 - **Bill Foster** (House, D-IL): [card on a post of Dec. 20](foster_house_should_pass_chip_security_act_post_dec20_2026/) $56,500; [card on a post of Dec. 17](foster_chip_security_act_post_dec17_2026/) $56,500; [gifts](GM3/) $53,000
-- **Kirsten Gillibrand** (Senate, D-NY): [gifts](DC64/) $55,000
+- **Kirsten Gillibrand** (Senate, D-NY): [five people in four days](gillibrand_55000_from_five_people/) $55,000; [gifts](DC64/) $55,000
 - **Josh Gottheimer** (House, D-NJ): [card on a post of Dec. 18](gottheimer_ai_safety_testing_post_dec18_2026/) $24,000
 - **Brett Guthrie** (House, R-KY): [gifts](DC65/) $110,000
 - **Pat Harrigan** (House, R-NC): [card on a post of Dec. 18](harrigan_testing_advanced_ai_models_post_dec18_2026/) $11,000

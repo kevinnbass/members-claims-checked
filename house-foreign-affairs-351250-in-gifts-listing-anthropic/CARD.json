@@ -1,0 +1,61 @@
+{
+  "amount": "$351,250",
+  "compare": [
+    {
+      "head": "Members with such gifts",
+      "rows": [
+        {
+          "label": "Foreign Affairs",
+          "value": "29%"
+        },
+        {
+          "label": "All of the House",
+          "value": "33%"
+        }
+      ]
+    },
+    {
+      "head": "Average per member",
+      "rows": [
+        {
+          "label": "Foreign Affairs",
+          "value": "$6,887"
+        },
+        {
+          "label": "All of the House",
+          "value": "$7,448"
+        }
+      ]
+    }
+  ],
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "largest": [
+    {
+      "label": "Ted Lieu D-CA",
+      "value": "$77,000"
+    },
+    {
+      "label": "Gregory Meeks D-NY",
+      "value": "$53,000"
+    },
+    {
+      "label": "Mike Lawler R-NY",
+      "value": "$51,357"
+    },
+    {
+      "label": "Brian Mast R-FL",
+      "value": "$33,000"
+    },
+    {
+      "label": "Bill Huizenga R-MI",
+      "value": "$30,000"
+    }
+  ],
+  "largest_head": "The five largest on the committee",
+  "limits": "Joint fundraising shares count as allocated, before shared costs. By direct gifts alone: $217,750. No PAC, ad or lobbyist money is in these figures.",
+  "name": "House Foreign Affairs Committee",
+  "point": "15 of its 51 members have such gifts.\n$6,887 a member, against $7,448 across the House.",
+  "principle": "Personal gifts from donors, not from the company.",
+  "source": "FEC filings. Roster from the House Clerk, Dec. 3, 2026."
+}
