@@ -1,4 +1,14 @@
-# The pause talk of Dec. 18 and 19, 2026: a resignation post and three members of Congress
+# Within 25 hours of Neel Nanda's resignation post, three members of Congress called for a pause on AI; people who list Anthropic as their employer gave $84,000 to one's joint fundraising committee and $52,300 to another's campaign committee
+
+![The two gifts cards: Senator Van Hollen](pictures/3_van_hollen_gifts_card.png)
+
+![The two gifts cards: Congressman Khanna](pictures/4_khanna_gifts_card.png)
+
+[The third party's posts, by address and time (record/third_party_posts.tsv)](record/third_party_posts.tsv) · [Where each picture is copied from (pictures/SOURCES.tsv)](pictures/SOURCES.tsv) · [The text (TEXT.md)](TEXT.md) · [What this does not show](#what-this-does-not-show-limits) · [How to check it](#how-to-check-it)
+
+Sources: Neel Nanda's post, https://x.com/NeelNanda5/status/2134011578966216936; the other posts by address in record/third_party_posts.tsv; the earlier public entries named in the table below.
+
+## The pause talk of Dec. 18 and 19, 2026: a resignation post and three members of Congress
 
 References for one long text (TEXT.md), an answer to Neel Nanda's post of Dec. 18, 2026. Nothing here is a new count: every fact stands in a post, a page or a table that is already public, and this folder says where.
 
@@ -16,7 +26,7 @@ References for one long text (TEXT.md), an answer to Neel Nanda's post of Dec. 1
 
 The four pictures in `pictures/` are byte-for-byte copies of cards of entries that are already public (`pictures/SOURCES.tsv` gives each sha256 and its entry).
 
-## Limits
+## What this does not show (limits)
 - The text sets dated posts and pages side by side. Nothing here says the researcher, the company or the three members acted together, and no page says anyone asked anyone for anything.
 - Senator Van Hollen's post does not quote Nanda; the posts of Congressman Khanna and Senator Sanders do.
 - RSI (recursive self-improvement) is a term of the field, not of one company; "pace" stands in the title of Amodei's essay and in Nanda's second post, and nothing says where Nanda took the word from.
@@ -25,5 +35,9 @@ The four pictures in `pictures/` are byte-for-byte copies of cards of entries th
 - The Van Hollen gifts card prints "the 19th most of the 533 members of Congress". That rank uses the earlier combined count (18 members higher). By the corrected combined count (employees, the company's committee and its lobbyists together) 21 members are higher, so he is 22nd; by employees' gifts alone 19 are higher, so he is 20th, in a tie. The 84,000 dollars to his joint fundraising committee is unchanged. The card stands here as it was posted on Dec. 18 and 19, 2026; a card with the corrected rank is not in this folder.
 - "More than 14 million people have seen his post": the figure is the post's view count when read (14,587,923 views), not a count of people.
 - The text was posted on Dec. 19, 2026 with its closing question as "Who sets the pace?" (without the name before it).
+
+## How to check it
+
+The pictures are byte-for-byte copies; in `pictures/`, `sha256sum *.png` gives the sha256 that `pictures/SOURCES.tsv` lists for each, and each number on the two gifts cards is a line of the DATA.tsv of its own entry in this repository.
 
 Made by scripts and AI models; not checked by a person.

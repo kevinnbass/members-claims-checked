@@ -1,4 +1,16 @@
-# Pete Ricketts: a donations card, and how to draw it again
+# Pete Ricketts (R-NE): of $200,500 given to his committees and joint fundraisers since Jan. 1, 2025, by people who list Anthropic as their employer, $133,000 went to the Senate Republicans' campaign committee
+
+<!-- page standard -->
+
+![The card: Pete Ricketts, gifts from Anthropic's side and from Nvidia's side](CARD.png)
+
+**Corrected:** $133,000 of this total went to the National Republican Senatorial Committee through his joint fundraisers, not to his own committees, and $34,000 allocated to them through a shared fundraiser was left out. A [newer card](../GM1/) counts only his own committees and prints $101,500 from people who list Anthropic as their employer. The $2,000 from Anthropic's PAC and $1,000 from Anthropic's lobbyists are apart from it. The rank on this card goes with the older total.
+
+[Every number on the card (DATA.tsv)](DATA.tsv) · [The members' table it comes from (rows/tables/member_money_both_sides.tsv)](rows/tables/member_money_both_sides.tsv) · [The post this card answers (POST.md)](POST.md) · [What this does not show](#what-this-does-not-show) · [How to check it](#draw-it-again)
+
+Sources: the member's post, https://x.com/SenatorRicketts/status/2133695352528159038; the gifts and the rank are the member's row in the tables of https://github.com/kevinnbass/times-nvidia-influence-claims-checked (campaign finance filings), copied here in rows/ with their SHA256SUMS.
+
+## Pete Ricketts: a donations card, and how to draw it again
 
 CARD.png is drawn from the rows in `rows/` alone. Each number on it is a line of DATA.tsv: what it is, its value, the table, the row and the column it comes from.
 
@@ -44,3 +56,8 @@ First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) wit
 - `rows/tables/spending_committees.tsv`: whole (the number of committees prints).
 - the other tables: the header and this card's rows only, cut by script.
 - `rows/README.md`, `rows/scripts/member_join.py`: only the lines the card reads its dates from, at their line numbers.
+
+## What this does not show
+
+- A person's gift is that person's own money.
+- Gifts are counted from Jan. 1, 2025, in filings received to Dec. 9, 2026; later filings are not in it.

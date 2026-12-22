@@ -1,4 +1,16 @@
-# Mark Kelly: a donations card, and how to draw it again
+# Mark Kelly (D-AZ) has $28,660 from people who list Anthropic as their employer, its PAC and its lobbyists since Jan. 1, 2025, in filings received to Dec. 9, 2026, and $9,142 from Nvidia's side
+
+<!-- page standard -->
+
+![The card: Mark Kelly, gifts from Anthropic's side and from Nvidia's side](CARD.png)
+
+Of this total, $3,660 is listed only by the conduits that collected the gifts. The campaign's own reports on file, through Sept. 30, 2026, do not list it.
+
+[Every number on the card (DATA.tsv)](DATA.tsv) · [The members' table it comes from (rows/tables/member_money_both_sides.tsv)](rows/tables/member_money_both_sides.tsv) · [The post this card answers (POST.md)](POST.md) · [What this does not show](#what-this-does-not-show) · [How to check it](#draw-it-again)
+
+Sources: the member's post, https://x.com/CaptMarkKelly/status/2133669810344976856; the gifts and the rank are the member's row in the tables of https://github.com/kevinnbass/times-nvidia-influence-claims-checked (campaign finance filings), copied here in rows/ with their SHA256SUMS.
+
+## Mark Kelly: a donations card, and how to draw it again
 
 CARD.png is drawn from the rows in `rows/` alone. Each number on it is a line of DATA.tsv: what it is, its value, the table, the row and the column it comes from.
 
@@ -37,3 +49,8 @@ First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) wit
 - `rows/tables/spending_committees.tsv`: whole (the number of committees prints).
 - the other tables: the header and this card's rows only, cut by script.
 - `rows/README.md`, `rows/scripts/member_join.py`: only the lines the card reads its dates from, at their line numbers.
+
+## What this does not show
+
+- A person's gift is that person's own money.
+- Gifts are counted from Jan. 1, 2025, in filings received to Dec. 9, 2026; later filings are not in it.

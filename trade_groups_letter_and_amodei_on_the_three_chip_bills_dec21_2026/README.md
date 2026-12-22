@@ -1,4 +1,14 @@
-# Who asked Congress for what on the three chip bills (card C1, two pictures)
+# Five trade groups asked Congress to keep three chip bills out of the defense bill; Anthropic's chief urged Congress to pass them
+
+![Card 1 of 2: the letter of the five trade groups](CARD.png)
+
+![Card 2 of 2: the two sides](CARD_2.png)
+
+[Every line drawn (ROWS.tsv)](ROWS.tsv) · [Sources with their addresses (SOURCES.tsv)](SOURCES.tsv) · [What this does not show](#what-this-does-not-show-limits) · [How to check it](#how-to-check-it)
+
+Sources: the groups' letter of Sept. 3, 2026, https://www.itic.org/documents/NDAAExportControlsLetter.pdf; Axios, Sept. 8, 2026, https://www.axios.com/2026/09/08/anthropic-breaks-tech-group-chips; ITI's member page as archived, https://web.archive.org/web/20260505195644/https://www.itic.org/about/membership/iti-members and https://web.archive.org/web/20261002124632/https://www.itic.org/about/membership/iti-members; Dario Amodei, https://darioamodei.com/post/we-must-pace-the-frontier-part-2; the Congressional Record, page S6844, https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm
+
+## Who asked Congress for what on the three chip bills (card C1, two pictures)
 
 Two pictures, posted together in this order (desk decision D14, Dec. 21, 2026: an enlarged crop of the letter and the signers as rows did not fit one card under 1.25 times as tall as wide):
 - `CARD.png`, 1 / 2, the letter: the 5 signers set as rows and an enlarged, marked crop of the letter's ask (page 1), cut at word breaks into five strips so the original type reads at 390 pixels wide. The crop of the signers (page 3) is dropped.
@@ -21,10 +31,16 @@ The three bills: the Chip Security Act, the AI OVERWATCH Act and the MATCH Act.
 | Nov. 30, 2026 | Dario Amodei, Anthropic's chief executive, in "We Must Pace the Frontier, Part 2": "I urge Congress to pass the bipartisan MATCH, AI OVERWATCH, and Chip Security acts as part of the National Defense Authorization Act" | original |
 | Dec. 20, 2026 | The Senate passed S. 6088 by unanimous consent (Congressional Record for the legislative day of Dec. 19, page S6844). Card 2 / 2 sets this row apart, at the foot of the rows: it is not about the letter. | original |
 
-## Limits
+## What this does not show (limits)
 - The card shows who asked Congress for what; it does not show every company's position, and Anthropic was not the only voice for the bills.
 - Nothing here states the House's result.
 - The Sept. 3 letter asked about three Senate amendments to the defense bill; it is not a position on S. 6088.
+
+## How to check it
+
+```
+python3 -IB redraw.py --out NEW_DIRECTORY --check
+```
 
 ## Files
 - `CARD.png`: card 1 / 2, the letter (3000 by 3404 pixels).

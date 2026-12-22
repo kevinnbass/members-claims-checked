@@ -1,4 +1,16 @@
-# Ro Khanna: a donations card, and how to draw it again
+# Ro Khanna (D-CA) has $52,300 from people who list Anthropic as their employer since Jan. 1, 2025, in filings received to Dec. 9, 2026, and $22,901 from Nvidia's side
+
+<!-- page standard -->
+
+![The card: Ro Khanna, gifts from Anthropic's side and from Nvidia's side](CARD.png)
+
+A [newer card](../DC72/) counts only what his campaign reports from people who list Anthropic as their employer and prints $52,250. The other $50 is a gift that only ActBlue lists.
+
+[Every number on the card (DATA.tsv)](DATA.tsv) · [The members' table it comes from (rows/tables/member_money_both_sides.tsv)](rows/tables/member_money_both_sides.tsv) · [The study's rows behind the gifts (rows/study/employee_gifts.tsv)](rows/study/employee_gifts.tsv) · [The post this card answers (POST.md)](POST.md) · [What this does not show](#what-this-does-not-show) · [How to check it](#draw-it-again)
+
+Sources: the member's post, https://x.com/RoKhanna/status/2134222401454166080; the gifts are the published rows of the study at https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts, copied here in rows/study/, and the rank is the member's row of the members' table in rows/tables/ with their SHA256SUMS.
+
+## Ro Khanna: a donations card, and how to draw it again
 
 CARD.png is drawn from the rows in `rows/` alone. Each number on it is a line of DATA.tsv: what it is, its value, the table, the row and the column it comes from.
 
@@ -54,3 +66,10 @@ Anthropic's side: the sum of the Congress study's own rows dated 2025-01-01 or l
 ## LIMITS
 
 Nvidia's side rests on the R-329 count plus the three additions (first-filed lines, joint committees of a single member, the member's share of a shared joint committee as the member's own report gives it), not on a hand-ruled record. It cannot see a line whose employer is withheld or misspelled in every version of its report, nor four small joint committees with no participants on file (the largest 13,500.00). Gifts before 2025 are not in it. (The Congress study owner, Dec. 19, 2026.)
+
+## What this does not show
+
+- A person's gift is that person's own money.
+- The reports of Nvidia's PAC on file cover through Nov. 23, 2026.
+- Gifts are counted from Jan. 1, 2025, and each line of Anthropic's side covers its own period: employees, reports received through Dec. 9, 2026; Anthropic's PAC, its gifts through Sept. 30, 2026; lobbyists, their reports through June 30, 2026.
+- The study owner's limits are in the LIMITS part above.

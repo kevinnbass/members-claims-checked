@@ -1,4 +1,16 @@
-# Jack Reed: a donations card, and how to draw it again
+# Jack Reed (D-RI) has $62,000 from people who list Anthropic as their employer and its PAC since Jan. 1, 2025, in filings received to Dec. 9, 2026, and $4,150 from Nvidia's side
+
+<!-- page standard -->
+
+![The card: Jack Reed, gifts from Anthropic's side and from Nvidia's side](CARD.png)
+
+A [newer card](../DC90/) counts only what his own committees report from people who list Anthropic as their employer and prints $52,000. It leaves out the $3,500 from Anthropic's PAC and a $6,500 gift whose giver the campaign lists as not employed and ActBlue lists with Anthropic.
+
+[Every number on the card (DATA.tsv)](DATA.tsv) · [The members' table it comes from (rows/tables/member_money_both_sides.tsv)](rows/tables/member_money_both_sides.tsv) · [The post this card answers (POST.md)](POST.md) · [What this does not show](#what-this-does-not-show) · [How to check it](#draw-it-again)
+
+Sources: the member's post, https://x.com/SenJackReed/status/2133698761067249803; the gifts and the rank are the member's row in the tables of https://github.com/kevinnbass/times-nvidia-influence-claims-checked (campaign finance filings), copied here in rows/ with their SHA256SUMS.
+
+## Jack Reed: a donations card, and how to draw it again
 
 CARD.png is drawn from the rows in `rows/` alone. Each number on it is a line of DATA.tsv: what it is, its value, the table, the row and the column it comes from.
 
@@ -37,3 +49,8 @@ First drawn from a frozen copy of the tables (its sums: SNAPSHOT_SHA256SUMS) wit
 - `rows/tables/spending_committees.tsv`: whole (the number of committees prints).
 - the other tables: the header and this card's rows only, cut by script.
 - `rows/README.md`, `rows/scripts/member_join.py`: only the lines the card reads its dates from, at their line numbers.
+
+## What this does not show
+
+- A person's gift is that person's own money.
+- Gifts are counted from Jan. 1, 2025, in filings received to Dec. 9, 2026; later filings are not in it.

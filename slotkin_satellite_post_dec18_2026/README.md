@@ -1,4 +1,12 @@
-# Sen. Elissa Slotkin's post of Dec. 18, 2026: the Nvidia chips, by date
+# Chang Guang's paper says its model was trained on 16 Nvidia A800 chips, a chip Nvidia made for China in 2022 that the license rule reached in Oct. 2023
+
+![The card: the Nvidia chips, by date](cards/card.png)
+
+[Every text element (elements.tsv)](elements.tsv) · [Every quotation (quotations.tsv)](quotations.tsv) · [The pages it rests on, with their addresses (record/sources.tsv)](record/sources.tsv) · [What this does not show (LIMITS.md)](LIMITS.md) · [How to check it (REPRODUCE.md)](REPRODUCE.md)
+
+Sources: the post, https://x.com/SenatorSlotkin/status/2133985896714145996; Chang Guang Satellite Technology's paper, https://arxiv.org/abs/2507.00356; the other pages, each with its address, in record/sources.tsv.
+
+## Sen. Elissa Slotkin's post of Dec. 18, 2026: the Nvidia chips, by date
 
 One card (`cards/card.png`, 3000 by 3701 px; `cards/card.html` is the same card as positioned text and page slices).
 
@@ -24,3 +32,11 @@ Files
 - `build/`: the scripts and the two type families with their licences (Inter, Newsreader; SIL Open Font License).
 - `views/`: the card at 1200, 430 and 390 px wide.
 - `LIMITS.md`: what this entry does not establish. `REPRODUCE.md`: how to draw it again.
+
+## What this does not show
+
+[LIMITS.md](LIMITS.md) lists what this entry does not establish, among them: when Chang Guang Satellite Technology got the 16 A800 chips, from whom, or how; when the 150 days of training ran; whether the model, or anything it produced, reached Iran or was used on TEE-01B imagery; whether any sale of these chips was lawful.
+
+## How to check it
+
+[REPRODUCE.md](REPRODUCE.md) gives each step; the card itself is drawn by `python3 -I build/build.py`, which stops when a quotation is not found letter for letter in its saved page. `MANIFEST.sha256` lists every file of this entry with its sha256 (`sha256sum -c MANIFEST.sha256` in this folder).
