@@ -89,9 +89,9 @@ The table counts the shares of joint funds. By direct gifts alone it is Anthropi
 - Retired, self-employed and unnamed employers are left out, and so are entries that give only an occupation.
 - No PAC or ad money.
 
-## Read by hand
+## Read again by an AI model
 
-Members came out of the list where a second reading of the names put another company first: Pat Ryan (Patterson Planning), Yvette Clarke (TheGroup), Chuck Grassley (Principal), Mark Warner (Goldman Sachs) and Shelley Moore Capito (Jane Street). Ben Ray Luján is out as well. Anthropic's people gave him $76,000, and his campaign flags $5,000 of it for refund or reattribution. That leaves $71,000. Capital Group's people gave him $75,000.
+Members came out of the list where a second reading of the names, by an AI model (Claude), put another company first: Pat Ryan (Patterson Planning), Yvette Clarke (TheGroup), Chuck Grassley (Principal), Mark Warner (Goldman Sachs) and Shelley Moore Capito (Jane Street). Ben Ray Luján is out as well. Anthropic's people gave him $76,000, and his campaign flags $5,000 of it for refund or reattribution. That leaves $71,000. Capital Group's people gave him $75,000.
 
 ## Files
 
