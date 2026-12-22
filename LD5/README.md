@@ -1,6 +1,6 @@
 # September 2026: $1,418,556.44 in one month from people who list Anthropic as their employer
 
-In all of 2025 such gifts came to $455,537.12. September 2026 alone is 3.1 times that. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
+In all of 2025 such gifts came to $455,537.12. September 2026 alone is 3.1 times that. By direct gifts alone, without shares of joint funds, it is $557,256.44 in September 2026 against $346,287.12 in 2025, 1.6 times. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
 
 ## Month by month
 
@@ -62,6 +62,8 @@ October and November 2026 are not complete. See LIMITS.md.
 | 9 | Blackstone | December 2025 | $536,750 |
 | 10 | Blackstone | March 2025 | $364,210.71 |
 
+Other employers stand here by the name as filed. With 'Arnold Ventures LLC' joined, Arnold Ventures' April 2026 is $795,750 and comes second. By direct gifts alone it is $792,250, more than Anthropic's September.
+
 ## Who gave
 
 41 people. That is about $47,000 a day. SEPTEMBER_GIVERS.tsv names each of them with the spellings on the filings. Spellings were joined where the city or ZIP code and the job agree.
@@ -98,7 +100,7 @@ October and November 2026 are not complete. See LIMITS.md.
 | 24 | Andrea Salinas | D-OR | $25,500 | $25,500 | 2026 |
 | 25 | Jill Tokuda | D-HI | $25,500 | $44,500 | 2026 |
 
-Senators got $586,500. $396,000 of it, 67.5%, went to 14 senators whose seats are on the ballot in 2028 or 2030. The year is the election year in the FEC's candidate file for each of them.
+Senators got $586,500. $396,000 of it, 67.5%, went to 14 senators whose seats are on the ballot in 2028 or 2030. By direct gifts alone it is $58,500 of $118,500, 49.4%. The year is the election year in the FEC's candidate file for each of them.
 
 ## What counts
 

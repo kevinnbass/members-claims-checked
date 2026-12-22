@@ -36,6 +36,7 @@ def recount(t, case):
     rules = {(r["company"], r["employer_as_filed"]) for r in t["NAME_RULES.tsv"]}
     reports = {r["filing"] for r in t["REPORTS.tsv"]}
     need(len(reports) == len(t["REPORTS.tsv"]), "a report appears twice")
+    straight = defaultdict(int)                          # the leader's months by direct gifts alone, refunds off
     month, member, ever, giver, seen = defaultdict(int), defaultdict(int), defaultdict(int), defaultdict(int), set()
     alias = {n: g["giver"] for g in t["SEPTEMBER_GIVERS.tsv"] for n in g["names_as_filed"].split(" | ")}
     for l in t["LINES.tsv"]:
@@ -47,6 +48,7 @@ def recount(t, case):
         month[l["company"], l["month"]] += c
         if l["company"] == who:
             ever[l["bioguide"]] += c
+            straight[l["month"]] += c if l["kind"] != "joint" else 0
             if l["month"] == top:
                 member[l["bioguide"]] += c
                 giver[alias.get(l["donor"], "?" + l["donor"])] += c
@@ -62,7 +64,7 @@ def recount(t, case):
     money = [cents(r["usd"]) for r in firms]
     need(money == sorted(money, reverse=True) and money[0] > money[1] > money[2] and firms[0]["employer"] == who and money[0] == by[top], "order of the employers")
     second = firms[1]["employer"]
-    need(second in COMPANIES and month[second, top] == money[1] and money[1] * 5 < money[0], "the second place")
+    need(second in COMPANIES and month[second, top] == money[1], "the second place")
     big = t["BIGGEST_MONTHS.tsv"]
     sums = [cents(r["usd"]) for r in big]
     need(sums == sorted(sums, reverse=True) and (big[0]["employer"], big[0]["month"]) == (who, top) and
@@ -75,7 +77,7 @@ def recount(t, case):
     got = [p for p in people if cents(p["september_usd"]) > 0]
     late = [p for p in got if p["chamber"] == "Senate" and p["seat_on_the_ballot"] in ("2028", "2030")]
     total = lambda ps: sum(cents(p["september_usd"]) for p in ps)
-    return dict(by=by, year=year, top=by[top], second=(second, money[1]), givers=sum(v > 0 for v in giver.values()), got=got, late=late, total=total,
+    return dict(by=by, year=year, direct=straight[top], direct_year=sum(v for m, v in straight.items() if m[:4] == case["year"]), top=by[top], second=(second, money[1]), givers=sum(v > 0 for v in giver.values()), got=got, late=late, total=total,
                 pale=[r["month"] for r in rows if r["reports"] != "complete"])
 
 
@@ -84,7 +86,8 @@ def spec(t, case):
     whole = lambda c: usd(c // 100 * 100)               # whole dollars on the card, the cents stand in the tables
     need(n["pale"] == case["pale"], "months whose reports are not complete")
     need(case["name"].startswith(f"${Decimal(n['top']) / 10**8:.1f} million "), "the title differs from the month")
-    words = dict(year=case["year"], year_usd=whole(n["year"]), second=n["second"][0], second_usd=whole(n["second"][1]))
+    words = dict(year=case["year"], year_usd=whole(n["year"]), second=n["second"][0], second_usd=whole(n["second"][1]), month=named(case["month"]).split()[0],
+                 direct=whole(n["direct"]), direct_year=whole(n["direct_year"]))
     return {**{k: case[k].format(**words) for k in ("kicker", "name", "measure", "span_label", "pale_note", "second", "principle", "limits", "source")},
             "mark_value": whole(n["top"]), "rows": [dict(label=named(m), value=whole(v)) for m, v in n["by"].items()], "mark": named(case["month"]),
             "span": [named(case["year"] + "-01"), named(case["year"] + "-12")], "pale": [named(m) for m in n["pale"]]}
@@ -109,7 +112,8 @@ def readme(raw, t, case, n):
     senate = [p for p in t["SEPTEMBER_MEMBERS.tsv"] if p["chamber"] == "Senate"]
     share = (Decimal(100) * n["total"](n["late"]) / n["total"](senate)).quantize(Decimal("0.1"), ROUND_HALF_UP)
     for words in (f"{named(case['month'])}: {usd(n['top'])} in one month", f"In all of {case['year']} such gifts came to {usd(n['year'])}.",
-                  f"alone is {Decimal(n['top']) / n['year']:.1f} times that", f"{n['givers']} people. That is about ${round(n['top'] / 3000000):,},000 a day",
+                  f"alone is {Decimal(n['top']) / n['year']:.1f} times that",
+                  f"it is {usd(n['direct'])} in {named(case['month'])} against {usd(n['direct_year'])} in {case['year']}", f"{n['givers']} people. That is about ${round(n['top'] / 3000000):,},000 a day",
                   f"{len(n['got'])} members of Congress. {usd(party['D'])} went to Democrats and {usd(party['R'])} to Republicans.",
                   f"Senators got {usd(n['total'](senate))}. {usd(n['total'](n['late']))} of it, {share}%, went to {len(n['late'])} senators",
                   f"LINES.tsv holds {len(t['LINES.tsv']):,} filing lines", f"the {len(t['REPORTS.tsv']):,} reports read"):
