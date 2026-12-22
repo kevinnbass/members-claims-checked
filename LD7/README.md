@@ -1,0 +1,70 @@
+# 24 people gave to both parties
+
+24 people who list Anthropic as their employer gave $1,627,722.23 to Democrats in Congress and $1,632,267.70 to Republicans. The two sums are $4,545.47 apart. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
+
+| | Giver | To Democrats | Members | To Republicans | Members |
+| ---: | --- | ---: | ---: | ---: | ---: |
+| 1 | Peter Lofgren | $179,500 | 34 | $350,250 | 55 |
+| 2 | Todor Markov | $330,500 | 51 | $87,500 | 11 |
+| 3 | Daniel Ziegler | $187,500 | 33 | $198,000 | 28 |
+| 4 | Tao Lin | $122,500 | 20 | $101,287.12 | 14 |
+| 5 | Rishi Gupta | $61,500 | 9 | $122,500 | 16 |
+| 6 | Madeleine Thompson | $144,000 | 21 | $20,500 | 2 |
+| 7 | Brian Chen | $63,000 | 15 | $76,500 | 10 |
+| 8 | Jacob Ehrlich | $3,500 | 1 | $132,330.58 | 15 |
+| 9 | Ross Nordby | $119,500 | 17 | $7,000 | 2 |
+| 10 | Elizabeth Edwards-Appell | $21,000 | 3 | $88,600 | 13 |
+| 11 | Sylvia Hurlimann | $36,000 | 5 | $67,700 | 6 |
+| 12 | Jan Leike | $49,500 | 10 | $48,500 | 9 |
+| 13 | Michael Lucy | $30,500 | 4 | $41,400 | 5 |
+| 14 | Samuel Bowman | $62,000 | 12 | $8,500 | 1 |
+| 15 | Adam Jermyn | $30,000 | 6 | $36,500 | 5 |
+| 16 | Drake Thomas | $38,500 | 6 | $23,000 | 4 |
+| 17 | Jascha Sohl-Dickstein | $20,500 | 4 | $39,500 | 5 |
+| 18 | Brendan Collins | $3,500 | 1 | $55,700 | 5 |
+| 19 | Matt Bell | $49,222.23 | 10 | $8,500 | 1 |
+| 20 | Jordan Librande | $3,500 | 1 | $48,000 | 6 |
+| 21 | David Orr | $41,000 | 14 | $7,000 | 2 |
+| 22 | Monty Evans | $3,500 | 1 | $39,500 | 5 |
+| 23 | Alexander Hydrie | $12,000 | 2 | $20,500 | 4 |
+| 24 | Neerav Kingsland | $15,500 | 5 | $3,500 | 1 |
+
+76 people who list Anthropic gave to sitting members. 39 gave to Democrats and to no Republican, 13 to Republicans and to no Democrat, 24 to both. The 24 gave 59.2% of the $5,507,521.10. Their gifts reached 92 Democrats and 77 Republicans.
+
+## Other companies
+
+People at other firms give to both parties as well. The share of the money that comes from givers to both:
+
+| Company | People | Gave to both | Share of the money |
+| --- | ---: | ---: | ---: |
+| Anthropic | 76 | 24 | 59.2% |
+| Apollo | 177 | 72 | 63.9% |
+| KKR | 76 | 19 | 63.6% |
+| Jane Street | 33 | 7 | 51.4% |
+| Google (Alphabet) | 631 | 15 | 27.5% |
+| Blackstone | 191 | 17 | 15.9% |
+| Nvidia | 100 | 0 | 0.0% |
+
+For the other companies people are joined by family name and the first three letters of the first name. By the exact name the shares are 62.3% for Apollo and 62.5% for KKR.
+
+## What counts
+
+- Gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
+- Shares from joint fundraising committees as allocated, before shared costs. Refunds are taken off.
+- One gift of $3,500 to Bill Foster is left out because the campaign says that it will be refunded. Gifts that a committee only flags for a possible refund or reattribution stay in. See LIMITS.md.
+- Jared Powell, a registered lobbyist who lists Anthropic, is left out.
+- Spellings were joined where the ZIP code and the job agree, or where only a letter or the order of the names differs. NAMES.tsv lists each spelling of the 24.
+
+## Files
+
+GIVERS_24.tsv, GIVERS_ALL.tsv (all 76), LINES.tsv (the 1,615 filing lines behind them, each with its giver, party, filing, line and address), MEMBERS.tsv (what each member got from the 24), NAMES.tsv, COMPANIES.tsv. The lines of the other companies are in ../LD1.
+
+- reports: https://docquery.fec.gov/dcdev/ · each line names its own filing
+
+RECOUNT.tsv repeats the numbers on the card, made from the tables by the script below.
+
+## Check and redraw
+
+    python3 -IB redraw.py --out ../redrawn
+
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

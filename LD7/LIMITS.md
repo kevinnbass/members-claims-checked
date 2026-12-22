@@ -1,0 +1,10 @@
+# Limits · both parties
+
+- A gift to both parties does not show a motive, and nothing here says that the 24 acted together.
+- All 76 givers together gave $3,263,033.34 to Democrats and $2,239,487.76 to Republicans. The even split is that of the 24.
+- Givers to both parties are common at Apollo, KKR and Jane Street too. See the table in README.md.
+- Joint fundraising shares count as allocated. A joint fund splits a gift among its members by its own formula. Of the Republicans' $1,632,267.70, $1,161,380.58 came that way, of the Democrats' $1,627,722.23, $487,500.
+- Three of the gifts that committees flag for a possible refund or reattribution are from the 24: $5,000 to Scott Fitzgerald, $1,500 to Ben Ray Luján and $287.12 to Jay Obernolte. Without them the sums are $1,626,222.23 and $1,626,980.58.
+- Gifts to people who are not sitting members, to party committees and to super PACs are not counted.
+- The date is the one on the recipient's report.
+- October and November 2026 are not complete.

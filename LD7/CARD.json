@@ -1,0 +1,138 @@
+{
+  "group": "24 people",
+  "pair": [
+    {
+      "label": "To Democrats",
+      "value": "$1,627,722"
+    },
+    {
+      "label": "To Republicans",
+      "value": "$1,632,268"
+    }
+  ],
+  "people": [
+    {
+      "first": "$179,500",
+      "name": "Peter Lofgren",
+      "second": "$350,250"
+    },
+    {
+      "first": "$330,500",
+      "name": "Todor Markov",
+      "second": "$87,500"
+    },
+    {
+      "first": "$187,500",
+      "name": "Daniel Ziegler",
+      "second": "$198,000"
+    },
+    {
+      "first": "$122,500",
+      "name": "Tao Lin",
+      "second": "$101,287"
+    },
+    {
+      "first": "$61,500",
+      "name": "Rishi Gupta",
+      "second": "$122,500"
+    },
+    {
+      "first": "$144,000",
+      "name": "Madeleine Thompson",
+      "second": "$20,500"
+    },
+    {
+      "first": "$63,000",
+      "name": "Brian Chen",
+      "second": "$76,500"
+    },
+    {
+      "first": "$3,500",
+      "name": "Jacob Ehrlich",
+      "second": "$132,331"
+    },
+    {
+      "first": "$119,500",
+      "name": "Ross Nordby",
+      "second": "$7,000"
+    },
+    {
+      "first": "$21,000",
+      "name": "Elizabeth Edwards-Appell",
+      "second": "$88,600"
+    },
+    {
+      "first": "$36,000",
+      "name": "Sylvia Hurlimann",
+      "second": "$67,700"
+    },
+    {
+      "first": "$49,500",
+      "name": "Jan Leike",
+      "second": "$48,500"
+    },
+    {
+      "first": "$30,500",
+      "name": "Michael Lucy",
+      "second": "$41,400"
+    },
+    {
+      "first": "$62,000",
+      "name": "Samuel Bowman",
+      "second": "$8,500"
+    },
+    {
+      "first": "$30,000",
+      "name": "Adam Jermyn",
+      "second": "$36,500"
+    },
+    {
+      "first": "$38,500",
+      "name": "Drake Thomas",
+      "second": "$23,000"
+    },
+    {
+      "first": "$20,500",
+      "name": "Jascha Sohl-Dickstein",
+      "second": "$39,500"
+    },
+    {
+      "first": "$3,500",
+      "name": "Brendan Collins",
+      "second": "$55,700"
+    },
+    {
+      "first": "$49,222",
+      "name": "Matt Bell",
+      "second": "$8,500"
+    },
+    {
+      "first": "$3,500",
+      "name": "Jordan Librande",
+      "second": "$48,000"
+    },
+    {
+      "first": "$41,000",
+      "name": "David Orr",
+      "second": "$7,000"
+    },
+    {
+      "first": "$3,500",
+      "name": "Monty Evans",
+      "second": "$39,500"
+    },
+    {
+      "first": "$12,000",
+      "name": "Alexander Hydrie",
+      "second": "$20,500"
+    },
+    {
+      "first": "$15,500",
+      "name": "Neerav Kingsland",
+      "second": "$3,500"
+    }
+  ],
+  "principle": "Gifts from people, not companies.",
+  "sentence": "gave this to members of Congress since Jan. 1, 2025.\nAll 24 list Anthropic as their employer.",
+  "source": "FEC reports received through Dec. 9, 2026."
+}
