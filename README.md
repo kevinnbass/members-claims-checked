@@ -23,6 +23,7 @@ How many sitting members of Congress have $40,000 or more from people who list t
 
 - [45 members of Congress have $40,000 or more from people who list Anthropic as their employer](LD1/) · No other company has more than 18
 - [Anthropic 45, Nvidia 0](SM1/) · For Nvidia it is no member
+- [The Senate Democrats' campaign committee: Anthropic $269,500, Nvidia $15,156](dscc_gifts_anthropic_against_nvidia/) · Gifts to the DSCC since Jan. 1, 2025, from people who list each company as their employer. The same people's gifts to the Republicans' Senate committee are on the page.
 - [62 people gave all of the money behind the 45 members with $40,000 or more](LD2/) · $3,080,244.90
 - [For 56 members of Congress, no other company's people gave more than Anthropic's](LD3/) · Jane Street is second, with 19
 - [57 senators from outside California, and not one gift from the senator's own state](LD4/) · $2,182,850

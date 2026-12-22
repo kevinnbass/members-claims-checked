@@ -1,0 +1,63 @@
+company	cut	name	city	state	date	amount	employer_as_filed	occupation_as_filed	filing	line_of_the_file	line_type	joint_fund	memo_text
+Anthropic	direct	Bills, Steven	San Francisco	CA	2026-01-17	44300.00	Anthropic	AI researcher	1949312	94	SA11AI		
+Anthropic	direct	Johnston, Scott	San Francisco	CA	2026-04-01	5000.00	Anthropic	Member Of Technical Staff	1977534	22368	SA11AI		* Earmarked Contribution: See Below
+Anthropic	direct	Lin, Tao	Berkeley	CA	2026-02-08	17000.00	Anthropic	Engineer	1955523	831	SA11AI		
+Anthropic	direct	Lin, Tao	Berkeley	CA	2026-02-12	10000.00	Anthropic	Engineer	1955523	832	SA11AI		
+Anthropic	direct	Lin, Tao	Berkeley	CA	2026-02-18	17300.00	Anthropic	Engineer	1955523	833	SA11AI		
+Anthropic	direct	Markov, Todor	San Francisco	CA	2025-02-04	1000.00	Anthropic	Member of Technical Staff	1881864	500	SA11AI		
+Anthropic	direct	Markov, Todor	San Francisco	CA	2026-03-05	24300.00	Anthropic	Member of Technical Staff	1969971	1281	SA11AI		
+Anthropic	direct	Markov, Todor	San Francisco	CA	2026-03-09	20000.00	Anthropic	Member of Technical Staff	1969971	1282	SA11AI		
+Anthropic	direct	Maxwell, Timothy	Santa Clara	CA	2026-07-09	22150.00	Anthropic	Software Engineer	2008622	2515	SA11AI		
+Anthropic	direct	Maxwell, Timothy	Santa Clara	CA	2026-07-10	22150.00	Anthropic	Software Engineer	2008622	2516	SA11AI		
+Anthropic	direct	Opritza, Jaclyn	San Francisco	CA	2026-10-19	2000.00	Anthropic	HR	2057577	125260	SA11AI		* Earmarked Contribution: See Below
+Anthropic	direct	Saunders, William	San Francisco	CA	2026-08-08	40000.00	Anthropic	Researcher	2028658	108166	SA11AI		* Earmarked Contribution: See Below In-Kind: Technology Services
+Anthropic	direct	Ziegler, Daniel	Berkeley	CA	2026-01-16	44300.00	Anthropic	Technical Staff	1949312	990	SA11AI		
+Anthropic	share of a joint fund	Bills, Steven	San Francisco	CA	2026-05-18	500.00	Anthropic	AI Researcher	1985956	60203	SA17	Ossoff Victory Fund	* Ossoff Victory Fund
+Anthropic	share of a joint fund	Callahan, Andrew	Oakland	CA	2026-07-20	13000.00	Anthropic PBC	Technical Staff	2033001	149358	SA12	Schiff Victory Fund	* Schiff Victory Fund
+Anthropic	share of a joint fund	Gupta, Rishi	Newport Beach	CA	2026-08-17	1000.00	Anthropic	Software Engineer	2033001	149360	SA12	Schiff Victory Fund	* Schiff Victory Fund
+Anthropic	share of a joint fund	Jandali, Zubair	Oakland	CA	2026-09-09	44300.00	Anthropic	GTM	2033001	148899	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Anthropic	share of a joint fund	Leike, Jan	San Francisco	CA	2026-05-18	500.00	Anthropic	Technical Staff	1985956	60152	SA12	Ossoff Victory Fund	* Ossoff Victory Fund
+Anthropic	share of a joint fund	Markov, Todor	San Francisco	CA	2026-10-15	2000.00	Anthropic PBC	Member Of Technical Staff	2057577	184556	SA17	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Anthropic	share of a joint fund	Mohiuddin, Syed	Arlington	VA	2026-09-20	10100.00	Anthropic	Health AI	2033001	148948	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Anthropic	share of a joint fund	Mohiuddin, Syed	Arlington	VA	2026-10-20	17000.00	Anthropic	Health AI	2057577	183891	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Anthropic	share of a joint fund	Saunders, William	San Francisco	CA	2026-05-18	500.00	Anthropic	Researcher	1985956	60158	SA12	Ossoff Victory Fund	* Ossoff Victory Fund
+Anthropic	share of a joint fund	Saunders, William	San Francisco	CA	2026-09-28	1800.00	Anthropic	AI Researcher	2038862	81364	SA12	Ossoff Victory Fund	* Ossoff Victory Fund
+Anthropic	share of a joint fund	Saunders, William	San Francisco	CA	2026-09-28	11700.00	Anthropic	AI Researcher	2038862	81417	SA17	Ossoff Victory Fund	* Ossoff Victory Fund
+Anthropic	share of a joint fund	Saunders, William	San Francisco	CA	2026-09-30	2000.00	Anthropic	AI Researcher	2038862	81330	SA12	Maine Victory Fund 2026	* Maine Victory Fund 2026
+Anthropic	share of a joint fund	Templeton, Adly	Seattle	WA	2026-05-18	500.00	Anthropic	Software Engineer	1985956	60161	SA12	Ossoff Victory Fund	* Ossoff Victory Fund
+Anthropic	share of a joint fund	Ziegler, Daniel	Berkeley	CA	2026-09-28	13000.00	Anthropic	Technical Staff	2038862	81418	SA17	Ossoff Victory Fund	* Ossoff Victory Fund
+Nvidia	direct	Campbell, Ralph	San Jose	CA	2026-08-12	1000.00	Nvidia	Programmer	2028658	735	SA11AI		
+Nvidia	direct	Chen, James	Los Altos Hills	CA	2026-05-13	450.00	Nvidia	Engineer	1985956	11369	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Eaton, Joe	Great Falls	VA	2026-09-09	50.00	Nvidia	Engineer	2033001	40311	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2025-07-26	30.00	Nvidia	Web Developer	1912426	26268	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2025-08-26	30.00	Nvidia	Web Developer	1916031	28805	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2025-09-26	30.00	Nvidia	Web Developer	1922909	34362	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2025-10-26	30.00	Nvidia	Web Developer	1926261	36232	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2025-11-26	30.00	Nvidia	Web Developer	1929669	36429	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2025-12-26	30.00	Nvidia	Web Developer	1941773	36289	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2026-07-26	30.00	Nvidia	Web Developer	2008622	33591	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2026-08-26	30.00	Nvidia	Web Developer	2028658	41226	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2026-09-26	30.00	Nvidia	Web Developer	2033001	56079	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Guza, Jacob	Wellesley	MA	2026-10-26	30.00	Nvidia	Web Developer	2057577	67922	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Mcintyre, Bruce	Los Gatos	CA	2025-02-19	3375.00	Nvidia Corp	Software Architect	1881864	520	SA11AI		
+Nvidia	direct	Mcintyre, Bruce	Los Gatos	CA	2025-06-16	1000.00	Nvidia Corp	Software Architech	1904721	1215	SA11AI		
+Nvidia	direct	Mcintyre, Bruce	Los Gatos	CA	2025-09-09	1000.00	Nvidia Corp	Software Architech	1922909	1953	SA11AI		
+Nvidia	direct	Mcintyre, Bruce	Los Gatos	CA	2025-12-15	1500.00	Nvidia Corp	Software Architect	1941773	1922	SA11AI		
+Nvidia	direct	Mcintyre, Bruce	Los Gatos	CA	2026-03-17	2500.00	Nvidia Corp	Software Architect	1969971	1357	SA11AI		
+Nvidia	direct	Mcintyre, Bruce	Los Gatos	CA	2026-07-15	2531.00	Nvidia Corp	Software Architect	2008622	2577	SA11AI		
+Nvidia	direct	Mcintyre, Bruce	Los Gatos	CA	2026-09-21	250.00	Nvidia Corp	Software Architect	2033001	3965	SA11AI		
+Nvidia	direct	Song, Lina	Raleigh	NC	2026-08-24	250.00	NVIDIA	Engineer	2028658	92012	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Tell, Stephen	Chapel Hill	NC	2026-07-06	300.00	Nvidia	Engineer	2008622	80461	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Tell, Stephen	Chapel Hill	NC	2026-10-08	250.00	nvidia	engineer	2038862	72509	SA11AI		* Earmarked Contribution: See Below
+Nvidia	direct	Twardowski, Kirk	Mountain View	CA	2025-05-25	250.00	NVIDIA	Engineer	1896733	1389	SA11AI		
+Nvidia	direct	Twardowski, Kirk	Mountain View	CA	2025-10-25	100.00	NVIDIA	Engineer	1926261	3166	SA11AI		
+Nvidia	direct	Twardowski, Kirk	Mountain View	CA	2026-10-07	25.00	NVIDIA	Engineer	2038862	3398	SA11AI		
+Nvidia	direct	Twardowski, Kirk	Mountain View	CA	2026-11-07	25.00	NVIDIA	Engineer	2057577	4779	SA11AI		
+Nvidia	share of a joint fund	Elahi, Imtinan	Plano	TX	2026-10-29	9900.00	NVIDIA	Engineering	2057577	183911	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Nvidia	share of a joint fund	Jahshan, Jibran	Los Altos Hills	CA	2026-09-28	11500.00	NVIDIA	Vice President Of Engineering	2033001	148971	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Nvidia	share of a joint fund	Musba, Ibrahim	Milpitas	CA	2026-10-06	9580.00	Nvidia	Engineer	2038862	81189	SA12	Abdul for Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Nvidia	share of a joint fund	Musba, Ibrahim	Milpitas	CA	2026-10-13	20000.00	Nvidia	Engineer	2057577	183873	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Nvidia	share of a joint fund	Musba, Ibrahim	Milpitas	CA	2026-10-25	10000.00	Nvidia	Engineer	2057577	183892	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Nvidia	share of a joint fund	Syed, Maqdoom	Newark	CA	2026-09-27	10400.00	Nvidia	PM	2033001	148985	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Nvidia	share of a joint fund	Syed, Maqdoom	Newark	CA	2026-09-27	25000.00	Nvidia	PM	2033001	148986	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund
+Nvidia	share of a joint fund	Syed, Maqdoom	Newark	CA	2026-09-27	7000.00	Nvidia	PM	2033001	148987	SA12	Abdul For Michigan Victory Fund	* Abdul for Michigan Victory Fund

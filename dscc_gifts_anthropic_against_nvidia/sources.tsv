@@ -1,0 +1,5 @@
+source_id	what	address
+S1	DSCC, committee C00042366, all reports of 2025 and 2026	https://www.fec.gov/data/committee/C00042366/?tab=filings
+S2	NRSC, committee C00027466, all reports of 2025 and 2026	https://www.fec.gov/data/committee/C00027466/?tab=filings
+S3	Each of the 46 reports as filed, newest version of each	tables/reports.tsv
+S4	AnthroPAC's gifts of $15,000: DSCC report 2028658, line 108176, August 13, 2026, and NRSC report 2014360, line 51130, August 26, 2026	https://docquery.fec.gov/dcdev/posted/2028658.fec and https://docquery.fec.gov/dcdev/posted/2014360.fec

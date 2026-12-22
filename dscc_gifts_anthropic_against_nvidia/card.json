@@ -1,0 +1,201 @@
+{
+ "blocks": [
+  {
+   "after": 64,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    236,
+    200
+   ],
+   "text": "Who paid to elect Senate Democrats?",
+   "weight": "bold"
+  },
+  {
+   "after": 100,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 3,
+   "sizes": [
+    104,
+    96
+   ],
+   "text": "Gifts to the DSCC, the Senate Democrats' campaign committee, since Jan. 1, 2025, from people who list each company as their employer.",
+   "weight": "regular"
+  },
+  {
+   "after": 76,
+   "bar": 230,
+   "kind": "duel",
+   "sides": [
+    {
+     "color": "emphasis",
+     "label": "Anthropic",
+     "tone": "accent",
+     "usd": 269500,
+     "value": "$269,500"
+    },
+    {
+     "color": "ink",
+     "label": "Nvidia",
+     "tone": "ink",
+     "usd": 15156,
+     "value": "$15,156"
+    }
+   ],
+   "size": 420
+  },
+  {
+   "after": 50,
+   "kind": "rule"
+  },
+  {
+   "after": 30,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    100,
+    90
+   ],
+   "text": "Gifts from people, not from the companies.",
+   "weight": "bold"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    84,
+    76
+   ],
+   "text": "Direct gifts. With shares of joint fundraisers it is $387,400 against $118,536.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2028,
+    347
+   ],
+   "text": "Who paid to elect"
+  },
+  {
+   "box": [
+    130,
+    426,
+    2287,
+    604
+   ],
+   "text": "Senate Democrats?"
+  },
+  {
+   "box": [
+    130,
+    728,
+    2485,
+    828
+   ],
+   "text": "Gifts to the DSCC, the Senate Democrats' campaign"
+  },
+  {
+   "box": [
+    130,
+    862,
+    2053,
+    960
+   ],
+   "text": "committee, since Jan. 1, 2025, from people"
+  },
+  {
+   "box": [
+    130,
+    996,
+    1983,
+    1093
+   ],
+   "text": "who list each company as their employer."
+  },
+  {
+   "box": [
+    290,
+    1253,
+    1241,
+    1366
+   ],
+   "text": "ANTHROPIC"
+  },
+  {
+   "box": [
+    132,
+    1456,
+    1398,
+    1717
+   ],
+   "text": "$269,500"
+  },
+  {
+   "box": [
+    1958,
+    1253,
+    2512,
+    1362
+   ],
+   "text": "NVIDIA"
+  },
+  {
+   "box": [
+    1688,
+    1456,
+    2783,
+    1717
+   ],
+   "text": "$15,156"
+  },
+  {
+   "box": [
+    130,
+    1902,
+    608,
+    2000
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    130,
+    2180,
+    435,
+    2259
+   ],
+   "text": "Nvidia"
+  },
+  {
+   "box": [
+    130,
+    2601,
+    2093,
+    2696
+   ],
+   "text": "Gifts from people, not from the companies."
+  },
+  {
+   "box": [
+    130,
+    2786,
+    2851,
+    2874
+   ],
+   "text": "Direct gifts. With shares of joint fundraisers it is $387,400 against $118,536."
+  }
+ ]
+}
