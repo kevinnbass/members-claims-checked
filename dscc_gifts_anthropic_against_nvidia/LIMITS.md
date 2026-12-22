@@ -9,3 +9,4 @@
 - Shares of joint fundraisers count as the report allocates them. Some of them went to the committees' separate accounts for legal costs, buildings and conventions (line type SA17).
 - No refund to any of these people stands in the 46 reports. Reports after November 23, 2026 are not out yet.
 - Gifts to other groups that spend on Senate races, such as Senate Majority PAC, are not counted.
+- Other party committees are not counted here. In the same period people who list Nvidia as their employer gave the Republican National Committee $887,901 directly, $886,000 of it from two people on June 24, 2026 (report 2000590). Nobody who lists Anthropic stands in the 23 reports of that committee.
