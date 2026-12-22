@@ -1,138 +1,181 @@
 {
+  "direct": "Direct gifts alone: $1,140,222 to Democrats, $470,887 to Republicans.",
   "group": "24 people",
-  "pair": [
-    {
-      "label": "To Democrats",
-      "value": "$1,627,722"
-    },
-    {
-      "label": "To Republicans",
-      "value": "$1,632,268"
-    }
-  ],
+  "key_first": "To Democrats",
+  "key_light": "Joint fund shares",
+  "key_second": "To Republicans",
   "people": [
     {
       "first": "$179,500",
+      "first_direct": "$140,000",
       "name": "Peter Lofgren",
-      "second": "$350,250"
+      "second": "$350,250",
+      "second_direct": "$126,500"
     },
     {
       "first": "$330,500",
+      "first_direct": "$254,500",
       "name": "Todor Markov",
-      "second": "$87,500"
+      "second": "$87,500",
+      "second_direct": "$43,000"
     },
     {
       "first": "$187,500",
+      "first_direct": "$143,500",
       "name": "Daniel Ziegler",
-      "second": "$198,000"
+      "second": "$198,000",
+      "second_direct": "$87,500"
     },
     {
       "first": "$122,500",
+      "first_direct": "$114,500",
       "name": "Tao Lin",
-      "second": "$101,287"
+      "second": "$101,287",
+      "second_direct": "$57,787"
     },
     {
       "first": "$61,500",
+      "first_direct": "$33,500",
       "name": "Rishi Gupta",
-      "second": "$122,500"
+      "second": "$122,500",
+      "second_direct": "$10,500"
     },
     {
       "first": "$144,000",
+      "first_direct": "$83,500",
       "name": "Madeleine Thompson",
-      "second": "$20,500"
+      "second": "$20,500",
+      "second_direct": "$0"
     },
     {
       "first": "$63,000",
+      "first_direct": "$50,000",
       "name": "Brian Chen",
-      "second": "$76,500"
+      "second": "$76,500",
+      "second_direct": "$7,000"
     },
     {
       "first": "$3,500",
+      "first_direct": "$3,500",
       "name": "Jacob Ehrlich",
-      "second": "$132,331"
+      "second": "$132,331",
+      "second_direct": "$0"
     },
     {
       "first": "$119,500",
+      "first_direct": "$20,500",
       "name": "Ross Nordby",
-      "second": "$7,000"
+      "second": "$7,000",
+      "second_direct": "$7,000"
     },
     {
       "first": "$21,000",
+      "first_direct": "$21,000",
       "name": "Elizabeth Edwards-Appell",
-      "second": "$88,600"
+      "second": "$88,600",
+      "second_direct": "$27,100"
     },
     {
       "first": "$36,000",
+      "first_direct": "$15,500",
       "name": "Sylvia Hurlimann",
-      "second": "$67,700"
+      "second": "$67,700",
+      "second_direct": "$0"
     },
     {
       "first": "$49,500",
+      "first_direct": "$26,000",
       "name": "Jan Leike",
-      "second": "$48,500"
+      "second": "$48,500",
+      "second_direct": "$48,500"
     },
     {
       "first": "$30,500",
+      "first_direct": "$15,000",
       "name": "Michael Lucy",
-      "second": "$41,400"
+      "second": "$41,400",
+      "second_direct": "$0"
     },
     {
       "first": "$62,000",
+      "first_direct": "$50,000",
       "name": "Samuel Bowman",
-      "second": "$8,500"
+      "second": "$8,500",
+      "second_direct": "$0"
     },
     {
       "first": "$30,000",
+      "first_direct": "$19,500",
       "name": "Adam Jermyn",
-      "second": "$36,500"
+      "second": "$36,500",
+      "second_direct": "$2,500"
     },
     {
       "first": "$38,500",
+      "first_direct": "$31,500",
       "name": "Drake Thomas",
-      "second": "$23,000"
+      "second": "$23,000",
+      "second_direct": "$12,000"
     },
     {
       "first": "$20,500",
+      "first_direct": "$20,500",
       "name": "Jascha Sohl-Dickstein",
-      "second": "$39,500"
+      "second": "$39,500",
+      "second_direct": "$3,500"
     },
     {
       "first": "$3,500",
+      "first_direct": "$3,500",
       "name": "Brendan Collins",
-      "second": "$55,700"
+      "second": "$55,700",
+      "second_direct": "$0"
     },
     {
       "first": "$49,222",
+      "first_direct": "$25,222",
       "name": "Matt Bell",
-      "second": "$8,500"
+      "second": "$8,500",
+      "second_direct": "$0"
     },
     {
       "first": "$3,500",
+      "first_direct": "$3,500",
       "name": "Jordan Librande",
-      "second": "$48,000"
+      "second": "$48,000",
+      "second_direct": "$3,500"
     },
     {
       "first": "$41,000",
+      "first_direct": "$38,500",
       "name": "David Orr",
-      "second": "$7,000"
+      "second": "$7,000",
+      "second_direct": "$7,000"
     },
     {
       "first": "$3,500",
+      "first_direct": "$3,500",
       "name": "Monty Evans",
-      "second": "$39,500"
+      "second": "$39,500",
+      "second_direct": "$3,500"
     },
     {
       "first": "$12,000",
+      "first_direct": "$12,000",
       "name": "Alexander Hydrie",
-      "second": "$20,500"
+      "second": "$20,500",
+      "second_direct": "$20,500"
     },
     {
       "first": "$15,500",
+      "first_direct": "$11,500",
       "name": "Neerav Kingsland",
-      "second": "$3,500"
+      "second": "$3,500",
+      "second_direct": "$3,500"
     }
   ],
-  "principle": "Gifts from people, not companies.",
-  "sentence": "gave this to members of Congress since Jan. 1, 2025.\nAll 24 list Anthropic as their employer.",
-  "source": "FEC reports received through Dec. 9, 2026."
+  "principle": "Includes shares of joint fundraising committees, before shared costs.",
+  "sentence": "to members of Congress since Jan. 1, 2025.\nEvery one of them gave to both parties.\nAll 24 list Anthropic as their employer.",
+  "source": "Gifts from people, not companies.\nFEC reports received through Dec. 9, 2026.",
+  "total": "$3,259,990"
 }

@@ -1,7 +1,12 @@
 {
+  "direct": "Direct gifts alone: {d} to Democrats, {r} to Republicans.",
   "employer": "Anthropic",
+  "key_first": "To Democrats",
+  "key_light": "Joint fund shares",
+  "key_second": "To Republicans",
   "people": 24,
-  "principle": "Gifts from people, not companies.",
-  "sentence": "gave this to members of Congress since Jan. 1, 2025.\nAll {n} list Anthropic as their employer.",
-  "source": "FEC reports received through Dec. 9, 2026."
+  "principle": "Includes shares of joint fundraising committees, before shared costs.",
+  "retired": "`pairs_art.py` drew the first version of this card and is no longer used.",
+  "sentence": "to members of Congress since Jan. 1, 2025.\nEvery one of them gave to both parties.\nAll {n} list Anthropic as their employer.",
+  "source": "Gifts from people, not companies.\nFEC reports received through Dec. 9, 2026."
 }

@@ -1,298 +1,325 @@
 [
   {
     "box": [
-      998,
       130,
-      2002,
+      130,
+      1134,
       262
     ],
     "text": "24 PEOPLE"
   },
   {
     "box": [
-      294,
-      346,
-      1270,
-      430
+      130,
+      334,
+      2543,
+      748
     ],
-    "text": "TO DEMOCRATS"
-  },
-  {
-    "box": [
-      133,
-      475,
-      1431,
-      700
-    ],
-    "text": "$1,627,722"
-  },
-  {
-    "box": [
-      1691,
-      346,
-      2743,
-      431
-    ],
-    "text": "TO REPUBLICANS"
-  },
-  {
-    "box": [
-      1568,
-      475,
-      2866,
-      700
-    ],
-    "text": "$1,632,268"
+    "text": "$3,259,990"
   },
   {
     "box": [
       130,
-      762,
-      2708,
-      865
+      820,
+      2322,
+      927
     ],
-    "text": "gave this to members of Congress since Jan. 1, 2025."
+    "text": "to members of Congress since Jan. 1, 2025."
   },
   {
     "box": [
       130,
-      900,
-      1970,
-      1002
+      964,
+      2110,
+      1070
+    ],
+    "text": "Every one of them gave to both parties."
+  },
+  {
+    "box": [
+      130,
+      1106,
+      2038,
+      1212
     ],
     "text": "All 24 list Anthropic as their employer."
   },
   {
     "box": [
+      218,
+      1317,
+      724,
+      1379
+    ],
+    "text": "To Democrats"
+  },
+  {
+    "box": [
+      902,
+      1317,
+      1456,
+      1395
+    ],
+    "text": "To Republicans"
+  },
+  {
+    "box": [
+      1706,
+      1317,
+      2334,
+      1379
+    ],
+    "text": "Joint fund shares"
+  },
+  {
+    "box": [
       130,
-      1102,
-      548,
-      1166
+      1436,
+      573,
+      1503
     ],
     "text": "Peter Lofgren"
   },
   {
     "box": [
       1070,
-      1102,
-      1492,
-      1153
+      1436,
+      1516,
+      1489
     ],
     "text": "Todor Markov"
   },
   {
     "box": [
       2010,
-      1102,
-      2431,
-      1166
+      1436,
+      2456,
+      1503
     ],
     "text": "Daniel Ziegler"
   },
   {
     "box": [
       130,
-      1293,
-      348,
-      1344
+      1627,
+      361,
+      1680
     ],
     "text": "Tao Lin"
   },
   {
     "box": [
       1070,
-      1293,
-      1424,
-      1357
+      1626,
+      1445,
+      1694
     ],
     "text": "Rishi Gupta"
   },
   {
     "box": [
       2010,
-      1293,
-      2677,
-      1357
+      1627,
+      2716,
+      1694
     ],
     "text": "Madeleine Thompson"
   },
   {
     "box": [
       130,
-      1484,
-      470,
-      1535
+      1817,
+      490,
+      1871
     ],
     "text": "Brian Chen"
   },
   {
     "box": [
       1070,
-      1484,
-      1487,
-      1535
+      1818,
+      1511,
+      1871
     ],
     "text": "Jacob Ehrlich"
   },
   {
     "box": [
       2010,
-      1484,
-      2402,
-      1548
+      1818,
+      2425,
+      1885
     ],
     "text": "Ross Nordby"
   },
   {
     "box": [
       130,
-      1675,
-      922,
-      1739
+      2009,
+      969,
+      2076
     ],
     "text": "Elizabeth Edwards-Appell"
   },
   {
     "box": [
       1070,
-      1675,
-      1589,
-      1739
+      2008,
+      1619,
+      2076
     ],
     "text": "Sylvia Hurlimann"
   },
   {
     "box": [
       2010,
-      1675,
-      2302,
-      1726
+      2009,
+      2319,
+      2062
     ],
     "text": "Jan Leike"
   },
   {
     "box": [
       130,
-      1866,
-      536,
-      1930
+      2200,
+      560,
+      2267
     ],
     "text": "Michael Lucy"
   },
   {
     "box": [
       1070,
-      1866,
-      1588,
-      1917
+      2199,
+      1618,
+      2253
     ],
     "text": "Samuel Bowman"
   },
   {
     "box": [
       2010,
-      1866,
-      2440,
-      1930
+      2200,
+      2465,
+      2267
     ],
     "text": "Adam Jermyn"
   },
   {
     "box": [
       130,
-      2057,
-      576,
-      2108
+      2391,
+      602,
+      2444
     ],
     "text": "Drake Thomas"
   },
   {
     "box": [
       1070,
-      2057,
-      1761,
-      2108
+      2390,
+      1802,
+      2444
     ],
     "text": "Jascha Sohl-Dickstein"
   },
   {
     "box": [
       2010,
-      2057,
-      2494,
-      2108
+      2390,
+      2522,
+      2444
     ],
     "text": "Brendan Collins"
   },
   {
     "box": [
       130,
-      2248,
-      400,
-      2299
+      2582,
+      416,
+      2635
     ],
     "text": "Matt Bell"
   },
   {
     "box": [
       1070,
-      2248,
-      1571,
-      2299
+      2582,
+      1601,
+      2635
     ],
     "text": "Jordan Librande"
   },
   {
     "box": [
       2010,
-      2248,
-      2300,
-      2299
+      2581,
+      2317,
+      2635
     ],
     "text": "David Orr"
   },
   {
     "box": [
       130,
-      2439,
-      532,
-      2503
+      2773,
+      555,
+      2840
     ],
     "text": "Monty Evans"
   },
   {
     "box": [
       1070,
-      2439,
-      1599,
-      2503
+      2773,
+      1630,
+      2840
     ],
     "text": "Alexander Hydrie"
   },
   {
     "box": [
       2010,
-      2439,
-      2551,
-      2503
+      2773,
+      2583,
+      2840
     ],
     "text": "Neerav Kingsland"
   },
   {
     "box": [
       130,
-      2681,
-      1430,
-      2760
+      3010,
+      2790,
+      3090
+    ],
+    "text": "Includes shares of joint fundraising committees, before shared costs."
+  },
+  {
+    "box": [
+      130,
+      3122,
+      2642,
+      3210
+    ],
+    "text": "Direct gifts alone: $1,140,222 to Democrats, $470,887 to Republicans."
+  },
+  {
+    "box": [
+      130,
+      3242,
+      1353,
+      3321
     ],
     "text": "Gifts from people, not companies."
   },
   {
     "box": [
       130,
-      2790,
+      3350,
       1708,
-      2870
+      3430
     ],
     "text": "FEC reports received through Dec. 9, 2026."
   }

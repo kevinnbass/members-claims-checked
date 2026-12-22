@@ -10,6 +10,7 @@ sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 FILES = {
     'ARTWORK.json',
+    'BOTH_CUTS.tsv',
     'CAPTION_FACTS.txt',
     'CARD.json',
     'CARD.png',
@@ -31,6 +32,7 @@ FILES = {
     'fonts/newsreader.woff2',
     'pairs_art.py',
     'pairs_entry.py',
+    'people_art.py',
     'rank_art.py',
     'redraw.py',
 }

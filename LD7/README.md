@@ -1,6 +1,13 @@
 # 24 people gave to both parties
 
-24 people who list Anthropic as their employer gave $1,627,722.23 to Democrats in Congress and $1,632,267.70 to Republicans. The two sums are $4,545.47 apart. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
+24 people who list Anthropic as their employer gave $3,259,989.93 to members of Congress, and every one of them gave to both parties. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
+
+| The same 24 people | To Democrats | To Republicans | Gave to both |
+| --- | ---: | ---: | ---: |
+| With shares of joint funds | $1,627,722.23 | $1,632,267.70 | 24 |
+| Direct gifts alone | $1,140,222.23 | $470,887.12 | 17 |
+
+The two sums are even only with the shares of joint fundraising committees. BOTH_CUTS.tsv has both cuts for each of the 24. The table below counts the joint shares.
 
 | | Giver | To Democrats | Members | To Republicans | Members |
 | ---: | --- | ---: | ---: | ---: | ---: |
@@ -29,7 +36,7 @@
 | 23 | Alexander Hydrie | $12,000 | 2 | $20,500 | 4 |
 | 24 | Neerav Kingsland | $15,500 | 5 | $3,500 | 1 |
 
-76 people who list Anthropic gave to sitting members. 39 gave to Democrats and to no Republican, 13 to Republicans and to no Democrat, 24 to both. The 24 gave 59.2% of the $5,507,521.10. Their gifts reached 92 Democrats and 77 Republicans.
+76 people who list Anthropic gave to sitting members. 39 gave to Democrats and to no Republican, 13 to Republicans and to no Democrat, 24 to both. The 24 gave 59.2% of the $5,507,521.10, and 51.9% of the $3,106,140.52 in direct gifts. Their gifts reached 92 Democrats and 77 Republicans.
 
 ## Other companies
 
@@ -45,7 +52,7 @@ People at other firms give to both parties as well. The share of the money that 
 | Blackstone | 191 | 17 | 15.9% |
 | Nvidia | 100 | 0 | 0.0% |
 
-For the other companies people are joined by family name and the first three letters of the first name. By the exact name the shares are 62.3% for Apollo and 62.5% for KKR.
+For the other companies people are joined by family name and the first three letters of the first name. By the exact name the shares are 62.3% for Apollo and 62.5% for KKR. By direct gifts alone the shares are 45.6% at Anthropic, 64.0% at Apollo, 56.7% at Jane Street, 47.3% at KKR, 26.8% at Google and 7.1% at Blackstone.
 
 ## What counts
 
@@ -57,9 +64,11 @@ For the other companies people are joined by family name and the first three let
 
 ## Files
 
-GIVERS_24.tsv, GIVERS_ALL.tsv (all 76), LINES.tsv (the 1,615 filing lines behind them, each with its giver, party, filing, line and address), MEMBERS.tsv (what each member got from the 24), NAMES.tsv, COMPANIES.tsv. The lines of the other companies are in ../LD1.
+GIVERS_24.tsv, BOTH_CUTS.tsv, GIVERS_ALL.tsv (all 76), LINES.tsv (the 1,615 filing lines behind them, each with its giver, party, filing, line and address), MEMBERS.tsv (what each member got from the 24), NAMES.tsv, COMPANIES.tsv. The lines of the other companies are in ../LD1.
 
 - reports: https://docquery.fec.gov/dcdev/ · each line names its own filing
+
+`pairs_art.py` drew the first version of this card and is no longer used.
 
 RECOUNT.tsv repeats the numbers on the card, made from the tables by the script below.
 

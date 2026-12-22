@@ -1,5 +1,6 @@
 # Limits · both parties
 
+- The even split comes from joint fundraising shares: $1,627,722.23 to Democrats and $1,632,267.70 to Republicans with them, $1,140,222.23 and $470,887.12 by direct gifts alone. 17 of the 24 gave to both parties by direct gifts, the other seven gave to Republicans only through a joint fund.
 - A gift to both parties does not show a motive, and nothing here says that the 24 acted together.
 - All 76 givers together gave $3,263,033.34 to Democrats and $2,239,487.76 to Republicans. The even split is that of the 24.
 - Givers to both parties are common at Apollo, KKR and Jane Street too. See the table in README.md.
