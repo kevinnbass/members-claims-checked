@@ -161,3 +161,9 @@ How many sitting members of Congress have $40,000 or more from people who list t
 Groups named by members of Congress as backing their bills, with the people and the money behind them, each at its page.
 
 - [The six groups quoted in the SAFE AI Act release, and who stands behind them.](LD9/) · each tie with its page, two groups with none found
+
+## Gifts compared
+
+Two gifts side by side, whom each was committed to, each from its own public list.
+
+- [9 million children, and about 1,100 names.](LD10/) · the SpaceX shares in children's accounts beside the Gates Foundation's committed K-12 grants, every grant line
