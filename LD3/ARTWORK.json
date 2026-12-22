@@ -47,137 +47,155 @@
   {
     "box": [
       130,
-      1277,
-      645,
-      1382
+      1266,
+      567,
+      1355
     ],
     "text": "Anthropic"
   },
   {
     "box": [
-      2631,
-      1249,
+      2675,
+      1245,
       2870,
-      1388
+      1358
     ],
     "text": "56"
   },
   {
     "box": [
       130,
-      1469,
-      717,
-      1553
+      1423,
+      628,
+      1494
     ],
     "text": "Jane Street"
   },
   {
     "box": [
-      1617,
-      1461,
-      1792,
-      1563
+      1543,
+      1417,
+      1685,
+      1500
     ],
     "text": "19"
   },
   {
     "box": [
       130,
-      1664,
-      453,
-      1768
+      1581,
+      404,
+      1669
     ],
     "text": "Apollo"
   },
   {
     "box": [
-      1452,
-      1655,
-      1627,
-      1754
+      1360,
+      1575,
+      1502,
+      1655
     ],
     "text": "13"
   },
   {
     "box": [
       130,
-      1856,
-      541,
-      1961
+      1738,
+      479,
+      1826
     ],
     "text": "Marquis"
   },
   {
     "box": [
-      1425,
-      1848,
-      1600,
-      1948
+      1329,
+      1731,
+      1471,
+      1813
     ],
     "text": "12"
   },
   {
     "box": [
       130,
-      2050,
-      695,
-      2132
+      1895,
+      610,
+      1965
     ],
     "text": "Blackstone"
   },
   {
     "box": [
-      1398,
-      2043,
-      1573,
-      2139
+      1298,
+      1890,
+      1440,
+      1968
     ],
     "text": "11"
   },
   {
     "box": [
       130,
-      2241,
-      1016,
-      2326
+      2051,
+      882,
+      2122
     ],
     "text": "Univ. of California"
   },
   {
     "box": [
-      1343,
-      2233,
-      1431,
-      2335
+      1237,
+      2045,
+      1308,
+      2128
     ],
     "text": "9"
   },
   {
     "box": [
       130,
-      2445,
-      2616,
-      2524
+      2228,
+      1982,
+      2308
     ],
-    "text": "Gifts from people, by the employer they list, not from companies."
+    "text": "Includes shares of joint fundraising committees."
   },
   {
     "box": [
       130,
-      2566,
+      2336,
+      1846,
+      2416
+    ],
+    "text": "By direct gifts alone: Anthropic 41, Apollo 28."
+  },
+  {
+    "box": [
+      130,
+      2458,
       1871,
-      2644
+      2536
     ],
     "text": "Retired, self-employed and unnamed employers"
   },
   {
     "box": [
       130,
-      2674,
+      2566,
       1900,
-      2752
+      2644
     ],
     "text": "are left out. Marquis is several firms of one name."
+  },
+  {
+    "box": [
+      130,
+      2682,
+      1353,
+      2761
+    ],
+    "text": "Gifts from people, not companies."
   },
   {
     "box": [

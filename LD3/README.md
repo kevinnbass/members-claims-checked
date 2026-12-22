@@ -1,6 +1,6 @@
 # For 56 members of Congress, no other company's people gave more than Anthropic's
 
-56 members of Congress have more money from people who list Anthropic as their employer than from the people of any other company. Second is Jane Street, with 19. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+56 members of Congress have more money from people who list Anthropic as their employer than from the people of any other company. No other company is first for as many, with the shares of joint funds or without them. With them Jane Street is second, with 19. By direct gifts alone Anthropic is first for 41 members and Apollo for 28. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
 
 | Company or other employer | Members for whom its people gave the most |
 | --- | ---: |
@@ -15,6 +15,8 @@
 | Arnold Ventures | 6 |
 | Miller Strategies | 5 |
 | Winklevoss Capital | 5 |
+
+The table counts the shares of joint funds. By direct gifts alone it is Anthropic 41, Apollo 28, Blackstone 17, Marquis (all firms of the name) 14, Jane Street 13, University of California 11, Arnold Ventures 8, Coinbase 6. FIRST_BY_EMPLOYER_DIRECT.tsv and MEMBERS_FIRST_DIRECT.tsv have that cut.
 
 ## The 56 members
 

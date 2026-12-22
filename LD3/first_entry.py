@@ -8,6 +8,8 @@ TABLES = {"EVERY_MEMBER_TOP_3.tsv": "bioguide name party state chamber employer_
                                     "employer_3 usd_3 flagged_not_counted_3 anthropic_usd anthropic_flagged_not_counted counted_as_first",
           "FIRST_BY_EMPLOYER.tsv": "employer members",
           "MEMBERS_FIRST.tsv": "place bioguide name party state chamber anthropic_usd next_employer next_usd",
+          "FIRST_BY_EMPLOYER_DIRECT.tsv": "employer members",
+          "MEMBERS_FIRST_DIRECT.tsv": "place bioguide name party state chamber anthropic_usd next_employer next_usd",
           "SPELLINGS_BY_MEMBER.tsv": "bioguide name place employer as_filed usd filing filing_line donor note"}
 TEXTS = ("README.md", "LIMITS.md")
 
@@ -48,13 +50,22 @@ def recount(t, case):
              r["anthropic_usd"] == r["usd_1"], "a member's row differs: " + p["name"])
     money = [cents(p["anthropic_usd"]) for p in people]
     need(money == sorted(money, reverse=True) and [int(p["place"]) for p in people] == list(range(1, len(people) + 1)), "order of the members")
-    return dict(first=listed, top=order[:case["bars"]], people=people, ties=ties)
+    # The cut without the shares of joint funds: its two tables must agree with each other and with the members.
+    direct = {r["employer"]: int(r["members"]) for r in t["FIRST_BY_EMPLOYER_DIRECT.tsv"]}
+    alone = t["MEMBERS_FIRST_DIRECT.tsv"]
+    money = [cents(p["anthropic_usd"]) for p in alone]
+    need(list(direct.values()) == sorted(direct.values(), reverse=True) and list(direct)[0] == case["leader"] and direct[case["leader"]] == len(alone) == len({p["bioguide"] for p in alone}), "the counts by direct gifts differ")
+    need(list(direct.values())[1] < len(alone) and sum(direct.values()) <= case["members"], "the leader is not first by direct gifts")
+    need(money == sorted(money, reverse=True) and all(p["bioguide"] in everyone and cents(p["next_usd"]) < cents(p["anthropic_usd"]) for p in alone), "a member by direct gifts")
+    new = [p["name"] for p in alone if p["bioguide"] not in {q["bioguide"] for q in people}]
+    return dict(direct=direct, alone=alone, new=new, first=listed, top=order[:case["bars"]], people=people, ties=ties)
 
 
 def spec(t, case):
     n = recount(t, case)
     need(n["top"][0] == case["leader"], "another employer leads")
-    return {**{k: case[k].format(n=n["first"][case["leader"]]) for k in ("kicker", "name", "measure", "principle", "limits", "source")}, "mark": case["leader"],
+    second = list(n["direct"])[1]
+    return {**{k: case[k].format(n=n["first"][case["leader"]], leader=case["leader"], direct=n["direct"][case["leader"]], second=second, second_direct=n["direct"][second]) for k in ("kicker", "name", "measure", "principle", "limits", "source")}, "mark": case["leader"],
             "rows": [dict(label=case["short"].get(k, k), value=str(n["first"][k])) for k in n["top"]]}
 
 
@@ -68,10 +79,16 @@ def readme(raw, case, n):
     plain = lambda rows: [re.sub(r",? (?:INC|LLC|LLP)\.? \| \$", " | $", r.upper()) for r in rows]        # the page may drop these endings
     need(plain(shown[len(head):]) == plain(second), "the second README table differs")
     party, chamber = Counter(p["party"] for p in n["people"]), Counter(p["chamber"] for p in n["people"])
-    for words in (f"{len(n['people'])} members of Congress have more money", f"Second is {n['top'][1]}, with {n['first'][n['top'][1]]}.",
+    for words in (f"{len(n['people'])} members of Congress have more money", f"With them {n['top'][1]} is second, with {n['first'][n['top'][1]]}.",
+                  f"By direct gifts alone {case['leader']} is first for {n['direct'][case['leader']]} members and {list(n['direct'])[1]} for {list(n['direct'].values())[1]}.",
                   f"{chamber['Senate']} senators and {chamber['House']} members of the House. {party['D']} Democrats and {party['R']} Republicans."):
         need(words in page, "the README does not say: " + words)
+    row = "By direct gifts alone it is " + ", ".join(f"{k} {v}" for k, v in list(n["direct"].items())[:8]) + "."
+    need(row.upper() in page.upper(), "the README does not name the direct cut")                         # the page writes one name in small letters
     need(f"For {n['ties']} members two employers tie" in raw["LIMITS.md"].decode("utf-8"), "the LIMITS do not name the ties")
+    alone = Counter(p["chamber"] for p in n["alone"])
+    need(f"for {len(n['alone'])} members ({alone['Senate']} senators and {alone['House']} in the House)" in raw["LIMITS.md"].decode("utf-8") and
+         f"{len(n['alone']) - len(n['new'])} of the {len(n['alone'])} are among the {len(n['people'])}" in raw["LIMITS.md"].decode("utf-8") and all(x in raw["LIMITS.md"].decode("utf-8") for x in n["new"]), "the LIMITS do not name the direct cut")
     return finish(page).encode()
 
 
