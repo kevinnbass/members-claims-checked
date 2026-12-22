@@ -1,0 +1,59 @@
+{
+  "amount": "$1.1 million",
+  "amount_label": "from people who list Anthropic as their employer",
+  "apart": {
+    "direct": "$455,526",
+    "label": "Six tech giants",
+    "value": "$521,107"
+  },
+  "apart_names": "Google, Microsoft, Amazon, Apple, Meta and Nvidia together",
+  "key_full": "Direct gifts",
+  "key_light": "Shares of joint funds",
+  "kicker": "Campaign gifts to Congress   /   Since Jan. 1, 2025",
+  "limits": "To campaigns and leadership PACs, before shared costs, refunds off.",
+  "name": "Gifts to the 65 senators whose seats were not up in 2026, by the givers’ employer",
+  "principle": "Includes shares of joint fundraising committees. By direct gifts alone Anthropic is first too: $508,500, then Arnold Ventures $435,200.",
+  "rows": [
+    {
+      "direct": "$508,500",
+      "label": "Anthropic",
+      "value": "$1,075,500"
+    },
+    {
+      "direct": "$371,425",
+      "label": "BGR Group",
+      "value": "$482,425"
+    },
+    {
+      "direct": "$435,200",
+      "label": "Arnold Ventures",
+      "value": "$437,533"
+    },
+    {
+      "direct": "$408,302",
+      "label": "Apollo",
+      "value": "$431,302"
+    },
+    {
+      "direct": "$348,500",
+      "label": "Andreessen Horowitz",
+      "value": "$387,000"
+    },
+    {
+      "direct": "$267,105",
+      "label": "Blackstone",
+      "value": "$334,105"
+    },
+    {
+      "direct": "$223,500",
+      "label": "Jane Street",
+      "value": "$308,700"
+    },
+    {
+      "direct": "$211,610",
+      "label": "Akin",
+      "value": "$249,110"
+    }
+  ],
+  "source": "Gifts from people, not companies.\nFEC reports received through Dec. 9, 2026."
+}

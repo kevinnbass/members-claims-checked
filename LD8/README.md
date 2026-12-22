@@ -1,0 +1,64 @@
+# Gifts to senators whose seats were not up in 2026
+
+People who list Anthropic as their employer gave $1,075,500 to 37 senators whose seats are not up until 2028 or 2030. That is the most of any employer, with the shares of joint funds and without them. With them BGR Group is second at $482,425. By direct gifts alone it is $508,500, and Arnold Ventures is second at $435,200. The people of Google, Microsoft, Amazon, Apple, Meta and Nvidia together gave less as well: $521,106.61, or $455,525.93 by direct gifts alone. Gifts since Jan. 1, 2025, to the senators' campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
+
+| | Employer the givers list | To senators not up in 2026 | Direct gifts alone | Senators |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | Anthropic | $1,075,500 | $508,500 | 37 |
+| 2 | BGR Group | $482,425 | $371,425 | 41 |
+| 3 | Arnold Ventures | $437,533.33 | $435,200 | 30 |
+| 4 | Apollo | $431,302.13 | $408,302.13 | 23 |
+| 5 | Andreessen Horowitz | $387,000 | $348,500 | 23 |
+| 6 | Blackstone | $334,105.08 | $267,105.08 | 25 |
+| 7 | Jane Street | $308,700 | $223,500 | 22 |
+| 8 | Akin | $249,110.24 | $211,610.24 | 43 |
+| 9 | Cornerstone Government Affairs | $237,066.66 | $188,200 | 36 |
+| 10 | Marquis (all firms of the name) | $236,563 | $210,563 | 15 |
+| 11 | Coinbase | $206,850 | $145,350 | 14 |
+| 12 | Microsoft | $195,565.36 | $158,694.70 | 35 |
+| 13 | Brownstein | $173,207.04 | $122,707.04 | 30 |
+| 14 | Pivotal Ventures | $172,000 | $172,000 | 19 |
+| 15 | 1St Financial Bank Usa | $151,300 | $78,000 | 16 |
+
+## The senators, first 15
+
+| Senator | | Seat up | From people who list Anthropic |
+| --- | --- | --- | ---: |
+| Richard Blumenthal | D-CT | 2028 | $100,000 |
+| Dave McCormick | R-PA | 2030 | $91,000 |
+| Chris Van Hollen | D-MD | 2028 | $84,000 |
+| Adam Schiff | D-CA | 2030 | $80,500 |
+| Maggie Hassan | D-NH | 2028 | $64,500 |
+| Brian Schatz | D-HI | 2028 | $62,500 |
+| Deb Fischer | R-NE | 2030 | $60,000 |
+| Ted Budd | R-NC | 2028 | $55,500 |
+| Kirsten Gillibrand | D-NY | 2030 | $55,000 |
+| Patty Murray | D-WA | 2028 | $49,500 |
+| Roger Wicker | R-MS | 2030 | $42,000 |
+| Raphael Warnock | D-GA | 2028 | $40,000 |
+| Ron Wyden | D-OR | 2028 | $39,000 |
+| Alex Padilla | D-CA | 2028 | $30,000 |
+| Jerry Moran | R-KS | 2028 | $30,000 |
+
+## What counts
+
+- Gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
+- 65 of the 100 senators in office in December 2026 hold seats that are up in 2028 or 2030. The year is the election year in the FEC's candidate file for each of them. The other 35 seats, two of them by special election, were on the ballot in 2026.
+- Shares from joint fundraising committees as allocated, before shared costs. Refunds are taken off. The rule is the same for every employer.
+- Every employer named on the reports was ranked. Retired and self-employed people and entries that name no employer are left out.
+- No PAC or ad money.
+
+## Files
+
+RANK.tsv (every employer at $25,000 or more), SENATORS.tsv (all 65), SEATS_2026.tsv (the other 35), LINES.tsv (305 filing lines of people who list Anthropic), FIRST_15_BY_NAME_AND_SENATOR.tsv (every spelling behind the first 15 and the six tech giants, by senator).
+
+- reports: https://docquery.fec.gov/dcdev/ · each line names its own filing
+- candidate file: https://www.fec.gov/files/bulk-downloads/2026/cn26.zip · read Nov. 28, 2026
+
+RECOUNT.tsv repeats the numbers on the card, made from the tables by the script below.
+
+## Check and redraw
+
+    python3 -IB redraw.py --out ../redrawn
+
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

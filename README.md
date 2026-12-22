@@ -154,3 +154,4 @@ How many sitting members of Congress have $40,000 or more from people who list t
 - [56 members, no employer's people gave more than Anthropic's.](LD3/) · the leading employers of all 532 members
 - [$1.4 million in one month, September 2026, more than in all of 2025.](LD5/) · every month since January 2025, beside every other employer
 - [24 people gave $3.26 million to members of Congress, every one of them to both parties.](LD7/) · each of the 24 by name, with joint fund shares and by direct gifts alone
+- [$1.1 million from people who list Anthropic went to senators whose seats were not up in 2026.](LD8/) · every employer ranked, with joint fund shares and by direct gifts alone
