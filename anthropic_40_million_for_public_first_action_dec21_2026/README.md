@@ -1,4 +1,4 @@
-# Public First Action: what Anthropic announced (card C3, R-454, redrawn Dec. 21, 2026; private until the desk's checks)
+# Public First Action: what Anthropic announced
 
 **Anthropic announced $40 million for Public First Action, a group that names no donors.**
 

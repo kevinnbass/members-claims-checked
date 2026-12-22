@@ -1,4 +1,4 @@
-# Nvidia's own words on the chip bills (card C2, R-454 wave, Dec. 21, 2026; private until the desk's checks)
+# Nvidia's own words on the chip bills
 
 ## What the picture shows (redrawn Dec. 21, 2026 under D15)
 Huang: Nvidia supports many elements of two chip bills, but some features can work against national security.

@@ -1,5 +1,7 @@
 # The names on the Gates Foundation's K-12 money
 
+This page has moved to [the Gates Foundation repository](https://github.com/kevinnbass/gates-foundation-media-grants/tree/main/figures/gates-k12-5-billion-who-the-grants-name). The copy here stays so that no link breaks.
+
 The Gates Foundation's list of committed grants, as downloaded with the date of December 1, 2026, has 3,699 grants with "K-12 Education" among their topics. They come to $5,083,176,367, from May 2002 to November 2026, and they are committed to 1,112 names, 1,101 of them in the United States. Joined over small differences in spelling it is 1,108. All of them are organizations. None is a person.
 
 | | Name on the grant | Place | Committed |
