@@ -1,0 +1,54 @@
+{
+  "amount": "$40 MILLION",
+  "giver": "from Anthropic",
+  "groups": [
+    {
+      "found": true,
+      "group": "Americans for Responsible Innovation",
+      "tie": "Brad Carson is president"
+    },
+    {
+      "found": true,
+      "group": "Future of Life Institute",
+      "tie": "Co-founded by Jaan Tallinn, who led Anthropic’s Series A in 2021"
+    },
+    {
+      "found": true,
+      "group": "Alliance for Secure AI",
+      "tie": "Chris Stewart, the other founder of Public First Action, is on its Advisory Board"
+    },
+    {
+      "found": true,
+      "group": "Encode",
+      "tie": "$234,000 from Jaan Tallinn, Feb. 13, 2025"
+    },
+    {
+      "found": false,
+      "group": "AI Policy Network",
+      "tie": "none found"
+    },
+    {
+      "found": false,
+      "group": "Demand Progress",
+      "tie": "none found"
+    }
+  ],
+  "left": {
+    "group": "Americans for\nResponsible Innovation",
+    "note": "first in the sponsors’ release",
+    "page": "ari.us",
+    "verb": "runs"
+  },
+  "left_words": "Americans for Responsible Innovation says it takes no money from industry.",
+  "money_words": "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.",
+  "name": "The “key AI safety groups”\nbehind the SAFE AI Act",
+  "person": "Brad Carson",
+  "principle": "The $40 million went to Public First Action, not to any of the six groups.",
+  "right": {
+    "group": "Public First Action",
+    "note": "",
+    "page": "publicfirstaction.us",
+    "verb": "co-founded"
+  },
+  "source": "Sponsors’ release, Dec. 2, 2026. Pages of the groups, Anthropic, Tallinn."
+}

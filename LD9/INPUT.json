@@ -1,0 +1,81 @@
+{
+  "added": "CROPS.tsv names the two pages from which the passages on the card are cut, `CROP_LEFT.png` and `CROP_RIGHT.png`, read again on Dec. 21, 2026. The marks were added here.",
+  "cited": [
+    "https://x.com/RepSaraJacobs/status/2134704193349079183"
+  ],
+  "frames": [
+    "Brad Carson is Co-Founder and President of Americans for Responsible Innovation",
+    "Public First Action was founded by former Rep. Brad Carson (D-OK) and former Rep. Chris Stewart (R-UT)"
+  ],
+  "giver": "from Anthropic",
+  "groups": [
+    {
+      "found": true,
+      "group": "Americans for Responsible Innovation",
+      "proof": [
+        "Brad Carson, president"
+      ],
+      "tie": "Brad Carson is president"
+    },
+    {
+      "found": true,
+      "group": "Future of Life Institute",
+      "proof": [
+        "Co-founded by Jaan Tallinn",
+        "\"The Series A round was led by Jaan Tallinn\"",
+        "2021"
+      ],
+      "tie": "Co-founded by Jaan Tallinn, who led Anthropic’s Series A in 2021"
+    },
+    {
+      "found": true,
+      "group": "Alliance for Secure AI",
+      "proof": [
+        "Chris Stewart, the other founder of Public First Action, is on its Advisory Board"
+      ],
+      "tie": "Chris Stewart, the other founder of Public First Action, is on its Advisory Board"
+    },
+    {
+      "found": true,
+      "group": "Encode",
+      "proof": [
+        "234000",
+        "Feb. 13, 2025",
+        "Tallinn's own list"
+      ],
+      "tie": "$234,000 from Jaan Tallinn, Feb. 13, 2025"
+    },
+    {
+      "found": false,
+      "group": "AI Policy Network",
+      "proof": [
+        "none found"
+      ],
+      "tie": "none found"
+    },
+    {
+      "found": false,
+      "group": "Demand Progress",
+      "proof": [
+        "none found"
+      ],
+      "tie": "none found"
+    }
+  ],
+  "left": {
+    "group": "Americans for\nResponsible Innovation",
+    "note": "first in the sponsors’ release",
+    "verb": "runs"
+  },
+  "left_words": "Americans for Responsible Innovation says it takes no money from industry.",
+  "name": "The “key AI safety groups”\nbehind the SAFE AI Act",
+  "person": "Brad Carson",
+  "principle": "The {total} went to Public First Action, not to any of the {n} groups.",
+  "right": {
+    "group": "Public First Action",
+    "note": "",
+    "verb": "co-founded"
+  },
+  "second_day": "July 21",
+  "source": "Sponsors’ release, Dec. 2, 2026. Pages of the groups, Anthropic, Tallinn."
+}
