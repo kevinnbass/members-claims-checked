@@ -1,0 +1,178 @@
+{
+ "folder": "anthropic_staff_gifts_to_congress_2024_and_2026",
+ "subject": "anthropic money",
+ "finding": "People who list Anthropic as their employer gave members of Congress {a} in 2024 and {b} in 2026",
+ "numbers": {
+  "a": {
+   "table": "by_year",
+   "add": "with_shares_of_joint_funds",
+   "where": {
+    "year": "2024"
+   },
+   "show": "$"
+  },
+  "b": {
+   "table": "by_year",
+   "add": "with_shares_of_joint_funds",
+   "where": {
+    "year": "2026"
+   },
+   "show": "$0.0 million"
+  },
+  "mid": {
+   "table": "by_year",
+   "add": "with_shares_of_joint_funds",
+   "where": {
+    "year": "2025"
+   },
+   "show": "$"
+  },
+  "da": {
+   "table": "by_year",
+   "add": "direct_gifts_alone",
+   "where": {
+    "year": "2024"
+   },
+   "show": "$"
+  },
+  "dmid": {
+   "table": "by_year",
+   "add": "direct_gifts_alone",
+   "where": {
+    "year": "2025"
+   },
+   "show": "$"
+  },
+  "db": {
+   "table": "by_year",
+   "add": "direct_gifts_alone",
+   "where": {
+    "year": "2026"
+   },
+   "show": "$0.0 million"
+  },
+  "times": {
+   "times": [
+    "b",
+    "a"
+   ],
+   "show": "0",
+   "down": true
+  },
+  "dtimes": {
+   "times": [
+    "db",
+    "da"
+   ],
+   "show": "0",
+   "down": true
+  }
+ },
+ "holds": [
+  [
+   "times",
+   ">",
+   200
+  ],
+  [
+   "dtimes",
+   ">",
+   150
+  ],
+  [
+   "a",
+   "<",
+   20000
+  ],
+  [
+   "b",
+   ">",
+   5000000
+  ]
+ ],
+ "card": {
+  "title": "Gifts to members of Congress from people who list Anthropic as their employer",
+  "big": [
+   {
+    "name": "2024",
+    "number": "a",
+    "tone": "ink"
+   },
+   {
+    "name": "2026, through Nov. 23",
+    "number": "b",
+    "tone": "accent"
+   }
+  ],
+  "bars": [
+   {
+    "name": "2024",
+    "number": "a"
+   },
+   {
+    "name": "2026",
+    "number": "b"
+   }
+  ],
+  "foot": "With shares of joint fundraisers. Direct gifts alone: {da} and {db}."
+ },
+ "page": {
+  "picture": "Two large numbers with bars, {a} in 2024 and {b} in 2026",
+  "text": [
+   "With their shares of joint fundraisers, people who list Anthropic as their employer gave {a} in 2024 and {b:exact} in 2026, through November 23, to those who sit in Congress today. That is more than {times} times as much.",
+   "By direct gifts alone it is {da} and {db:exact}, more than {dtimes} times as much. The jump is there both ways."
+  ],
+  "table": {
+   "heads": [
+    "Year",
+    "With shares of joint fundraisers",
+    "Direct gifts alone"
+   ],
+   "lines": [
+    [
+     "2024",
+     "{a:exact}",
+     "{da:exact}"
+    ],
+    [
+     "2025",
+     "{mid:exact}",
+     "{dmid:exact}"
+    ],
+    [
+     "2026, through November 23",
+     "{b:exact}",
+     "{db:exact}"
+    ]
+   ]
+  },
+  "tables": {
+   "by_year": "the sums by year, both ways",
+   "gifts_2024": "every gift of 2024. The gifts of 2025 and 2026 stand line by line in the September entry of this repository"
+  },
+  "not_shown": "money from the company. These are people's own gifts.",
+  "limits": [
+   "The company grew many times over in these two years, and both are election years.",
+   "Counted are the campaigns and own committees of those who sit in Congress today. Some of them were candidates in 2024.",
+   "The sum of 2024 is an upper bound: one gift to a joint fund is counted whole.",
+   "With shares of joint fundraisers means the part of a gift to a joint fund that the member's committees reported, before the costs of the fund. Direct gifts alone leave them out."
+  ],
+  "sources": [
+   {
+    "what": "Congress study, public table of gifts to members, note PN3 (gifts of 2024)",
+    "address": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/main/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv",
+    "sha256": "4b8c42a28924a692ee10769dc1851f2083369a5ac38f8b4dc737f970d160a6d7"
+   },
+   {
+    "what": "Federal Election Commission, contributions by individuals, 2023-2024",
+    "address": "https://www.fec.gov/files/bulk-downloads/2024/indiv24.zip",
+    "sha256": ""
+   },
+   {
+    "what": "The September entry of the same repository, every gift of 2025 and 2026 with its filing and line, LINES.tsv",
+    "address": "https://github.com/kevinnbass/members-claims-checked",
+    "sha256": "e031ae61b97947e93ff3088821719dbb50ac447d03090d01685f5b7e7a9be7f0"
+   }
+  ]
+ }
+}

@@ -28,6 +28,7 @@ How many sitting members of Congress have $40,000 or more from people who list t
 - [For 56 members of Congress, no other company's people gave more than Anthropic's](LD3/) · Jane Street is second, with 19
 - [57 senators from outside California, and not one gift from the senator's own state](LD4/) · $2,182,850
 - [September 2026: $1,418,556.44 in one month from people who list Anthropic as their employer](LD5/) · In all of 2025 such gifts came to $455,537.12
+- [Gifts to members of Congress from people who list Anthropic: under $20,000 in 2024, $5.1 million in 2026](anthropic_staff_gifts_to_congress_2024_and_2026/) · $18,685 in 2024 and $5,057,233.98 in 2026 with shares of joint funds. Direct gifts alone, $15,385 and $2,763,103.40
 - [24 people who list Anthropic as their employer gave to both parties](LD7/) · $3,259,989.93
 - [Gifts to senators whose seats were not up in 2026](LD8/) · $1,075,500 to 37 senators
 - [Andy Kim and the five highest on the Senate Banking Committee](AK1/) · Andy Kim (D-NJ) has $500

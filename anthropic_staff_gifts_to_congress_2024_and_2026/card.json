@@ -1,0 +1,144 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1446,
+    139,
+    1598
+   ],
+   "color": "#141413",
+   "name": "2024"
+  },
+  {
+   "box": [
+    130,
+    2395,
+    2869,
+    2547
+   ],
+   "color": "#c96442",
+   "name": "2026"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "2024",
+    "sum": "18685.00",
+    "tone": "ink",
+    "value": ""
+   },
+   {
+    "name": "2026",
+    "sum": "5057233.98",
+    "tone": "accent",
+    "value": ""
+   }
+  ],
+  "big": [
+   {
+    "name": "2024",
+    "tone": "ink",
+    "under": "",
+    "value": "$18,685"
+   },
+   {
+    "name": "2026, through Nov. 23",
+    "tone": "accent",
+    "under": "",
+    "value": "$5.1 million"
+   }
+  ],
+  "cut": null,
+  "foot": "With shares of joint fundraisers. Direct gifts alone: $15,385 and $2.8 million.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Gifts to members of Congress from people who list Anthropic as their employer"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2280,
+    273
+   ],
+   "text": "Gifts to members of Congress"
+  },
+  {
+   "box": [
+    130,
+    325,
+    1591,
+    472
+   ],
+   "text": "from people who list"
+  },
+  {
+   "box": [
+    130,
+    526,
+    2122,
+    672
+   ],
+   "text": "Anthropic as their employer"
+  },
+  {
+   "box": [
+    130,
+    809,
+    446,
+    904
+   ],
+   "text": "2024"
+  },
+  {
+   "box": [
+    130,
+    951,
+    2002,
+    1394
+   ],
+   "text": "$18,685"
+  },
+  {
+   "box": [
+    130,
+    1760,
+    1422,
+    1882
+   ],
+   "text": "2026, through Nov. 23"
+  },
+  {
+   "box": [
+    130,
+    1929,
+    2750,
+    2343
+   ],
+   "text": "$5.1 million"
+  },
+  {
+   "box": [
+    130,
+    2673,
+    1352,
+    2758
+   ],
+   "text": "With shares of joint fundraisers."
+  },
+  {
+   "box": [
+    130,
+    2778,
+    1799,
+    2873
+   ],
+   "text": "Direct gifts alone: $15,385 and $2.8 million."
+  }
+ ],
+ "size": 1.18
+}

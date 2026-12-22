@@ -1,0 +1,9 @@
+what	shown	exact	rule
+a	$18,685	18685	sum of with_shares_of_joint_funds, 1 row in tables/by_year.tsv, where year is "2024"
+b	$5.1 million	5057233.98	sum of with_shares_of_joint_funds, 1 row in tables/by_year.tsv, where year is "2026"
+mid	$455,537	455537.12	sum of with_shares_of_joint_funds, 1 row in tables/by_year.tsv, where year is "2025"
+da	$15,385	15385	sum of direct_gifts_alone, 1 row in tables/by_year.tsv, where year is "2024"
+dmid	$346,287	346287.12	sum of direct_gifts_alone, 1 row in tables/by_year.tsv, where year is "2025"
+db	$2.8 million	2763103.40	sum of direct_gifts_alone, 1 row in tables/by_year.tsv, where year is "2026"
+times	270	270.6574	b divided by a
+dtimes	179	179.5972	db divided by da
