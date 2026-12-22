@@ -1,0 +1,32 @@
+{
+ "card": {
+  "title": [
+   "Chris Stewart,",
+   "in Congress until 2023"
+  ],
+  "under": "A registered lobbyist this year for",
+  "cut": "S. 4524 by Senators Scott and Warren, May 13, 2026, page 4",
+  "reads": "section shall apply with respect to an individual who leaves office on or after the date of the enactment of this Act.",
+  "foot": [
+   "Lobbying reports of 2026. The work for the Alliance ended in the third quarter.",
+   "No report names Anthropic as a client."
+  ]
+ },
+ "picture": {
+  "kind": "clients",
+  "table": "clients",
+  "tables": [
+   "clients"
+  ],
+  "names": "name_on_the_card",
+  "high": 3600,
+  "also": [
+   "Co-founder of Public First Action: $40 million",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21."
+  ],
+  "turn": [
+   "Warren's bill exempts",
+   "everyone who already left"
+  ]
+ }
+}

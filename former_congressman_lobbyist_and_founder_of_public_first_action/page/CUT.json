@@ -1,0 +1,64 @@
+{
+ "sha256": "5910207fd370ee0cbb1fe4179b6c35ff3aeb3da0cb34cad7fd680235badfa67d",
+ "document": "S. 4524, BLAST Act, as introduced by Senators Scott and Warren, May 13, 2026, page 4",
+ "box": [
+  1534,
+  1215,
+  5894,
+  1992
+ ],
+ "pad": 46,
+ "page": 4,
+ "words": "2 (d) A PPLICABILITY .—The amendments made by this 3 section shall apply with respect to an individual who leaves 4 office on or after the date of the enactment of this Act.",
+ "marked_words": "an individual who leaves ... office on or after the date of the enactment of this Act",
+ "marks": [
+  [
+   2627,
+   361,
+   4298,
+   516
+  ],
+  [
+   257,
+   673,
+   4270,
+   828
+  ]
+ ],
+ "rows": [
+  [
+   222,
+   46,
+   4342,
+   822
+  ]
+ ],
+ "row_words": [
+  "(d) A PPLICABILITY .—The amendments made by this",
+  "section shall apply with respect to an individual who leaves",
+  "office on or after the date of the enactment of this Act."
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s4524is/pdf/BILLS-119s4524is.pdf",
+ "page_sha256": "7c2eef506dc77a0dd71231b6b292eea2011a53b8a18b4a67a5c6e8737fbed986",
+ "how": "Whole words of page 4, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew.",
+ "pieces": [
+  [
+   558,
+   46,
+   4342,
+   199
+  ],
+  [
+   222,
+   359,
+   4342,
+   510
+  ],
+  [
+   222,
+   671,
+   4342,
+   822
+  ]
+ ]
+}

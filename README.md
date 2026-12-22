@@ -133,6 +133,7 @@ TV time and ads that name a member, from station invoices in the FCC's public fi
 
 Not about one member's post: who backs or opposes the bills, and the record behind a long text.
 
+- [A former congressman, now a registered lobbyist, co-founded the group for which Anthropic announced $40 million](former_congressman_lobbyist_and_founder_of_public_first_action/) · Chris Stewart, this year for Northrop Grumman, Salesforce and two AI safety groups. Senator Warren's bill on former members who lobby covers only those who leave after it passes · Dec. 22, 2026
 - [The "key AI safety groups" behind the SAFE AI Act](LD9/) · Four of them have a tie to Anthropic's money or to the man who led its first funding round · Dec. 2, 2026
 - [Nvidia's own words on the chip bills: Jensen Huang's House interview and Nvidia's Form 10-Q](nvidia_own_words_on_the_chip_bills_dec21_2026/) · Dec. 21, 2026
 - [The pause talk of Dec. 18 and 19, 2026: a resignation post and three members of Congress](the_pause_talk_of_dec18_19_2026__a_resignation_post_and_three_members/) · Dec. 18, 2026

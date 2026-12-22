@@ -1,0 +1,204 @@
+{
+ "card": {
+  "also": [
+   "Co-founder of Public First Action: $40 million",
+   "Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21."
+  ],
+  "cut": {
+   "caption": "S. 4524 by Senators Scott and Warren, May 13, 2026, page 4",
+   "marks": [
+    [
+     2627,
+     361,
+     4298,
+     516
+    ],
+    [
+     257,
+     673,
+     4270,
+     828
+    ]
+   ],
+   "reads": "section shall apply with respect to an individual who leaves office on or after the date of the enactment of this Act.",
+   "rows": [
+    [
+     222,
+     46,
+     4342,
+     822
+    ]
+   ]
+  },
+  "foot": [
+   "Lobbying reports of 2026. The work for the Alliance ended in the third quarter.",
+   "No report names Anthropic as a client."
+  ],
+  "high": 3600,
+  "kind": "clients",
+  "names": [
+   "Northrop Grumman",
+   "Salesforce",
+   "AI Policy Network",
+   "Alliance for Secure AI Action"
+  ],
+  "title": [
+   "Chris Stewart,",
+   "in Congress until 2023"
+  ],
+  "turn": [
+   "Warren’s bill exempts",
+   "everyone who already left"
+  ],
+  "under": "A registered lobbyist this year for"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1054,
+    250
+   ],
+   "text": "Chris Stewart,"
+  },
+  {
+   "box": [
+    130,
+    284,
+    1591,
+    418
+   ],
+   "text": "in Congress until 2023"
+  },
+  {
+   "box": [
+    130,
+    466,
+    1609,
+    564
+   ],
+   "text": "A registered lobbyist this year for"
+  },
+  {
+   "box": [
+    130,
+    3418,
+    1322,
+    3485
+   ],
+   "text": "No report names Anthropic as a client."
+  },
+  {
+   "box": [
+    130,
+    3324,
+    2549,
+    3392
+   ],
+   "text": "Lobbying reports of 2026. The work for the Alliance ended in the third quarter."
+  },
+  {
+   "box": [
+    130,
+    2573,
+    2344,
+    2649
+   ],
+   "text": "S. 4524 by Senators Scott and Warren, May 13, 2026, page 4"
+  },
+  {
+   "box": [
+    130,
+    2395,
+    1697,
+    2519
+   ],
+   "text": "everyone who already left"
+  },
+  {
+   "box": [
+    130,
+    2237,
+    1419,
+    2361
+   ],
+   "text": "Warren’s bill exempts"
+  },
+  {
+   "box": [
+    130,
+    689,
+    1753,
+    859
+   ],
+   "text": "Northrop Grumman"
+  },
+  {
+   "box": [
+    130,
+    954,
+    1023,
+    1089
+   ],
+   "text": "Salesforce"
+  },
+  {
+   "box": [
+    130,
+    1220,
+    1600,
+    1389
+   ],
+   "text": "AI Policy Network"
+  },
+  {
+   "box": [
+    130,
+    1484,
+    2499,
+    1619
+   ],
+   "text": "Alliance for Secure AI Action"
+  },
+  {
+   "box": [
+    130,
+    1744,
+    2466,
+    1850
+   ],
+   "text": "Co-founder of Public First Action: $40 million"
+  },
+  {
+   "box": [
+    130,
+    1878,
+    2135,
+    1965
+   ],
+   "text": "Anthropic announced $20 million for Public First Action"
+  },
+  {
+   "box": [
+    130,
+    1986,
+    2034,
+    2073
+   ],
+   "text": "on Feb. 12, 2026, and another $20 million on July 21."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2689,
+    2869,
+    3238
+   ],
+   "name": "the cut"
+  }
+ ],
+ "size": 1
+}
