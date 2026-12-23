@@ -297,6 +297,71 @@ def qualifications(view):
     return out
 
 
+def finding(view, s, old):
+    """The title: what was found, with its size, in the words of the page's own first sentence or of the card. The lines and the dates of
+    reported spending stay: a spender may have reported more for the same person. Not every invoice prints the label: then it says how many."""
+    first = old.split("\n\n")[1]
+    if view["ad"]["kind"] == "affidavit":
+        said = re.match(r"An FCC affidavit of performance (lists gross charges of .+? for \d+ spots .+?), aired from ", first)
+        if not said:
+            raise ValueError("the first sentence has another form")
+        return "A station affidavit in the FCC’s files " + said[1]
+    if view["ad"]["kind"] != "invoice":
+        if not re.fullmatch(r".+ reported \$[\d,.]+ of spending .+ on [a-z]+ FEC lines?, disseminated .+ 2026\.", first):
+            raise ValueError("the first sentence has another form")
+        return first[:-1]
+    if "spots" in view:
+        return f"A bill naming Public First Action as the advertiser charges {s['amount']} gross for {old[2].lower()}{old.splitlines()[0][3:]}"
+    n, name = recount(view), " ".join(s["name"].splitlines())
+    some = "" if len(n["named"]) == len(n["rows"]) else f", {word(len(n['named']))} of them"
+    return f"{s['label'].split(' · ')[0]} bill {s['amount']} gross{some} for {name}"
+
+
+def page_head(view, s, old):
+    """The page with its head: the finding, the card, the first paragraph, what the card says of the money, the tables, the sources, the
+    check, the limits, the maker. The rest of the old text follows word for word."""
+    kind, blocks = view["ad"]["kind"], old.split("\n\n")
+    news = [r["public_url"] for r in view["detail"] if r["role"] == "announcement"]
+    counted = list(dict.fromkeys(r["public_url"] for r in view["detail"] if r["counted"] == "true"))
+    thing = {"invoice": "the spots by network" if "spots" in view else "the invoices", "affidavit": "every spot"}.get(kind, "the counted lines")
+    tables = f"[{thing}](RECOUNT.tsv), " + ("[every spot](SPOTS.tsv), " if "spots" in view else "") + \
+        "[every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv)" + \
+        ("" if "gifts" not in view else " and [the gifts, kept apart](DATA.tsv)" if any(cents(g["own_usd"]) for g in view["gifts"]) else
+         " and [the gifts looked for, none counted](DATA.tsv)")
+    if kind == "invoice" and "spots" not in view:
+        papers = f"the stations’ public files at the FCC. Every invoice is linked in the table below, the one on the card is [here]({view['crop']['public_url']})" \
+            if view["crop"]["public_url"] in counted else \
+            f"the stations’ public files at the FCC. Every invoice is linked in the table below, the station form on the card is [here]({view['crop']['public_url']})"
+    elif kind in ("invoice", "affidavit"):
+        papers = f"[the {'bill' if kind == 'invoice' else 'affidavit'}]({counted[0]}) in the public files at the FCC"
+    else:
+        papers = "reports filed with the Federal Election Commission: " + ", ".join(f"[{u.rsplit('/', 1)[1].removesuffix('.fec')}]({u})" for u in counted)
+    ads = "ads and mailers" if "mailers" in s["name"] else "ads"
+    if s.get("flow"):
+        papers += ". The share rests on the reports named below"
+    limits = "that a donation of Anthropic’s paid for this: none is traced."
+    if kind == "electioneering":
+        limits += f" Whether the ad was for or against {view['member']['name']}, or what it said: the notice does not tell."
+    elif kind in ("support", "oppose"):
+        limits += f" What the {ads} said: the filings give only their purpose, and support or oppose is the spender’s own code."
+    else:
+        limits += " Who paid, or that it was paid. What was said on the air, or for or against whom."
+    if s.get("flow"):
+        limits += " Which dollars paid for any of them: the share of the receipts is that of the whole period, money that came after these ads included."
+    if any(cents(g["own_usd"]) for g in view.get("gifts", [])):
+        limits += " A sum of the ads and the gifts: they are separate money and are never added."
+    share = [f"{s['note']}: {s['flow'][0]['value']} of {s['flow'][1]['value']} ({s['flow'][1]['label'][0].lower()}{s['flow'][1]['label'][1:]})."] if s.get("flow") else []
+    return "\n\n".join([
+        "# " + finding(view, s, old), f"![The card: {finding(view, s, old)}](CARD.png)", blocks[1],
+        " ".join(share + [" ".join(s[k].splitlines()) for k in ("funding", "restriction")]), "\n".join([
+        f"- **The tables behind the card:** {tables}.",
+        f"- **The sources:** {papers}. Anthropic’s announcements of [Feb. 12]({news[0]}) and [July 21, 2026]({news[1]}). [SOURCES.tsv](SOURCES.tsv) has the hashes.",
+        "- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). "
+        "It checks every file, counts again, draws the card and compares it.",
+        f"- **What it does not show:** {limits}",
+        "- **Who made it:** scripts and AI models. Not checked by a person."]), *blocks[2:]])
+
+
 def readme(view, s):
     n = recount(view)
     member, ad, card = view["member"], view["ad"], view["card"]
@@ -397,7 +462,7 @@ The [first announcement]({first}) is dated Feb. 12, 2026. The [second]({second})
 
 The script checks SHA256SUMS, recounts the lines and compares every table, label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """
-    return out.encode()
+    return page_head(view, s, out).encode()
 
 
 def files(view, fonts, crop):

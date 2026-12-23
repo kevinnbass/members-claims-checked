@@ -1,6 +1,16 @@
-# TV time labeled FL-Donalds
+# Nine TV invoices labeled Public First Action bill $923,175 gross, eight of them for TV time labeled FL-Donalds
+
+![The card: Nine TV invoices labeled Public First Action bill $923,175 gross, eight of them for TV time labeled FL-Donalds](CARD.png)
 
 Nine TV invoices under Public First Action labels bill $923,175 gross for flights from July 11 to July 24, 2026. Eight invoices print FL-Donalds in the product field ($827,825). One more, $95,350, prints no name there and carries the same estimate 9015 and ad code PFAFLGTV01H.
+
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [the invoices](RECOUNT.tsv), [every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv) and [the gifts looked for, none counted](DATA.tsv).
+- **The sources:** the stations’ public files at the FCC. Every invoice is linked in the table below, the one on the card is [here](https://files.fcc.gov/download/ae0e23d2-44ae-4a7d-b590-0329e2d81f99.pdf). Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. Who paid, or that it was paid. What was said on the air, or for or against whom.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 FL-Donalds is the stations’ own label. The heading refers to U.S. Rep. Byron Donalds of Florida (D000032). The link to him is that label and, for WFOR, the shared estimate and ad code. Two other Miami buys lack both and are left out.
 

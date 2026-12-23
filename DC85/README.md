@@ -1,6 +1,16 @@
-# TV time labeled FL-Moody
+# 23 TV invoices labeled Public First Action bill $1,551,790 gross, thirteen of them for TV time labeled FL-Moody
+
+![The card: 23 TV invoices labeled Public First Action bill $1,551,790 gross, thirteen of them for TV time labeled FL-Moody](CARD.png)
 
 23 TV invoices under Public First Action labels bill $1,551,790 gross for flights from Aug. 19 to Sept. 1, 2026. Thirteen invoices print FL-Moody in the product field ($973,790). Ten more, $578,000, print no name there and carry the same estimate 9334 and ad code PFAFLSENTV01H.
+
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [the invoices](RECOUNT.tsv), [every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv) and [the gifts, kept apart](DATA.tsv).
+- **The sources:** the stations’ public files at the FCC. Every invoice is linked in the table below, the one on the card is [here](https://files.fcc.gov/download/68f8c56b-7a3c-4894-933d-772d8a520e59.pdf). Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. Who paid, or that it was paid. What was said on the air, or for or against whom. A sum of the ads and the gifts: they are separate money and are never added.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 FL-Moody is the stations’ own label. The heading refers to U.S. Senator Ashley Moody of Florida (M001244). The link is that label and, for ten invoices, the shared estimate and ad code. WTVJ prints two prices. The check, wire or ACH price counts here. At the credit card price WTVJ’s two invoices come to $3,227 more and the total to $1,555,017.
 

@@ -41,6 +41,27 @@ def spec(t, case):
                 **{k: case[k] for k in ("principle", "limits", "source")})
 
 
+def finding(case, n):
+    """The title: what was found, with its size."""
+    five = [usd(cents(n["six"][i]["own_usd"])) for i in (0, 4)]
+    return (f"{case['person']} has {usd(cents(n['him']['own_usd']))} from people who list Anthropic as their employer, "
+            f"the five highest on the Senate Banking Committee {five[1]} to {five[0]}")
+
+
+def page_head(case, t):
+    """What stands between the first paragraph and the account: the tables, the sources, the check, the limits, the maker."""
+    urls = {r["source_id"]: r["public_url"] for r in t["SOURCES.tsv"]}
+    return "\n".join([
+        "- **The tables behind the card:** [the 24 members](MEMBERS.tsv), [every filing line of the six senators on the card](GIFT_LINES.tsv), [the count made again](RECOUNT.tsv).",
+        f"- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings]({urls['gift_lines']}). Every line names its own filing. "
+        f"Who sits on the committee: [the Senate's own list]({urls['senate_sban']}). [SOURCES.tsv](SOURCES.tsv) has the hashes.",
+        "- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). "
+        "It checks every file, counts again, draws the card and compares it.",
+        f"- **What it does not show:** why anyone gave, or why {case['person']} has so little. That the company gave: the gifts are the people's own. "
+        "How senators on other committees stand: some have amounts between these. All of its limits are in [LIMITS.md](LIMITS.md).",
+        "- **Who made it:** scripts and AI models. Not checked by a person."])
+
+
 def readme(t, case, n):
     him = n["him"]
     rows = "\n".join(f"| {m['place']} | {m['name']} | {seat(m)} | {usd(cents(m['own_usd']))} | {usd(cents(m['direct_usd']))} | "
@@ -48,9 +69,13 @@ def readme(t, case, n):
     own = [l for l in t["GIFT_LINES.tsv"] if l["bioguide"] == him["bioguide"]]
     src = "\n".join(f"- {s['source_id']}: {s['public_url']} · {s['locator']}" for s in t["SOURCES.tsv"])
     given = sum(cents(m["own_usd"]) > 0 for m in n["members"])
-    return finish(f"""# {case['person']} and the Senate Banking Committee
+    return finish(f"""# {finding(case, n)}
+
+![The card: {finding(case, n)}](CARD.png)
 
 {case['person']} ({seat(him)}) has {usd(cents(him['own_usd']))} from people who list Anthropic as their employer. The five highest on his committee have {usd(cents(n['six'][0]['own_usd']))} to {usd(cents(n['six'][4]['own_usd']))}. Gifts since Jan. 1, 2025, to each senator's own campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
+
+{page_head(case, t)}
 
 ## The {len(n['members'])} members of the committee
 

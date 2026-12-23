@@ -1,6 +1,16 @@
-# Cable TV time labeled AL CD-03, Mike Rogers’s district
+# A bill naming Public First Action as the advertiser charges $42,554 gross for cable TV time labeled AL CD-03, Mike Rogers’s district
+
+![The card: A bill naming Public First Action as the advertiser charges $42,554 gross for cable TV time labeled AL CD-03, Mike Rogers’s district](CARD.png)
 
 One Spectrum Reach bill, [520073855](https://publicfiles.fcc.gov/api/manager/download/8b2f76f3-400d-800a-670b-654fb68ec05d/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf), charges $42,554 gross for 993 cable TV spots that aired from Aug. 5 to Aug. 25, 2026. It names the advertiser as “ISS/Public First Action” (pages 3 and 5) and the client code as “AL CD-03” (pages 5 and 6). It is addressed to Ampersand and prints $31,468.68 due after $6,383.10 of agency discount and $4,702.22 of rep firm discount.
+
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [the spots by network](RECOUNT.tsv), [every spot](SPOTS.tsv), [every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv) and [the gifts, kept apart](DATA.tsv).
+- **The sources:** [the bill](https://publicfiles.fcc.gov/api/manager/download/8b2f76f3-400d-800a-670b-654fb68ec05d/3475a3ad-7b84-4ce3-a6df-2eebfac6f2f7.pdf) in the public files at the FCC. Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. Who paid, or that it was paid. What was said on the air, or for or against whom. A sum of the ads and the gifts: they are separate money and are never added.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 AL CD-03 is the client code as the bill prints it. It stands for Alabama’s 3rd Congressional District, which U.S. Rep. Mike Rogers (R000575) represents. The bill does not print his name.
 

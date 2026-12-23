@@ -1,6 +1,16 @@
-# TV time labeled Gets It- Hamadeh
+# A station affidavit in the FCC’s files lists gross charges of $51,100 for 194 spots labeled Gets It- Hamadeh
+
+![The card: A station affidavit in the FCC’s files lists gross charges of $51,100 for 194 spots labeled Gets It- Hamadeh](CARD.png)
 
 An FCC affidavit of performance lists gross charges of $51,100 for 194 spots labeled Gets It- Hamadeh, aired from Aug. 6 to Aug. 25, 2026.
+
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [every spot](RECOUNT.tsv), [every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv).
+- **The sources:** [the affidavit](https://files.fcc.gov/download/e995c583-c9b6-496f-b1c7-b26ee17fd963.pdf) in the public files at the FCC. Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. Who paid, or that it was paid. What was said on the air, or for or against whom.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 The affidavit logs air dates from Aug. 6 to Aug. 25, 2026, after Anthropic’s two announcements (Feb. 12 and July 21, 2026). It lists a gross charge for each of the 194 spots under the client PUBLIC FIRST ACTION - AZ, spot label PFA26AZ08TV01H Gets It- Hamadeh, North Phoenix, system 6692, contract 1245412, estimate 9223.
 

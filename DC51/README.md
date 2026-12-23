@@ -1,6 +1,16 @@
-# Public First Action Inc. TV ad naming Nikki Budzinski
+# Public First Action Inc. reported $104,964.75 of spending referring to Nikki Budzinski on one FEC line, disseminated March 9, 2026
+
+![The card: Public First Action Inc. reported $104,964.75 of spending referring to Nikki Budzinski on one FEC line, disseminated March 9, 2026](CARD.png)
 
 Public First Action Inc. reported $104,964.75 of spending referring to Nikki Budzinski on one FEC line, disseminated March 9, 2026.
+
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [the counted lines](RECOUNT.tsv), [every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv).
+- **The sources:** reports filed with the Federal Election Commission: [1952561](https://docquery.fec.gov/dcdev/posted/1952561.fec). Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. Whether the ad was for or against Nikki Budzinski, or what it said: the notice does not tell.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 Public First Action Inc. reported the disbursement on March 5, 2026, to Bryson Gillette, LLC, and the dissemination on March 9, 2026. Both dates fall after Anthropic’s first announcement (Feb. 12, 2026) and before the second (July 21, 2026).
 

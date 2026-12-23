@@ -1,6 +1,14 @@
-# Andy Kim and the Senate Banking Committee
+# Andy Kim has $500 from people who list Anthropic as their employer, the five highest on the Senate Banking Committee $84,000 to $161,600
+
+![The card: Andy Kim has $500 from people who list Anthropic as their employer, the five highest on the Senate Banking Committee $84,000 to $161,600](CARD.png)
 
 Andy Kim (D-NJ) has $500 from people who list Anthropic as their employer. The five highest on his committee have $161,600 to $84,000. Gifts since Jan. 1, 2025, to each senator's own campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the 24 members](MEMBERS.tsv), [every filing line of the six senators on the card](GIFT_LINES.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing. Who sits on the committee: [the Senate's own list](https://www.senate.gov/general/committee_membership/committee_memberships_SSBK.xml). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave, or why Andy Kim has so little. That the company gave: the gifts are the people's own. How senators on other committees stand: some have amounts between these. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 ## The 24 members of the committee
 

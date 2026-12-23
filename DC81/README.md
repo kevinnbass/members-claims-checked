@@ -1,6 +1,16 @@
-# TV time labeled TX-01
+# Five TV invoices labeled Public First Action bill $240,640 gross for TV time labeled TX-01, Moran’s seat
+
+![The card: Five TV invoices labeled Public First Action bill $240,640 gross for TV time labeled TX-01, Moran’s seat](CARD.png)
 
 Five TV invoices under Public First Action labels bill $240,640 gross for flights from July 11 to July 24, 2026. Five invoices print TX-01 in the product field ($240,640).
+
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [the invoices](RECOUNT.tsv), [every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv) and [the gifts, kept apart](DATA.tsv).
+- **The sources:** the stations’ public files at the FCC. Every invoice is linked in the table below, the station form on the card is [here](https://files.fcc.gov/download/fcb92f2c-b43d-47e5-b970-506bb702cbd5.pdf). Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. Who paid, or that it was paid. What was said on the air, or for or against whom. A sum of the ads and the gifts: they are separate money and are never added.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 TX-01 is the district as the invoices print it. The heading refers to U.S. Rep. Nathaniel Moran of Texas (M001224), who holds that seat. Three station forms with the same estimate and ad code answer “Name(s) of every candidate referred to” with his name.
 

@@ -1,6 +1,16 @@
-# Defending Our Values PAC ads and mailers for Celeste Maloy
+# Defending Our Values PAC reported $998,739 of spending in support of Celeste Maloy on nine FEC lines, disseminated May 28 to June 16, 2026
+
+![The card: Defending Our Values PAC reported $998,739 of spending in support of Celeste Maloy on nine FEC lines, disseminated May 28 to June 16, 2026](CARD.png)
 
 Defending Our Values PAC reported $998,739 of spending in support of Celeste Maloy on nine FEC lines, disseminated May 28 to June 16, 2026.
+
+93.73% of the PAC’s reported receipts came from Public First Action: $7,935,067.63 of $8,466,067.63 (all receipts, July 1, 2025–Nov. 23, 2026). Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [the counted lines](RECOUNT.tsv), [every row read, counted or not](AD_DETAIL.tsv), [the records](RECORDS.tsv), [where each stands in its file](CITATIONS.tsv) and [the gifts, kept apart](DATA.tsv).
+- **The sources:** reports filed with the Federal Election Commission: [1981393](https://docquery.fec.gov/dcdev/posted/1981393.fec), [1982724](https://docquery.fec.gov/dcdev/posted/1982724.fec), [1997889](https://docquery.fec.gov/dcdev/posted/1997889.fec). The share rests on the reports named below. Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. What the ads and mailers said: the filings give only their purpose, and support or oppose is the spender’s own code. Which dollars paid for any of them: the share of the receipts is that of the whole period, money that came after these ads included. A sum of the ads and the gifts: they are separate money and are never added.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 The PAC reported disbursements from May 26 to June 12, 2026 and dissemination from May 28 to June 16, 2026, before Anthropic’s second announcement (July 21, 2026).
 
