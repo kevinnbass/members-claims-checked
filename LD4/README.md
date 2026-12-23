@@ -1,6 +1,14 @@
-# 57 senators from outside California, and not one gift from the senator's own state
+# 57 senators from outside California have gifts from people who list Anthropic as their employer, and not one gift came from the senator's own state
+
+![The card: 57 senators from outside California have gifts from people who list Anthropic as their employer, and not one gift came from the senator's own state](CARD.png)
 
 57 senators from outside California have $2,182,850 from people who list Anthropic as their employer. Not one of those gifts came from the senator's own state, by the address on the filing. Gifts since Jan. 1, 2025, to the senators' campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the companies](COMPANIES.tsv), [the 57 senators](SENATORS_57.tsv), [every filing line with the giver's state](LINES.tsv), [the gifts from home](FROM_HOME.tsv), [where the givers live](WHERE_THE_GIVERS_LIVE.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that Anthropic is the only such company: Jane Street's people have no gift from home either. Every small gift: a committee must name a giver only above $200 in total. Why anyone gave. That the company gave: the gifts are the people's own. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | Employer the givers list | State left out | Senators with gifts | Senators with a gift from home | Gifts from home |
 | --- | --- | ---: | ---: | ---: |

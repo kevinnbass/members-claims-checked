@@ -1,6 +1,14 @@
-# Anthropic 45, Nvidia 0
+# 45 members of Congress have $40,000 or more from people who list Anthropic as their employer, and no member has that much from people who list Nvidia
+
+![The card: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer, and no member has that much from people who list Nvidia](CARD.png)
 
 45 members of Congress have $40,000 or more in campaign gifts from people who list Anthropic as their employer. For Nvidia it is no member. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the two companies](COMPANIES.tsv), [every filing line](LINES.tsv), [the same count at nine levels](THRESHOLDS.tsv), [the names counted](NAME_RULES.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that Nvidia's people gave nothing: 82 members have gifts from them, the highest $25,026.90. Why anyone gave. That the company gave: the gifts are the people's own. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | Company the givers list | Members at $40,000 or more | Members with any such gift | All gifts | Highest member |
 | --- | ---: | ---: | ---: | ---: |

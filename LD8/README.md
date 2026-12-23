@@ -1,6 +1,14 @@
-# Gifts to senators whose seats were not up in 2026
+# 37 senators whose seats were not up in 2026 got $1,075,500 from people who list Anthropic as their employer, the most of any employer
+
+![The card: 37 senators whose seats were not up in 2026 got $1,075,500 from people who list Anthropic as their employer, the most of any employer](CARD.png)
 
 People who list Anthropic as their employer gave $1,075,500 to 37 senators whose seats are not up until 2028 or 2030. That is the most of any employer, with the shares of joint funds and without them. With them BGR Group is second at $482,425. By direct gifts alone it is $508,500, and Arnold Ventures is second at $435,200. The people of Google, Microsoft, Amazon, Apple, Meta and Nvidia together gave less as well: $521,106.61, or $455,525.93 by direct gifts alone. Gifts since Jan. 1, 2025, to the senators' campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the employers](RANK.tsv), [the senators](SENATORS.tsv), [every filing line of people who list Anthropic](LINES.tsv), [the seats that were up](SEATS_2026.tsv), [the names joined](FIRST_15_BY_NAME_AND_SENATOR.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing. The year of each seat is from [the commission's candidate file](https://www.fec.gov/files/bulk-downloads/2026/cn26.zip).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave, or what a senator needs the money for. That the company gave: the gifts are the people's own. That these givers differ from others in this: 47% of their money for senators went to seats that were not up, against 59% at BGR Group and 38% for all givers together. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | | Employer the givers list | To senators not up in 2026 | Direct gifts alone | Senators |
 | ---: | --- | ---: | ---: | ---: |

@@ -1,6 +1,14 @@
 # September 2026: $1,418,556.44 in one month from people who list Anthropic as their employer
 
+![The card: September 2026: $1,418,556.44 in one month from people who list Anthropic as their employer](CARD.png)
+
 In all of 2025 such gifts came to $455,537.12. September 2026 alone is 3.1 times that. By direct gifts alone, without shares of joint funds, it is $557,256.44 in September 2026 against $346,287.12 in 2025, 1.6 times. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the months](MONTHS.tsv), [every filing line](LINES.tsv), [what each member got in September](SEPTEMBER_MEMBERS.tsv), [who gave in September](SEPTEMBER_GIVERS.tsv), [the employers of that month](SEPTEMBER_EMPLOYERS.tsv), [the biggest months of any employer](BIGGEST_MONTHS.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing, and [REPORTS.tsv](REPORTS.tsv) lists every report read.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave. That the company gave: the gifts are the people's own. All of October and November 2026: many reports end before. How much a member keeps of a joint fund's shares after its costs. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 ## Month by month
 

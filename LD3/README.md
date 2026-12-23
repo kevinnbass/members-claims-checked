@@ -1,6 +1,14 @@
 # For 56 members of Congress, no other company's people gave more than Anthropic's
 
+![The card: For 56 members of Congress, no other company's people gave more than Anthropic's](CARD.png)
+
 56 members of Congress have more money from people who list Anthropic as their employer than from the people of any other company. No other company is first for as many, with the shares of joint funds or without them. With them Jane Street is second, with 19. By direct gifts alone Anthropic is first for 41 members and Apollo for 28. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the 56 members](MEMBERS_FIRST.tsv), [the employers by members](FIRST_BY_EMPLOYER.tsv), [the first three employers of every member](EVERY_MEMBER_TOP_3.tsv), [the names joined](SPELLINGS_BY_MEMBER.tsv), the same by direct gifts alone ([members](MEMBERS_FIRST_DIRECT.tsv), [employers](FIRST_BY_EMPLOYER_DIRECT.tsv)), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). The sums behind the tables stand in [the entry on the 45 members](../LD1/README.md).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave. That the company gave: the gifts are the people's own. Who gave the most of all: retired and self-employed people are the largest groups behind nearly every member, and this ranks employers. The same number without joint funds: by direct gifts alone it is 41. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | Company or other employer | Members for whom its people gave the most |
 | --- | ---: |

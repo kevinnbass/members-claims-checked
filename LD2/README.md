@@ -1,6 +1,14 @@
-# 62 people gave all of the money behind the 45
+# 62 people who list Anthropic as their employer gave $3,080,244.90 to 45 members of Congress, $40,000 or more to each of the 45
+
+![The card: 62 people who list Anthropic as their employer gave $3,080,244.90 to 45 members of Congress, $40,000 or more to each of the 45](CARD.png)
 
 45 members of Congress have $40,000 or more from people who list Anthropic as their employer. 62 people gave all of it: $3,080,244.90 to the members' campaign committees and leadership PACs since Jan. 1, 2025, in reports received through Dec. 9, 2026. Ten of them gave $1,516,344.26, 49%.
+
+- **The tables behind the card:** [the 62 people](GIVERS_45.tsv), [the 45 members](MEMBERS_45.tsv), [every filing line](LINES_45.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing. The number of employees is from [the company's prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave. That the company gave: the gifts are the people's own. That all 62 still work there: a filing names the employer at the time of the gift. What they gave to anyone but the 45. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 Anthropic had approximately 5,300 employees worldwide on Sept. 30, 2026, by its prospectus.
 

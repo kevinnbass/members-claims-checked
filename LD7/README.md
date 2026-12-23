@@ -1,6 +1,14 @@
-# 24 people gave to both parties
+# 24 people who list Anthropic as their employer gave to both parties, $3,259,989.93 in all
+
+![The card: 24 people who list Anthropic as their employer gave to both parties, $3,259,989.93 in all](CARD.png)
 
 24 people who list Anthropic as their employer gave $3,259,989.93 to members of Congress, and every one of them gave to both parties. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the 24 people](GIVERS_24.tsv), [both cuts for each of them](BOTH_CUTS.tsv), [all 76 givers](GIVERS_ALL.tsv), [every filing line](LINES.tsv), [what each member got from the 24](MEMBERS.tsv), [the other companies](COMPANIES.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** a motive, or that the 24 acted together. That the company gave: the gifts are the people's own. Gifts to party committees, to super PACs and to people who are not sitting members. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | The same 24 people | To Democrats | To Republicans | Gave to both |
 | --- | ---: | ---: | ---: |

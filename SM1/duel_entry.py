@@ -68,14 +68,41 @@ def labels(s):
                       [f"{r['label']} · {r['value']}" for r in s["rows"]] + [s["principle"], s["source"]]) + "\n").encode()
 
 
+def finding(case, n):
+    """The title: what was found, with its size."""
+    a, b = case["companies"]
+    level = case["level"]
+    if n[b]["at"][level]:
+        raise ValueError("the title says no member for the second company")
+    return f"{n[a]['at'][level]} members of Congress have ${level:,} or more from people who list {a} as their employer, and no member has that much from people who list {b}"
+
+
+def page_head(case, n):
+    """What stands between the first paragraph and the account: the tables, the sources, the check, the limits, the maker."""
+    b = case["companies"][1]
+    return (
+        "- **The tables behind the card:** [the two companies](COMPANIES.tsv), [every filing line](LINES.tsv), [the same count at nine levels](THRESHOLDS.tsv), "
+        "[the names counted](NAME_RULES.tsv), [the count made again](RECOUNT.tsv).\n"
+        "- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing.\n"
+        "- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). "
+        "It checks every file, counts again, draws the card and compares it.\n"
+        f"- **What it does not show:** that {b}'s people gave nothing: {n[b]['any']} members have gifts from them, the highest {usd(n[b]['top'])}. Why anyone gave. "
+        "That the company gave: the gifts are the people's own. All of its limits are in [LIMITS.md](LIMITS.md).\n"
+        "- **Who made it:** scripts and AI models. Not checked by a person.")
+
+
 def readme(t, case, n):
     a, b = case["companies"]
     rows = "\n".join(f"| {c} | {n[c]['at'][case['level']]} | {n[c]['any']} | {usd(n[c]['total'])} | {usd(n[c]['top'])} |" for c in case["companies"])
     levels = "\n".join(f"| ${v:,} | {n[a]['at'][v]} | {n[b]['at'][v]} |" for v in LEVELS)
     rules = "\n".join(f"| {r['company']} | {r['employer_as_filed']} | {usd(cents(r['usd']))} |" for r in t["NAME_RULES.tsv"])
-    return finish(f"""# {a} {n[a]['at'][case['level']]}, {b} {n[b]['at'][case['level']]}
+    return finish(f"""# {finding(case, n)}
+
+![The card: {finding(case, n)}](CARD.png)
 
 {n[a]['at'][case['level']]} members of Congress have $40,000 or more in campaign gifts from people who list {a} as their employer. For {b} it is {'no member' if not n[b]['at'][case['level']] else n[b]['at'][case['level']]}. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+
+{page_head(case, n)}
 
 | Company the givers list | Members at $40,000 or more | Members with any such gift | All gifts | Highest member |
 | --- | ---: | ---: | ---: | ---: |

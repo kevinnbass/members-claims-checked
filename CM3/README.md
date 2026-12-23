@@ -1,6 +1,14 @@
-# Senate Armed Services Committee
+# 19 of the 27 members of the Senate Armed Services Committee have gifts from people who list Anthropic as their employer, $913,100 in all
+
+![The card: 19 of the 27 members of the Senate Armed Services Committee have gifts from people who list Anthropic as their employer, $913,100 in all](CARD.png)
 
 $913,100 in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of 19 of the committee's 27 members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the committee's members](MEMBERS.tsv), [every sitting member of the Senate](AMOUNTS.tsv), [every filing line](GIFT_LINES.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing. Who sits on the committee: [the Senate's list of senators](https://www.senate.gov/general/contact_information/senators_cfm.xml) and [the list of the committee](https://www.senate.gov/general/committee_membership/committee_memberships_SSAS.xml). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave, or that it was because of the committee or its work. That the company gave: the gifts are the people's own. That the other members got none: none was found in these reports. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | Measure | Committee | All of the Senate |
 | --- | ---: | ---: |

@@ -1,6 +1,14 @@
-# The "key AI safety groups" behind the SAFE AI Act
+# Four of the six groups quoted for the SAFE AI Act have a tie to Anthropic's money or to the man who led its first funding round
+
+![The card: Four of the six groups quoted for the SAFE AI Act have a tie to Anthropic's money or to the man who led its first funding round](CARD.png)
 
 On Dec. 20, 2026 Rep. Sara Jacobs wrote that the SAFE AI Act "is endorsed by key AI safety groups" (https://x.com/RepSaraJacobs/status/2134704193349079183). The sponsors' release of Dec. 2, 2026 quotes six groups. Four of them have a tie to Anthropic's money or to the man who led its first funding round. For two none was found.
+
+- **The tables behind the card:** [every fact with its page](GROUPS.tsv), [the two passages on the card](CROPS.tsv), [the numbers on the card](RECOUNT.tsv).
+- **The sources:** [the sponsors' release](https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation), Anthropic on [its donations](https://www.anthropic.com/news/donation-public-first-action) and on [its first round](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems), [Public First Action](https://publicfirstaction.us/news/public-first-action-and-defending-our-values-pac-launch-first-ads-supporting-responsible-ai-regulation-cgpew), [Americans for Responsible Innovation](https://ari.us/support-us/) and [Jaan Tallinn's list of donations](https://jaan.info/philanthropy/donations.html). [GROUPS.tsv](GROUPS.tsv) names the pages and the hashes of their saved copies.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that Anthropic paid for the bill or for an endorsement: its $40 million went to Public First Action and to none of the six groups. That the other two groups have no such tie: none was found on the lists read. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | | Group | Who speaks in the release | Tie |
 | ---: | --- | --- | --- |

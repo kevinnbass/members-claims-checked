@@ -1,6 +1,14 @@
-# House Energy and Commerce Committee
+# 30 of the 54 members of the House Energy and Commerce Committee have gifts from people who list Anthropic as their employer, $862,186.55 in all
+
+![The card: 30 of the 54 members of the House Energy and Commerce Committee have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD.png)
 
 $862,186.55 in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of 30 of the committee's 54 members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the committee's members](MEMBERS.tsv), [every sitting member of the House](AMOUNTS.tsv), [every filing line](GIFT_LINES.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing. Who sits on the committee: [the House clerk's list of members](https://clerk.house.gov/xml/lists/MemberData.xml) and [a list of committee members, for the ranking members](https://raw.githubusercontent.com/unitedstates/congress-legislators/c02ec2a4974f7c965b4cd2e3142fe384b000648f/committee-membership-current.json). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave, or that it was because of the committee or its work. That the company gave: the gifts are the people's own. That the other members got none: none was found in these reports. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | Measure | Committee | All of the House |
 | --- | ---: | ---: |

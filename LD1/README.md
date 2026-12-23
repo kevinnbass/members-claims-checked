@@ -1,6 +1,14 @@
 # 45 members of Congress have $40,000 or more from people who list Anthropic as their employer
 
+![The card: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer](CARD.png)
+
 No other company has more than 18. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the companies](COMPANIES.tsv), [the 45 members](MEMBERS_45.tsv), [the 62 people who gave](GIVERS_45.tsv), [every filing line of the seven employers on the card](LINES_TOP_COMPANIES.tsv), [the same count at nine levels](THRESHOLDS.tsv), [the count made again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing, and [REPORTS.tsv](REPORTS.tsv) lists every report read.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** why anyone gave. That the company gave: the gifts are the people's own. The same order at small sums: at $1,000 a lobbying firm's people reach more members. How much a member keeps of a joint fund's shares after its costs. All of its limits are in [LIMITS.md](LIMITS.md).
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 | Employer the givers list | Members at $40,000 or more | Members with any gift | All gifts |
 | --- | ---: | ---: | ---: |

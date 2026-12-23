@@ -138,6 +138,31 @@ def labels(s):
     return ("\n".join(out + [s["principle"], s["limits"], s["source"]]) + "\n").encode()
 
 
+def finding(view, n):
+    """The title: what was found, with its size."""
+    own = n["own"]
+    return (f"{own['giving']} of the {own['members']} members of the {view['committee']['name']} have gifts from people who list Anthropic as their employer, "
+            f"{exact(own['total'])} in all")
+
+
+def page_head(view):
+    """What stands between the first paragraph and the account: the tables, the sources, the check, the limits, the maker."""
+    house = view["committee"]["chamber"]
+    urls = {r["source_id"]: r["public_url"] for r in view["sources"]}
+    names = {"clerk": "the House clerk's list of members", "senators": "the Senate's list of senators", "house_ranking": "a list of committee members, for the ranking members"}
+    lists = [f"[{names.get(k, 'the list of the committee')}]({u})" for k, u in urls.items() if k != "gift_lines"]
+    return "\n".join([
+        f"- **The tables behind the card:** [the committee's members](MEMBERS.tsv), [every sitting member of the {house}](AMOUNTS.tsv), [every filing line](GIFT_LINES.tsv), "
+        "[the count made again](RECOUNT.tsv).",
+        f"- **The sources:** reports filed with the Federal Election Commission, in [its folder of filings]({urls['gift_lines']}). Every line names its own filing. "
+        f"Who sits on the committee: {' and '.join(lists)}. [SOURCES.tsv](SOURCES.tsv) has the hashes.",
+        "- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). "
+        "It checks every file, counts again, draws the card and compares it.",
+        "- **What it does not show:** why anyone gave, or that it was because of the committee or its work. That the company gave: the gifts are the people's own. "
+        "That the other members got none: none was found in these reports. All of its limits are in [LIMITS.md](LIMITS.md).",
+        "- **Who made it:** scripts and AI models. Not checked by a person."])
+
+
 def readme(view, s):
     n, c = recount(view), view["committee"]
     own, ch, house = n["own"], n["chamber"], c["chamber"]
@@ -150,9 +175,13 @@ def readme(view, s):
     odd = sorted({l["employer"].upper() for l in view["lines"] if l["employer"] and not l["employer"].upper().startswith(SPELLINGS[0])})
     typed = f", counting the filers' typing error{'s' if len(odd) > 1 else ''} {' and '.join(odd)}" if odd else ""
     src = "\n".join(f"- {r['source_id']}: {r['public_url']} · {r['locator']}" for r in view["sources"])
-    return f"""# {c['name']}
+    return f"""# {finding(view, n)}
+
+![The card: {finding(view, n)}](CARD.png)
 
 {exact(own['total'])} in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of {own['giving']} of the committee's {own['members']} members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+{page_head(view)}
 
 | Measure | Committee | All of the {house} |
 | --- | ---: | ---: |
