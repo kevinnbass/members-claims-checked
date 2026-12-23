@@ -1,4 +1,23 @@
-# Henry Cuellar · House · D-TX
+# Henry Cuellar’s campaign reported $44,500 in gifts from people listed with Anthropic as their employer
+
+![Henry Cuellar, $44,500: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$44,500** |
+| To the campaign committee | $44,500 |
+
+13 people gave all of it directly to his campaign between August 25 and October 26, 2026. ActBlue returned a second $3,500 from Steven Bills the same day. He is counted once. FEC filings.
+
+Henry Cuellar sits in the House (D-TX). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2027019](https://docquery.fec.gov/dcdev/posted/2027019.fec), [2039497](https://docquery.fec.gov/dcdev/posted/2039497.fec), [2057415](https://docquery.fec.gov/dcdev/posted/2057415.fec), [2038132](https://docquery.fec.gov/dcdev/posted/2038132.fec). The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Henry Cuellar in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

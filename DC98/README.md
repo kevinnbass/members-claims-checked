@@ -1,4 +1,25 @@
-# Dan Sullivan · Senate · R-AK
+# Dan Sullivan’s campaign and leadership PAC reported $110,000 in gifts from people listed with Anthropic as their employer
+
+![Dan Sullivan, $110,000: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$110,000** |
+| To the campaign committee, including $49,000 allocated | $70,000 |
+| To the leadership PAC, including $40,000 allocated | $40,000 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign · Personal gifts Jan. 1, 2025 to June 30, 2026 | $6,000 |
+
+Direct gifts were $21,000. Joint fundraisers allocated $89,000 more. For $19,000 of those allocations, the filings leave more than one possible original gift. $21,000 direct and $89,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.
+
+Dan Sullivan sits in the Senate (R-AK). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1996127](https://docquery.fec.gov/dcdev/posted/1996127.fec), [2015053](https://docquery.fec.gov/dcdev/posted/2015053.fec), [2023863](https://docquery.fec.gov/dcdev/posted/2023863.fec), [2025647](https://docquery.fec.gov/dcdev/posted/2025647.fec), [2024256](https://docquery.fec.gov/dcdev/posted/2024256.fec), [2057713](https://docquery.fec.gov/dcdev/posted/2057713.fec), [2023010](https://docquery.fec.gov/dcdev/posted/2023010.fec), [2053194](https://docquery.fec.gov/dcdev/posted/2053194.fec) and 11 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Dan Sullivan in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

@@ -1,4 +1,25 @@
-# Jack Reed · Senate · D-RI
+# Jack Reed’s campaign and leadership PAC reported $52,000 in gifts from people listed with Anthropic as their employer
+
+![Jack Reed, $52,000: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$52,000** |
+| To the campaign committee | $47,000 |
+| To the leadership PAC | $5,000 |
+| Separate · AnthroPAC payments to the campaign · Payments dated Jan. 1, 2025 to Nov. 23, 2026 | $3,500 |
+
+The campaign listed Elizabeth Edwards-Appell as not employed. ActBlue listed Anthropic. The count excludes her $6,500 gift. The other gifts were made directly to his committees. FEC filings.
+
+Jack Reed sits in the Senate (D-RI). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2005024](https://docquery.fec.gov/dcdev/posted/2005024.fec), [1954800](https://docquery.fec.gov/dcdev/posted/1954800.fec), [2034264](https://docquery.fec.gov/dcdev/posted/2034264.fec), [2031402](https://docquery.fec.gov/dcdev/posted/2031402.fec), [2037713](https://docquery.fec.gov/dcdev/posted/2037713.fec). The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Jack Reed in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

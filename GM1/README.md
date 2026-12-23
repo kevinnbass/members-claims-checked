@@ -1,4 +1,25 @@
-# Pete Ricketts · Senate · R-NE
+# Pete Ricketts’s campaign and leadership PAC reported $101,500 in gifts from people listed with Anthropic as their employer
+
+![Pete Ricketts, $101,500: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$101,500** |
+| To the campaign committee, including $52,500 allocated | $53,000 |
+| To the leadership PAC, including $48,500 allocated | $48,500 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign · Personal gifts Jan. 1, 2025 to June 30, 2026 | $1,000 |
+
+One direct gift was $500. Joint fundraisers allocated the other $101,000 to his committees. For $17,000 of those allocations, the filings leave more than one possible original gift. $500 direct and $101,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.
+
+Pete Ricketts sits in the Senate (R-NE). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1997485](https://docquery.fec.gov/dcdev/posted/1997485.fec), [1995004](https://docquery.fec.gov/dcdev/posted/1995004.fec), [2027137](https://docquery.fec.gov/dcdev/posted/2027137.fec), [2024256](https://docquery.fec.gov/dcdev/posted/2024256.fec), [2036338](https://docquery.fec.gov/dcdev/posted/2036338.fec), [2054151](https://docquery.fec.gov/dcdev/posted/2054151.fec), [2054155](https://docquery.fec.gov/dcdev/posted/2054155.fec), [2008793](https://docquery.fec.gov/dcdev/posted/2008793.fec) and 3 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Pete Ricketts in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

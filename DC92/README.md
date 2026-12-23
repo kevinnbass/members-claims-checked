@@ -1,4 +1,26 @@
-# Mike Rounds · Senate · R-SD
+# Mike Rounds’s campaign and leadership PAC reported $161,600 in gifts from people listed with Anthropic as their employer
+
+![Mike Rounds, $161,600: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$161,600** |
+| To the campaign committee, including $41,000 allocated | $102,600 |
+| To the leadership PAC, including $59,000 allocated | $59,000 |
+| Separate · AnthroPAC payments to the campaign · Payments dated Jan. 1, 2025 to Nov. 23, 2026 | $1,500 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign · Personal gifts Jan. 1, 2025 to June 30, 2026 | $4,500 |
+
+Direct gifts were $61,600. Joint fundraisers allocated $100,000 more. For $7,500 of those allocations, the filings leave more than one possible original gift. $61,600 direct and $100,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.
+
+Mike Rounds sits in the Senate (R-SD). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1921124](https://docquery.fec.gov/dcdev/posted/1921124.fec), [1997207](https://docquery.fec.gov/dcdev/posted/1997207.fec), [1997215](https://docquery.fec.gov/dcdev/posted/1997215.fec), [2026951](https://docquery.fec.gov/dcdev/posted/2026951.fec), [2024256](https://docquery.fec.gov/dcdev/posted/2024256.fec), [2037744](https://docquery.fec.gov/dcdev/posted/2037744.fec), [2026935](https://docquery.fec.gov/dcdev/posted/2026935.fec), [2024740](https://docquery.fec.gov/dcdev/posted/2024740.fec) and 2 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Mike Rounds in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

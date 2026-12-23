@@ -273,13 +273,62 @@ def qualification_text(q):
     return text
 
 
+def finding(view, spec):
+    """The title: what was found, with its size. The employer is the one that the committee lists for the giver: for some gifts another
+    filing lists another employer, and some came through a joint fund."""
+    row = {r["category"]: r for r in view["gifts"]}["employee"]
+    if spec["amount"] != _usd(amounts.money_cents(row["own_usd"])):
+        raise ValueError("the title needs the employee figure")
+    name = view["layout"]["display_name"] or view["member"]["name"]
+    several = len({a["recipient_id"] for a in view["accounting"] if a["category"] == "employee" and a["bucket"] in _CAMPAIGN}) > 1
+    to = [words for words, key in ((("two campaign committees" if several else "campaign"), "own_campaign_usd"),
+                                   ("leadership PAC", "own_leadership_usd")) if amounts.money_cents(row[key])]
+    return f"{name}’s {' and '.join(to)} reported {spec['amount']} in gifts from people listed with Anthropic as their employer"
+
+
+def page_head(view, spec):
+    """What a reader sees first: the finding, the card, its amounts, the tables, the sources, the check and the limits."""
+    m = view["member"]
+    name = view["layout"]["display_name"] or m["name"]
+    label = spec["label"].replace("\n", " · ")
+    row = {r["category"]: r for r in view["gifts"]}["employee"]
+    urls = [c["public_url"] for c in view["citations"] if c["public_url"]]
+    filings = list(dict.fromkeys(u for u in urls if u.startswith("https://docquery.fec.gov/")))
+    shown = ", ".join(f"[{u.rsplit('/', 1)[1].removesuffix('.fec')}]({u})" for u in filings[:8])
+    more = f" and {len(filings) - 8} more" if len(filings) > 8 else ""
+    lobby = any(u.startswith("https://lda.gov/") for u in urls)
+    joint = amounts.money_cents(row["joint_campaign_usd"]) + amounts.money_cents(row["joint_leadership_usd"])
+    return [
+        "# " + finding(view, spec), "",
+        f"![{name}, {spec['amount']}: {label}](CARD.png)", "",
+        "| On the card | Amount |", "|---|---:|",
+        f"| **{label}** | **{spec['amount']}** |",
+        *["| " + r["label"].replace("\n", " · ") + f" | {r['value']} |" for r in spec["rows"]], "",
+        " ".join(spec[k].replace("\n", " ").strip() for k in ("subtitle", "note", "source") if spec[k].strip()), "",
+        f"{name} sits in the {m['office']} ({m['party']}-{m['state']}). Every card on a member of Congress, by name, is on "
+        "[the front page](../README.md#members-a-to-z).", "",
+        "- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), "
+        "[the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), "
+        "[the same sums counted again](RECOUNT.tsv).",
+        f"- **The sources:** reports filed with the Federal Election Commission: filings {shown}{more}."
+        + (" Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov." if lobby else "")
+        + " The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).",
+        "- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with "
+        "Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.",
+        f"- **What it does not show:** a payment to {name} in person: a gift to a committee is none. Why anyone gave. "
+        "A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones."
+        + (" How much of the allocated money was left after the joint funds’ costs." if joint else ""),
+        "- **Who made it:** scripts and AI models. Not checked by a person.", "",
+        "The full account of the count follows."]
+
+
 def readme(view, spec):
     """The entry's README: what is counted, dated splits, qualifications, how to repeat it."""
     gifts, order = _check_view(view)
     _check_spec(view, spec, gifts)
     m = view["member"]
     lay = view.get("layout", {})
-    body = [f"# {lay.get('display_name') or m['name']} · {m['office']} · {m['party']}-{m['state']}", "",
+    body = [*page_head(view, spec), "",
             "## What the picture counts", "",
             spec["amount"] + " · " + spec["label"].replace("\n", " · "), "",
             spec["subtitle"].replace("\n", " "), ""]

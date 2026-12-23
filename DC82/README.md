@@ -1,4 +1,24 @@
-# Jennifer McClellan · House · D-VA
+# Jennifer McClellan’s campaign and leadership PAC reported $54,500 in gifts from people listed with Anthropic as their employer
+
+![Jennifer McClellan, $54,500: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$54,500** |
+| To the campaign committee | $24,500 |
+| To the leadership PAC | $30,000 |
+
+These are direct gifts to McClellan’s campaign and leadership PAC. The count uses the employer each committee listed for its individual donors. FEC filings.
+
+Jennifer McClellan sits in the House (D-VA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2057393](https://docquery.fec.gov/dcdev/posted/2057393.fec), [2038425](https://docquery.fec.gov/dcdev/posted/2038425.fec), [2023766](https://docquery.fec.gov/dcdev/posted/2023766.fec), [1976505](https://docquery.fec.gov/dcdev/posted/1976505.fec), [1983765](https://docquery.fec.gov/dcdev/posted/1983765.fec), [1999114](https://docquery.fec.gov/dcdev/posted/1999114.fec), [2007147](https://docquery.fec.gov/dcdev/posted/2007147.fec), [2013792](https://docquery.fec.gov/dcdev/posted/2013792.fec) and 3 more. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Jennifer McClellan in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

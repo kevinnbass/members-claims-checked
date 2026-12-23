@@ -1,4 +1,25 @@
-# Roger Wicker · Senate · R-MS
+# Roger Wicker’s campaign and leadership PAC reported $42,000 in gifts from people listed with Anthropic as their employer
+
+![Roger Wicker, $42,000: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$42,000** |
+| To the campaign committee | $22,000 |
+| To the leadership PAC, including $5,000 allocated | $20,000 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to the leadership PAC · Personal gifts Jan. 1, 2025 to June 30, 2026 | $1,000 |
+
+Campaign reports end Sept. 30, 2026. Leadership PAC reports end Nov. 23. Direct gifts were $37,000. The Wicker Victory Committee allocated $5,000 to his PAC and $70,000 to the NRSC. The NRSC share stays out. $37,000 direct and $5,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.
+
+Roger Wicker sits in the Senate (R-MS). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2025716](https://docquery.fec.gov/dcdev/posted/2025716.fec), [2057044](https://docquery.fec.gov/dcdev/posted/2057044.fec), [2039608](https://docquery.fec.gov/dcdev/posted/2039608.fec), [2025759](https://docquery.fec.gov/dcdev/posted/2025759.fec), [2057124](https://docquery.fec.gov/dcdev/posted/2057124.fec), [1976505](https://docquery.fec.gov/dcdev/posted/1976505.fec), [1983765](https://docquery.fec.gov/dcdev/posted/1983765.fec), [1999114](https://docquery.fec.gov/dcdev/posted/1999114.fec) and 7 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Roger Wicker in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 
