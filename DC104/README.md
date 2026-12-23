@@ -1,6 +1,16 @@
-# TV time under the label IN-Banks
+# Six Indiana TV orders labeled IN-Banks come to $251,485 gross, all naming Public First Action as the advertiser
+
+![The card: Six Indiana TV orders labeled IN-Banks come to $251,485 gross, all naming Public First Action as the advertiser](CARD.png)
 
 Six Indiana TV orders carried the label IN-Banks. The latest gross amounts totaled $251,485, including agency commissions. The scheduled dates span Sept. 30 to Oct. 27, 2026. The only matching invoice in these files was for $9,450 at WFFT. That order is already in the total.
+
+Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.
+
+- **The tables behind the card:** [the six orders and the one invoice](RECOUNT.tsv), [every record read, counted or not](TV_RECORDS.tsv).
+- **The sources:** the stations’ public files at the FCC. Every order is linked in the table below. Anthropic’s announcements of [Feb. 12](https://www.anthropic.com/news/donate-public-first-action) and [July 21, 2026](https://www.anthropic.com/news/donation-public-first-action). [SOURCES.tsv](SOURCES.tsv) has the hashes.
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
+- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. That the orders were aired or paid: an order can change or be cancelled, and one matching invoice was found, for $9,450. Who is the legal payer. What the ads said, or a position on Banks.
+- **Who made it:** scripts and AI models. Not checked by a person.
 
 ## What the station files say
 

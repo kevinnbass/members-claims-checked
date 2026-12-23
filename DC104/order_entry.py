@@ -197,6 +197,25 @@ def recount_table(view):
     return data_tsv(columns,rows)
 
 
+def finding(total):
+    """The title: what was found, with its size."""
+    return f"Six Indiana TV orders labeled IN-Banks come to {display(total)} gross, all naming Public First Action as the advertiser"
+
+
+def page_head(view, citations, invoice):
+    """What stands between the first paragraph and the account: the money the card names, the tables, the sources, the check, the limits, the maker."""
+    return "\n".join([
+        view["layout"]["funding"] + " Anthropic says both donations were for public education and policy only and could not be used to influence any candidate’s election.", "",
+        "- **The tables behind the card:** [the six orders and the one invoice](RECOUNT.tsv), [every record read, counted or not](TV_RECORDS.tsv).",
+        f"- **The sources:** the stations’ public files at the FCC. Every order is linked in the table below. Anthropic’s announcements of [Feb. 12]({citations['AR0004']['public_url']}) "
+        f"and [July 21, 2026]({citations['AR0006']['public_url']}). [SOURCES.tsv](SOURCES.tsv) has the hashes.",
+        "- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). "
+        "It checks every file, counts again, draws the card and compares it.",
+        f"- **What it does not show:** that a donation of Anthropic’s paid for this: none is traced. That the orders were aired or paid: an order can change or be cancelled, "
+        f"and one matching invoice was found, for {display(invoice)}. Who is the legal payer. What the ads said, or a position on Banks.",
+        "- **Who made it:** scripts and AI models. Not checked by a person."])
+
+
 def notes(view):
     orders, labels, inv, total, invoice = recount(view)
     bullet = []
@@ -218,9 +237,13 @@ def notes(view):
     limit = ("Anthropic said in July that both donations were restricted to public education and policy and could "
              "not be used to influence the election of any candidate. Neither announcement traces a donation to these orders.")
     caption = "\n\n".join((context,names,view["layout"]["funding"],limit)) + "\n"
-    readme = f"""# TV time under the label IN-Banks
+    readme = f"""# {finding(total)}
+
+![The card: {finding(total)}](CARD.png)
 
 {context}
+
+{page_head(view, citations, invoice)}
 
 ## What the station files say
 
