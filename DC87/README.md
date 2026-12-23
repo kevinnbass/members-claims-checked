@@ -1,4 +1,24 @@
-# Jon Ossoff · Senate · D-GA
+# Jon Ossoff’s campaign and leadership PAC reported $86,500 in gifts from people listed with Anthropic as their employer
+
+![Jon Ossoff, $86,500: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$86,500** |
+| To the campaign committee, including $66,000 allocated | $71,500 |
+| To the leadership PAC, including $15,000 allocated | $15,000 |
+
+His committees listed Anthropic for $9,500 allocated from Adly Templeton’s gift. ActBlue listed Facebook. The total includes $81,000 in allocations and $2,000 in kind. Excluding the Templeton share leaves $77,000. $5,500 direct and $81,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings.
+
+Jon Ossoff sits in the Senate (D-GA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1996824](https://docquery.fec.gov/dcdev/posted/1996824.fec), [1996950](https://docquery.fec.gov/dcdev/posted/1996950.fec), [2026660](https://docquery.fec.gov/dcdev/posted/2026660.fec), [2027182](https://docquery.fec.gov/dcdev/posted/2027182.fec), [1985877](https://docquery.fec.gov/dcdev/posted/1985877.fec), [1999828](https://docquery.fec.gov/dcdev/posted/1999828.fec), [2008617](https://docquery.fec.gov/dcdev/posted/2008617.fec), [2032691](https://docquery.fec.gov/dcdev/posted/2032691.fec) and 16 more. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Jon Ossoff in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

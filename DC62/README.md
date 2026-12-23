@@ -1,4 +1,25 @@
-# Deb Fischer · Senate · R-NE
+# Deb Fischer’s campaign and leadership PAC reported $60,000 in gifts from people listed with Anthropic as their employer
+
+![Deb Fischer, $60,000: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$60,000** |
+| To the campaign committee, including $35,000 allocated | $35,000 |
+| To the leadership PAC, including $25,000 allocated | $25,000 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign · Personal gifts Jan. 1, 2025 to June 30, 2026 | $2,500 |
+
+The entire amount comes from the Fischer Victory Fund’s allocations to her committees. Her campaign reports run through Sept. 30, 2026. Her leadership PAC reports run through Nov. 23. $0 direct and $60,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.
+
+Deb Fischer sits in the Senate (R-NE). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2025678](https://docquery.fec.gov/dcdev/posted/2025678.fec), [2027260](https://docquery.fec.gov/dcdev/posted/2027260.fec), [2033320](https://docquery.fec.gov/dcdev/posted/2033320.fec), [1976505](https://docquery.fec.gov/dcdev/posted/1976505.fec), [1983765](https://docquery.fec.gov/dcdev/posted/1983765.fec), [1999114](https://docquery.fec.gov/dcdev/posted/1999114.fec), [2007147](https://docquery.fec.gov/dcdev/posted/2007147.fec), [2013792](https://docquery.fec.gov/dcdev/posted/2013792.fec) and 4 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Deb Fischer in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

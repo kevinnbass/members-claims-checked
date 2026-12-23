@@ -1,4 +1,23 @@
-# Ro Khanna · House · D-CA
+# Ro Khanna’s campaign reported $52,250 in gifts from people listed with Anthropic as their employer
+
+![Ro Khanna, $52,250: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$52,250** |
+| To the campaign committee | $52,250 |
+
+The campaign reattributed $7,000 to Kate Jensen and listed Anthropic as her employer. The total includes that amount and deducts a $3,500 refund to Abdul Jandali. FEC filings.
+
+Ro Khanna sits in the House (D-CA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1886959](https://docquery.fec.gov/dcdev/posted/1886959.fec), [1901934](https://docquery.fec.gov/dcdev/posted/1901934.fec), [1920491](https://docquery.fec.gov/dcdev/posted/1920491.fec), [2025567](https://docquery.fec.gov/dcdev/posted/2025567.fec), [2055012](https://docquery.fec.gov/dcdev/posted/2055012.fec), [1909062](https://docquery.fec.gov/dcdev/posted/1909062.fec), [1976505](https://docquery.fec.gov/dcdev/posted/1976505.fec), [1983765](https://docquery.fec.gov/dcdev/posted/1983765.fec) and 6 more. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Ro Khanna in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

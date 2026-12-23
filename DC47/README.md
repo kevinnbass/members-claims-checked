@@ -1,4 +1,25 @@
-# Jake Auchincloss · House · D-MA
+# Jake Auchincloss’s campaign and leadership PAC reported $46,250 in gifts from people listed with Anthropic as their employer
+
+![Jake Auchincloss, $46,250: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$46,250** |
+| To the campaign committee, including $14,000 allocated | $21,250 |
+| To the leadership PAC, including $20,000 allocated | $25,000 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign · Personal gifts Jan. 1, 2025 to June 30, 2026 | $1,500 |
+
+The Jake Auchincloss Victory Fund allocated $34,000 of the total to his committees. Direct gifts were $12,250. The amount left after shared costs is unknown. $12,250 direct and $34,000 allocated before shared costs. FEC filings and LD-203 filings.
+
+Jake Auchincloss sits in the House (D-MA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1995918](https://docquery.fec.gov/dcdev/posted/1995918.fec), [2008735](https://docquery.fec.gov/dcdev/posted/2008735.fec), [2027406](https://docquery.fec.gov/dcdev/posted/2027406.fec), [2018059](https://docquery.fec.gov/dcdev/posted/2018059.fec), [1952710](https://docquery.fec.gov/dcdev/posted/1952710.fec), [2029929](https://docquery.fec.gov/dcdev/posted/2029929.fec), [1976505](https://docquery.fec.gov/dcdev/posted/1976505.fec), [1983765](https://docquery.fec.gov/dcdev/posted/1983765.fec) and 7 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Jake Auchincloss in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 
