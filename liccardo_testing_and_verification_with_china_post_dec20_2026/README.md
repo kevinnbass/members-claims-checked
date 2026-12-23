@@ -1,4 +1,24 @@
-# Sam T. Liccardo · House · D-CA
+# People who list Anthropic as their employer gave $43,500 to Sam T. Liccardo’s campaign and leadership PAC
+
+![Sam T. Liccardo, $43,500: Gifts from people whose employer was listed as Anthropic](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts from people whose employer was listed as Anthropic** | **$43,500** |
+| Employee gifts to campaign | $24,500 |
+| Employee gifts to leadership PAC | $19,000 |
+
+Gifts to the campaign and Innovation for Good PAC, net of a $500 refund. Joint allocations account for $24,500 of the total. The $500 refund reduced one $9,000 gift to $8,500.
+
+The card answers [a post of Dec. 20, 2026](https://x.com/sliccardo/status/2134711030466912669) by Sam T. Liccardo (House, D-CA). Gifts are counted since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2024494](https://docquery.fec.gov/dcdev/posted/2024494.fec), [1978536](https://docquery.fec.gov/dcdev/posted/1978536.fec), [1995433](https://docquery.fec.gov/dcdev/posted/1995433.fec), [2008060](https://docquery.fec.gov/dcdev/posted/2008060.fec), [2024472](https://docquery.fec.gov/dcdev/posted/2024472.fec), [2032116](https://docquery.fec.gov/dcdev/posted/2032116.fec). The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Sam T. Liccardo in person: a gift to a committee is none. Why anyone gave. A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

@@ -1,4 +1,26 @@
-# Jay Obernolte · House · R-CA
+# People who list Anthropic as their employer gave $97,757.18 to Jay Obernolte’s campaign and leadership PAC
+
+![Jay Obernolte, $97,757.18: Gifts from people whose employer was listed as Anthropic](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts from people whose employer was listed as Anthropic** | **$97,757.18** |
+| Employee gifts to campaign | $82,757.18 |
+| Employee gifts to leadership PAC | $15,000 |
+| AnthroPAC by payment date · through Sept. 30, 2026 | $3,500 |
+| Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026 | $3,000 |
+
+Includes $2,826.50 of in-kind catering and $287.12 marked pending. Powell’s $500 counts only under lobbyists. The employer figure includes $25,500 in joint allocations to his committees. The NRCC’s $4,500 is separate.
+
+The card answers [a post of Dec. 20, 2026](https://x.com/JayObernolte/status/2134696581513302316) by Jay Obernolte (House, R-CA). Gifts are counted since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1999114](https://docquery.fec.gov/dcdev/posted/1999114.fec), [2046400](https://docquery.fec.gov/dcdev/posted/2046400.fec), [1945887](https://docquery.fec.gov/dcdev/posted/1945887.fec), [1978495](https://docquery.fec.gov/dcdev/posted/1978495.fec), [1994775](https://docquery.fec.gov/dcdev/posted/1994775.fec), [2023184](https://docquery.fec.gov/dcdev/posted/2023184.fec), [2023366](https://docquery.fec.gov/dcdev/posted/2023366.fec), [2037178](https://docquery.fec.gov/dcdev/posted/2037178.fec) and 3 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Jay Obernolte in person: a gift to a committee is none. Why anyone gave. A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

@@ -1,4 +1,26 @@
-# Cory A. Booker · Senate · D-NJ
+# People who list Anthropic as their employer gave $48,000 to Cory A. Booker’s campaign
+
+![Cory A. Booker, $48,000: Campaign gifts with Anthropic listed as the employer](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Campaign gifts with Anthropic listed as the employer** | **$48,000** |
+| Outside the joint fund | $5,000 |
+| Campaign share of joint gifts | $43,000 |
+| AnthroPAC by payment date · through Sept. 30, 2026 | $0 |
+| Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026 | $0 |
+
+ActBlue alone itemized another $50. Delivery is unknown. The campaign figure excludes that earmark. Booker Victory Fund refunded a separate $3,500 gift.
+
+The card answers [a post of Dec. 20, 2026](https://x.com/CoryBooker/status/2134725555639435553) by Cory A. Booker (Senate, D-NJ). Gifts are counted since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2038754](https://docquery.fec.gov/dcdev/posted/2038754.fec), [1909062](https://docquery.fec.gov/dcdev/posted/1909062.fec), [1940071](https://docquery.fec.gov/dcdev/posted/1940071.fec), [1987363](https://docquery.fec.gov/dcdev/posted/1987363.fec), [2055641](https://docquery.fec.gov/dcdev/posted/2055641.fec), [2038131](https://docquery.fec.gov/dcdev/posted/2038131.fec), [2057345](https://docquery.fec.gov/dcdev/posted/2057345.fec), [1913278](https://docquery.fec.gov/dcdev/posted/1913278.fec) and 1 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. Other pages that a line rests on are named beside it. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Cory A. Booker in person: a gift to a committee is none. Why anyone gave. A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

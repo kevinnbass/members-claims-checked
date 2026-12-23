@@ -1,4 +1,28 @@
-# Bill Foster · House · D-IL
+# People who list Anthropic as their employer gave $56,500 to Bill Foster’s campaign and leadership PAC
+
+![Bill Foster, $56,500: Gifts from people whose employer was listed as Anthropic](CARD.png)
+
+A newer card leaves out the $3,500 that the campaign marked for refund and shows $53,000. It stands [here](../GM3/README.md).
+
+| On the card | Amount |
+|---|---:|
+| **Gifts from people whose employer was listed as Anthropic** | **$56,500** |
+| Employee gifts to campaign | $31,500 |
+| Employee gifts to leadership PAC | $25,000 |
+| AnthroPAC by payment date · through Sept. 30, 2026 | $0 |
+| Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026 | $0 |
+
+Includes $3,500 the campaign said it would refund. Reports received by Dec. 9 showed no refund for that gift. Excluding that gift would bring the employee figure to $53,000.
+
+The card answers [a post of Dec. 20, 2026](https://x.com/RepBillFoster/status/2134673768257568975) by Bill Foster (House, D-IL). Gifts are counted since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2056307](https://docquery.fec.gov/dcdev/posted/2056307.fec), [1955187](https://docquery.fec.gov/dcdev/posted/1955187.fec), [1966195](https://docquery.fec.gov/dcdev/posted/1966195.fec), [1995834](https://docquery.fec.gov/dcdev/posted/1995834.fec), [2032672](https://docquery.fec.gov/dcdev/posted/2032672.fec), [2042660](https://docquery.fec.gov/dcdev/posted/2042660.fec), [2055914](https://docquery.fec.gov/dcdev/posted/2055914.fec), [2052903](https://docquery.fec.gov/dcdev/posted/2052903.fec). Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. Other pages that a line rests on are named beside it. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Bill Foster in person: a gift to a committee is none. Why anyone gave. A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

@@ -1,4 +1,25 @@
-# Pete Ricketts · Senate · R-NE
+# Defending Our Values PAC reported $262,625 in independent expenditures for Pete Ricketts
+
+![Pete Ricketts, $262,625: Defending Our Values PAC, Independent expenditures for Ricketts](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Defending Our Values PAC, Independent expenditures for Ricketts** | **$262,625** |
+| Gifts from people whose employer was listed as Anthropic | $101,500 |
+| Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026 | $1,000 |
+| AnthroPAC lists a $2,000 payment dated Sept. 25, 2026. No matching receipt listed in campaign filings through Nov. 23, 2026. |  |
+
+Disseminated Feb. 13, 2026. Support for Ricketts made up 3.33% of the PAC’s $7,880,855.10 in independent spending. Individual gifts reached his campaign and leadership PAC. The employer figure includes $101,000 in allocations.
+
+The card answers [a post of Dec. 20, 2026](https://x.com/SenatorRicketts/status/2134675507555758548) by Pete Ricketts (Senate, R-NE). Gifts are counted since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv) and [the ads](ADS.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2031402](https://docquery.fec.gov/dcdev/posted/2031402.fec), [2027137](https://docquery.fec.gov/dcdev/posted/2027137.fec), [2036338](https://docquery.fec.gov/dcdev/posted/2036338.fec), [2053906](https://docquery.fec.gov/dcdev/posted/2053906.fec), [1942380](https://docquery.fec.gov/dcdev/posted/1942380.fec), [2007298](https://docquery.fec.gov/dcdev/posted/2007298.fec), [1975047](https://docquery.fec.gov/dcdev/posted/1975047.fec), [1981393](https://docquery.fec.gov/dcdev/posted/1981393.fec) and 17 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. Other pages that a line rests on are named beside it. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Pete Ricketts in person: a gift to a committee is none. Why anyone gave. A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own. That a particular ad was paid for by a particular donor.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 This version adds the funding line to the picture, directly under the big amount. Its foot now gives the period of the PAC’s receipts and spending, July 1, 2025–Nov. 23, 2026, and the amount the PAC had received from Public First Action by the ad date: $50,000 by Feb. 13, 2026.
 

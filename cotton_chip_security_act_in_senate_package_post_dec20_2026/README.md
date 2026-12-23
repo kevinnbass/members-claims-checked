@@ -1,4 +1,28 @@
-# Tom Cotton · Senate · R-AR
+# Public First Action’s TV buys grouped under Tom Cotton come to $552,535 in gross station invoices
+
+![Tom Cotton, $552,535: Public First Action TV buys, Gross invoices grouped under Cotton](CARD.png)
+
+A newer card of the same count, with the line on what Anthropic announced for Public First Action, stands [here](../cotton_chip_security_act_in_senate_package_post_dec20_2026__with_the_funding_line/README.md).
+
+| On the card | Amount |
+|---|---:|
+| **Public First Action TV buys, Gross invoices grouped under Cotton** | **$552,535** |
+| Separate video first seen July 9, 2026. Audio urges a call on AI. The screen asks viewers to thank Cotton for S. 1705. |  |
+| Gifts from people whose employer was listed as Anthropic | $81,500 |
+| AnthroPAC by payment date · through Sept. 30, 2026 | $2,500 |
+| Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026 | $11,500 |
+
+Arkansas flight dates · July 11–24, 2026. Eleven invoices cover ten TV buys. The orders cover the same buys. Gifts went to his campaign and leadership PAC. The employer figure includes $43,000 traced through a joint fund.
+
+The card answers [a post of Dec. 20, 2026](https://x.com/SenTomCotton/status/2134632090746462622) by Tom Cotton (Senate, R-AR). Gifts are counted since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv) and [the ads](ADS.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2031402](https://docquery.fec.gov/dcdev/posted/2031402.fec), [2037445](https://docquery.fec.gov/dcdev/posted/2037445.fec), [2057831](https://docquery.fec.gov/dcdev/posted/2057831.fec), [1938051](https://docquery.fec.gov/dcdev/posted/1938051.fec), [1995683](https://docquery.fec.gov/dcdev/posted/1995683.fec), [2022366](https://docquery.fec.gov/dcdev/posted/2022366.fec), [2025400](https://docquery.fec.gov/dcdev/posted/2025400.fec), [2043589](https://docquery.fec.gov/dcdev/posted/2043589.fec) and 10 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov and the stations’ public files at fcc.gov. Other pages that a line rests on are named beside it. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Tom Cotton in person: a gift to a committee is none. Why anyone gave. A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own. That a particular ad was paid for by a particular donor. That an invoice was paid, or what was said on the air.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

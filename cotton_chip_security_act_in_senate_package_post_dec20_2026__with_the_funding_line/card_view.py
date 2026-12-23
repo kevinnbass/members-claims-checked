@@ -1,5 +1,5 @@
 """Turn a single study projection into reproducible display strings and pixels."""
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 import csv
 import io
 import reconcile
@@ -150,6 +150,77 @@ def facts(data,spec):
     return '\n'.join(lines)+'\n'
 
 
+# Where a newer card of the same member stands, by the post that this card answers.
+NEWER = {
+    '2134632090746462622': ('A newer card of the same count, with the line on what Anthropic announced for Public First Action, stands',
+                            'cotton_chip_security_act_in_senate_package_post_dec20_2026__with_the_funding_line'),
+    '2134675507555758548': ('A newer card of the same count, with the line on what Anthropic announced for Public First Action, stands',
+                            'ricketts_house_should_act_on_match_act_post_dec20_2026__with_the_funding_line_and_its_period'),
+    '2134673768257568975': ('A newer card leaves out the $3,500 that the campaign marked for refund and shows $53,000. It stands', 'GM3')}
+
+
+def finding(data):
+    """The title: what was found, with its size, in the words of the card."""
+    value,mode,row=lead(data)
+    name=data['member']['name']
+    if mode=='invoice':
+        return f"{row['spender']}’s TV buys grouped under {name} come to {usd(value)} in gross station invoices"
+    if mode=='for':
+        return f"{row['spender']} reported {usd(value)} in independent expenditures for {name}"
+    if mode!='employee':
+        raise ValueError('no title for this measure')
+    campaign,pac=(CENT(row[k+'_usd']) for k in ('own_campaign','own_leadership'))
+    where=('two campaign committees' if data['member']['bioguide']=='M001243' else 'campaign') if campaign else ''
+    where+=(' and ' if where and pac else '')+('leadership PAC' if pac else '')
+    # For some gifts another filing lists another employer. Then the title says only what the committees reported.
+    if any(a['category']=='employee' and 'employer_conflict' in a['tags'] and a['treatment']=='included' for a in data['accounting']):
+        return f"{name}’s {where} reported {usd(value)} in gifts with Anthropic as the employer"
+    return f"People who list Anthropic as their employer gave {usd(value)} to {name}’s {where}"
+
+
+def page_head(data,spec):
+    """What a reader sees first: the finding, the card, its amounts, the tables, the sources, the check and the limits."""
+    m=data['member']
+    label=spec['label'].replace('\n',', ')
+    until=[r for r in data['gifts'] if r['category']=='employee'][0]
+    filings=[]
+    for c in data['citations']:
+        if c['public_url'].startswith('https://docquery.fec.gov/') and c['public_url'] not in filings:
+            filings.append(c['public_url'])
+    hosts={c['public_url'].split('/')[2] for c in data['citations'] if c['public_url']}
+    shown=', '.join(f"[{u.rsplit('/',1)[1].removesuffix('.fec')}]({u})" for u in filings[:8])
+    more=f" and {len(filings)-8} more" if len(filings)>8 else ''
+    other=[text for host,text in (('lda.gov','the lobbyists’ own reports of their gifts (LD-203) at lda.gov'),
+                                  ('files.fcc.gov','the stations’ public files at fcc.gov')) if host in hosts]
+    posted=str(datetime.fromisoformat(m['posted_utc'].replace('Z','+00:00')).astimezone(timezone(timedelta(hours=-6))).date())
+    newer=NEWER.get(m['post_id']) if not spec.get('funding') else None
+    return [
+        '# '+finding(data), '',
+        f"![{m['name']}, {spec['amount']}: {label}](CARD.png)", '',
+        *([f"{newer[0]} [here](../{newer[1]}/README.md).", ''] if newer else []),
+        '| On the card | Amount |', '|---|---:|',
+        f"| **{label}** | **{spec['amount']}** |",
+        *[f"| {r['label'].replace(chr(10),' ')} | {r['value']} |" for r in spec['rows']], '',
+        ' '.join(x.replace('\n',' ').strip() for x in (spec['subtitle'],spec['note']) if x), '',
+        f"The card answers [a post of {when(posted)}]({m['post_url']}) by {m['name']} ({m['office']}, {m['party']}-{m['state']}). "
+        f"Gifts are counted since {when(until['since'])}, in reports received through {when(until['cutoff'])}.", '',
+        '- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), '
+        '[where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv)'
+        +(' and [the ads](ADS.tsv)' if data['ads'] else '')+'.',
+        f"- **The sources:** reports filed with the Federal Election Commission: filings {shown}{more}."
+        +(f" Also {' and '.join(other)}." if other else '')
+        +(' Other pages that a line rests on are named beside it.' if hosts-{'docquery.fec.gov','lda.gov','files.fcc.gov'} else '')
+        +' The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).',
+        '- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). '
+        'It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.',
+        f"- **What it does not show:** a payment to {m['name']} in person: a gift to a committee is none. Why anyone gave. "
+        'A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own.'
+        +(' That a particular ad was paid for by a particular donor.' if data['ads'] else '')
+        +(' That an invoice was paid, or what was said on the air.' if lead(data)[1]=='invoice' else ''),
+        '- **Who made it:** scripts and AI models. Not checked by a person.', '',
+        'The full account of the count follows.']
+
+
 def readme(data,spec):
     m=data['member']
     limits=[]
@@ -162,7 +233,7 @@ def readme(data,spec):
                        note['qualification'].strip(),'',
                        'Evidence in RECORDS.tsv and CITATIONS.tsv · '+pointers,''])
     return '\n'.join([
-        f"# {m['name']} · {m['office']} · {m['party']}-{m['state']}", '',
+        *page_head(data,spec), '',
         '## What the picture counts', '',
         *([data['layout']['version_note'], ''] if data['layout'].get('version_note') else []),
         spec['amount']+' · '+spec['label'].replace('\n',' · '), '',

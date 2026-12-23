@@ -1,4 +1,26 @@
-# John W. Hickenlooper · Senate · D-CO
+# John W. Hickenlooper’s campaign and leadership PAC reported $91,000 in gifts with Anthropic as the employer
+
+![John W. Hickenlooper, $91,000: Gifts his committees reported with Anthropic as the employer](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts his committees reported with Anthropic as the employer** | **$91,000** |
+| Reported by the campaign | $46,000 |
+| Reported by Giddy Up PAC | $45,000 |
+| AnthroPAC by payment date · through Sept. 30, 2026 | $0 |
+| Personal gifts reported by Anthropic lobbyists on LD-203 · through June 30, 2026 | $1,000 |
+
+For $12,000 from Markov, the recipients list Anthropic as the employer. ActBlue lists OpenAI. The $91,000 includes $60,000 traced through a joint fundraiser.
+
+The card answers [a post of Dec. 20, 2026](https://x.com/SenatorHick/status/2134750230893801770) by John W. Hickenlooper (Senate, D-CO). Gifts are counted since Jan. 1, 2025, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1953256](https://docquery.fec.gov/dcdev/posted/1953256.fec), [1941916](https://docquery.fec.gov/dcdev/posted/1941916.fec), [1939486](https://docquery.fec.gov/dcdev/posted/1939486.fec), [2025992](https://docquery.fec.gov/dcdev/posted/2025992.fec), [2026110](https://docquery.fec.gov/dcdev/posted/2026110.fec), [2026247](https://docquery.fec.gov/dcdev/posted/2026247.fec), [2038721](https://docquery.fec.gov/dcdev/posted/2038721.fec), [1985096](https://docquery.fec.gov/dcdev/posted/1985096.fec) and 3 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. Other pages that a line rests on are named beside it. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to John W. Hickenlooper in person: a gift to a committee is none. Why anyone gave. A statement by Anthropic: the employer is the one listed in the filings, and the money is the givers’ own.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 
