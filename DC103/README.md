@@ -1,4 +1,25 @@
-# Mark Warner · Senate · D-VA
+# Mark Warner’s campaign and leadership PAC reported $96,000 in gifts from people listed with Anthropic as their employer
+
+![Mark Warner, $96,000: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$96,000** |
+| To the campaign committee, including $35,000 allocated | $91,000 |
+| To the leadership PAC | $5,000 |
+| Separate · AnthroPAC payments to the campaign · Payments dated Jan. 1, 2025 to Nov. 23, 2026 | $2,500 |
+
+Warner’s committees listed Google for $12,000 from Steven Bills in 2025. ActBlue listed Anthropic. The total excludes those gifts. It includes $35,000 allocated to his campaign and deducts a $3,500 refund. $61,000 direct and $35,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings.
+
+Mark Warner sits in the Senate (D-VA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1955564](https://docquery.fec.gov/dcdev/posted/1955564.fec), [1965606](https://docquery.fec.gov/dcdev/posted/1965606.fec), [1996381](https://docquery.fec.gov/dcdev/posted/1996381.fec), [1995645](https://docquery.fec.gov/dcdev/posted/1995645.fec), [2026770](https://docquery.fec.gov/dcdev/posted/2026770.fec), [2039443](https://docquery.fec.gov/dcdev/posted/2039443.fec), [2044449](https://docquery.fec.gov/dcdev/posted/2044449.fec), [1953256](https://docquery.fec.gov/dcdev/posted/1953256.fec) and 4 more. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Mark Warner in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

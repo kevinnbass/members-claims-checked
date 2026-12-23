@@ -1,4 +1,26 @@
-# Shelley Moore Capito · Senate · R-WV
+# Shelley Moore Capito’s campaign and leadership PAC reported $67,500 in gifts from people listed with Anthropic as their employer
+
+![Shelley Moore Capito, $67,500: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$67,500** |
+| To the campaign committee, including $3,500 allocated | $57,500 |
+| To the leadership PAC, including $10,000 allocated | $10,000 |
+| Separate · AnthroPAC payments to the leadership PAC · Payments dated Jan. 1, 2025 to Nov. 23, 2026 | $3,500 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to both committees · Personal gifts Jan. 1, 2025 to June 30, 2026 | $4,000 |
+
+Direct gifts were $54,000. Capito Victory allocated another $13,500 to her committees. The count excludes $36,500 allocated to the National Republican Senatorial Committee. $54,000 direct and $13,500 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.
+
+Shelley Moore Capito sits in the Senate (R-WV). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2053955](https://docquery.fec.gov/dcdev/posted/2053955.fec), [2020501](https://docquery.fec.gov/dcdev/posted/2020501.fec), [1971808](https://docquery.fec.gov/dcdev/posted/1971808.fec), [1995539](https://docquery.fec.gov/dcdev/posted/1995539.fec), [2053954](https://docquery.fec.gov/dcdev/posted/2053954.fec), [2057124](https://docquery.fec.gov/dcdev/posted/2057124.fec), [2013792](https://docquery.fec.gov/dcdev/posted/2013792.fec), [2031714](https://docquery.fec.gov/dcdev/posted/2031714.fec) and 2 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Shelley Moore Capito in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

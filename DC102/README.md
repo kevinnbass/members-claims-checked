@@ -1,4 +1,23 @@
-# Raphael Warnock · Senate · D-GA
+# Raphael Warnock’s leadership PAC reported $40,000 in gifts from people listed with Anthropic as their employer
+
+![Raphael Warnock, $40,000: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$40,000** |
+| To the leadership PAC | $40,000 |
+
+REV UP PAC listed Anthropic on eight $5,000 gifts. It listed OpenAI for Markov and Stripe for Maxwell. ActBlue listed Anthropic for both names. The two Maxwell records have different addresses. Both names are excluded. FEC filings.
+
+Raphael Warnock sits in the Senate (D-GA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2038118](https://docquery.fec.gov/dcdev/posted/2038118.fec), [2058894](https://docquery.fec.gov/dcdev/posted/2058894.fec), [2038132](https://docquery.fec.gov/dcdev/posted/2038132.fec). The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Raphael Warnock in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

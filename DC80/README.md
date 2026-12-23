@@ -1,4 +1,25 @@
-# Doris Matsui · House · D-CA
+# Doris Matsui’s campaign and leadership PAC reported $43,000 in gifts from people listed with Anthropic as their employer
+
+![Doris Matsui, $43,000: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$43,000** |
+| To the campaign committee, including $7,000 allocated | $24,000 |
+| To the leadership PAC, including $9,000 allocated | $19,000 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign · Personal gifts Jan. 1, 2025 to June 30, 2026 | $1,500 |
+
+The total includes $16,000 allocated to her committees by the Matsui Victory Fund. Direct gifts were $27,000. The California Democratic Party’s $18,000 stays out. $27,000 direct and $16,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings and LD-203 filings.
+
+Doris Matsui sits in the House (D-CA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1946343](https://docquery.fec.gov/dcdev/posted/1946343.fec), [2054011](https://docquery.fec.gov/dcdev/posted/2054011.fec), [2023263](https://docquery.fec.gov/dcdev/posted/2023263.fec), [2036071](https://docquery.fec.gov/dcdev/posted/2036071.fec), [1965880](https://docquery.fec.gov/dcdev/posted/1965880.fec), [2057242](https://docquery.fec.gov/dcdev/posted/2057242.fec), [2057018](https://docquery.fec.gov/dcdev/posted/2057018.fec), [2053904](https://docquery.fec.gov/dcdev/posted/2053904.fec) and 11 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Doris Matsui in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

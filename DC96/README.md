@@ -1,4 +1,24 @@
-# Adam Schiff · Senate · D-CA
+# Adam Schiff’s campaign and leadership PAC reported $80,500 in gifts from people listed with Anthropic as their employer
+
+![Adam Schiff, $80,500: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$80,500** |
+| To the campaign committee, including $21,000 allocated | $45,500 |
+| To the leadership PAC, including $15,000 allocated | $35,000 |
+
+His PAC listed Anthropic for Markov and Google for Bills. ActBlue listed OpenAI for Markov and Anthropic for Bills. Each disputed gift was $5,000. Only Markov’s counted. Without it the total is $75,500, including $39,500 direct. The DSCC’s $14,000 stays out. $44,500 direct and $36,000 allocated before shared costs. Each donor’s share after costs is unknown. FEC filings.
+
+Adam Schiff sits in the Senate (D-CA). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [2026014](https://docquery.fec.gov/dcdev/posted/2026014.fec), [2026183](https://docquery.fec.gov/dcdev/posted/2026183.fec), [1943064](https://docquery.fec.gov/dcdev/posted/1943064.fec), [2033000](https://docquery.fec.gov/dcdev/posted/2033000.fec), [2033001](https://docquery.fec.gov/dcdev/posted/2033001.fec), [1953256](https://docquery.fec.gov/dcdev/posted/1953256.fec). The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Adam Schiff in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones. How much of the allocated money was left after the joint funds’ costs.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 

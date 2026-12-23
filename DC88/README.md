@@ -1,4 +1,26 @@
-# Frank Pallone Jr. · House · D-NJ
+# Frank Pallone Jr.’s campaign and leadership PAC reported $68,300 in gifts from people listed with Anthropic as their employer
+
+![Frank Pallone Jr., $68,300: Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026](CARD.png)
+
+| On the card | Amount |
+|---|---:|
+| **Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026** | **$68,300** |
+| To the campaign committee | $38,300 |
+| To the leadership PAC | $30,000 |
+| Separate · AnthroPAC payments to the campaign · Payments dated Jan. 1, 2025 to Nov. 23, 2026 | $2,500 |
+| Separate · Anthropic lobbyists’ gifts (LD-203) to both committees · Personal gifts Jan. 1, 2025 to June 30, 2026 | $18,000 |
+
+For Adly Templeton’s $3,500 gift, the campaign listed Anthropic and ActBlue listed Facebook. Without that gift the employer figure would be $64,800. The lobbyists’ gifts count separately. FEC filings and LD-203 filings.
+
+Frank Pallone Jr. sits in the House (D-NJ). Every card on a member of Congress, by name, is on [the front page](../README.md#members-a-to-z).
+
+- **The tables behind the card:** [the sums](DATA.tsv), [every gift, counted once](ACCOUNTING.tsv), [the lines behind them](RECORDS.tsv), [where each line stands in its filing](CITATIONS.tsv), [the same sums counted again](RECOUNT.tsv).
+- **The sources:** reports filed with the Federal Election Commission: filings [1940119](https://docquery.fec.gov/dcdev/posted/1940119.fec), [2027684](https://docquery.fec.gov/dcdev/posted/2027684.fec), [2038569](https://docquery.fec.gov/dcdev/posted/2038569.fec), [2058532](https://docquery.fec.gov/dcdev/posted/2058532.fec), [1926200](https://docquery.fec.gov/dcdev/posted/1926200.fec), [1955256](https://docquery.fec.gov/dcdev/posted/1955256.fec), [2014558](https://docquery.fec.gov/dcdev/posted/2014558.fec), [2033636](https://docquery.fec.gov/dcdev/posted/2033636.fec) and 5 more. Also the lobbyists’ own reports of their gifts (LD-203) at lda.gov. The address of every line is in [CITATIONS.tsv](CITATIONS.tsv), the hash of every saved file in [SOURCES.tsv](SOURCES.tsv).
+- **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts every amount again, draws the card and compares it. The last line is the hash of `CARD.png`.
+- **What it does not show:** a payment to Frank Pallone Jr. in person: a gift to a committee is none. Why anyone gave. A gift of the company or a statement by it: the employer is the one listed in the filings, and those gifts are reported as personal ones.
+- **Who made it:** scripts and AI models. Not checked by a person.
+
+The full account of the count follows.
 
 ## What the picture counts
 
