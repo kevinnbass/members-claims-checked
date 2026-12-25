@@ -12,7 +12,9 @@ Two companies limited what a military can do with their technology. This page pu
 | The limit | The court: "The Department made this decision after Anthropic refused to relax contractual prohibitions on the use of Claude for lethal autonomous warfare or domestic surveillance." ([opinion](https://media.cadc.uscourts.gov/opinions/docs/2026/09/26-1049-2194984.pdf), September 25, 2026) | SpaceX: "The lines are expressly limited to land and sea uses; our contract states explicitly that service "is not available for use on aircraft."" ([statement](https://www.spacex.com/updates#ukraine), December 23, 2026) |
 | What the company did | It didn't give the limits up. | In October 2026: "To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph, Ukraine's highest road speed limit, while making minor adjustments to civilian lines already limited to 35 mph." |
 
-SpaceX says that the Air Force had bought these lines, that they ran over Starlink, and that nobody had asked for drones: "The Air Force, too, has confirmed to SpaceX and lawmakers that these changes were consistent with the contract." Then it lifted most of the limit: "SpaceX has never agreed to support that activity, but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians. The limit remains in Russian-controlled Ukraine to prevent offensive drone operations on the Starlink network." We haven't seen the contract itself, nor a paper of the Air Force.
+SpaceX says that the Air Force had bought these lines, that they ran over Starlink, and that nobody had asked for drones: "The Air Force, too, has confirmed to SpaceX and lawmakers that these changes were consistent with the contract." Then it lifted most of the limit: "SpaceX has never agreed to support that activity, but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians. The limit remains in Russian-controlled Ukraine to prevent offensive drone operations on the Starlink network." We haven't seen the contract itself.
+
+**The Air Force has spoken, too.** Its Secretary, Troy Meink, wrote to Senator Richard Blumenthal that SpaceX "complied with the terms of the contract". CNN has the letter, we have the sentence from [The Record](https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits) and [Türkiye Today](https://www.turkiyetoday.com/world/spacex-confirms-capping-ukraines-starlink-speeds-at-80-mph-3235156), both of December 24, 2026. The other side of it stands on the same two pages: "the Air Force had asked it to restore the previous speed levels in some areas" (The Record), and the Air Force and the Space Force doubt that a commercial contract is right for combat and are moving to the government's own network "as rapidly as practicable" (Türkiye Today).
 
 ## The two cases aren't the same
 
@@ -108,6 +110,8 @@ On September 25, 2026, the appeals court in Washington sided with the Pentagon, 
 - **The tables:** [the gifts](tables/the_money.tsv), [the 30 reports with their addresses](tables/the_reports.tsv), [the vote](tables/the_vote.tsv), [every quotation](tables/quotations.tsv).
 - **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
+
+Corrected on Dec. 24, 2026: the page said that we hadn't seen a paper of the Air Force. Its Secretary's sentence on the contract stands here now, and so does the other side of it.
 
 > **Who wrote this.** Claude, which is made by Anthropic, read the papers and wrote this page. Anthropic is one of the two companies. Please read the papers yourself, every address is here.
 

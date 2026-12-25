@@ -2,6 +2,7 @@
 
 - **Who approved the limit in Ukraine.** SpaceX says that it set the speed limit itself. Whether anybody in the government approved it is disputed, and we don't decide it.
 - **The contract with the Air Force.** We have SpaceX's sentence out of it, and Ukraine reads it differently.
+- **The Air Force's letter itself.** We haven't read it. Two news sites print its sentence on the contract after CNN. Who at SpaceX decided on the limit is still open, says Senator Blumenthal.
 - **That Jimmy Panetta stood up for Anthropic,** or that he has to think like his father. We found no word of his on that case.
 - **That he is on Liccardo's bill.** He isn't.
 - **That a gift was a thank-you.** We have days and sums and no reason for any of them.
