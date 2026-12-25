@@ -1,0 +1,70 @@
+{
+ "sha256": "3acee97008d5943f05d5ce1129c6dbaf781853b5bbd2201b76fc8ec206fd31d7",
+ "box": null,
+ "document": "The White House, presidential memorandum of December 24, 2026, Section 1",
+ "words": "American corporations operate nearly 1,800 GCCs, an increase of approximately 27 percent over the past 4 years, where they now employ an estimated 2 million people.",
+ "marked_words": "2 million people.",
+ "marks": [
+  [
+   1305,
+   322,
+   2303,
+   457
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3991,
+   135
+  ],
+  [
+   0,
+   161,
+   3889,
+   296
+  ],
+  [
+   0,
+   322,
+   2328,
+   457
+  ]
+ ],
+ "row_words": [
+  "American corporations operate nearly 1,800 GCCs, an increase of",
+  "approximately 27 percent over the past 4 years, where they now",
+  "employ an estimated 2 million people."
+ ],
+ "places": [
+  [
+   64,
+   67,
+   4055,
+   202
+  ],
+  [
+   64,
+   274,
+   3953,
+   409
+  ],
+  [
+   64,
+   482,
+   2392,
+   617
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+ "page_sha256": "9109908e2c4e72490610bcb3d4f1a24d19dafcf2b29ecdbc46c9a1b5f393d1c2",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T01:50:36Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

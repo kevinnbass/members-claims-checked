@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "American employers announced 1,206,374 job cuts in 2025.",
+   "They blamed twenty of them on moving overseas."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "\"Relocation (International)\" is the table's own name for moving overseas. Each job cut",
+   "stands under one reason. 293,753 of the cuts stand under \"DOGE Actions\", federal",
+   "workers and contractors. In 2026 it's 142,393 for AI and 737 for moving overseas,",
+   "January to November. The 2 million are an estimate. They aren't all jobs that used to be",
+   "here, and nobody has counted how many are. Sources: Challenger, Gray & Christmas,",
+   "the White House."
+  ]
+ },
+ "picture": {
+  "kind": "reasons",
+  "table": "the_reasons",
+  "tables": [
+   "the_reasons"
+  ],
+  "high": 3120,
+  "title_size": 98,
+  "columns": {
+   "period": "period",
+   "reason": "reason",
+   "cuts": "job_cuts"
+  },
+  "period": "2025",
+  "number": 20,
+  "scale": "Job cuts of 2025 on one scale:",
+  "bars": [
+   {
+    "reason": "TOTAL",
+    "cuts": 1206374,
+    "big": "1,206,374",
+    "words": "in all"
+   },
+   {
+    "reason": "Artificial Intelligence",
+    "cuts": 54836,
+    "big": "54,836",
+    "words": "blamed on AI"
+   },
+   {
+    "reason": "Relocation (International)",
+    "cuts": 20,
+    "big": "Twenty",
+    "words": "blamed on moving overseas"
+   }
+  ],
+  "rows": {
+   "over": "From the table of Challenger, Gray & Christmas, the firm that counts them:",
+   "size": 0.4253,
+   "cuts": [
+    "CUT_head",
+    "CUT_ai",
+    "CUT_abroad",
+    "CUT_total"
+   ]
+  },
+  "memo": {
+   "cut": "CUT_memo",
+   "size": 0.6,
+   "over": "President Trump's memorandum on office jobs, December 2026:",
+   "note": "GCCs are \"overseas offices\" of American companies, \"Global Capability Centers\"."
+  }
+ }
+}

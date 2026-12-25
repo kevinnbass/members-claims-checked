@@ -98,6 +98,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Jack Reed** (Senate, D-RI): [card on a post of Dec. 17](reed_lutnick_no_excuse_post_dec17_2026/) $62,000; [gifts](DC90/) $52,000
 - **Pete Ricketts** (Senate, R-NE): [card on a post of Dec. 20, version with the funding line](ricketts_house_should_act_on_match_act_post_dec20_2026__with_the_funding_line_and_its_period/) $262,625; [card on a post of Dec. 20](ricketts_house_should_act_on_match_act_post_dec20_2026/) $262,625; [card on a post of Dec. 17](ricketts_ai_chips_lutnick_post_dec17_2026/) $203,500; [gifts](GM1/) $101,500
 - **Mike Rounds** (Senate, R-SD): [gifts](DC92/) $161,600
+- **Bernie Sanders** (Senate, I-VT): [the sentence on white-collar jobs in his bill to stop new data centers](twenty_of_1206374_job_cuts_blamed_on_moving_overseas/)
 - **Patrick Ryan** (House, D-NY): [card on a post of Dec. 18](pat_ryan_trillion_dollar_ai_companies_post_dec18_2026/) $40,000; [card on a post of Dec. 18](pat_ryan_ai_evaluation_office_post_dec18_2026/) $40,000
 - **Brian Schatz** (Senate, D-HI): [gifts](DC97/) $62,500
 - **Adam Schiff** (Senate, D-CA): [gifts](DC96/) $80,500
@@ -134,6 +135,7 @@ TV time and ads that name a member, from station invoices in the FCC's public fi
 
 Not about one member's post: who backs or opposes the bills, and the record behind a long text.
 
+- [Employers in America announced 1,206,374 job cuts in 2025. They blamed 54,836 of them on AI and twenty on moving overseas](twenty_of_1206374_job_cuts_blamed_on_moving_overseas/) · All reasons of three years out of Challenger, Gray & Christmas's own tables, President Trump's memorandum on office jobs, Kroger's plan, the sentence of Dario Amodei that Sen. Bernie Sanders put in his bill to stop new data centers and the one that isn't in it, and what Anthropic wrote about India's "export-focused IT services industry" · Dec. 24, 2026
 - [Rep. Jimmy Panetta wants SpaceX questioned for limiting Starlink in Ukraine. His father backed Anthropic in court when the Pentagon blacklisted it over limits of its own, and the congressman who led the letter on SpaceX wanted to forbid such punishment in March](panetta_spacex_and_anthropic/) · Both contracts, the father's brief and what the court answered, the son's letter to the Pentagon, Rep. Sam Liccardo's amendment of March 4 and his bill of December 16 with its waivers, the gifts to Liccardo from people who list Anthropic, and what Ukraine says · Dec. 24, 2026
 - [A former congressman, now a registered lobbyist, co-founded the group for which Anthropic announced $40 million](former_congressman_lobbyist_and_founder_of_public_first_action/) · Chris Stewart, this year for Northrop Grumman, Salesforce and two AI safety groups. Senator Warren's bill on former members who lobby covers only those who leave after it passes · Dec. 22, 2026
 - [The "key AI safety groups" behind the SAFE AI Act](LD9/) · Four of them have a tie to Anthropic's money or to the man who led its first funding round · Dec. 2, 2026

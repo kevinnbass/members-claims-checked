@@ -1,0 +1,50 @@
+{
+ "sha256": "86c6ac5ce63160c3738c1c2fe38c05d992670fe87dd968abbf47550bd634f7b5",
+ "box": null,
+ "document": "Challenger, Gray & Christmas, Job Cut Announcement Report for December 2025, page 8, Table 4, Job cuts by reason",
+ "words": "Relocation (International) 20",
+ "marked_words": "Relocation (International) 20",
+ "marks": [
+  [
+   46,
+   14,
+   1573,
+   200
+  ],
+  [
+   6216,
+   14,
+   6386,
+   200
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   6442,
+   214
+  ]
+ ],
+ "row_words": [
+  "Relocation (International) 20"
+ ],
+ "places": [
+  [
+   439,
+   6736,
+   6881,
+   6950
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.challengergray.com/wp-content/uploads/2026/01/Challenger-Report-December-2025.pdf",
+ "page": 8,
+ "page_sha256": "7dcdcb9fa38f2251bd198f1080df81aa0683cad6781df6f04c8d4ce183154f39",
+ "how": "a whole row of the table in the PDF, rendered at 864 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "sha256": "17b9e3456285c2f22fedcb88d78571ebbfe3719bfb725056a499728b0f2ca295",
+ "box": null,
+ "document": "Challenger, Gray & Christmas, Job Cut Announcement Report for December 2025, page 8, Table 4, Job cuts by reason",
+ "words": "Artificial Intelligence 142 54,836",
+ "marked_words": "54,836",
+ "marks": [
+  [
+   5961,
+   14,
+   6386,
+   200
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   6442,
+   214
+  ]
+ ],
+ "row_words": [
+  "Artificial Intelligence 142 54,836"
+ ],
+ "places": [
+  [
+   439,
+   2247,
+   6881,
+   2461
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.challengergray.com/wp-content/uploads/2026/01/Challenger-Report-December-2025.pdf",
+ "page": 8,
+ "page_sha256": "7dcdcb9fa38f2251bd198f1080df81aa0683cad6781df6f04c8d4ce183154f39",
+ "how": "a whole row of the table in the PDF, rendered at 864 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

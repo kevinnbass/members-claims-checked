@@ -1,0 +1,341 @@
+{
+ "card": {
+  "bars": [
+   {
+    "big": "1,206,374",
+    "cuts": 1206374,
+    "words": "in all"
+   },
+   {
+    "big": "54,836",
+    "cuts": 54836,
+    "words": "blamed on AI"
+   },
+   {
+    "big": "Twenty",
+    "cuts": 20,
+    "words": "blamed on moving overseas"
+   }
+  ],
+  "foot": [
+   "“Relocation (International)” is the table’s own name for moving overseas. Each job cut",
+   "stands under one reason. 293,753 of the cuts stand under “DOGE Actions”, federal",
+   "workers and contractors. In 2026 it’s 142,393 for AI and 737 for moving overseas,",
+   "January to November. The 2 million are an estimate. They aren’t all jobs that used to be",
+   "here, and nobody has counted how many are. Sources: Challenger, Gray & Christmas,",
+   "the White House."
+  ],
+  "high": 3120,
+  "kind": "reasons",
+  "memo": {
+   "cut": "CUT_memo",
+   "marks": [
+    [
+     1305,
+     322,
+     2303,
+     457
+    ]
+   ],
+   "note": "GCCs are “overseas offices” of American companies, “Global Capability Centers”.",
+   "over": "President Trump’s memorandum on office jobs, December 2026:",
+   "size": 0.6,
+   "words": "American corporations operate nearly 1,800 GCCs, an increase of approximately 27 percent over the past 4 years, where they now employ an estimated 2 million people."
+  },
+  "rows": {
+   "over": "From the table of Challenger, Gray & Christmas, the firm that counts them:",
+   "parts": [
+    {
+     "cut": "CUT_head",
+     "marks": [],
+     "words": "Dec-25 2025"
+    },
+    {
+     "cut": "CUT_ai",
+     "marks": [
+      [
+       5961,
+       14,
+       6386,
+       200
+      ]
+     ],
+     "words": "Artificial Intelligence 142 54,836"
+    },
+    {
+     "cut": "CUT_abroad",
+     "marks": [
+      [
+       46,
+       14,
+       1573,
+       200
+      ],
+      [
+       6216,
+       14,
+       6386,
+       200
+      ]
+     ],
+     "words": "Relocation (International) 20"
+    },
+    {
+     "cut": "CUT_total",
+     "marks": [],
+     "words": "TOTAL 35,553 1,206,374"
+    }
+   ],
+   "size": 0.4253
+  },
+  "scale": "Job cuts of 2025 on one scale:",
+  "title": [
+   "American employers announced 1,206,374 job cuts in 2025.",
+   "They blamed twenty of them on moving overseas."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2819,
+    218
+   ],
+   "text": "American employers announced 1,206,374 job cuts in 2025."
+  },
+  {
+   "box": [
+    130,
+    252,
+    2377,
+    346
+   ],
+   "text": "They blamed twenty of them on moving overseas."
+  },
+  {
+   "box": [
+    130,
+    2952,
+    668,
+    3005
+   ],
+   "text": "the White House."
+  },
+  {
+   "box": [
+    130,
+    2858,
+    2788,
+    2926
+   ],
+   "text": "here, and nobody has counted how many are. Sources: Challenger, Gray & Christmas,"
+  },
+  {
+   "box": [
+    130,
+    2764,
+    2830,
+    2832
+   ],
+   "text": "January to November. The 2 million are an estimate. They aren’t all jobs that used to be"
+  },
+  {
+   "box": [
+    130,
+    2670,
+    2649,
+    2738
+   ],
+   "text": "workers and contractors. In 2026 it’s 142,393 for AI and 737 for moving overseas,"
+  },
+  {
+   "box": [
+    130,
+    2581,
+    2696,
+    2644
+   ],
+   "text": "stands under one reason. 293,753 of the cuts stand under “DOGE Actions”, federal"
+  },
+  {
+   "box": [
+    130,
+    2481,
+    2764,
+    2555
+   ],
+   "text": "“Relocation (International)” is the table’s own name for moving overseas. Each job cut"
+  },
+  {
+   "box": [
+    130,
+    410,
+    1056,
+    460
+   ],
+   "text": "Job cuts of 2025 on one scale:"
+  },
+  {
+   "box": [
+    170,
+    537,
+    635,
+    631
+   ],
+   "text": "1,206,374"
+  },
+  {
+   "box": [
+    669,
+    562,
+    797,
+    611
+   ],
+   "text": "in all"
+  },
+  {
+   "box": [
+    291,
+    731,
+    635,
+    825
+   ],
+   "text": "54,836"
+  },
+  {
+   "box": [
+    669,
+    756,
+    1046,
+    805
+   ],
+   "text": "blamed on AI"
+  },
+  {
+   "box": [
+    175,
+    894,
+    1309,
+    1189
+   ],
+   "text": "Twenty"
+  },
+  {
+   "box": [
+    1359,
+    1072,
+    2162,
+    1134
+   ],
+   "text": "blamed on moving overseas"
+  },
+  {
+   "box": [
+    130,
+    1242,
+    2368,
+    1304
+   ],
+   "text": "From the table of Challenger, Gray & Christmas, the firm that counts them:"
+  },
+  {
+   "box": [
+    130,
+    1792,
+    2079,
+    1854
+   ],
+   "text": "President Trump’s memorandum on office jobs, December 2026:"
+  },
+  {
+   "box": [
+    130,
+    2246,
+    2302,
+    2305
+   ],
+   "text": "GCCs are “overseas offices” of American companies, “Global Capability Centers”."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    494,
+    2870,
+    664
+   ],
+   "name": "the bar 1,206,374",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    688,
+    255,
+    858
+   ],
+   "name": "the bar 54,836",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    882,
+    135,
+    1182
+   ],
+   "name": "the bar Twenty",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1324,
+    2870,
+    1410
+   ],
+   "name": "the print CUT_head"
+  },
+  {
+   "box": [
+    130,
+    1426,
+    2870,
+    1517
+   ],
+   "name": "the print CUT_ai"
+  },
+  {
+   "box": [
+    130,
+    1533,
+    2870,
+    1624
+   ],
+   "name": "the print CUT_abroad"
+  },
+  {
+   "box": [
+    130,
+    1640,
+    2870,
+    1726
+   ],
+   "name": "the print CUT_total"
+  },
+  {
+   "box": [
+    130,
+    1872,
+    2870,
+    2206
+   ],
+   "name": "the print CUT_memo"
+  }
+ ],
+ "size": 1
+}

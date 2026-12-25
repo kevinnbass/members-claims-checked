@@ -1,0 +1,19 @@
+id	source_id	who	words
+Q1	S2	Challenger, Gray & Christmas	Since 2023, when Challenger began tracking AI as a distinct reason, it has been cited in 214,218 job cuts.
+Q2	S4	the memorandum	American corporations operate nearly 1,800 GCCs, an increase of approximately 27 percent over the past 4 years, where they now employ an estimated 2 million people.
+Q3	S4	the memorandum	Increasingly, American companies are establishing their own overseas offices, commonly known as Global Capability Centers (GCCs), to perform work with foreign labor that was previously entrusted to skilled American workers.
+Q4	S4	the memorandum	For example, Kroger recently announced a plan to eliminate 3,000 corporate positions, representing 37 percent of its corporate workforce, and establish a new GCC overseas, where it will employ financial analysts, auditors, logistic specialists, and real estate professionals.
+Q5	S5	Reuters, the headline	Kroger plans to eliminate 3,000 corporate roles, memo shows, as it expands AI use
+Q6	S6	Kroger's chief financial officer to investors, October 20, 2026	By moving the work, we get savings from the outset,
+Q7	S6	Open Magazine, on people at Kroger's office in Nashville	They had to train their replacements. Some of the people they would train, the employees said, would work in India.
+Q8	S6	Open Magazine	How many of those 3,000 positions will reappear in India?
+Q9	S7	Dario Amodei	This is a topic that I warned about very publicly in 2025, where I predicted that AI could displace half of all entry-level white collar jobs in the next 1-5 years, even as it accelerates economic growth and scientific progress.
+Q10	S7	Dario Amodei, two sentences later	some didn't see the 1-5-year time range and thought I was claiming AI is displacing jobs right now (which I agree it is likely not)
+Q11	S9	the bill, on Dario Amodei	AI could displace half of all entry-level white collar jobs in the next 1 to 5 years.
+Q12	S9	the bill, on Elon Musk	AI and robots will replace all jobs. Working will be optional.
+Q13	S10	Peter McCrory	But I don't expect unemployment to be noticeably higher a year from now-at least not because of AI.
+Q14	S10	Peter McCrory	We do find some suggestive evidence that hiring rates for young workers in highly AI-exposed roles have weakened over the past year or so.
+Q15	S11	the job ad	global capability centers (GCCs) that build and secure software for multinational parents
+Q16	S11	the job ad	Work with GCC security teams in India and account teams covering their parent companies, so that a pilot in one location can become a global deployment
+Q17	S12	Anthropic	Today, as we officially open our Bengaluru office, we're announcing partnerships across enterprise, education, and agriculture that deepen our commitment to India across a range of sectors.
+Q18	S13	Anthropic	And considering the rapid global adoption of Claude Code-with usage growing over 10x in just the first three months after its May launch-we believe Claude has the potential to dramatically accelerate growth among India's export-focused IT services industry.

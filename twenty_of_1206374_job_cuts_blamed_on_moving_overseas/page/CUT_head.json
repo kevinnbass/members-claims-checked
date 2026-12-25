@@ -1,0 +1,37 @@
+{
+ "sha256": "3dfefb6a9f1d72b3b971ee8f817da18c01d2f214a26fc466f5be889491b538f9",
+ "box": null,
+ "document": "Challenger, Gray & Christmas, Job Cut Announcement Report for December 2025, page 8, Table 4, Job cuts by reason",
+ "words": "Dec-25 2025",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   6442,
+   203
+  ]
+ ],
+ "row_words": [
+  "Dec-25 2025"
+ ],
+ "places": [
+  [
+   439,
+   1031,
+   6881,
+   1234
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.challengergray.com/wp-content/uploads/2026/01/Challenger-Report-December-2025.pdf",
+ "page": 8,
+ "page_sha256": "7dcdcb9fa38f2251bd198f1080df81aa0683cad6781df6f04c8d4ce183154f39",
+ "how": "a whole row of the table in the PDF, rendered at 864 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
