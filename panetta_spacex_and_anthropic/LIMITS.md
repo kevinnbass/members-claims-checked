@@ -9,5 +9,5 @@
 - **Everybody who gave.** A campaign has to name a giver only above $200 in an election or a year. A small gift by somebody from SpaceX or from Anthropic wouldn't stand in the reports with an employer.
 - **That the bill names SpaceX.** Neither the bill nor the release names a company as a covered provider. The bill says what one is.
 - **That Leon Panetta wrote every sentence.** It's his brief and the institute's, and their lawyers signed it.
-- **What the judge in the California case decided.**
+- **What came after the two rulings.** Both sides went on, each one against the ruling that it lost. We don't know if one of the two has been changed since November 18, 2026.
 - **That one of the two companies was right.**
