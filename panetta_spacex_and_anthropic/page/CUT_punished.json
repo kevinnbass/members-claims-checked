@@ -1,0 +1,57 @@
+{
+ "sha256": "de623651fe52c4b73c7dad41f4a3f4ef868550b04a91191fcc0732a0efe6928b",
+ "box": null,
+ "document": "Rep. Sam Liccardo, release of March 4, 2026, with his speech in the House Financial Services Committee",
+ "words": "They are being punished for seeking guardrails.",
+ "marked_words": "being punished",
+ "marks": [
+  [
+   589,
+   0,
+   1604,
+   145
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1831,
+   145
+  ],
+  [
+   0,
+   171,
+   1250,
+   316
+  ]
+ ],
+ "row_words": [
+  "They are being punished for",
+  "seeking guardrails."
+ ],
+ "places": [
+  [
+   66,
+   73,
+   1897,
+   218
+  ],
+  [
+   66,
+   265,
+   1316,
+   410
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://liccardo.house.gov/media/press-releases/rep-sam-liccardo-forces-vote-pentagons-misguided-ai-posture",
+ "page_sha256": "1e84a0e9e3f32c5f824e67c68b7078aa01c32072913ca5cc90573648e19405df",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T00:29:05Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

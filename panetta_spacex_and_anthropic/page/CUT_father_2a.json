@@ -1,0 +1,37 @@
+{
+ "sha256": "5aece30d943e913731b6fcb969eccd21165c8b9f80a6a83e204254e815ff7db2",
+ "box": null,
+ "document": "Brief of former Secretary of Defense Leon Panetta and the Institute for Security and Technology in support of Anthropic, U.S. Court of Appeals for the D.C. Circuit, No. 26-1049, April 22, 2026, printed page 7",
+ "words": "for disagreeing with the government about",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   4293,
+   304
+  ]
+ ],
+ "row_words": [
+  "for disagreeing with the government about"
+ ],
+ "places": [
+  [
+   1276,
+   11747,
+   5569,
+   12051
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://storage.courtlistener.com/recap/gov.uscourts.cadc.42923/gov.uscourts.cadc.42923.01208843397.0.pdf",
+ "page": 18,
+ "page_sha256": "e921e34c28760c78d04faf1a3e514005f41f6404dce87db0fbcca8ab6ed0dc80",
+ "how": "whole words of one line of the PDF, rendered at 1296 dots an inch, nothing set anew",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

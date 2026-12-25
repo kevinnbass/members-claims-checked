@@ -1,0 +1,31 @@
+committee_id	committee	since	until	report	address	sha256	lines	lines_with_anthropic
+C00858688	Liccardo for Congress, his campaign	2025-01-01	2025-03-31	1964671	https://docquery.fec.gov/dcdev/posted/1964671.fec	519a0962a0ac2fde564d916a045b383fd194ef4662838d69636d82c10a2853e3	802	0
+C00858688	Liccardo for Congress, his campaign	2025-04-01	2025-06-30	1902118	https://docquery.fec.gov/dcdev/posted/1902118.fec	4d003b3b009a32c6f17324c70fe0965e12a16ca9af10a2aed698b4804918f0c2	678	0
+C00858688	Liccardo for Congress, his campaign	2025-07-01	2025-09-30	1923977	https://docquery.fec.gov/dcdev/posted/1923977.fec	841bebe4629f366048389e1325e42fa8727ec6080017ec6d569e6a4b67e23323	546	0
+C00858688	Liccardo for Congress, his campaign	2025-10-01	2025-12-31	1939677	https://docquery.fec.gov/dcdev/posted/1939677.fec	5a2e83bbc2ea542fa90e37f17bd3e7b76e0a7662bee8eed2d2196805a7b3e1ef	380	0
+C00858688	Liccardo for Congress, his campaign	2026-01-01	2026-03-31	1981325	https://docquery.fec.gov/dcdev/posted/1981325.fec	e730e03e71af6333d0128edf77f03ee0836ca2f896920e015f55530b9a88e1c2	354	0
+C00858688	Liccardo for Congress, his campaign	2026-04-01	2026-05-13	1978536	https://docquery.fec.gov/dcdev/posted/1978536.fec	cdb7bab6ad52849006e4f7a835088c45dcd18b2151f6aa8c44b2ea77cb5d3b8c	150	6
+C00858688	Liccardo for Congress, his campaign	2026-05-14	2026-06-30	2001575	https://docquery.fec.gov/dcdev/posted/2001575.fec	702b7dff48e70d4baa584914a42443a816403b25267589fcd0687665b7df96a1	223	1
+C00858688	Liccardo for Congress, his campaign	2026-07-01	2026-09-30	2024472	https://docquery.fec.gov/dcdev/posted/2024472.fec	eaf2003372d3e94b7e5e55908e2883619e77894702d6034c74d06239362d776b	477	4
+C00858688	Liccardo for Congress, his campaign	2026-10-01	2026-10-14	2036893	https://docquery.fec.gov/dcdev/posted/2036893.fec	3d8b4c8cfb485ce7f217b6a5376523f2695bdd8ed29f4df5e7f1066541a91e9e	114	1
+C00858688	Liccardo for Congress, his campaign	2026-10-15	2026-11-23	2055477	https://docquery.fec.gov/dcdev/posted/2055477.fec	53eed61e5edbca0bf9490821e77daadbee083e2b8f53211ea528f7c5bb1de69e	140	0
+C00892901	Innovation for Good PAC, his leadership PAC	2025-01-01	2025-06-30	1908377	https://docquery.fec.gov/dcdev/posted/1908377.fec	b6a889094a02d11a56cf2700ca19fd8872dc41001e5116b9558eb7d1a10d0a00	139	0
+C00892901	Innovation for Good PAC, his leadership PAC	2025-07-01	2025-12-31	1939631	https://docquery.fec.gov/dcdev/posted/1939631.fec	fd0c54cbae90805624b7904e29ea127b5ce825658f5f70d85ec5b0c5456c7d5d	91	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-01-01	2026-01-31	1949158	https://docquery.fec.gov/dcdev/posted/1949158.fec	0445dc4237b521920347d0f473af376965c44b3a49a11ca09649ec3a3677613d	28	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-02-01	2026-02-28	1955145	https://docquery.fec.gov/dcdev/posted/1955145.fec	9443c1d2b92fe8b5507e50264bd4bcd0217ddde6afa2636486fd900ef8d936d1	33	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-03-01	2026-03-31	1969501	https://docquery.fec.gov/dcdev/posted/1969501.fec	2045271791508b7de6e40cb23c3fc12a5b7c387ac756de653c99bb4a19675951	64	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-04-01	2026-04-30	1977655	https://docquery.fec.gov/dcdev/posted/1977655.fec	cd4ba5b744b5cfe00a4fdf32800991c9572842e8c9da5562448e0b4cc7552d04	45	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-05-01	2026-05-31	1984653	https://docquery.fec.gov/dcdev/posted/1984653.fec	fce9b9e27522c80193db90b0deefac591fa27301a138759e772e8d4b01546117	42	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-06-01	2026-06-30	2000196	https://docquery.fec.gov/dcdev/posted/2000196.fec	700839d3cb17f07bd8245ea892a7edc8b73aefb891a84bdf42b31fa6ad1789ed	71	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-07-01	2026-07-31	2008060	https://docquery.fec.gov/dcdev/posted/2008060.fec	af1a40a1149629268ffceaa39cfe40822186c1255637c97be8f91328d0e1bb7d	34	1
+C00892901	Innovation for Good PAC, his leadership PAC	2026-08-01	2026-08-31	2013405	https://docquery.fec.gov/dcdev/posted/2013405.fec	b4d9a6af149d98235d660b5693f24a26d2e188d0c655f7199b1ad80afbb56624	33	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-09-01	2026-09-30	2032116	https://docquery.fec.gov/dcdev/posted/2032116.fec	ee51656e5c20630ba635efd01553f51d61abf79e1ebb814b71e5e177f785bfe0	51	3
+C00892901	Innovation for Good PAC, his leadership PAC	2026-10-01	2026-10-14	2036923	https://docquery.fec.gov/dcdev/posted/2036923.fec	23d820102880ffdc5191a5e73f41fb66473dcd948883f38cc6907278c342a29a	29	0
+C00892901	Innovation for Good PAC, his leadership PAC	2026-10-15	2026-11-23	2055589	https://docquery.fec.gov/dcdev/posted/2055589.fec	c57d75188cc142e3f4aa0739ae225f72cd789a1cdeb95cfc39535727685413dd	46	0
+C00893230	Liccardo Victory Fund, the joint fund of the two	2025-01-01	2025-06-30	1908389	https://docquery.fec.gov/dcdev/posted/1908389.fec	65558713031fcc66a620abe3c87acc0070d6f62e86e4911c6c1e48fc433d4cd9	353	0
+C00893230	Liccardo Victory Fund, the joint fund of the two	2025-07-01	2025-12-31	1939601	https://docquery.fec.gov/dcdev/posted/1939601.fec	99eb68e4b62f8f51963a3952c307cf39eac7656af3cc60a73cc7a2d9efc21370	76	0
+C00893230	Liccardo Victory Fund, the joint fund of the two	2026-01-01	2026-03-31	1964682	https://docquery.fec.gov/dcdev/posted/1964682.fec	828d13f8a9e9012038b230f0763b8210eed14cb2ef5382d61a1d9386f608bb3e	44	0
+C00893230	Liccardo Victory Fund, the joint fund of the two	2026-04-01	2026-06-30	1995433	https://docquery.fec.gov/dcdev/posted/1995433.fec	0b78110582d83cd1dd2c455bb0d1b0c6ce61d3ead76280378323e899b530460b	29	2
+C00893230	Liccardo Victory Fund, the joint fund of the two	2026-07-01	2026-09-30	2024494	https://docquery.fec.gov/dcdev/posted/2024494.fec	85b9fe4f38b8673ba5a3e35995b924617f6b1ccd5f4e87e1a69704f65ce4bb49	23	1
+C00893230	Liccardo Victory Fund, the joint fund of the two	2026-10-01	2026-10-14	2036978	https://docquery.fec.gov/dcdev/posted/2036978.fec	94e1985cd44983a9f57a99af8061a00284c218bf936a490b7027dffdb061496b	3	0
+C00893230	Liccardo Victory Fund, the joint fund of the two	2026-10-15	2026-11-23	2055654	https://docquery.fec.gov/dcdev/posted/2055654.fec	b331a932c20c54716161318cdcb525ffde60fdd6d716533f4dedf338e653a0d3	11	0

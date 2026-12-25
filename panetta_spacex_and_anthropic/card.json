@@ -1,0 +1,600 @@
+{
+ "card": {
+  "foot": [
+   "The two cases aren’t the same. Ukraine says that its drones were part of the contract",
+   "and that it got no warning. The speed limit came in the middle of a war, in a month",
+   "when hundreds of civilians were killed there. In September an appeals court sided with",
+   "the Pentagon against Anthropic. Liccardo’s amendment was only for limits that protect",
+   "Americans, his bill has waivers, and Jimmy Panetta isn’t on it. Anthropic’s own PAC gave",
+   "Liccardo $2,000 in October. Sources: panetta.house.gov, liccardo.house.gov,",
+   "spacex.com, FEC, U.S. Court of Appeals for the D.C. Circuit, No. 26-1049."
+  ],
+  "high": 3750,
+  "kind": "twosides",
+  "money": "In Liccardo’s campaign reports since January 2025:",
+  "sides": [
+   {
+    "color": "#c96442",
+    "head": "When it’s Anthropic",
+    "pieces": [
+     {
+      "cuts": [
+       {
+        "cut": "CUT_father_1a",
+        "marks": [
+         [
+          1065,
+          0,
+          3951,
+          304
+         ]
+        ],
+        "words": "a desire to retaliate against the company"
+       },
+       {
+        "cut": "CUT_father_2a",
+        "marks": [],
+        "words": "for disagreeing with the government about"
+       },
+       {
+        "cut": "CUT_father_3a",
+        "marks": [],
+        "words": "the operational use of its technology."
+       }
+      ],
+      "lead": "[...]",
+      "lit": [],
+      "over": [
+       "Leon Panetta, Jimmy Panetta’s father,",
+       "once Secretary of Defense, on the",
+       "Pentagon, in court, April 22:"
+      ],
+      "size": 0.27,
+      "typed": []
+     },
+     {
+      "cuts": [
+       {
+        "cut": "CUT_jet",
+        "marks": [
+         [
+          928,
+          342,
+          1961,
+          487
+         ],
+         [
+          5,
+          513,
+          1563,
+          658
+         ]
+        ],
+        "words": "Regardless, when the company that designs and builds the jet fighter tells us when to use the brakes, we should listen."
+       }
+      ],
+      "lead": "",
+      "lit": [],
+      "over": [
+       "Rep. Sam Liccardo, March 4:"
+      ],
+      "size": 0.6,
+      "typed": []
+     },
+     {
+      "cuts": [
+       {
+        "cut": "CUT_punished",
+        "marks": [
+         [
+          589,
+          0,
+          1604,
+          145
+         ]
+        ],
+        "words": "They are being punished for seeking guardrails."
+       }
+      ],
+      "lead": "",
+      "lit": [],
+      "over": [
+       "The same speech:"
+      ],
+      "size": 0.6,
+      "typed": []
+     },
+     {
+      "big": "$43,500",
+      "cuts": [],
+      "lit": [],
+      "over": [],
+      "size": null,
+      "small": [
+       "from five people who list Anthropic as",
+       "their employer, all after his speech"
+      ],
+      "typed": []
+     }
+    ],
+    "under": [
+     "Its contract: no mass surveillance of",
+     "Americans, no autonomous weapons."
+    ]
+   },
+   {
+    "color": "#3b4a5e",
+    "head": "When it’s SpaceX",
+    "pieces": [
+     {
+      "cuts": [
+       {
+        "cut": "CUT_letter",
+        "marks": [
+         [
+          1831,
+          182,
+          2290,
+          338
+         ],
+         [
+          5,
+          364,
+          2449,
+          520
+         ],
+         [
+          5,
+          546,
+          1034,
+          702
+         ]
+        ],
+        "words": "Decisions regarding service availability, coverage, and performance should not be left solely to the discretion of a private provider when they have direct consequences for Ukraine’s ability to defend itself."
+       }
+      ],
+      "lead": "",
+      "lit": [],
+      "over": [
+       "Rep. Jimmy Panetta to the",
+       "Pentagon, October 23:"
+      ],
+      "size": 0.4,
+      "typed": []
+     },
+     {
+      "cuts": [
+       {
+        "cut": "CUT_cut",
+        "marks": [
+         [
+          5,
+          175,
+          1841,
+          324
+         ],
+         [
+          5,
+          350,
+          1692,
+          499
+         ],
+         [
+          5,
+          525,
+          538,
+          674
+         ]
+        ],
+        "words": "The new legislation would cut off federal funding, NASA support, and FAA and FCC licenses for satellite providers, and their affiliates, that restricted service to Ukraine’s government or military, while an independent commission investigates who was responsible."
+       }
+      ],
+      "lead": "",
+      "lit": [],
+      "over": [
+       "Rep. Sam Liccardo, December 16:"
+      ],
+      "size": 0.525,
+      "typed": []
+     },
+     {
+      "big": "Nobody",
+      "cuts": [],
+      "lit": [],
+      "over": [],
+      "size": null,
+      "small": [
+       "in them lists SpaceX",
+       "as the employer"
+      ],
+      "typed": []
+     }
+    ],
+    "under": [
+     "Its contract, SpaceX says: “not available",
+     "for use on aircraft”."
+    ]
+   }
+  ],
+  "title": [
+   "When Anthropic says no to the military, we’re told to listen.",
+   "When SpaceX says no, there’s a bill to ground its rockets."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2705,
+    216
+   ],
+   "text": "When Anthropic says no to the military, we’re told to listen."
+  },
+  {
+   "box": [
+    130,
+    250,
+    2632,
+    342
+   ],
+   "text": "When SpaceX says no, there’s a bill to ground its rockets."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2409,
+    3635
+   ],
+   "text": "spacex.com, FEC, U.S. Court of Appeals for the D.C. Circuit, No. 26-1049."
+  },
+  {
+   "box": [
+    130,
+    3466,
+    2513,
+    3541
+   ],
+   "text": "Liccardo $2,000 in October. Sources: panetta.house.gov, liccardo.house.gov,"
+  },
+  {
+   "box": [
+    130,
+    3372,
+    2851,
+    3440
+   ],
+   "text": "Americans, his bill has waivers, and Jimmy Panetta isn’t on it. Anthropic’s own PAC gave"
+  },
+  {
+   "box": [
+    130,
+    3279,
+    2808,
+    3346
+   ],
+   "text": "the Pentagon against Anthropic. Liccardo’s amendment was only for limits that protect"
+  },
+  {
+   "box": [
+    130,
+    3185,
+    2814,
+    3253
+   ],
+   "text": "when hundreds of civilians were killed there. In September an appeals court sided with"
+  },
+  {
+   "box": [
+    130,
+    3092,
+    2675,
+    3159
+   ],
+   "text": "and that it got no warning. The speed limit came in the middle of a war, in a month"
+  },
+  {
+   "box": [
+    130,
+    2999,
+    2764,
+    3066
+   ],
+   "text": "The two cases aren’t the same. Ukraine says that its drones were part of the contract"
+  },
+  {
+   "box": [
+    166,
+    440,
+    965,
+    524
+   ],
+   "text": "When it’s Anthropic"
+  },
+  {
+   "box": [
+    130,
+    570,
+    1088,
+    617
+   ],
+   "text": "Its contract: no mass surveillance of"
+  },
+  {
+   "box": [
+    130,
+    642,
+    1138,
+    701
+   ],
+   "text": "Americans, no autonomous weapons."
+  },
+  {
+   "box": [
+    130,
+    756,
+    1266,
+    818
+   ],
+   "text": "Leon Panetta, Jimmy Panetta’s father,"
+  },
+  {
+   "box": [
+    130,
+    834,
+    1161,
+    896
+   ],
+   "text": "once Secretary of Defense, on the"
+  },
+  {
+   "box": [
+    130,
+    912,
+    966,
+    974
+   ],
+   "text": "Pentagon, in court, April 22:"
+  },
+  {
+   "box": [
+    164,
+    1054,
+    234,
+    1106
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1464,
+    990,
+    1526
+   ],
+   "text": "Rep. Sam Liccardo, March 4:"
+  },
+  {
+   "box": [
+    130,
+    2063,
+    681,
+    2125
+   ],
+   "text": "The same speech:"
+  },
+  {
+   "box": [
+    130,
+    2485,
+    1885,
+    2555
+   ],
+   "text": "In Liccardo’s campaign reports since January 2025:"
+  },
+  {
+   "box": [
+    164,
+    2594,
+    845,
+    2761
+   ],
+   "text": "$43,500"
+  },
+  {
+   "box": [
+    166,
+    2783,
+    1175,
+    2842
+   ],
+   "text": "from five people who list Anthropic as"
+  },
+  {
+   "box": [
+    166,
+    2849,
+    1074,
+    2908
+   ],
+   "text": "their employer, all after his speech"
+  },
+  {
+   "box": [
+    1566,
+    440,
+    2277,
+    524
+   ],
+   "text": "When it’s SpaceX"
+  },
+  {
+   "box": [
+    1530,
+    570,
+    2590,
+    629
+   ],
+   "text": "Its contract, SpaceX says: “not available"
+  },
+  {
+   "box": [
+    1530,
+    642,
+    2028,
+    689
+   ],
+   "text": "for use on aircraft”."
+  },
+  {
+   "box": [
+    1530,
+    756,
+    2321,
+    818
+   ],
+   "text": "Rep. Jimmy Panetta to the"
+  },
+  {
+   "box": [
+    1530,
+    834,
+    2212,
+    896
+   ],
+   "text": "Pentagon, October 23:"
+  },
+  {
+   "box": [
+    1530,
+    1464,
+    2535,
+    1526
+   ],
+   "text": "Rep. Sam Liccardo, December 16:"
+  },
+  {
+   "box": [
+    1564,
+    2612,
+    2176,
+    2769
+   ],
+   "text": "Nobody"
+  },
+  {
+   "box": [
+    1566,
+    2783,
+    2111,
+    2842
+   ],
+   "text": "in them lists SpaceX"
+  },
+  {
+   "box": [
+    1566,
+    2849,
+    1995,
+    2908
+   ],
+   "text": "as the employer"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    400,
+    1470,
+    550
+   ],
+   "name": "the head 1",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1008,
+    1470,
+    1334
+   ],
+   "name": "the piece 1.1",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1560,
+    1470,
+    2015
+   ],
+   "name": "the piece 1.2",
+   "under": false
+  },
+  {
+   "box": [
+    130,
+    2159,
+    1470,
+    2409
+   ],
+   "name": "the piece 1.3",
+   "under": false
+  },
+  {
+   "box": [
+    130,
+    2567,
+    1470,
+    2945
+   ],
+   "name": "the piece 1.4",
+   "under": true
+  },
+  {
+   "box": [
+    1530,
+    400,
+    2870,
+    550
+   ],
+   "name": "the head 2",
+   "under": true
+  },
+  {
+   "box": [
+    1530,
+    930,
+    2870,
+    1416
+   ],
+   "name": "the piece 2.1",
+   "under": false
+  },
+  {
+   "box": [
+    1530,
+    1560,
+    2870,
+    2433
+   ],
+   "name": "the piece 2.2",
+   "under": false
+  },
+  {
+   "box": [
+    1530,
+    2567,
+    2870,
+    2945
+   ],
+   "name": "the piece 2.3",
+   "under": true
+  }
+ ],
+ "size": 1
+}

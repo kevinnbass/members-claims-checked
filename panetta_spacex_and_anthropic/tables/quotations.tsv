@@ -1,0 +1,53 @@
+id	source_id	who	words
+Q1	S1	Jimmy Panetta	Despite Elon Musk's attempts to shirk responsibility, SpaceX now admits it restricted Starlink service in Ukraine. This reckless decision undermined Ukraine's defenses and put innocent lives at risk while Russia attacked civilians.
+Q2	S1	Jimmy Panetta	I joined my colleagues in a letter demanding an investigation, and Congress must now compel testimony, examine any White House involvement, and hold those responsible accountable.
+Q3	S1	Jimmy Panetta	We must stand with Ukraine as it defends its people and its democracy from Putin's aggression.
+Q4	S2	Elon Musk	Second, civilian systems are not meant for offensive military actions. Those have always been the Starlink terms of service and always will be. The terms were deliberately violated.
+Q5	S2	Elon Musk	Third, Starshield is a separate system, where the kill decision is in the hands of the Pentagon, as it should be.
+Q6	S3	the brief of Leon Panetta and the institute	The unprecedented public statements accompanying the designation reveal its true purpose: animus toward Anthropic, and a desire to retaliate against the company for disagreeing with the government about the operational use of its technology.
+Q7	S3	the brief of Leon Panetta and the institute, page 10	the Department can't make a company change its
+Q8	S3	the brief of Leon Panetta and the institute, page 11	product or its values, but it can decide, with few restrictions, that company or its product isn't right for the military.
+Q9	S3	the brief of Leon Panetta and the institute	the Court should grant Anthropic's Petition for Review and enjoin the Government's Section 4713 designation.
+Q10	S4	Jimmy Panetta	I feel very fortunate, blessed, to have Leon Panetta as my father ... not just as a father, but as a mentor.
+Q11	S4	Jimmy Panetta	But he also understands that, you know, this is my job, this is my role, and I'm the one who has to make the decision despite what he may advise.
+Q12	S6	Sam Liccardo in the committee, March 4, 2026	Regardless, when the company that designs and builds the jet fighter tells us when to use the brakes, we should listen.
+Q13	S5	Sam Liccardo, March 2, 2026	federal agencies must not use "supply chain risk" monikers or DPA mandates to punish those companies.
+Q14	S6	Sam Liccardo in the committee, March 4, 2026	They are not simply being ignored by the government. The government has a right to ignore them. They are not simply being passed over for another company; the Pentagon certainly has a right to do that.
+Q15	S6	Sam Liccardo in the committee, March 4, 2026	They are being punished for seeking guardrails.
+Q16	S6	Sam Liccardo in the committee, March 4, 2026	And full disclosure: I am a Claude subscriber, though I can't claim to have used it to create any homicidal bots.
+Q17	S5	Sam Liccardo, March 2, 2026	I will introduce an amendment to the Defense Production Act to prohibit agencies from retaliating against vendors and developers of high-risk technologies
+Q18	S7	the amendment	None of the authorities under this section may be invoked to retaliate against a developer of those technologies that pose uniquely high risks of human harm-such as artificial intelligence-where the developer seeks, in good faith, to limit the deployment of the developer's technology to mitigate risk to United States citizens.
+Q19	S9	the letter of October 23, 2026	We write to demand an immediate, government-wide investigation into the decision to restrict SpaceX's Starshield satellite-based intelligence and military support services in Ukraine.
+Q20	S9	the letter of October 23, 2026	Either a private contractor independently made life-and-death national security decisions, or President Trump directed the restriction of critical military communications supporting a U.S. ally.
+Q21	S10	Sam Liccardo, December 16, 2026	We simply cannot tolerate a private defense contractor or any unidentified federal official deciding to arbitrarily throttle service or unjustifiably deny the use of technology upon which the very survival of so many people depends,
+Q22	S10	release of December 16, 2026	The new legislation would cut off federal funding, NASA support, and FAA and FCC licenses for satellite providers, and their affiliates, that restricted service to Ukraine's government or military, while an independent commission investigates who was responsible.
+Q23	S10	Sam Liccardo, December 16, 2026	If the decision to throttle service in Ukraine came from SpaceX, there must be consequences in the form of changes in the U.S. Government's procurement relationship with SpaceX.
+Q24	S10	release of December 16, 2026	No new contracts, grants, loans, loan guarantees, subsidies, options, extensions or task orders for covered providers or their affiliates, starting on enactment.
+Q25	S10	release of December 16, 2026	Funds to buy or maintain satellite service owned or controlled by Ukraine's government are exempt.
+Q26	S10	release of December 16, 2026	On enactment, NASA may not contract with, buy launch services or capacity from, or provide facilities, launch ranges, personnel, data or technical support to covered providers or affiliates.
+Q27	S10	release of December 16, 2026	The NASA Administrator may waive only to protect people in space or to complete a mission already under way, with notice to Congress within 3 days.
+Q28	S10	release of December 16, 2026	On enactment, the Transportation Secretary may not issue, renew, modify or transfer launch or reentry licenses, or approve covered launches, for covered providers or affiliates.
+Q29	S10	release of December 16, 2026	Waivers are limited to safety in space, national security, or keeping service to Ukraine's armed forces, with notice to Congress within 3 days.
+Q30	S10	release of December 16, 2026	On enactment, the FCC may not issue, transfer or authorize licenses for covered providers or affiliates,
+Q31	S10	release of December 16, 2026	unless three commissioners find a waiver necessary to protect national security, with notice to Congress within 3 days.
+Q32	S10	release of December 16, 2026	A five-member legislative-branch commission named by the Speaker would investigate who made or approved each restriction and whether any federal official was involved. It has subpoena power, an interim report at 6 months and a public final report at one year.
+Q33	S10	release of December 16, 2026	The President may waive the funding ban for a specific Defense Department contract for up to 90 days, renewable once, with a written explanation to Congress and the Commission within 3 days.
+Q34	S10	release of December 16, 2026	Any covered provider can end all of the bans if Congress approves, by joint resolution, a written agreement with Defense and State: no unilateral interruption, advance notice, remedies for breach and Defense Production Act priority.
+Q35	S10	release of December 16, 2026	The UN Human Rights Monitoring Mission in Ukraine (HRMMU) verified at least 372 civilians killed and 1,981 injured in October
+Q36	S10	release of December 16, 2026	The Administration denied Musk's account, and the Wall Street Journal reported that Elon Musk personally ordered the Starlink shutdown.
+Q37	S11	the court's majority	The Department made this decision after Anthropic refused to relax contractual prohibitions on the use of Claude for lethal autonomous warfare or domestic surveillance.
+Q38	S11	the court's majority	We reject these challenges.
+Q39	S11	the court's majority, page 41	However, we can discern no causal connection between the two. Instead, the record makes clear that the Department removed Anthropic from its supply chain not because of its advocacy, but because Anthropic refused to agree to a contract term the Department deemed essential to national security.
+Q40	S12	SpaceX	The lines are expressly limited to land and sea uses; our contract states explicitly that service "is not available for use on aircraft."
+Q41	S12	SpaceX	To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph, Ukraine's highest road speed limit, while making minor adjustments to civilian lines already limited to 35 mph.
+Q42	S12	SpaceX	SpaceX has never agreed to support that activity, but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians. The limit remains in Russian-controlled Ukraine to prevent offensive drone operations on the Starlink network.
+Q43	S12	SpaceX	The Air Force, too, has confirmed to SpaceX and lawmakers that these changes were consistent with the contract.
+Q44	S13	Denys Sienik to CBS News	Prior to SpaceX introducing speed-related restrictions, the Ukrainian side had never received any communication indicating that Starlink-based communications were being misused in Ukraine.
+Q45	S13	CBS News	Mr. Trump maintained that he didn't make the call, while also saying Musk should not be blamed. Vice President JD Vance hinted at White House coordination with Musk, while Secretary of State Marco Rubio and Defense Secretary Pete Hegseth denied any administration involvement.
+Q46	S13	Elon Musk in October 2026, in CBS News	Ukraine military violated Starlink terms of service and used it for offensive drone strikes to kill people. That loophole was closed last week.
+Q47	S14	the letter that Jimmy Panetta signed	Decisions regarding service availability, coverage, and performance should not be left solely to the discretion of a private provider when they have direct consequences for Ukraine's ability to defend itself.
+Q48	S14	the letter that Jimmy Panetta signed	We also urge the Department to evaluate the use of authorities under Title I of the Defense Production Act (50 U.S.C. § 4511), in coordination with the Department of Commerce as appropriate, to prioritize the provision and expansion of satellite communications services necessary to support Ukraine's defense.
+Q49	S14	Jimmy Panetta's release	allows the federal government to require companies to give priority to government orders.
+Q50	S6	Sam Liccardo in the committee, March 4, 2026	Ironically, the Pentagon also invoked the Defense Production Act and threatened to deploy Anthropic's software without paying the company a dime for the next six months.
+Q51	S13	CBS News on the Ukrainian diplomat Denys Sienik	Sienik pushed back in his own statement, saying that "low-speed aerial platforms" have been incorporated into the contract.
+Q52	S11	the court's majority	But in our Republic, it is the President and the Secretary of War who must determine how best to balance the competing risks.

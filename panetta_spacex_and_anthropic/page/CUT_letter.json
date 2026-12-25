@@ -1,0 +1,121 @@
+{
+ "sha256": "3bab495ecd0b56f75be769ba2d230f3d7731d663d81c16da0dec49d0a58f1f00",
+ "box": null,
+ "document": "Rep. Jimmy Panetta and seven others, letter of October 23, 2026, to Secretary Hegseth",
+ "words": "Decisions regarding service availability, coverage, and performance should not be left solely to the discretion of a private provider when they have direct consequences for Ukraine’s ability to defend itself.",
+ "marked_words": "should not be left solely to the discretion of a private provider",
+ "marks": [
+  [
+   1831,
+   182,
+   2290,
+   338
+  ],
+  [
+   5,
+   364,
+   2449,
+   520
+  ],
+  [
+   5,
+   546,
+   1034,
+   702
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2552,
+   156
+  ],
+  [
+   0,
+   182,
+   2311,
+   338
+  ],
+  [
+   0,
+   364,
+   2470,
+   520
+  ],
+  [
+   0,
+   546,
+   2513,
+   702
+  ],
+  [
+   0,
+   728,
+   2393,
+   884
+  ],
+  [
+   0,
+   910,
+   875,
+   1066
+  ]
+ ],
+ "row_words": [
+  "Decisions regarding service availability,",
+  "coverage, and performance should",
+  "not be left solely to the discretion of a",
+  "private provider when they have direct",
+  "consequences for Ukraine’s ability to",
+  "defend itself."
+ ],
+ "places": [
+  [
+   66,
+   62,
+   2618,
+   218
+  ],
+  [
+   66,
+   273,
+   2377,
+   429
+  ],
+  [
+   66,
+   484,
+   2536,
+   640
+  ],
+  [
+   66,
+   695,
+   2579,
+   851
+  ],
+  [
+   66,
+   906,
+   2459,
+   1062
+  ],
+  [
+   66,
+   1118,
+   941,
+   1274
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://panetta.house.gov/media/press-releases/rep-panetta-joins-bipartisan-bicameral-group-lawmakers-urging-pentagon-restore",
+ "page_sha256": "759fa7a3592446a920b9f586ab25a2981759a6178d94217d7e312688bfa9496c",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T00:49:50Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

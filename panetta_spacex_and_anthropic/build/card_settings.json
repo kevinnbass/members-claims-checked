@@ -1,0 +1,127 @@
+{
+ "card": {
+  "title": [
+   "When Anthropic says no to the military, we're told to listen.",
+   "When SpaceX says no, there's a bill to ground its rockets."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The two cases aren't the same. Ukraine says that its drones were part of the contract",
+   "and that it got no warning. The speed limit came in the middle of a war, in a month",
+   "when hundreds of civilians were killed there. In September an appeals court sided with",
+   "the Pentagon against Anthropic. Liccardo's amendment was only for limits that protect",
+   "Americans, his bill has waivers, and Jimmy Panetta isn't on it. Anthropic's own PAC gave",
+   "Liccardo $2,000 in October. Sources: panetta.house.gov, liccardo.house.gov,",
+   "spacex.com, FEC, U.S. Court of Appeals for the D.C. Circuit, No. 26-1049."
+  ]
+ },
+ "picture": {
+  "kind": "twosides",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 3750,
+  "money": "In Liccardo's campaign reports since January 2025:",
+  "title_size": 96,
+  "columns": {
+   "id": "id",
+   "words": "words"
+  },
+  "sides": [
+   {
+    "head": "When it's Anthropic",
+    "under": [
+     "Its contract: no mass surveillance of",
+     "Americans, no autonomous weapons."
+    ],
+    "color": "#c96442",
+    "pieces": [
+     {
+      "quotation": "Q6",
+      "over": [
+       "Leon Panetta, Jimmy Panetta's father,",
+       "once Secretary of Defense, on the",
+       "Pentagon, in court, April 22:"
+      ],
+      "size": 0.27,
+      "lead": "[...]",
+      "cuts": [
+       "CUT_father_1a",
+       "CUT_father_2a",
+       "CUT_father_3a"
+      ]
+     },
+     {
+      "quotation": "Q12",
+      "over": [
+       "Rep. Sam Liccardo, March 4:"
+      ],
+      "size": 0.6,
+      "cuts": [
+       "CUT_jet"
+      ]
+     },
+     {
+      "quotation": "Q15",
+      "over": [
+       "The same speech:"
+      ],
+      "size": 0.6,
+      "cuts": [
+       "CUT_punished"
+      ]
+     },
+     {
+      "over": [],
+      "big": "$43,500",
+      "small": [
+       "from five people who list Anthropic as",
+       "their employer, all after his speech"
+      ]
+     }
+    ]
+   },
+   {
+    "head": "When it's SpaceX",
+    "under": [
+     "Its contract, SpaceX says: “not available",
+     "for use on aircraft”."
+    ],
+    "color": "#3b4a5e",
+    "pieces": [
+     {
+      "quotation": "Q47",
+      "over": [
+       "Rep. Jimmy Panetta to the",
+       "Pentagon, October 23:"
+      ],
+      "size": 0.4,
+      "cuts": [
+       "CUT_letter"
+      ]
+     },
+     {
+      "quotation": "Q22",
+      "over": [
+       "Rep. Sam Liccardo, December 16:"
+      ],
+      "size": 0.525,
+      "cuts": [
+       "CUT_cut"
+      ]
+     },
+     {
+      "over": [],
+      "big": "Nobody",
+      "small": [
+       "in them lists SpaceX",
+       "as the employer"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

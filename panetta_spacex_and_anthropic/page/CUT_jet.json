@@ -1,0 +1,89 @@
+{
+ "sha256": "9602f11de9eac3c37c9f27cc0f1b78dcddb2bb4364a7f3c4f12bc9b442b19d7a",
+ "box": null,
+ "document": "Rep. Sam Liccardo, release of March 4, 2026, with his speech in the House Financial Services Committee",
+ "words": "Regardless, when the company that designs and builds the jet fighter tells us when to use the brakes, we should listen.",
+ "marked_words": "when to use the brakes, we should listen.",
+ "marks": [
+  [
+   928,
+   342,
+   1961,
+   487
+  ],
+  [
+   5,
+   513,
+   1563,
+   658
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2056,
+   145
+  ],
+  [
+   0,
+   171,
+   1981,
+   316
+  ],
+  [
+   0,
+   342,
+   1982,
+   487
+  ],
+  [
+   0,
+   513,
+   1584,
+   658
+  ]
+ ],
+ "row_words": [
+  "Regardless, when the company",
+  "that designs and builds the jet",
+  "fighter tells us when to use the",
+  "brakes, we should listen."
+ ],
+ "places": [
+  [
+   66,
+   73,
+   2122,
+   218
+  ],
+  [
+   66,
+   265,
+   2047,
+   410
+  ],
+  [
+   66,
+   457,
+   2048,
+   602
+  ],
+  [
+   66,
+   649,
+   1650,
+   794
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://liccardo.house.gov/media/press-releases/rep-sam-liccardo-forces-vote-pentagons-misguided-ai-posture",
+ "page_sha256": "1e84a0e9e3f32c5f824e67c68b7078aa01c32072913ca5cc90573648e19405df",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T00:17:33Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

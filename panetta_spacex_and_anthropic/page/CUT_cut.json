@@ -1,0 +1,160 @@
+{
+ "sha256": "33ffa9fde0312ba0a12590240f4254392c8309b73411470520e6647ec9c9f12c",
+ "box": null,
+ "document": "Rep. Sam Liccardo, release of December 16, 2026, on the Ukraine Satellite Communications Accountability Act",
+ "words": "The new legislation would cut off federal funding, NASA support, and FAA and FCC licenses for satellite providers, and their affiliates, that restricted service to Ukraine's government or military, while an independent commission investigates who was responsible.",
+ "marked_words": "cut off federal funding, NASA support, and FAA and FCC licenses",
+ "marks": [
+  [
+   5,
+   175,
+   1841,
+   324
+  ],
+  [
+   5,
+   350,
+   1692,
+   499
+  ],
+  [
+   5,
+   525,
+   538,
+   674
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1685,
+   149
+  ],
+  [
+   0,
+   175,
+   1862,
+   324
+  ],
+  [
+   0,
+   350,
+   1713,
+   499
+  ],
+  [
+   0,
+   525,
+   1958,
+   674
+  ],
+  [
+   0,
+   700,
+   2164,
+   849
+  ],
+  [
+   0,
+   875,
+   2085,
+   1024
+  ],
+  [
+   0,
+   1050,
+   2134,
+   1199
+  ],
+  [
+   0,
+   1225,
+   1940,
+   1374
+  ],
+  [
+   0,
+   1400,
+   1103,
+   1549
+  ]
+ ],
+ "row_words": [
+  "The new legislation would",
+  "cut off federal funding, NASA",
+  "support, and FAA and FCC",
+  "licenses for satellite providers,",
+  "and their affiliates, that restricted",
+  "service to Ukraine's government",
+  "or military, while an independent",
+  "commission investigates who",
+  "was responsible."
+ ],
+ "places": [
+  [
+   338,
+   69,
+   2023,
+   218
+  ],
+  [
+   66,
+   261,
+   1928,
+   410
+  ],
+  [
+   66,
+   453,
+   1779,
+   602
+  ],
+  [
+   66,
+   645,
+   2024,
+   794
+  ],
+  [
+   66,
+   837,
+   2230,
+   986
+  ],
+  [
+   66,
+   1029,
+   2151,
+   1178
+  ],
+  [
+   66,
+   1221,
+   2200,
+   1370
+  ],
+  [
+   66,
+   1413,
+   2006,
+   1562
+  ],
+  [
+   66,
+   1605,
+   1169,
+   1754
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://liccardo.house.gov/media/press-releases/new-bill-will-hold-government-contractors-accountable-throttling-ukraines",
+ "page_sha256": "377f091330be3111d1f039884ecc49b6e3a2aba7160565bb8e9402734d3301fa",
+ "how": "whole sentences of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T00:28:13Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

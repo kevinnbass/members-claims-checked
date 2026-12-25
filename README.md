@@ -80,7 +80,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Raja Krishnamoorthi** (House, D-IL): [card on a post of Dec. 18](krishnamoorthi_huang_investigation_post_dec18_2026/) $37,535
 - **Greg Landsman** (House, D-OH): [card on a post of Dec. 17](landsman_lutnick_testimony_disaster_post_dec17_2026/) $39,111
 - **Mike Lawler** (House, R-NY): [gifts](DC76/) $51,357.14
-- **Sam T. Liccardo** (House, D-CA): [card on a post of Dec. 20](liccardo_testing_and_verification_with_china_post_dec20_2026/) $43,500; [card on a post of Dec. 18](liccardo_ai_safety_post_dec18_2026/) $46,000; [card on a post of Dec. 18](liccardo_ai_safety_package_post_dec18_2026/) $46,000
+- **Sam T. Liccardo** (House, D-CA): [Anthropic in March, SpaceX in December](panetta_spacex_and_anthropic/) $43,500; [card on a post of Dec. 20](liccardo_testing_and_verification_with_china_post_dec20_2026/) $43,500; [card on a post of Dec. 18](liccardo_ai_safety_post_dec18_2026/) $46,000; [card on a post of Dec. 18](liccardo_ai_safety_package_post_dec18_2026/) $46,000
 - **Ted Lieu** (House, D-CA): [card on a post of Dec. 17](lieu_sacks_china_nvidia_chips_post_dec17_2026/) $89,000; [gifts](DC75/) $77,000
 - **Ben Ray Luján** (Senate, D-NM): [gifts](DC74/) $76,000
 - **Doris Matsui** (House, D-CA): [gifts](DC80/) $43,000
@@ -94,6 +94,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Jon Ossoff** (Senate, D-GA): [gifts](DC87/) $86,500
 - **Frank Pallone Jr.** (House, D-NJ): [gifts](DC88/) $68,300
 - **Chris Pappas** (House, D-NH): [gifts](DC89/) $64,400
+- **Jimmy Panetta** (House, D-CA): [his post on SpaceX of Dec. 24, and his father's brief for Anthropic](panetta_spacex_and_anthropic/)
 - **Jack Reed** (Senate, D-RI): [card on a post of Dec. 17](reed_lutnick_no_excuse_post_dec17_2026/) $62,000; [gifts](DC90/) $52,000
 - **Pete Ricketts** (Senate, R-NE): [card on a post of Dec. 20, version with the funding line](ricketts_house_should_act_on_match_act_post_dec20_2026__with_the_funding_line_and_its_period/) $262,625; [card on a post of Dec. 20](ricketts_house_should_act_on_match_act_post_dec20_2026/) $262,625; [card on a post of Dec. 17](ricketts_ai_chips_lutnick_post_dec17_2026/) $203,500; [gifts](GM1/) $101,500
 - **Mike Rounds** (Senate, R-SD): [gifts](DC92/) $161,600
@@ -133,6 +134,7 @@ TV time and ads that name a member, from station invoices in the FCC's public fi
 
 Not about one member's post: who backs or opposes the bills, and the record behind a long text.
 
+- [Rep. Jimmy Panetta wants SpaceX questioned for limiting Starlink in Ukraine. His father backed Anthropic in court when the Pentagon blacklisted it over limits of its own, and the congressman who led the letter on SpaceX wanted to forbid such punishment in March](panetta_spacex_and_anthropic/) · Both contracts, the father's brief and what the court answered, the son's letter to the Pentagon, Rep. Sam Liccardo's amendment of March 4 and his bill of December 16 with its waivers, the gifts to Liccardo from people who list Anthropic, and what Ukraine says · Dec. 24, 2026
 - [A former congressman, now a registered lobbyist, co-founded the group for which Anthropic announced $40 million](former_congressman_lobbyist_and_founder_of_public_first_action/) · Chris Stewart, this year for Northrop Grumman, Salesforce and two AI safety groups. Senator Warren's bill on former members who lobby covers only those who leave after it passes · Dec. 22, 2026
 - [The "key AI safety groups" behind the SAFE AI Act](LD9/) · Four of them have a tie to Anthropic's money or to the man who led its first funding round · Dec. 2, 2026
 - [Nvidia's own words on the chip bills: Jensen Huang's House interview and Nvidia's Form 10-Q](nvidia_own_words_on_the_chip_bills_dec21_2026/) · Dec. 21, 2026
