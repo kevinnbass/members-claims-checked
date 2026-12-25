@@ -1,0 +1,56 @@
+{
+ "sha256": "24e2b9b9fd8f00057efc7b12a7621790b201c884a72eddbd99b69bb701152601",
+ "box": null,
+ "document": "Senator Sheldon Whitehouse, release of March 4, 2026, Chuck Schumer's words in it",
+ "words": "the groups that are currently thriving in the shadows, corrupting our elections with dark money",
+ "marked_words": "corrupting our elections with dark money",
+ "marks": [
+  [
+   1134,
+   187,
+   4605,
+   348
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3320,
+   161
+  ],
+  [
+   0,
+   187,
+   4610,
+   348
+  ]
+ ],
+ "row_words": [
+  "the groups that are currently thriving in",
+  "the shadows, corrupting our elections with dark money"
+ ],
+ "places": [
+  [
+   1392,
+   71,
+   4712,
+   232
+  ],
+  [
+   66,
+   311,
+   4676,
+   472
+  ]
+ ],
+ "address": "https://www.whitehouse.senate.gov/news/release/whitehouse-pappas-and-colleagues-reintroduce-updated-disclose-act-to-end-corrupting-influence-of-dark-money-in-american-elections/",
+ "page_sha256": "f2b7c15d81720b84b34be9c79b6e869abf3736916c43fda3232dbe7dfd12ca60",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T13:10:05Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

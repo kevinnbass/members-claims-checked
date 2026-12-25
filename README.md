@@ -102,6 +102,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Patrick Ryan** (House, D-NY): [card on a post of Dec. 18](pat_ryan_trillion_dollar_ai_companies_post_dec18_2026/) $40,000; [card on a post of Dec. 18](pat_ryan_ai_evaluation_office_post_dec18_2026/) $40,000
 - **Brian Schatz** (Senate, D-HI): [gifts](DC97/) $62,500
 - **Adam Schiff** (Senate, D-CA): [gifts](DC96/) $80,500
+- **Chuck Schumer** (Senate, D-NY): [what he said on dark money, and the checks that came after](schumer_on_dark_money_and_the_checks_that_came_after/) $175,500,000 to the super PAC for Senate Democrats, not to him
 - **Elissa Slotkin** (Senate, D-MI): [claim check: Nvidia chips in Chinese satellites](slotkin_satellite_post_dec18_2026/); [card on a post of Dec. 18](slotkin_ai_limits_legislation_post_dec18_2026/) $13,000
 - **Adam Smith** (House, D-WA): [gifts](DC94/) $65,000
 - **Dan Sullivan** (Senate, R-AK): [gifts](DC98/) $110,000
@@ -117,6 +118,7 @@ Where a member has a card and a version of it "with the funding line" (Tom Cotto
 
 TV time and ads that name a member, from station invoices in the FCC's public files and from FEC reports. A label ties the time to the member; the files do not say who paid, and Anthropic's announcements do not link its money to this TV time. Where ads were paid by groups that Public First Action paid into, the cards show what share of each PAC's receipts came from Public First Action. No donation by Anthropic is traced to these ads.
 
+- [Chuck Schumer said in March 2026 that dark money is corrupting our elections. Since then one nonprofit that doesn't name its donors has given $175.5 million to the super PAC for Senate Democrats](schumer_on_dark_money_and_the_checks_that_came_after/) · Every check out of the super PAC's own reports, both parties counted by one rule, and his speech of Dec. 7, 2026 with the money in elections in the third bucket · Dec. 25, 2026
 - [What Anthropic announced for Public First Action, and what seven committees report receiving from it](anthropic_40_million_for_public_first_action_dec21_2026/) · $40 million · Dec. 21, 2026
 - [TV time under the label IN-Banks](DC104/) · $251,485 · Oct. 27, 2026
 - [Jobs and Democracy PAC ads against Gabe Evans](DC60/) · $599,445 · Oct. 21, 2026

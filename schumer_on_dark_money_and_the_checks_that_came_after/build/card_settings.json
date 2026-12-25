@@ -1,0 +1,72 @@
+{
+ "card": {
+  "title": [
+   "In March Chuck Schumer said that dark money is \"corrupting",
+   "our elections.\" Since then $175.5 million of it has come in",
+   "for his side. Money in elections is on his list for 2029."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The Republicans do it, too: since January 2025 more than $173 million from nonprofits",
+   "like that went to their Senate super PAC, and more than $245 million to his side's. He",
+   "has a bill to name the donors, and the Republicans voted it down in 2012 and in 2022. A",
+   "super PAC works on its own, so these aren't his checks. He wants Citizens United gone.",
+   "Trump is unlikely to go along, he says, so it should be ready for 2029."
+  ]
+ },
+ "picture": {
+  "kind": "checksinline",
+  "table": "the_checks",
+  "tables": [
+   "the_checks"
+  ],
+  "high": 3335,
+  "title_size": 94,
+  "march": [
+   "March 4, 2026",
+   "Chuck Schumer, for his bill against dark money",
+   "He says that we have to shine a light on"
+  ],
+  "over": "A nonprofit that doesn't name its donors gave his side's super PAC, in millions:",
+  "before": 2,
+  "seen": 5,
+  "election": 10,
+  "sum": 175500000,
+  "sum_words": "$175.5 million",
+  "since": "since March 4",
+  "late": "these six came out on December 3, after the election",
+  "more": "Five more nonprofits like it: another $61 million since March.",
+  "band": "Dec. 7, 2026. What he plans with his new majority, in three buckets:",
+  "buckets": [
+   [
+    "First 100 days",
+    "minimum wage, health care,",
+    "tariffs"
+   ],
+   [
+    "First six months",
+    "rules for AI on top"
+   ],
+   [
+    "\"in 2029\"",
+    "the money in our elections"
+   ]
+  ],
+  "december": [
+   "Bucket 3, in his words:"
+  ],
+  "prints": [
+   [
+    "CUT_march",
+    0.53,
+    62
+   ],
+   [
+    "CUT_december",
+    0.62,
+    56
+   ]
+  ]
+ }
+}

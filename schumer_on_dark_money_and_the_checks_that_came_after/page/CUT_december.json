@@ -1,0 +1,56 @@
+{
+ "sha256": "6941de15aba065b878f6c8a540a656f7088ddeecba33e9d87288cce1515bb244",
+ "box": null,
+ "document": "Congressional Record, December 7, 2026, page S6008 and after, Chuck Schumer",
+ "words": "to get rid of Citizens United and stop the deluge of special interest money flooding into our elections.",
+ "marked_words": "money flooding into our elections.",
+ "marks": [
+  [
+   1069,
+   139,
+   3214,
+   252
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3282,
+   113
+  ],
+  [
+   0,
+   139,
+   3219,
+   252
+  ]
+ ],
+ "row_words": [
+  "to get rid of Citizens United and stop the deluge of",
+  "special interest money flooding into our elections."
+ ],
+ "places": [
+  [
+   1114,
+   43,
+   4396,
+   156
+  ],
+  [
+   50,
+   163,
+   3269,
+   276
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/CREC-2026-12-07/html/CREC-2026-12-07-pt1-PgS6008-5.htm",
+ "page_sha256": "41696a0864bc3f0f40b5c57db3e650541e868ab76bc4bae7f5bc367e2d312fe1",
+ "how": "the saved page, plain text of the government's printing office, nothing set anew",
+ "seen": "2026-12-25T13:08:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

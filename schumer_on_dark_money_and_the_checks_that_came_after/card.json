@@ -1,0 +1,880 @@
+{
+ "card": {
+  "band": "Dec. 7, 2026. What he plans with his new majority, in three buckets:",
+  "before": 2,
+  "buckets": [
+   [
+    "First 100 days",
+    "minimum wage, health care,",
+    "tariffs"
+   ],
+   [
+    "First six months",
+    "rules for AI on top"
+   ],
+   [
+    "“in 2029”",
+    "the money in our elections"
+   ]
+  ],
+  "checks": [
+   [
+    "Jan. 28",
+    "2025",
+    2000000,
+    "$2"
+   ],
+   [
+    "Dec. 30",
+    "2025",
+    6000000,
+    "$6"
+   ],
+   [
+    "Mar. 30",
+    "2026",
+    25000000,
+    "$25"
+   ],
+   [
+    "June 30",
+    "2026",
+    28000000,
+    "$28"
+   ],
+   [
+    "Sept. 30",
+    "2026",
+    41000000,
+    "$41"
+   ],
+   [
+    "Oct. 19",
+    "2026",
+    30000000,
+    "$30"
+   ],
+   [
+    "Oct. 22",
+    "2026",
+    30000000,
+    "$30"
+   ],
+   [
+    "Oct. 26",
+    "2026",
+    10000000,
+    "$10"
+   ],
+   [
+    "Oct. 27",
+    "2026",
+    3000000,
+    "$3"
+   ],
+   [
+    "Oct. 30",
+    "2026",
+    3500000,
+    "$3.5"
+   ],
+   [
+    "Nov. 12",
+    "2026",
+    5000000,
+    "$5"
+   ]
+  ],
+  "december": [
+   "Bucket 3, in his words:"
+  ],
+  "election": 10,
+  "foot": [
+   "The Republicans do it, too: since January 2025 more than $173 million from nonprofits",
+   "like that went to their Senate super PAC, and more than $245 million to his side’s. He",
+   "has a bill to name the donors, and the Republicans voted it down in 2012 and in 2022. A",
+   "super PAC works on its own, so these aren’t his checks. He wants Citizens United gone.",
+   "Trump is unlikely to go along, he says, so it should be ready for 2029."
+  ],
+  "high": 3335,
+  "kind": "checksinline",
+  "late": "these six came out on December 3, after the election",
+  "march": [
+   "March 4, 2026",
+   "Chuck Schumer, for his bill against dark money",
+   "He says that we have to shine a light on"
+  ],
+  "more": "Five more nonprofits like it: another $61 million since March.",
+  "over": "A nonprofit that doesn’t name its donors gave his side’s super PAC, in millions:",
+  "prints": [
+   {
+    "cut": "CUT_march",
+    "last": [
+     0,
+     187,
+     4610,
+     348
+    ],
+    "marks": [
+     [
+      1134,
+      187,
+      4605,
+      348
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.53,
+    "tail": 62,
+    "words": "the groups that are currently thriving in the shadows, corrupting our elections with dark money"
+   },
+   {
+    "cut": "CUT_december",
+    "last": [
+     0,
+     139,
+     3219,
+     252
+    ],
+    "marks": [
+     [
+      1069,
+      139,
+      3214,
+      252
+     ]
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.62,
+    "tail": 56,
+    "words": "to get rid of Citizens United and stop the deluge of special interest money flooding into our elections."
+   }
+  ],
+  "seen": 5,
+  "since": "since March 4",
+  "sum_words": "$175.5 million",
+  "title": [
+   "In March Chuck Schumer said that dark money is “corrupting",
+   "our elections.” Since then $175.5 million of it has come in",
+   "for his side. Money in elections is on his list for 2029."
+  ],
+  "title_size": 94,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2759,
+    215
+   ],
+   "text": "In March Chuck Schumer said that dark money is “corrupting"
+  },
+  {
+   "box": [
+    130,
+    249,
+    2561,
+    339
+   ],
+   "text": "our elections.” Since then $175.5 million of it has come in"
+  },
+  {
+   "box": [
+    130,
+    373,
+    2390,
+    463
+   ],
+   "text": "for his side. Money in elections is on his list for 2029."
+  },
+  {
+   "box": [
+    130,
+    3152,
+    2269,
+    3220
+   ],
+   "text": "Trump is unlikely to go along, he says, so it should be ready for 2029."
+  },
+  {
+   "box": [
+    130,
+    3058,
+    2849,
+    3126
+   ],
+   "text": "super PAC works on its own, so these aren’t his checks. He wants Citizens United gone."
+  },
+  {
+   "box": [
+    130,
+    2964,
+    2848,
+    3032
+   ],
+   "text": "has a bill to name the donors, and the Republicans voted it down in 2012 and in 2022. A"
+  },
+  {
+   "box": [
+    130,
+    2863,
+    2752,
+    2938
+   ],
+   "text": "like that went to their Senate super PAC, and more than $245 million to his side’s. He"
+  },
+  {
+   "box": [
+    130,
+    2762,
+    2809,
+    2837
+   ],
+   "text": "The Republicans do it, too: since January 2025 more than $173 million from nonprofits"
+  },
+  {
+   "box": [
+    132,
+    570,
+    905,
+    669
+   ],
+   "text": "March 4, 2026"
+  },
+  {
+   "box": [
+    990,
+    557,
+    2324,
+    616
+   ],
+   "text": "Chuck Schumer, for his bill against dark money"
+  },
+  {
+   "box": [
+    990,
+    632,
+    1946,
+    685
+   ],
+   "text": "He says that we have to shine a light on"
+  },
+  {
+   "box": [
+    166,
+    757,
+    229,
+    804
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    2741,
+    856,
+    2804,
+    903
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    129,
+    1029,
+    2340,
+    1088
+   ],
+   "text": "A nonprofit that doesn’t name its donors gave his side’s super PAC, in millions:"
+  },
+  {
+   "box": [
+    207,
+    1562,
+    301,
+    1629
+   ],
+   "text": "$2"
+  },
+  {
+   "box": [
+    180,
+    1684,
+    328,
+    1718
+   ],
+   "text": "Jan. 28"
+  },
+  {
+   "box": [
+    208,
+    1736,
+    300,
+    1765
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    456,
+    1523,
+    550,
+    1590
+   ],
+   "text": "$6"
+  },
+  {
+   "box": [
+    424,
+    1684,
+    582,
+    1718
+   ],
+   "text": "Dec. 30"
+  },
+  {
+   "box": [
+    457,
+    1736,
+    549,
+    1765
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    681,
+    1338,
+    822,
+    1405
+   ],
+   "text": "$25"
+  },
+  {
+   "box": [
+    676,
+    1684,
+    829,
+    1718
+   ],
+   "text": "Mar. 30"
+  },
+  {
+   "box": [
+    930,
+    1309,
+    1071,
+    1376
+   ],
+   "text": "$28"
+  },
+  {
+   "box": [
+    918,
+    1684,
+    1085,
+    1718
+   ],
+   "text": "June 30"
+  },
+  {
+   "box": [
+    1179,
+    1182,
+    1320,
+    1249
+   ],
+   "text": "$41"
+  },
+  {
+   "box": [
+    1165,
+    1684,
+    1336,
+    1726
+   ],
+   "text": "Sept. 30"
+  },
+  {
+   "box": [
+    1428,
+    1289,
+    1569,
+    1356
+   ],
+   "text": "$30"
+  },
+  {
+   "box": [
+    1430,
+    1684,
+    1568,
+    1718
+   ],
+   "text": "Oct. 19"
+  },
+  {
+   "box": [
+    1678,
+    1289,
+    1819,
+    1356
+   ],
+   "text": "$30"
+  },
+  {
+   "box": [
+    1676,
+    1684,
+    1822,
+    1718
+   ],
+   "text": "Oct. 22"
+  },
+  {
+   "box": [
+    1927,
+    1484,
+    2068,
+    1551
+   ],
+   "text": "$10"
+  },
+  {
+   "box": [
+    1924,
+    1684,
+    2071,
+    1718
+   ],
+   "text": "Oct. 26"
+  },
+  {
+   "box": [
+    2200,
+    1553,
+    2294,
+    1620
+   ],
+   "text": "$3"
+  },
+  {
+   "box": [
+    2175,
+    1684,
+    2319,
+    1718
+   ],
+   "text": "Oct. 27"
+  },
+  {
+   "box": [
+    2416,
+    1548,
+    2576,
+    1615
+   ],
+   "text": "$3.5"
+  },
+  {
+   "box": [
+    2421,
+    1684,
+    2571,
+    1718
+   ],
+   "text": "Oct. 30"
+  },
+  {
+   "box": [
+    2698,
+    1533,
+    2792,
+    1600
+   ],
+   "text": "$5"
+  },
+  {
+   "box": [
+    2674,
+    1684,
+    2816,
+    1718
+   ],
+   "text": "Nov. 12"
+  },
+  {
+   "box": [
+    447,
+    1148,
+    623,
+    1182
+   ],
+   "text": "March 4"
+  },
+  {
+   "box": [
+    2351,
+    1460,
+    2616,
+    1502
+   ],
+   "text": "Election Day"
+  },
+  {
+   "box": [
+    1797,
+    1127,
+    2870,
+    1267
+   ],
+   "text": "$175.5 million"
+  },
+  {
+   "box": [
+    2525,
+    1286,
+    2870,
+    1328
+   ],
+   "text": "since March 4"
+  },
+  {
+   "box": [
+    1665,
+    1774,
+    2870,
+    1819
+   ],
+   "text": "these six came out on December 3, after the election"
+  },
+  {
+   "box": [
+    130,
+    1839,
+    1571,
+    1899
+   ],
+   "text": "Five more nonprofits like it: another $61 million since March."
+  },
+  {
+   "box": [
+    174,
+    1972,
+    1913,
+    2029
+   ],
+   "text": "Dec. 7, 2026. What he plans with his new majority, in three buckets:"
+  },
+  {
+   "box": [
+    202,
+    2083,
+    780,
+    2166
+   ],
+   "text": "First 100 days"
+  },
+  {
+   "box": [
+    204,
+    2173,
+    787,
+    2217
+   ],
+   "text": "minimum wage, health care,"
+  },
+  {
+   "box": [
+    204,
+    2229,
+    320,
+    2264
+   ],
+   "text": "tariffs"
+  },
+  {
+   "box": [
+    1095,
+    2083,
+    1748,
+    2149
+   ],
+   "text": "First six months"
+  },
+  {
+   "box": [
+    1097,
+    2173,
+    1464,
+    2217
+   ],
+   "text": "rules for AI on top"
+  },
+  {
+   "box": [
+    1988,
+    2085,
+    2385,
+    2150
+   ],
+   "text": "“in 2029”"
+  },
+  {
+   "box": [
+    1990,
+    2173,
+    2572,
+    2217
+   ],
+   "text": "the money in our elections"
+  },
+  {
+   "box": [
+    130,
+    2366,
+    672,
+    2417
+   ],
+   "text": "Bucket 3, in his words:"
+  },
+  {
+   "box": [
+    166,
+    2483,
+    229,
+    2530
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    527,
+    2870,
+    533
+   ],
+   "name": "the row March 4, 2026"
+  },
+  {
+   "box": [
+    130,
+    703,
+    2870,
+    951
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_march"
+  },
+  {
+   "box": [
+    130,
+    991,
+    2870,
+    997
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    166,
+    1641,
+    342,
+    1661
+   ],
+   "name": "the check Jan. 28"
+  },
+  {
+   "box": [
+    415,
+    1602,
+    591,
+    1661
+   ],
+   "name": "the check Dec. 30"
+  },
+  {
+   "box": [
+    664,
+    1417,
+    840,
+    1661
+   ],
+   "name": "the check Mar. 30"
+  },
+  {
+   "box": [
+    913,
+    1388,
+    1089,
+    1661
+   ],
+   "name": "the check June 30"
+  },
+  {
+   "box": [
+    1162,
+    1261,
+    1338,
+    1661
+   ],
+   "name": "the check Sept. 30"
+  },
+  {
+   "box": [
+    1411,
+    1368,
+    1587,
+    1661
+   ],
+   "name": "the check Oct. 19"
+  },
+  {
+   "box": [
+    1661,
+    1368,
+    1837,
+    1661
+   ],
+   "name": "the check Oct. 22"
+  },
+  {
+   "box": [
+    1910,
+    1563,
+    2086,
+    1661
+   ],
+   "name": "the check Oct. 26"
+  },
+  {
+   "box": [
+    2159,
+    1632,
+    2335,
+    1661
+   ],
+   "name": "the check Oct. 27"
+  },
+  {
+   "box": [
+    2408,
+    1627,
+    2584,
+    1661
+   ],
+   "name": "the check Oct. 30"
+  },
+  {
+   "box": [
+    2657,
+    1612,
+    2833,
+    1661
+   ],
+   "name": "the check Nov. 12"
+  },
+  {
+   "box": [
+    639,
+    1141,
+    645,
+    1732
+   ],
+   "name": "the sentence"
+  },
+  {
+   "box": [
+    2632,
+    1461,
+    2638,
+    1732
+   ],
+   "name": "the election"
+  },
+  {
+   "box": [
+    1411,
+    1747,
+    2870,
+    1753
+   ],
+   "name": "the bracket"
+  },
+  {
+   "box": [
+    130,
+    1931,
+    2870,
+    2331
+   ],
+   "holds": [
+    "Dec. 7, 2026. What he plans with his new majority, in three buckets:",
+    "First 100 days",
+    "minimum wage, health care,",
+    "tariffs",
+    "First six months",
+    "rules for AI on top",
+    "“in 2029”",
+    "the money in our elections"
+   ],
+   "name": "the band"
+  },
+  {
+   "box": [
+    174,
+    2053,
+    1039,
+    2291
+   ],
+   "name": "the bucket 1",
+   "under": true
+  },
+  {
+   "box": [
+    1067,
+    2053,
+    1932,
+    2291
+   ],
+   "name": "the bucket 2",
+   "under": true
+  },
+  {
+   "box": [
+    1960,
+    2053,
+    2825,
+    2291
+   ],
+   "name": "the bucket 3",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    2435,
+    2870,
+    2655
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_december"
+  }
+ ],
+ "size": 1
+}
