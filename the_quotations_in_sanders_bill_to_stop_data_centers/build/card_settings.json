@@ -1,0 +1,101 @@
+{
+ "card": {
+  "title": [
+   "Bernie Sanders' bill to stop AI data centers",
+   "quotes an essay by Anthropic's CEO.",
+   "The essay says that such bans",
+   "\"wouldn't address the real concerns\"."
+  ],
+  "under": "",
+  "foot_size": 54,
+  "foot": [
+   "The bill is S. 4214, as introduced on March 25, 2026. It also has Amodei for a pause, if",
+   "other countries slow down, too, and Musk for rules and a slower pace. Amodei does",
+   "warn about jobs. The essay is for progressive taxes. In September 2026 he wrote that",
+   "the pace of AI must slow. A nickname and a letter's title aren't counted. Most originals",
+   "are reports and transcripts of talks. Sources: govinfo.gov, darioamodei.com, X."
+  ]
+ },
+ "picture": {
+  "kind": "cutshort",
+  "table": "the_seventeen",
+  "tables": [
+   "the_seventeen"
+  ],
+  "high": 3750,
+  "title_size": 92,
+  "columns": {
+   "n": "n",
+   "short": "words_in_the_bill",
+   "whole": "words_in_the_original",
+   "how": "how_they_compare"
+  },
+  "hero": {
+   "cut": "CUT_bans",
+   "over": "Anthropic's CEO Dario Amodei in the essay, on the backlash against AI:",
+   "note": "January 2026. Yellow isn't in the bill.",
+   "size": 0.545
+  },
+  "pairs": [
+   {
+    "n": "3",
+    "bill": {
+     "cut": "CUT_amodei",
+     "over": "Sen. Bernie Sanders' bill quotes the same essay on jobs:",
+     "size": 0.665
+    },
+    "ends": "It ends there.",
+    "whole": {
+     "cut": "CUT_jobs",
+     "over": "The essay's sentence goes on:",
+     "size": 0.525
+    }
+   },
+   {
+    "n": "1",
+    "bill": {
+     "cut": "CUT_musk",
+     "over": "The bill quotes Elon Musk:",
+     "size": 0.665
+    },
+    "ends": "It ends there.",
+    "whole": {
+     "over": "His post on X of October 21, 2025, goes on:",
+     "lines": [
+      [
+       "AI and robots will replace all jobs. Working will be optional, like growing",
+       "like growing"
+      ],
+      [
+       "your own vegetables, instead of buying them from the store.",
+       "your own vegetables, instead of buying them from the store."
+      ]
+     ]
+    }
+   }
+  ],
+  "count": {
+   "over": "All 17 quotations in the bill's reasons, held against the originals:",
+   "parts": [
+    {
+     "how": "word for word",
+     "squares": 11,
+     "says": "11 word for word",
+     "color": "#3b4a5e"
+    },
+    {
+     "how": "cut at a comma",
+     "squares": 2,
+     "says": "2 cut at a comma",
+     "color": "#ffe27a"
+    },
+    {
+     "how": "changed words",
+     "squares": 4,
+     "says": "4 changed, about the same sense",
+     "color": "#d9d3c5"
+    }
+   ]
+  }
+ }
+}

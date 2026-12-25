@@ -1,0 +1,50 @@
+{
+ "sha256": "ad8bf4080686cf21c67a000ee81af754eb44a76eef80d46f50f9d2fdb6ac9e80",
+ "box": null,
+ "document": "S. 4214, 119th Congress, as introduced on March 25, 2026, section 2(1)(B)",
+ "words": "``AI could displace half of all entry- level white collar jobs in the next 1 to 5 years.''",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   2423,
+   118
+  ],
+  [
+   0,
+   144,
+   3237,
+   262
+  ]
+ ],
+ "row_words": [
+  "``AI could displace half of all entry-",
+  "level white collar jobs in the next 1 to 5 years.''"
+ ],
+ "places": [
+  [
+   1991,
+   38,
+   4414,
+   156
+  ],
+  [
+   1052,
+   158,
+   4289,
+   276
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s4214is/html/BILLS-119s4214is.htm",
+ "page_sha256": "582944d9a48dc87860304b4392f122ad8549609f4150964cb82d429568f94d93",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:51:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "sha256": "6fc207975de720926a3e76ae09dc4ffc4b5359772505f745a9d71e4ae831b4ae",
+ "box": null,
+ "document": "Dario Amodei, The Adolescence of Technology, January 2026",
+ "words": "This is a topic that I warned about very publicly in 2025, where I predicted that AI could displace half of all entry-level white collar jobs in the next 1–5 years, even as it accelerates economic growth and scientific progress.",
+ "marked_words": "even as it accelerates economic growth and scientific progress.",
+ "marks": [
+  [
+   427,
+   380,
+   4605,
+   544
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4949,
+   164
+  ],
+  [
+   0,
+   190,
+   5023,
+   354
+  ],
+  [
+   0,
+   380,
+   4630,
+   544
+  ]
+ ],
+ "row_words": [
+  "This is a topic that I warned about very publicly in 2025, where I predicted",
+  "that AI could displace half of all entry-level white collar jobs in the next 1–5",
+  "years, even as it accelerates economic growth and scientific progress."
+ ],
+ "places": [
+  [
+   372,
+   66,
+   5321,
+   230
+  ],
+  [
+   63,
+   325,
+   5086,
+   489
+  ],
+  [
+   63,
+   584,
+   4693,
+   748
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+ "page_sha256": "8966bd145fac7a554f1f1626d8e1708eaf1c2e1936a7759bc0a560cd27054301",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:54:54Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}

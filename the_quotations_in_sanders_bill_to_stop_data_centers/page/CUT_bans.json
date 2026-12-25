@@ -1,0 +1,76 @@
+{
+ "sha256": "83e55e196e963e95b1a43d189a026cc8c8fe8a66c5519f175b698f5928923ddd",
+ "box": null,
+ "document": "Dario Amodei, The Adolescence of Technology, January 2026",
+ "words": "Much of it targets issues that aren’t actually problems (like datacenter water usage ) and proposes solutions (like datacenter bans or poorly designed wealth taxes) that wouldn’t address the real concerns.",
+ "marked_words": "datacenter bans wouldn’t address the real concerns.",
+ "marks": [
+  [
+   3547,
+   197,
+   4635,
+   368
+  ],
+  [
+   2348,
+   394,
+   4714,
+   565
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3948,
+   171
+  ],
+  [
+   0,
+   197,
+   4829,
+   368
+  ],
+  [
+   0,
+   394,
+   4739,
+   565
+  ]
+ ],
+ "row_words": [
+  "Much of it targets issues that aren’t actually problems (like",
+  "datacenter water usage ) and proposes solutions (like datacenter bans or",
+  "poorly designed wealth taxes) that wouldn’t address the real concerns."
+ ],
+ "places": [
+  [
+   840,
+   56,
+   4788,
+   227
+  ],
+  [
+   64,
+   315,
+   4893,
+   486
+  ],
+  [
+   64,
+   574,
+   4803,
+   745
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+ "page_sha256": "8966bd145fac7a554f1f1626d8e1708eaf1c2e1936a7759bc0a560cd27054301",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:54:57Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}

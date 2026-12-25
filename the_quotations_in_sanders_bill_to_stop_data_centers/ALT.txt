@@ -1,0 +1,10 @@
+Bernie Sanders’ bill to stop AI data centers quotes an essay by Anthropic’s CEO. The essay says that such bans “wouldn’t address the real concerns”.
+Anthropic’s CEO Dario Amodei in the essay, on the backlash against AI: January 2026. Yellow isn’t in the bill. Much of it targets issues that aren’t actually problems (like datacenter water usage ) and proposes solutions (like datacenter bans or poorly designed wealth taxes) that wouldn’t address the real concerns.
+Sen. Bernie Sanders’ bill quotes the same essay on jobs: “AI could displace half of all entry-level white collar jobs in the next 1 to 5 years.” It ends there. The essay’s sentence goes on: This is a topic that I warned about very publicly in 2025, where I predicted that AI could displace half of all entry-level white collar jobs in the next 1–5 years, even as it accelerates economic growth and scientific progress.
+The bill quotes Elon Musk: “AI and robots will replace all jobs. Working will be optional.” It ends there. His post on X of October 21, 2025, goes on: AI and robots will replace all jobs. Working will be optional, like growing your own vegetables, instead of buying them from the store.
+All 17 quotations in the bill’s reasons, held against the originals: 11 word for word, 2 cut at a comma, 4 changed, about the same sense.
+The bill is S. 4214, as introduced on March 25, 2026. It also has Amodei for a pause, if
+other countries slow down, too, and Musk for rules and a slower pace. Amodei does
+warn about jobs. The essay is for progressive taxes. In September 2026 he wrote that
+the pace of AI must slow. A nickname and a letter’s title aren’t counted. Most originals
+are reports and transcripts of talks. Sources: govinfo.gov, darioamodei.com, X.

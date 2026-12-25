@@ -1,0 +1,383 @@
+{
+ "card": {
+  "count": {
+   "over": "All 17 quotations in the bill’s reasons, held against the originals:",
+   "parts": [
+    {
+     "color": "#3b4a5e",
+     "says": "11 word for word",
+     "squares": 11
+    },
+    {
+     "color": "#ffe27a",
+     "says": "2 cut at a comma",
+     "squares": 2
+    },
+    {
+     "color": "#d9d3c5",
+     "says": "4 changed, about the same sense",
+     "squares": 4
+    }
+   ]
+  },
+  "foot": [
+   "The bill is S. 4214, as introduced on March 25, 2026. It also has Amodei for a pause, if",
+   "other countries slow down, too, and Musk for rules and a slower pace. Amodei does",
+   "warn about jobs. The essay is for progressive taxes. In September 2026 he wrote that",
+   "the pace of AI must slow. A nickname and a letter’s title aren’t counted. Most originals",
+   "are reports and transcripts of talks. Sources: govinfo.gov, darioamodei.com, X."
+  ],
+  "hero": {
+   "cut": "CUT_bans",
+   "marks": [
+    [
+     3547,
+     197,
+     4635,
+     368
+    ],
+    [
+     2348,
+     394,
+     4714,
+     565
+    ]
+   ],
+   "note": "January 2026. Yellow isn’t in the bill.",
+   "over": "Anthropic’s CEO Dario Amodei in the essay, on the backlash against AI:",
+   "raw": "Much of it targets issues that aren't actually problems (like datacenter water usage ) and proposes solutions (like datacenter bans or poorly designed wealth taxes) that wouldn't address the real concerns.",
+   "size": 0.545,
+   "words": "Much of it targets issues that aren’t actually problems (like datacenter water usage ) and proposes solutions (like datacenter bans or poorly designed wealth taxes) that wouldn’t address the real concerns."
+  },
+  "high": 3750,
+  "kind": "cutshort",
+  "pairs": [
+   {
+    "bill": {
+     "cut": "CUT_amodei",
+     "marks": [],
+     "over": "Sen. Bernie Sanders’ bill quotes the same essay on jobs:",
+     "raw": "AI could displace half of all entry-level white collar jobs in the next 1 to 5 years.",
+     "size": 0.665,
+     "words": "“AI could displace half of all entry-level white collar jobs in the next 1 to 5 years.”"
+    },
+    "ends": "It ends there.",
+    "whole": {
+     "cut": "CUT_jobs",
+     "marks": [
+      [
+       427,
+       380,
+       4605,
+       544
+      ]
+     ],
+     "over": "The essay’s sentence goes on:",
+     "raw": "This is a topic that I warned about very publicly in 2025, where I predicted that AI could displace half of all entry-level white collar jobs in the next 1-5 years, even as it accelerates economic growth and scientific progress.",
+     "size": 0.525,
+     "words": "This is a topic that I warned about very publicly in 2025, where I predicted that AI could displace half of all entry-level white collar jobs in the next 1–5 years, even as it accelerates economic growth and scientific progress."
+    }
+   },
+   {
+    "bill": {
+     "cut": "CUT_musk",
+     "marks": [],
+     "over": "The bill quotes Elon Musk:",
+     "raw": "AI and robots will replace all jobs. Working will be optional.",
+     "size": 0.665,
+     "words": "“AI and robots will replace all jobs. Working will be optional.”"
+    },
+    "ends": "It ends there.",
+    "whole": {
+     "lines": [
+      [
+       "AI and robots will replace all jobs. Working will be optional, like growing",
+       "like growing"
+      ],
+      [
+       "your own vegetables, instead of buying them from the store.",
+       "your own vegetables, instead of buying them from the store."
+      ]
+     ],
+     "over": "His post on X of October 21, 2025, goes on:",
+     "words": "AI and robots will replace all jobs. Working will be optional, like growing your own vegetables, instead of buying them from the store."
+    }
+   }
+  ],
+  "title": [
+   "Bernie Sanders’ bill to stop AI data centers",
+   "quotes an essay by Anthropic’s CEO.",
+   "The essay says that such bans",
+   "“wouldn’t address the real concerns”."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1921,
+    213
+   ],
+   "text": "Bernie Sanders’ bill to stop AI data centers"
+  },
+  {
+   "box": [
+    130,
+    247,
+    1673,
+    335
+   ],
+   "text": "quotes an essay by Anthropic’s CEO."
+  },
+  {
+   "box": [
+    130,
+    369,
+    1422,
+    456
+   ],
+   "text": "The essay says that such bans"
+  },
+  {
+   "box": [
+    130,
+    490,
+    1704,
+    559
+   ],
+   "text": "“wouldn’t address the real concerns”."
+  },
+  {
+   "box": [
+    130,
+    3567,
+    2545,
+    3635
+   ],
+   "text": "are reports and transcripts of talks. Sources: govinfo.gov, darioamodei.com, X."
+  },
+  {
+   "box": [
+    130,
+    3474,
+    2771,
+    3541
+   ],
+   "text": "the pace of AI must slow. A nickname and a letter’s title aren’t counted. Most originals"
+  },
+  {
+   "box": [
+    130,
+    3380,
+    2786,
+    3448
+   ],
+   "text": "warn about jobs. The essay is for progressive taxes. In September 2026 he wrote that"
+  },
+  {
+   "box": [
+    130,
+    3287,
+    2725,
+    3354
+   ],
+   "text": "other countries slow down, too, and Musk for rules and a slower pace. Amodei does"
+  },
+  {
+   "box": [
+    130,
+    3193,
+    2782,
+    3261
+   ],
+   "text": "The bill is S. 4214, as introduced on March 25, 2026. It also has Amodei for a pause, if"
+  },
+  {
+   "box": [
+    130,
+    643,
+    2269,
+    705
+   ],
+   "text": "Anthropic’s CEO Dario Amodei in the essay, on the backlash against AI:"
+  },
+  {
+   "box": [
+    130,
+    720,
+    1156,
+    783
+   ],
+   "text": "January 2026. Yellow isn’t in the bill."
+  },
+  {
+   "box": [
+    130,
+    1223,
+    1820,
+    1285
+   ],
+   "text": "Sen. Bernie Sanders’ bill quotes the same essay on jobs:"
+  },
+  {
+   "box": [
+    2400,
+    1429,
+    2797,
+    1478
+   ],
+   "text": "It ends there."
+  },
+  {
+   "box": [
+    130,
+    1559,
+    1004,
+    1621
+   ],
+   "text": "The essay’s sentence goes on:"
+  },
+  {
+   "box": [
+    130,
+    2039,
+    922,
+    2101
+   ],
+   "text": "The bill quotes Elon Musk:"
+  },
+  {
+   "box": [
+    2400,
+    2247,
+    2797,
+    2296
+   ],
+   "text": "It ends there."
+  },
+  {
+   "box": [
+    130,
+    2376,
+    1369,
+    2439
+   ],
+   "text": "His post on X of October 21, 2025, goes on:"
+  },
+  {
+   "box": [
+    180,
+    2478,
+    2309,
+    2543
+   ],
+   "text": "AI and robots will replace all jobs. Working will be optional, like growing"
+  },
+  {
+   "box": [
+    180,
+    2578,
+    1997,
+    2643
+   ],
+   "text": "your own vegetables, instead of buying them from the store."
+  },
+  {
+   "box": [
+    130,
+    2711,
+    2023,
+    2773
+   ],
+   "text": "All 17 quotations in the bill’s reasons, held against the originals:"
+  },
+  {
+   "box": [
+    130,
+    2906,
+    576,
+    2954
+   ],
+   "text": "11 word for word"
+  },
+  {
+   "box": [
+    1350,
+    2905,
+    1834,
+    2954
+   ],
+   "text": "2 cut at a comma"
+  },
+  {
+   "box": [
+    1924,
+    2906,
+    2865,
+    2966
+   ],
+   "text": "4 changed, about the same sense"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    799,
+    2870,
+    1167
+   ],
+   "name": "the print CUT_bans"
+  },
+  {
+   "box": [
+    130,
+    1301,
+    2360,
+    1535
+   ],
+   "name": "the print CUT_amodei"
+  },
+  {
+   "box": [
+    130,
+    1637,
+    2870,
+    1983
+   ],
+   "name": "the print CUT_jobs"
+  },
+  {
+   "box": [
+    130,
+    2117,
+    2360,
+    2353
+   ],
+   "name": "the print CUT_musk"
+  },
+  {
+   "box": [
+    130,
+    2455,
+    142,
+    2655
+   ],
+   "name": "the bar"
+  },
+  {
+   "box": [
+    130,
+    2789,
+    2870,
+    2879
+   ],
+   "name": "the squares",
+   "under": true
+  }
+ ],
+ "size": 1
+}

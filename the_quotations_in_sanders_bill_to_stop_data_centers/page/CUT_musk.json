@@ -1,0 +1,50 @@
+{
+ "sha256": "c0c1120ed1d1eecbf6b53a997582b21cdf7cfebfde00ac54f0521ede2cd30d18",
+ "box": null,
+ "document": "S. 4214, 119th Congress, as introduced on March 25, 2026, section 2(1)(A)",
+ "words": "``AI and robots will replace all jobs. Working will be optional.''",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1296,
+   119
+  ],
+  [
+   0,
+   145,
+   2862,
+   264
+  ]
+ ],
+ "row_words": [
+  "``AI and robots will",
+  "replace all jobs. Working will be optional.''"
+ ],
+ "places": [
+  [
+   2868,
+   38,
+   4164,
+   157
+  ],
+  [
+   1052,
+   158,
+   3914,
+   277
+  ]
+ ],
+ "left_out_after": null,
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119s4214is/html/BILLS-119s4214is.htm",
+ "page_sha256": "582944d9a48dc87860304b4392f122ad8549609f4150964cb82d429568f94d93",
+ "how": "a whole sentence of the saved page as a browser shows it, nothing set anew",
+ "seen": "2026-12-25T02:51:09Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

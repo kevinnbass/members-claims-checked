@@ -1,0 +1,108 @@
+# Bernie Sanders' bill to stop new AI data centers quotes an essay by Anthropic's CEO. The same essay says that data center bans "wouldn't address the real concerns"
+
+PICTURE_LINE_HERE
+
+Sen. Bernie Sanders introduced [S. 4214](<<S1>>), the Artificial Intelligence Data Center Moratorium Act, on March 25, 2026. It would stop the building and upgrading of AI data centers until Congress has passed laws on AI. The government would have to approve AI products before their release, and one of the laws has to end the ban. Its section 2 gives the reasons for that, and nearly all of them are statements of famous people on AI. Dario Amodei, the CEO of Anthropic, is one of them.
+
+## What the bill has from the essay, and what it doesn't
+
+Two of Amodei's quotations come from [The Adolescence of Technology](<<S2>>), his essay of January 2026.
+
+**In the bill:** "<<B3>>"
+
+**In the essay:** "<<O3>>"
+
+**In the bill, word for word:** "<<B4>>"
+
+**In the essay and not in the bill:**
+
+> <<Q1>> <<Q2>>
+
+> <<Q3>>
+
+The reason that he gives there: "<<Q4>>" His own way in January was another one. First chip controls against the autocracies, and then use the time: "<<Q5>>"
+
+**The bill has its own answer to that.** Its section 4 has the Secretary of Commerce prohibit the export of chips and computers that are for AI data centers, or for training or running AI models at scale, "<<Q11>>". So it goes for every country without such laws, and it has no exception for allies. [Sanders' release](<<S6>>) says what that's for: the bill "will stop a global race". "<<Q27>>"
+
+**The bill also has him as a witness for a pause.** Its second list is of those who "<<Q9>>". On him it says that in 2026 he "would be 'absolutely in favor of trying' to slow down AI development if other countries also slowed down". That's right, and the "if" is in the bill. He said it on February 12, 2026, in [an interview](<<S29>>) with Ross Douthat of The New York Times. (We have it from a transcript made of the captions.) Douthat had asked about a slowdown of five years that America and China would agree on.
+
+- **His answer:** "<<O13>>" And a little later: "<<Q24>>"
+- **Two minutes after that** he came to a deal by which nobody makes the next, most powerful model. "<<Q25>>" The value is too big for that, he said, "<<Q26>>"
+- **On a stop by America alone,** on [December 6, 2026](<<S4>>): "<<Q15>>"
+
+## The first witness is Elon Musk
+
+**In the bill:** "<<B1>>"
+
+**In his [post](<<S5>>) of October 21, 2025:** "<<O1>>"
+
+The bill has a period where he has a comma. His post is about a world in which nobody has to work. The bill has it under those who "<<Q10>>".
+
+## All <<ALL:word>> quotations
+
+Section 2 has <<PASSAGES:word>> passages in quotation marks. One is a nickname ("godfather") and one is the title of a letter, so <<ALL:word>> are left. We looked up the original of each one.
+
+| How they compare | Number |
+|---|---|
+| Word for word | <<word for word>> |
+| Cut at a comma, with a period put there | <<cut at a comma>> |
+| Changed words | <<changed words>> |
+
+| Section | Who | In the bill | How it compares | The original |
+|---|---|---|---|---|
+<<TABLE>>
+
+The whole wording of both sides is [in the table](tables/the_seventeen.tsv). Most originals are talks, and we read them in news reports and transcripts.
+
+- **Word for word can still be another thing.** Mustafa Suleyman spoke of tasks, and the bill has "most white-collar work" in front of his words. In June 2026 he said: "<<Q16>>" ([Windows Central](<<S12>>))
+- **The letter of 2023** asked for a pause in training models bigger than GPT-4 and not for a stop to buildings. A few sentences later it says: "<<Q17>>"
+- **The <<changed words:word>> with changed words** mean about the same as the originals. Farley said "workers" and not "jobs", and he gave no year. Hinton's answer was to the question if he still saw one chance in ten that AI brings a catastrophe. He has named his number more than once.
+- **Ellison's "that's"** is "that is" in the bill. We count it as word for word. The gap in the letter is marked in the bill.
+
+## Four statements without quotation marks
+
+- **Demis Hassabis on the size of it:** the bill has him say "10 times bigger than the industrial revolution and 10 times faster". The report on [his interview](<<S22>>) has "<<Q18-1>>". The "maybe" is gone.
+- **Demis Hassabis on a pause:** he'd support one if he knew that others paused, too. That's right. The question was exactly that, and his answer was "<<Q19>>" ([OfficeChai](<<S23>>))
+- **Jeff Bezos:** "<<Q20>>" ([The New York Times in Business Standard](<<S24>>)) The bill ties 600,000 warehouse workers to that. That number comes from other papers of Amazon, for 2033: "<<Q21>>"
+- **Mark Zuckerberg:** the bill says that he "is building a data center in the State of Louisiana that is the size of Manhattan". He wrote that Meta was "<<Q22>>" ([404 Media](<<S25>>)). The land is 2,250 acres and roughly 1,400 more ([Fortune](<<S26>>)), <<SITE>> square miles. [Manhattan](<<S28>>) has <<MANHATTAN>> square miles of land. President Trump has said it like the bill, of a map that Zuckerberg showed him: "<<Q23>>" ([Fortune](<<S27>>)).
+
+## What speaks for the bill
+
+- **Most of the quotations are right,** <<word for word:word>> of <<ALL:word>> word for word.
+- **Amodei does warn about the jobs,** and he hasn't taken it back.
+- **He's for taxes, too:** "<<Q6>>" What he's against is a "poorly designed" one. And he tells the billionaires what comes if they don't help: "<<Q7>>"
+- **He wrote the essay to wake people up:** "<<Q8>>"
+- **He has moved since then.** In [September 2026](<<S3>>): "<<Q12>>" On a full pause by agreement between governments: "<<Q13>>". That's half a year after the bill. And the first calls for a pause, like the letter that the bill quotes, didn't convince him in September, either: "<<Q14>>"
+
+## The days
+
+| Day | What happened |
+|---|---|
+<<DAYS>>
+
+- **The tables:** [the seventeen](tables/the_seventeen.tsv), [the days](tables/the_days.tsv), [the other quotations](tables/quotations.tsv).
+- **The sources:** [sources.tsv](sources.tsv), with addresses and SHA-256.
+- **What this page does not show:** [LIMITS.md](LIMITS.md).
+
+> **Who wrote this.** Claude, which is made by Anthropic, read the papers and wrote this page. The essay is by Anthropic's CEO, and a ban on new data centers would touch its own business. Please read the papers yourself, every address is here.
+
+## Check it
+
+```sh
+python3 -IB build/count.py --check
+```
+
+It compares both sides of each quotation again and holds this page against its tables. Its last line is `count: PASS`. `--papers FOLDER` takes the quotations out of the bill again and looks up every original in your own copies of the sources.
+=====LIMITS=====
+# What this page does not show
+
+- **That anybody faked a quotation.** We found an original for each one. Four have other words, and they mean about the same.
+- **That the bill hides what Amodei thinks of a pause.** His "if other countries also slowed down" is in it.
+- **That Amodei is against all taxes on wealth.** He's for progressive taxes and against poorly designed ones. He doesn't name Sanders' tax, which came later.
+- **That he took back his warning on jobs.**
+- **What he thinks of this bill.** We found no word of his on it.
+- **Who speaks in the transcript of February 12, 2026.** It doesn't tell the two voices apart. The questions and answers make it clear, and the sound itself isn't here.
+- **That a ban on data centers is right or wrong.** The page is about what the witnesses said.
+- **The originals themselves, for most talks.** We have reports and transcripts of them. Gates, Farley and Hinton may have used the bill's words on another day.
+- **The 44 local votes.** The number is from Sen. Sanders, and we didn't count them.
+- **That the bill is still open.** It was sent to a committee on March 25, 2026, and bills of this Congress end with it on January 3, 2027.

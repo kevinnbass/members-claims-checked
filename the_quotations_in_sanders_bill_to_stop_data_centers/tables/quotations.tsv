@@ -1,0 +1,28 @@
+id	source_id	who	words
+Q1	S2	the essay, on the backlash against AI	Related to this, a public backlash against AI is brewing: this could be a corrective, but it's currently unfocused.
+Q2	S2	the essay, the next sentence	Much of it targets issues that aren't actually problems (like datacenter water usage) and proposes solutions (like datacenter bans or poorly designed wealth taxes) that wouldn't address the real concerns.
+Q3	S2	the essay, on stopping AI	Furthermore, the last few years should make clear that the idea of stopping or even substantially slowing the technology is fundamentally untenable.
+Q4	S2	the essay, why	If all companies in democratic countries stopped or slowed development, by mutual agreement or regulatory decree, then authoritarian countries would simply keep going.
+Q5	S2	the essay, on a slower pace	I do see a path to a slight moderation in AI development that is compatible with a realist view of geopolitics.
+Q6	S2	the essay, on taxes	The natural policy response to an enormous economic pie coupled with high inequality (due to a lack of jobs, or poorly paid jobs, for many) is progressive taxation.
+Q7	S2	the essay, to the billionaires	if they don't support a good version, they'll inevitably get a bad version designed by a mob.
+Q8	S2	the essay, on itself	Humanity needs to wake up, and this essay is an attempt—a possibly futile one, but it's worth trying—to jolt people awake.
+Q9	S1	the bill, section 2(2)	have called for regulation and reasonable pauses
+Q10	S1	the bill, section 2(1)	have warned about catastrophic consequences
+Q11	S1	the bill, section 4(b)	to or in any country that does not have in effect statutes or regulations that are comparable to the laws described in section 3(b)(1)
+Q12	S3	the essay of September	We must slow the pace at which we improve the capabilities of AI models.
+Q13	S3	the essay of September, on a full pause by agreement between governments	I support floating this, but I think it is unlikely to actually happen any time soon
+Q14	S3	the essay of September, on the first calls for a pause	The idea of pausing or slowing AI has been floated as far back as 2023, and I think it made little sense back then.
+Q15	S4	Amodei on X	Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it.
+Q16	S12	Mustafa Suleyman in June 2026	I said 'tasks' in the quote that you've just said.
+Q17	S20	the open letter, a few sentences later	This does not mean a pause on AI development in general, merely a stepping back from the dangerous race to ever-larger unpredictable black-box models with emergent capabilities.
+Q18	S22	Demis Hassabis	10 times bigger than the Industrial Revolution, and maybe 10 times faster,
+Q19	S23	Demis Hassabis, asked if he'd be for a pause if every other company and country did the same	I think so.
+Q20	S24	The New York Times, on Jeff Bezos	For years, Jeff Bezos, Amazon's founder and longtime chief executive, pushed his staff to think big and envision what it would take to fully automate its operations, according to two former senior leaders involved in the work.
+Q21	S24	The New York Times, on Amazon's plan	That would translate to more than 600,000 people whom Amazon didn't need to hire.
+Q22	S25	Mark Zuckerberg	building a 2GW+ datacenter that is so large it would cover a significant part of Manhattan
+Q23	S27	President Trump, on a map that Zuckerberg showed him	it was basically the size of Manhattan
+Q24	S29	Amodei in the interview, on a slowdown by America and China	if we could really get both sides to do it, then I would be all for it.
+Q25	S29	Amodei in the interview, on a deal by which nobody makes the next model	Everyone's going to stop.
+Q26	S29	the same, two sentences later	but it's not going to happen.
+Q27	S6	the release on section 4	It accomplishes this by banning U.S. exports of AI computing infrastructure to countries that do not have safeguards in place to guarantee AI is safe and effective, workers are protected and AI does not harm the environment.
