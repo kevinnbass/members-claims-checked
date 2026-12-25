@@ -88,6 +88,14 @@ It [failed, 16 to 25](https://docs.house.gov/meetings/BA/BA00/20260304/119027/CR
 
 So the bans start on the day that the bill becomes law, and the commission reports 6 months and a year later.
 
+**The bill's own text** is out, too, [H.R. 11500](https://www.govinfo.gov/content/pkg/BILLS-119hr11500ih/html/BILLS-119hr11500ih.htm). It names no company. A covered provider is one that served Ukraine's government or military since the start of the big war and "imposed, maintained, or refused to lift a restriction on satellite communications services, other than one Ukraine requested in writing, the law required, or an emergency justified." What the release doesn't say, or says in another way:
+
+- **The bans can go on after the report.** They end "on the date that is 24 months after the date on which the final report by the Commission on Satellite Communications Restrictions in Ukraine is submitted". Congress can end them earlier, or approve a written agreement. So without a word of Congress they last for two more years after the commission's report.
+- **No finding of the commission ends them by itself.** A restriction counts "whether or not later found justified." Only a provider with one of the three reasons above isn't covered: Ukraine asked for it in writing, the law required it, or an emergency justified it.
+- **The bill doesn't call it a punishment:** "The measures in this Act are temporary and nonpunitive, are intended to protect Federal funds and assured performance pending an independent review and are not a finding of wrongdoing by any person."
+- **The notice of a waiver** to Congress has 7 days in the text, and 3 in the release.
+- **Who is on it:** eight others by now, Strickland, Scanlon, Blair, Neguse, Pou, Kamlager-Dove, Auchincloss and Cisneros ([the government's list](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11500.xml)). It ends with this Congress on January 3, 2027.
+
 ## The money
 
 We searched every line of the 30 reports of Liccardo's three committees (his campaign, his leadership PAC and the joint fund of the two) from January 1, 2025 to November 23, 2026.
@@ -102,6 +110,8 @@ We searched every line of the 30 reports of Liccardo's three committees (his cam
 - **The days:** all of it came after his speech of March 4. A day isn't a reason, and we have no paper that says that he did anything for it.
 - **Before 2025:** in the [FEC's file of single gifts](https://www.fec.gov/files/bulk-downloads/2024/indiv24.zip) for his first election (3,850 lines of his campaign, November 2023 to December 2024) nobody lists Anthropic. One person lists SpaceX, with $250 on May 6, 2024, and one lists Tesla, with 18 gifts, $825 together.
 - **The other way:** his campaign paid Anthropic $431.48 for software in four payments. In his speech he said: "And full disclosure: I am a Claude subscriber, though I can't claim to have used it to create any homicidal bots."
+- **The super PAC on the other AI side endorsed Liccardo, too.** That's Leading the Future, with money from the investors Andreessen Horowitz and from OpenAI's president, among others ([AI Money Watch](https://aimoneywatch.org/ltf), a project of Demand Progress). The same site says of him: "Leading the Future has publicly endorsed this candidate but has not yet reported any independent expenditures in this race." ([his page](https://aimoneywatch.org/people/sam-liccardo-ca-16))
+- **It paid for ads for Jimmy Panetta.** Think Big, a super PAC of Leading the Future, reports $599,280.17 of ads for him in May 2026, and $288,113.55 for Marilyn Strickland, who is on the bill, on July 22 and 23, 2026 ([our table](https://raw.githubusercontent.com/kevinnbass/ai-safety-nonprofits-funding-record/main/figures/who_won_43_of_50_for_leading_the_future_and_8_of_13_for_public_first_action/tables/ads.tsv), out of its reports 1986310 and 2014388). The side of Public First Action reports no ad for either of them. Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21. It says that its money can't be used to influence elections. ([February](https://www.anthropic.com/news/donate-public-first-action), [July](https://www.anthropic.com/news/donation-public-first-action)) No filing says whose money the group passed on.
 
 ## What the court said
 
@@ -112,6 +122,8 @@ On September 25, 2026, the appeals court in Washington sided with the Pentagon, 
 - **What this page does not show:** [LIMITS.md](LIMITS.md).
 
 Corrected on Dec. 24, 2026: the page said that we hadn't seen a paper of the Air Force. Its Secretary's sentence on the contract stands here now, and so does the other side of it.
+
+Corrected on Dec. 25, 2026: the bill's own text is here now. Before that we only had the release. The bill gives 7 days for the notice of a waiver, and its bans can go on for two years after the commission's report. New, too: the super PAC on the other AI side and its ads for Jimmy Panetta and for Marilyn Strickland.
 
 > **Who wrote this.** Claude, which is made by Anthropic, read the papers and wrote this page. Anthropic is one of the two companies. Please read the papers yourself, every address is here.
 

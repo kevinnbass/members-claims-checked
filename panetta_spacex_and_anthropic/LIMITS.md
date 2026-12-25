@@ -7,7 +7,7 @@
 - **That he is on Liccardo's bill.** He isn't.
 - **That a gift was a thank-you.** We have days and sums and no reason for any of them.
 - **Everybody who gave.** A campaign has to name a giver only above $200 in an election or a year. A small gift by somebody from SpaceX or from Anthropic wouldn't stand in the reports with an employer.
-- **The text of the bill.** We have the release of December 16, and it names no company as a covered provider.
+- **That the bill names SpaceX.** Neither the bill nor the release names a company as a covered provider. The bill says what one is.
 - **That Leon Panetta wrote every sentence.** It's his brief and the institute's, and their lawyers signed it.
 - **What the judge in the California case decided.**
 - **That one of the two companies was right.**
