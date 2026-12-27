@@ -1,6 +1,6 @@
-# 30 of the 54 members of the House Energy and Commerce Committee have gifts from people who list Anthropic as their employer, $862,186.55 in all
+# 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all
 
-![The card: 30 of the 54 members of the House Energy and Commerce Committee have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD.png)
+![The card: 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD.png)
 
 $862,186.55 in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of 30 of the committee's 54 members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
 

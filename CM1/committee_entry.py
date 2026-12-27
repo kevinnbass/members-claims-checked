@@ -101,7 +101,7 @@ def point(view, n):
     kind = view["point"]
     if kind == "twice the average":
         need(own["average"] > 2 * ch["average"], "not twice the chamber average")
-        return f"{own['giving']} of its {own['members']} members have such gifts.\nMore than twice the {house} average per member."
+        return f"{own['giving']} of its {own['members']} members in 2025 and 2026 have such gifts.\nMore than twice the {house} average per member."
     if kind == "half against a third":
         need(own["giving"] * 2 == own["members"] and abs(ch["giving"] * 3 - ch["members"]) * 100 <= ch["members"], "not half against a third")
         return f"Half of its {own['members']} members have such gifts,\nagainst a third of the {house}."
@@ -141,7 +141,7 @@ def labels(s):
 def finding(view, n):
     """The title: what was found, with its size."""
     own = n["own"]
-    return (f"{own['giving']} of the {own['members']} members of the {view['committee']['name']} have gifts from people who list Anthropic as their employer, "
+    return (f"{own['giving']} of the {own['members']} members of the {view['committee']['name']} in 2025 and 2026 have gifts from people who list Anthropic as their employer, "
             f"{exact(own['total'])} in all")
 
 

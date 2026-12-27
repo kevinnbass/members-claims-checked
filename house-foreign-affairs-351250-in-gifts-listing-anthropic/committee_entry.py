@@ -109,7 +109,7 @@ def point(view, n):
         return f"Half of its {own['members']} members have such gifts,\nagainst a third of the {house}."
     if kind == "below the average":
         need(own["average"] < ch["average"] and own["giving"] * ch["members"] < ch["giving"] * own["members"] and own["direct"] * ch["members"] < ch["direct"] * own["members"], "not below the chamber both ways")
-        return (f"{own['giving']} of its {own['members']} members have such gifts.\n{usd(own['average'])} a member, "
+        return (f"{own['giving']} of its {own['members']} members in 2025 and 2026 have such gifts.\n{usd(own['average'])} a member, "
                 f"against {usd(ch['average'])} across the {house}.")
     need(kind == "above the average" and own["average"] > ch["average"], "not above the chamber average")
     return (f"{own['giving']} of its {own['members']} members have such gifts.\n{usd(own['average'])} a member, "
@@ -156,9 +156,9 @@ def readme(view, s):
     odd = sorted({l["employer"].upper() for l in view["lines"] if l["employer"] and not l["employer"].upper().startswith(SPELLINGS[0])})
     typed = f", counting the filers' typing error{'s' if len(odd) > 1 else ''} {' and '.join(odd)}" if odd else ""
     src = "\n".join(f"- {r['source_id']}: {r['public_url']} · {r['locator']}" for r in view["sources"])
-    return f"""# {own['giving']} of the {own['members']} members of the {c['name']} have {exact(own['total'])} from people who list Anthropic as their employer
+    return f"""# {own['giving']} of the {own['members']} members of the {c['name']} in 2025 and 2026 have {exact(own['total'])} from people who list Anthropic as their employer
 
-![{view['title']}: {exact(own['total'])}, {own['giving']} of {own['members']} members, and the five largest](CARD.png)
+![{view['title']}: {exact(own['total'])}, {own['giving']} of {own['members']} members in 2025 and 2026, and the five largest](CARD.png)
 
 The gifts went to the members' own campaign committees and leadership PACs since Jan. 1, 2025, in reports received through Dec. 9, 2026. {view['standing']}
 

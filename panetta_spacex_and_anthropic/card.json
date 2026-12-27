@@ -2,11 +2,11 @@
  "card": {
   "foot": [
    "The two cases aren’t the same. Ukraine says that its drones were part of the contract",
-   "and that it got no warning. The speed limit came in the middle of a war, in a month",
-   "when hundreds of civilians were killed there. In September an appeals court sided with",
+   "and that it got no warning. The speed limit came in the middle of a war, in a month when",
+   "hundreds of civilians were killed there. In September 2026 an appeals court sided with",
    "the Pentagon against Anthropic. Liccardo’s amendment was only for limits that protect",
    "Americans, his bill has waivers, and Jimmy Panetta isn’t on it. Anthropic’s own PAC gave",
-   "Liccardo $2,000 in October. Sources: panetta.house.gov, liccardo.house.gov,",
+   "Liccardo $2,000 in October 2026. Sources: panetta.house.gov, liccardo.house.gov,",
    "spacex.com, FEC, U.S. Court of Appeals for the D.C. Circuit, No. 26-1049."
   ],
   "high": 3750,
@@ -47,7 +47,7 @@
       "over": [
        "Leon Panetta, Jimmy Panetta’s father,",
        "once Secretary of Defense, on the",
-       "Pentagon, in court, April 22:"
+       "Pentagon, in court, April 22, 2026:"
       ],
       "size": 0.27,
       "typed": []
@@ -76,7 +76,7 @@
       "lead": "",
       "lit": [],
       "over": [
-       "Rep. Sam Liccardo, March 4:"
+       "Rep. Sam Liccardo, March 4, 2026:"
       ],
       "size": 0.6,
       "typed": []
@@ -157,7 +157,7 @@
       "lit": [],
       "over": [
        "Rep. Jimmy Panetta to the",
-       "Pentagon, October 23:"
+       "Pentagon, October 23, 2026:"
       ],
       "size": 0.4,
       "typed": []
@@ -192,7 +192,7 @@
       "lead": "",
       "lit": [],
       "over": [
-       "Rep. Sam Liccardo, December 16:"
+       "Rep. Sam Liccardo, December 16, 2026:"
       ],
       "size": 0.525,
       "typed": []
@@ -217,8 +217,8 @@
    }
   ],
   "title": [
-   "When Anthropic says no to the military, we’re told to listen.",
-   "When SpaceX says no, there’s a bill to ground its rockets."
+   "When Anthropic said no to the military, we were told to listen.",
+   "When SpaceX said no, there was a bill to ground its rockets."
   ],
   "title_size": 96,
   "under": ""
@@ -228,19 +228,19 @@
    "box": [
     130,
     125,
-    2705,
+    2821,
     216
    ],
-   "text": "When Anthropic says no to the military, we’re told to listen."
+   "text": "When Anthropic said no to the military, we were told to listen."
   },
   {
    "box": [
     130,
     250,
-    2632,
+    2751,
     342
    ],
-   "text": "When SpaceX says no, there’s a bill to ground its rockets."
+   "text": "When SpaceX said no, there was a bill to ground its rockets."
   },
   {
    "box": [
@@ -255,10 +255,10 @@
    "box": [
     130,
     3466,
-    2513,
+    2700,
     3541
    ],
-   "text": "Liccardo $2,000 in October. Sources: panetta.house.gov, liccardo.house.gov,"
+   "text": "Liccardo $2,000 in October 2026. Sources: panetta.house.gov, liccardo.house.gov,"
   },
   {
    "box": [
@@ -282,19 +282,19 @@
    "box": [
     130,
     3185,
-    2814,
+    2810,
     3253
    ],
-   "text": "when hundreds of civilians were killed there. In September an appeals court sided with"
+   "text": "hundreds of civilians were killed there. In September 2026 an appeals court sided with"
   },
   {
    "box": [
     130,
     3092,
-    2675,
+    2865,
     3159
    ],
-   "text": "and that it got no warning. The speed limit came in the middle of a war, in a month"
+   "text": "and that it got no warning. The speed limit came in the middle of a war, in a month when"
   },
   {
    "box": [
@@ -354,10 +354,10 @@
    "box": [
     130,
     912,
-    966,
+    1157,
     974
    ],
-   "text": "Pentagon, in court, April 22:"
+   "text": "Pentagon, in court, April 22, 2026:"
   },
   {
    "box": [
@@ -372,10 +372,10 @@
    "box": [
     130,
     1464,
-    990,
+    1179,
     1526
    ],
-   "text": "Rep. Sam Liccardo, March 4:"
+   "text": "Rep. Sam Liccardo, March 4, 2026:"
   },
   {
    "box": [
@@ -462,19 +462,19 @@
    "box": [
     1530,
     834,
-    2212,
+    2402,
     896
    ],
-   "text": "Pentagon, October 23:"
+   "text": "Pentagon, October 23, 2026:"
   },
   {
    "box": [
     1530,
     1464,
-    2535,
+    2724,
     1526
    ],
-   "text": "Rep. Sam Liccardo, December 16:"
+   "text": "Rep. Sam Liccardo, December 16, 2026:"
   },
   {
    "box": [

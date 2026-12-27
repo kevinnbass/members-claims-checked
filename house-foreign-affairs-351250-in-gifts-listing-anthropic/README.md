@@ -1,6 +1,6 @@
-# 15 of the 51 members of the House Foreign Affairs Committee have $351,250 from people who list Anthropic as their employer
+# 15 of the 51 members of the House Foreign Affairs Committee in 2025 and 2026 have $351,250 from people who list Anthropic as their employer
 
-![House Foreign Affairs Committee: $351,250, 15 of 51 members, and the five largest](CARD.png)
+![House Foreign Affairs Committee: $351,250, 15 of 51 members in 2025 and 2026, and the five largest](CARD.png)
 
 The gifts went to the members' own campaign committees and leadership PACs since Jan. 1, 2025, in reports received through Dec. 9, 2026. The committee does not stand out: its members average less than the whole House, with joint fundraising shares and by direct gifts alone.
 
