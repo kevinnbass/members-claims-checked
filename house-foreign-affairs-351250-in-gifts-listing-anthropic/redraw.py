@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the picture and every table from INPUT.json in this entry."""
+"""Rebuild both pictures and every table from INPUT.json in this entry."""
 import argparse
 import hashlib
 import json
@@ -12,7 +12,7 @@ sys.path.insert(0, str(HERE))
 import committee_entry
 
 FILES = {
-    "INPUT.json", "CARD.json", "ARTWORK.json", "CARD.png", "CAPTION_FACTS.txt", "README.md", "LIMITS.md",
+    "INPUT.json", "CARD.json", "ARTWORK.json", "CARD.png", "CARD_corrected_dec30_2026.png", "CAPTION_FACTS.txt", "README.md", "LIMITS.md",
     "SOURCES.tsv", "RECOUNT.tsv", "AMOUNTS.tsv", "MEMBERS.tsv", "GIFT_LINES.tsv", "OCCUPATION_ONLY.tsv",
     "art.py", "committee_art.py", "committee_entry.py", "redraw.py",
     "fonts/inter.woff2", "fonts/newsreader.woff2", "fonts/inter-license.txt", "fonts/newsreader-license.txt",
@@ -45,7 +45,7 @@ def redraw(directory, fonts, out):
     if out.resolve().is_relative_to(directory.resolve()):
         raise ValueError("use a fresh directory outside this entry")
     out.mkdir(parents=True, exist_ok=False)
-    for name in ("CARD.png", "RECOUNT.tsv", "ARTWORK.json"):
+    for name in ("CARD.png", "CARD_corrected_dec30_2026.png", "RECOUNT.tsv", "ARTWORK.json"):
         with (out / name).open("xb") as target:
             target.write(outputs[name])
         print(name, hashlib.sha256(outputs[name]).hexdigest())
