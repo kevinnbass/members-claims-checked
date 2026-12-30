@@ -16,7 +16,7 @@ LEVELS = (1000, 5000, 10000, 20000, 30000, 40000, 50000, 75000, 100000)
 
 
 def subset(raw, case):
-    """The rows of the two companies, byte for byte, from the full tables of the public entry on the 45 members."""
+    """The rows of the two companies, byte for byte, from the full tables of the public entry on the members."""
     out = {}
     for name, source, column in (("COMPANIES.tsv", "COMPANIES.tsv", 1), ("THRESHOLDS.tsv", "THRESHOLDS.tsv", 0),
                                  ("NAME_RULES.tsv", "NAME_RULES.tsv", 0), ("LINES.tsv", "LINES_TOP_COMPANIES.tsv", 0)):
@@ -55,8 +55,29 @@ def whole(c):
     return usd(int((Decimal(c) / 100).quantize(Decimal(1), ROUND_HALF_UP)) * 100)
 
 
-def spec(t, case):
-    n = recount(t, case)
+def as_posted(t, case, n):
+    """The count as the posted picture shows it: the same lines without those added since."""
+    since, by, who = {tuple(k) for k in case["posted"]["lines_added_since"]}, defaultdict(int), case["companies"][0]
+    mine = [l for l in t["LINES.tsv"] if l["company"] == who]
+    need(len(since & {(l["filing"], l["filing_line"]) for l in mine}) == len(since), "a line added since the posting is missing")
+    for l in mine:
+        if (l["filing"], l["filing_line"]) not in since:
+            by[l["bioguide"]] += cents(l["signed_usd"])
+    own = [v for v in by.values() if v > 0]
+    row = {**n[who], "at": {k: sum(v >= k * 100 for v in own) for k in LEVELS}, "any": len(own), "total": sum(by.values())}
+    need((row["at"][case["level"]], row["total"]) == (case["posted"]["members"], cents(case["posted"]["usd"])), "the numbers as posted differ")
+    return {**n, who: row}
+
+
+def corrected(case, n, was):
+    a = case["companies"][0]
+    now, then, level = n[a], was[a], case["level"]
+    return (f"**Corrected on December 30, 2026:** it is {now['at'][level]} members and {usd(now['total'])} for {a}. The page said {then['at'][level]} and {usd(then['total'])}, because on 20 gift lines "
+            f"in 12 reports, of Mike Lee's leadership PAC and of 10 members of the House, employer and job stand in each other's columns, and the count had looked for {a} in the employer column only. "
+            f"New at $40,000 are Brian Mast ($54,000) and Don Beyer ($45,000). The picture shows the numbers as posted on December 21.")
+
+
+def spec(case, n):
     return dict(pair=[dict(label=c, value=str(n[c]["at"][case["level"]])) for c in case["companies"]],
                 rows=[dict(label=c, value=whole(n[c]["total"])) for c in case["companies"]],
                 **{k: case[k] for k in ("counts", "measure", "principle", "source")})
@@ -91,14 +112,16 @@ def page_head(case, n):
         "- **Who made it:** scripts and AI models. Not checked by a person.")
 
 
-def readme(t, case, n):
+def readme(t, case, n, was):
     a, b = case["companies"]
     rows = "\n".join(f"| {c} | {n[c]['at'][case['level']]} | {n[c]['any']} | {usd(n[c]['total'])} | {usd(n[c]['top'])} |" for c in case["companies"])
     levels = "\n".join(f"| ${v:,} | {n[a]['at'][v]} | {n[b]['at'][v]} |" for v in LEVELS)
     rules = "\n".join(f"| {r['company']} | {r['employer_as_filed']} | {usd(cents(r['usd']))} |" for r in t["NAME_RULES.tsv"])
     return finish(f"""# {finding(case, n)}
 
-![The card: {finding(case, n)}](CARD.png)
+![The card as posted on {case['posted']['day']}: {finding(case, was)}](CARD.png)
+
+{corrected(case, n, was)}
 
 {n[a]['at'][case['level']]} members of Congress have $40,000 or more in campaign gifts from people who list {a} as their employer. For {b} it is {'no member' if not n[b]['at'][case['level']] else n[b]['at'][case['level']]}. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
 
@@ -118,7 +141,7 @@ The card rounds the two sums to whole dollars.
 
 ## Where the numbers come from
 
-There is no new count here. The rows are those of the two companies in the [entry on the 45 members](../LD1/), byte for byte: COMPANIES.tsv, THRESHOLDS.tsv and NAME_RULES.tsv from the files of the same name, LINES.tsv from ../LD1/LINES_TOP_COMPANIES.tsv. To take them out again:
+There is no new count here. The rows are those of the two companies in the [entry on the {n[case['companies'][0]]['at'][case['level']]} members](../LD1/), byte for byte: COMPANIES.tsv, THRESHOLDS.tsv and NAME_RULES.tsv from the files of the same name, LINES.tsv from ../LD1/LINES_TOP_COMPANIES.tsv. To take them out again:
 
     head -1 ../LD1/COMPANIES.tsv; awk -F'\\t' '$2=="{a}" || $2=="{b}"' ../LD1/COMPANIES.tsv
     head -1 ../LD1/LINES_TOP_COMPANIES.tsv; awk -F'\\t' '$1=="{a}" || $1=="{b}"' ../LD1/LINES_TOP_COMPANIES.tsv
@@ -149,6 +172,7 @@ def limits(case, n):
 - Raphael Warnock stands at exactly $40,000 for {a}. Bill Foster stands at $53,000, and another $3,500 to him is marked for refund and left out.
 - Gifts that a committee only flags for a possible refund or reattribution stay in, as in ../LD1.
 - An employee who lists another employer, or none, is not counted.
+- On two lines of FEC report 2027443, gifts to Vicente Gonzalez, $1,666.67, {b} stands in the job column. They are not counted. With them he has $8,966.67 from people who list {b}.
 - Joint fundraising shares count as allocated. What a member keeps after shared costs is not known.
 - The reports end on different dates. Most run through Nov. 23, 2026, and some end Sept. 30. All were received by Dec. 9, 2026.
 """.encode()
@@ -156,11 +180,16 @@ def limits(case, n):
 
 def files(raw, case, fonts):
     t = read(raw, TABLES, TEXTS)
-    s, n = spec(t, case), recount(t, case)
+    n = recount(t, case)
+    was = as_posted(t, case, n)
+    now, s = spec(case, n), spec(case, was)                    # the tables hold the corrected count, the picture stays as posted
+    a, level = case["companies"][0], case["level"]
+    facts = labels(now) + (f"Corrected on December 30, 2026: {n[a]['at'][level]} members and {usd(n[a]['total'])}. The picture shows {was[a]['at'][level]} and {whole(was[a]['total'])}, "
+                           f"as posted on {case['posted']['day']}.\n").encode()
     image, boxes = duel_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": labels(s),
-            "README.md": readme(t, case, n), "LIMITS.md": limits(case, n), "INPUT.json": text(case),
+    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
+            "README.md": readme(t, case, n, was), "LIMITS.md": limits(case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["company", "members_40000", "total_usd"], [dict(company=c, members_40000=n[c]["at"][case["level"]],
                                  total_usd=f"{Decimal(n[c]['total']) / 100:.2f}") for c in case["companies"]])}

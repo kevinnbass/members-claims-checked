@@ -20,6 +20,8 @@ Adam Jermyn	R	Nathaniel Moran	TX	House	M001224	C00812586	2055257	15	joint	JERMYN
 Adam Jermyn	D	Marie Gluesenkamp Perez	WA	House	G000600	C00806174	2027046	10181	joint	JERMYN, ADAM	ANTHROPIC	3500.00	20260915	11140970	https://docquery.fec.gov/dcdev/posted/2027046.fec
 Adam Jermyn	R	Ted Budd	NC	Senate	B001305	C00834507	2037484	8	joint	JERMYN, ADAM	ANTHROPIC	5000.00	20260915	AAD133B6776D447B5BD5	https://docquery.fec.gov/dcdev/posted/2037484.fec
 Adeline Sinclair	D	Angie Craig	MN	House	C001119	C00903690	2003115	5162	direct	SINCLAIR, ADELINE	ANTHROPIC	1000.00	20260701	7360665	https://docquery.fec.gov/dcdev/posted/2003115.fec
+Adly Templeton	D	Don Beyer	VA	House	B001292	C00555888	1994264	914	direct	TEMPLETON, ADLY	ANTHROPIC	3500.00	20260503	11304117	https://docquery.fec.gov/dcdev/posted/1994264.fec
+Adly Templeton	D	Don Beyer	VA	House	B001292	C00555888	1994264	916	direct	TEMPLETON, ADLY	ANTHROPIC	3500.00	20260503	11304118	https://docquery.fec.gov/dcdev/posted/1994264.fec
 Adly Templeton	D	Ted Lieu	CA	House	L000582	C00556506	1997246	129	direct	TEMPLETON, ADLY	ANTHROPIC	3500.00	20260503	6288568	https://docquery.fec.gov/dcdev/posted/1997246.fec
 Adly Templeton	D	Ted Lieu	CA	House	L000582	C00556506	1997246	131	direct	TEMPLETON, ADLY	ANTHROPIC	3500.00	20260503	6288569	https://docquery.fec.gov/dcdev/posted/1997246.fec
 Adly Templeton	D	Pat Ryan	NY	House	R000579	C00815290	1982775	973	direct	TEMPLETON, ADLY	ANTHROPIC	7000.00	20260511	9937282	https://docquery.fec.gov/dcdev/posted/1982775.fec
@@ -286,6 +288,8 @@ Daniel Ziegler	R	John Moolenaar	MI	House	M001194	C00561530	1993939	41	direct	ZIE
 Daniel Ziegler	R	Tom Cotton	AR	Senate	C001095	C00499988	1995683	639	direct	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20260429	SA11A.560322	https://docquery.fec.gov/dcdev/posted/1995683.fec
 Daniel Ziegler	R	Mike Rounds	SD	Senate	R000605	C00532465	1997207	189	direct	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20260429	A16C72F39A3E14925942	https://docquery.fec.gov/dcdev/posted/1997207.fec
 Daniel Ziegler	R	Mike Rounds	SD	Senate	R000605	C00532465	1997207	190	direct	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20260429	A65C4B2399AC5409EAB2	https://docquery.fec.gov/dcdev/posted/1997207.fec
+Daniel Ziegler	R	Brian Mast	FL	House	M001199	C00632257	2043226	2119	direct	ZIEGLER, DANIEL	ANTHROPIC	3500.00	20260429	SA11A.682557	https://docquery.fec.gov/dcdev/posted/2043226.fec
+Daniel Ziegler	R	Brian Mast	FL	House	M001199	C00632257	2043226	2120	direct	ZIEGLER, DANIEL	ANTHROPIC	3500.00	20260429	SA11A.682558	https://docquery.fec.gov/dcdev/posted/2043226.fec
 Daniel Ziegler	D	Sam Liccardo	CA	House	L000607	C00858688	1978536	15	direct	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20260506	10843414	https://docquery.fec.gov/dcdev/posted/1978536.fec
 Daniel Ziegler	D	Sam Liccardo	CA	House	L000607	C00858688	1978536	20	direct	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20260506	10843415	https://docquery.fec.gov/dcdev/posted/1978536.fec
 Daniel Ziegler	D	Pat Ryan	NY	House	R000579	C00815290	1982775	1102	direct	ZIEGLER, DANIEL	ANTHROPIC PBC	7000.00	20260507	9937281	https://docquery.fec.gov/dcdev/posted/1982775.fec
@@ -369,6 +373,7 @@ Daniel Ziegler	D	Jamie Raskin	MD	House	R000606	C00664318	2055278	96	joint	ZIEGLE
 Daniel Ziegler	D	Jamie Raskin	MD	House	R000606	C00575126	2055316	5846	joint	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20261022	29501314	https://docquery.fec.gov/dcdev/posted/2055316.fec
 Daniel Ziegler	D	Yassamin Ansari	AZ	House	A000381	C00836767	2058453	458	joint	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20261025	20344249	https://docquery.fec.gov/dcdev/posted/2058453.fec
 Daniel Ziegler	R	Jim Jordan	OH	House	J000289	C00416594	2057252	639	direct	ZIEGLER, DANIEL	ANTHROPIC PBC	3500.00	20261103	A5A0C6A99B62A4A22957	https://docquery.fec.gov/dcdev/posted/2057252.fec
+Daniel Ziegler	R	Mike Lee	UT	Senate	L000577	C00494302	2050797	15	joint	ZIEGLER, DANIEL	ANTHROPIC PBC	5000.00	20261116	AA740B6011F4744B4BB1	https://docquery.fec.gov/dcdev/posted/2050797.fec
 David Hershey	D	Sherrod Brown	OH	Senate	B000944	C00916288	2058714	50061	direct	HERSHEY, DAVID	ANTHROPIC PBC	1250.00	20261018	47837380	https://docquery.fec.gov/dcdev/posted/2058714.fec
 David Judd	D	Gregorio Casar	TX	House	C001131	C00791897	2035933	155	direct	JUDD, DAVID	ANTHROPIC	3500.00	20261013	11296876	https://docquery.fec.gov/dcdev/posted/2035933.fec
 David Judd	D	Ayanna Pressley	MA	House	P000617	C00667741	2036364	141	direct	JUDD, DAVID	ANTHROPIC	3500.00	20261013	29311674	https://docquery.fec.gov/dcdev/posted/2036364.fec
@@ -427,6 +432,8 @@ Elizabeth Edwards-Appell	D	Brian Schatz	HI	Senate	S001194	C00540732	1996041	219	
 Elizabeth Edwards-Appell	D	Mark Warner	VA	Senate	W000805	C00438713	1996381	6820	direct	EDWARDS-APPELL, ELIZABETH	ANTHROPIC PBC	3500.00	20260528	7969873	https://docquery.fec.gov/dcdev/posted/1996381.fec
 Elizabeth Edwards-Appell	D	Mark Warner	VA	Senate	W000805	C00438713	1996381	15882	direct	EDWARDS-APPELL, ELIZABETH	ANTHROPIC PBC	3500.00	20260528	7981078	https://docquery.fec.gov/dcdev/posted/1996381.fec
 Elizabeth Edwards-Appell	R	Celeste Maloy	UT	House	M001228	C00842765	1993380	19	direct	EDWARDS-APPELL, ELIZABETH	ANTHROPIC	3500.00	20260610	AEEED396C9CC2416C98B	https://docquery.fec.gov/dcdev/posted/1993380.fec
+Elizabeth Edwards-Appell	R	Vince Fong	CA	House	F000480	C00859892	1994385	45	direct	EDWARDSAPPELL, ELIZABETH	ANTHROPIC	7000.00	20260628	A7C50F0A138B24A5DAA1	https://docquery.fec.gov/dcdev/posted/1994385.fec
+Elizabeth Edwards-Appell	R	Vince Fong	CA	House	F000480	C00859892	1994385	287	refund	EDWARDSAPPELL, ELIZABETH	ANTHROPIC	-3500.00	20260630		https://docquery.fec.gov/dcdev/posted/1994385.fec
 Elizabeth Edwards-Appell	R	Dan Sullivan	AK	Senate	S001198	C00571000	2023010	50	joint	APPELL, ELIZABETH	ANTHROPIC	5000.00	20260717	ACC298DCF8F404081A4A	https://docquery.fec.gov/dcdev/posted/2023010.fec
 Elizabeth Edwards-Appell	R	Dan Sullivan	AK	Senate	S001198	C00570994	2025647	5508	joint	APPELL, ELIZABETH	ANTHROPIC	3500.00	20260717	AFA7D07029B5144349B6	https://docquery.fec.gov/dcdev/posted/2025647.fec
 Elizabeth Edwards-Appell	R	Dan Sullivan	AK	Senate	S001198	C00570994	2025647	5512	joint	APPELL, ELIZABETH	ANTHROPIC	3500.00	20260717	AF0BB256B8ED1411E9B8	https://docquery.fec.gov/dcdev/posted/2025647.fec
@@ -733,6 +740,7 @@ Monty Evans	R	Mike Rounds	SD	Senate	R000605	C00532465	2026951	674	joint	EVANS, M
 Monty Evans	R	Ashley Moody	FL	Senate	M001244	C00896092	2038470	38	joint	EVANS, MONTY	ANTHROPIC PBC	5000.00	20260722	SA.99880.3.1011	https://docquery.fec.gov/dcdev/posted/2038470.fec
 Monty Evans	R	Ashley Moody	FL	Senate	M001244	C00895763	2038472	1860	joint	EVANS, MONTY	ANTHROPIC PBC	3500.00	20260722	SA.99880.1.1011	https://docquery.fec.gov/dcdev/posted/2038472.fec
 Monty Evans	R	Ashley Moody	FL	Senate	M001244	C00895763	2038472	2181	joint	EVANS, MONTY	ANTHROPIC PBC	3500.00	20260722	SA.99880.2.1011	https://docquery.fec.gov/dcdev/posted/2038472.fec
+Monty Evans	R	Mike Lee	UT	Senate	L000577	C00494302	2050797	16	joint	EVANS, MONTY	ANTHROPIC PBC	3000.00	20261116	A1C0F2B9323CF4CFCA4A	https://docquery.fec.gov/dcdev/posted/2050797.fec
 Neerav Kingsland	D	Chris Pappas	NH	House	P000614	C00660464	2001226	16211	direct	KINGSLAND, NEERAV	ANTHROPIC	1000.00	20260519	12632635	https://docquery.fec.gov/dcdev/posted/2001226.fec
 Neerav Kingsland	D	Richard Blumenthal	CT	Senate	B001277	C00492991	1994244	489	joint	KINGSLAND, NEERAV	ANTHROPIC	3500.00	20260621	8939910	https://docquery.fec.gov/dcdev/posted/1994244.fec
 Neerav Kingsland	D	Richard Blumenthal	CT	Senate	B001277	C00492991	1994244	490	joint	KINGSLAND, NEERAV	ANTHROPIC	500.00	20260621	8939911	https://docquery.fec.gov/dcdev/posted/1994244.fec
@@ -740,6 +748,7 @@ Neerav Kingsland	D	Jennifer McClellan	VA	House	M001227	C00829812	2057393	468	dir
 Neerav Kingsland	D	Maggie Hassan	NH	Senate	H001076	C00588772	2023640	3070	direct	KINGSLAND, NEERAV	ANTHROPIC PBC	3500.00	20260813	8266561	https://docquery.fec.gov/dcdev/posted/2023640.fec
 Neerav Kingsland	R	Nathaniel Moran	TX	House	M001224	C00796086	2023958	1985	direct	KINGSLAND, NEERAV	ANTHROPIC	3500.00	20260813	AB40AA44DD56548C1B55	https://docquery.fec.gov/dcdev/posted/2023958.fec
 Neerav Kingsland	D	Troy Carter	LA	House	C001125	C00763649	2026761	52	direct	KINGSLAND, NEERAV	ANTHROPIC	3500.00	20260813	11394069	https://docquery.fec.gov/dcdev/posted/2026761.fec
+Neerav Kingsland	D	Madeleine Dean	PA	House	D000631	C00670844	2038641	887	direct	KINGSLAND, NEERAV	ANTHROPIC	3500.00	20260813	25497971	https://docquery.fec.gov/dcdev/posted/2038641.fec
 Nicholas Joseph	D	Don Beyer	VA	House	B001292	C00555888	1994264	536	direct	JOSEPH, NICHOLAS	ANTHROPIC	3500.00	20260601	11491259	https://docquery.fec.gov/dcdev/posted/1994264.fec
 Nicholas Joseph	D	Don Beyer	VA	House	B001292	C00555888	1994264	538	direct	JOSEPH, NICHOLAS	ANTHROPIC	3500.00	20260601	11491260	https://docquery.fec.gov/dcdev/posted/1994264.fec
 Nicholas Joseph	D	Brian Schatz	HI	Senate	S001194	C00540732	1996041	390	direct	JOSEPH, NICHOLAS	ANTHROPIC	3500.00	20260604	14543986	https://docquery.fec.gov/dcdev/posted/1996041.fec
@@ -921,6 +930,7 @@ Peter Lofgren	D	Ron Wyden	OR	Senate	W000779	C00392738	2053386	19	joint	LOFGREN, 
 Peter Lofgren	D	Ed Markey	MA	Senate	M000133	C00196774	2059121	847	joint	LOFGREN, PETER	ANTHROPIC	3500.00	20261025	48181880	https://docquery.fec.gov/dcdev/posted/2059121.fec
 Peter Lofgren	D	Henry Cuellar	TX	House	C001063	C00371302	2057415	72	direct	LOFGREN, PETER	ANTHROPIC	3500.00	20261026	9219192	https://docquery.fec.gov/dcdev/posted/2057415.fec
 Peter Lofgren	R	Roger Marshall	KS	Senate	M001198	C00576173	2057409	105	direct	LOFGREN, PETER	ANTHROPIC	3500.00	20261029	SA11A.122247	https://docquery.fec.gov/dcdev/posted/2057409.fec
+Peter Lofgren	R	Mike Lee	UT	Senate	L000577	C00494302	2050797	17	joint	LOFGREN, PETER	ANTHROPIC	5000.00	20261116	A343191AD4A0B45EB9A7	https://docquery.fec.gov/dcdev/posted/2050797.fec
 Raphael Lee	D	Greg Landsman	OH	House	L000601	C00800276	1964950	939	direct	LEE, RAPHAEL	ANTHROPIC	1111.11	20260122	9416530	https://docquery.fec.gov/dcdev/posted/1964950.fec
 Raphael Lee	D	Mark Warner	VA	Senate	W000805	C00438713	1996381	18648	joint	LEE, RAPHAEL	ANTHROPIC PBC	3500.00	20260629	8116514	https://docquery.fec.gov/dcdev/posted/1996381.fec
 Raphael Lee	D	Mark Warner	VA	Senate	W000805	C00438713	1996381	18725	joint	LEE, RAPHAEL	ANTHROPIC PBC	3500.00	20260629	8116426	https://docquery.fec.gov/dcdev/posted/1996381.fec
@@ -944,6 +954,8 @@ Rebecca Raible	D	George Whitesides	CA	House	W000830	C00834028	2057471	532	direct
 Rishi Gupta	R	Brian Mast	FL	House	M001199	C00583153	1989313	24	joint	GUPTA, RISHI	ANTHROPIC	5000.00	20260504	SA.682510.3.0045	https://docquery.fec.gov/dcdev/posted/1989313.fec
 Rishi Gupta	D	Adam Smith	WA	House	S000510	C00304709	2001287	407	direct	GUPTA, RISHI	ANTHROPIC	3500.00	20260504	14342200	https://docquery.fec.gov/dcdev/posted/2001287.fec
 Rishi Gupta	D	Adam Smith	WA	House	S000510	C00304709	2001287	409	direct	GUPTA, RISHI	ANTHROPIC	1500.00	20260504	14373965	https://docquery.fec.gov/dcdev/posted/2001287.fec
+Rishi Gupta	R	Brian Mast	FL	House	M001199	C00632257	2043226	2647	joint	GUPTA, RISHI	ANTHROPIC	3500.00	20260504	SA.682510.14.0045	https://docquery.fec.gov/dcdev/posted/2043226.fec
+Rishi Gupta	R	Brian Mast	FL	House	M001199	C00632257	2043226	2656	joint	GUPTA, RISHI	ANTHROPIC	3500.00	20260504	SA.682510.15.0045	https://docquery.fec.gov/dcdev/posted/2043226.fec
 Rishi Gupta	R	Pat Fallon	TX	House	F000246	C00750307	1993491	17	direct	GUPTA, RISHI	ANTHROPIC	5000.00	20260513	AD7C41D1943334F12B48	https://docquery.fec.gov/dcdev/posted/1993491.fec
 Rishi Gupta	R	Pat Harrigan	NC	House	H001101	C00802298	1994748	10	direct	GUPTA, RISHI	ANTHROPIC	1500.00	20260518	A367C888B29E94C78B09	https://docquery.fec.gov/dcdev/posted/1994748.fec
 Rishi Gupta	R	Pat Harrigan	NC	House	H001101	C00802298	1994748	11	direct	GUPTA, RISHI	ANTHROPIC	3500.00	20260518	AE98DC4DD358D4C5A925	https://docquery.fec.gov/dcdev/posted/1994748.fec
@@ -1052,6 +1064,8 @@ Saul Reynolds-Haertle	R	Shelley Moore Capito	WV	Senate	C001047	C00539825	2053954
 Saul Reynolds-Haertle	R	Shelley Moore Capito	WV	Senate	C001047	C00489336	2053955	13	joint	REYOLDS-HAERTLE, SAUL	ANTHROPIC PBC	5000.00	20260924	SA12.112071	https://docquery.fec.gov/dcdev/posted/2053955.fec
 Saul Reynolds-Haertle	R	Jay Obernolte	CA	House	O000019	C00720078	2037178	15	direct	REYNOLDS HAERTLE, SAUL	ANTHROPIC	3643.56	20261002	SA11AI.7619	https://docquery.fec.gov/dcdev/posted/2037178.fec
 Scott Johnston	R	Shelley Moore Capito	WV	Senate	C001047	C00539825	1995539	192	direct	JOHNSTON, SCOTT	ANTHROPIC	7000.00	20260511	SA11A.98667	https://docquery.fec.gov/dcdev/posted/1995539.fec
+Scott Johnston	R	Brian Mast	FL	House	M001199	C00632257	2043226	885	direct	JOHNSTON, SCOTT	ANTHROPIC	3500.00	20260511	SA11A.684104	https://docquery.fec.gov/dcdev/posted/2043226.fec
+Scott Johnston	R	Brian Mast	FL	House	M001199	C00632257	2043226	886	direct	JOHNSTON, SCOTT	ANTHROPIC	3500.00	20260511	SA11A.684105	https://docquery.fec.gov/dcdev/posted/2043226.fec
 Scott Johnston	R	Shelley Moore Capito	WV	Senate	C001047	C00539825	1995539	193	moved	JOHNSTON, SCOTT	ANTHROPIC	-3500.00	20260512	SA11A.100883	https://docquery.fec.gov/dcdev/posted/1995539.fec
 Scott Johnston	R	Shelley Moore Capito	WV	Senate	C001047	C00539825	1995539	194	moved	JOHNSTON, SCOTT	ANTHROPIC	3500.00	20260512	SA11A.100884	https://docquery.fec.gov/dcdev/posted/1995539.fec
 Scott Johnston	R	Brett Guthrie	KY	House	G000558	C00445023	2027623	452	joint	JOHNSTON, SCOTT	ANTHROPIC	3500.00	20260516	A-144146	https://docquery.fec.gov/dcdev/posted/2027623.fec
@@ -1120,6 +1134,7 @@ Steven Bills	D	Ro Khanna	CA	House	K000389	C00503185	1920491	482	direct	BILLS, ST
 Steven Bills	D	Ro Khanna	CA	House	K000389	C00503185	1920491	3543	direct	BILLS, STEVEN	ANTHROPIC PBC	3500.00	20250915	13502859	https://docquery.fec.gov/dcdev/posted/1920491.fec
 Steven Bills	D	Ted Lieu	CA	House	L000582	C00556506	1921411	6	direct	BILLS, STEVEN	ANTHROPIC	2000.00	20250925	5963528	https://docquery.fec.gov/dcdev/posted/1921411.fec
 Steven Bills	D	Pat Ryan	NY	House	R000579	C00815290	1943372	88	direct	BILLS, STEVEN	ANTHROPIC	2500.00	20251006	9106199	https://docquery.fec.gov/dcdev/posted/1943372.fec
+Steven Bills	D	Greg Stanton	AZ	House	S001211	C00758862	1952424	3	direct	BILLS, STEVEN	ANTROPIC	2500.00	20251006	27501381	https://docquery.fec.gov/dcdev/posted/1952424.fec
 Steven Bills	D	Frank Pallone Jr.	NJ	House	P000034	C00226928	1940119	5	direct	BILLS, STEVEN	ANTHROPIC PBC	3500.00	20251009	8705426	https://docquery.fec.gov/dcdev/posted/1940119.fec
 Steven Bills	D	Frank Pallone Jr.	NJ	House	P000034	C00226928	1940119	7	direct	BILLS, STEVEN	ANTHROPIC PBC	3500.00	20251009	9178504	https://docquery.fec.gov/dcdev/posted/1940119.fec
 Steven Bills	D	Gregory Meeks	NY	House	M001137	C00430991	1939817	14	direct	BILLS, STEVEN	ANTHROPIC PBC	3500.00	20251010	9132739	https://docquery.fec.gov/dcdev/posted/1939817.fec
@@ -1511,6 +1526,7 @@ Todor Markov	D	Henry Cuellar	TX	House	C001063	C00371302	2027019	771	direct	MARKO
 Todor Markov	D	Marie Gluesenkamp Perez	WA	House	G000600	C00806174	2027046	8146	joint	MARKOV, TODOR	ANTHROPIC	3500.00	20260825	11107739	https://docquery.fec.gov/dcdev/posted/2027046.fec
 Todor Markov	D	Vicente Gonzalez	TX	House	G000581	C00592659	2027443	710	direct	MARKOV, TODOR	ANTHROPIC	3500.00	20260825	25527685	https://docquery.fec.gov/dcdev/posted/2027443.fec
 Todor Markov	D	Don Davis	NC	House	D000230	C00795211	2027833	2489	direct	MARKOV, TODOR	ANTHROPIC	3500.00	20260825	10640639	https://docquery.fec.gov/dcdev/posted/2027833.fec
+Todor Markov	D	Jared Moskowitz	FL	House	M001217	C00807628	2024027	2567	direct	MARKOV, TODOR	ANTHROPIC	3500.00	20260829	10703821	https://docquery.fec.gov/dcdev/posted/2024027.fec
 Todor Markov	D	Greg Landsman	OH	House	L000601	C00800276	2026415	1118	direct	MARKOV, TODOR	ANTHROPIC	3500.00	20260829	10629551	https://docquery.fec.gov/dcdev/posted/2026415.fec
 Todor Markov	D	Emanuel Cleaver	MO	House	C001061	C00395848	2028079	398	direct	MARKOV, TODOR	ANTHROPIC	3500.00	20260829	AAB8EA5243AC44287BBB	https://docquery.fec.gov/dcdev/posted/2028079.fec
 Todor Markov	D	Kathy Castor	FL	House	C001066	C00410761	2038602	1546	direct	MARKOV, TODOR	ANTHROPIC	3500.00	20260829	16266592	https://docquery.fec.gov/dcdev/posted/2038602.fec
@@ -1603,9 +1619,14 @@ William Saunders	D	Janelle Bynum	OR	House	B001326	C00843425	2058155	780	direct	S
 William Saunders	D	Jim Clyburn	SC	House	C000537	C00255562	2057899	216	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261018	15044961	https://docquery.fec.gov/dcdev/posted/2057899.fec
 William Saunders	D	Laura Gillen	NY	House	G000602	C00840165	2055181	395	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261019	11403929	https://docquery.fec.gov/dcdev/posted/2055181.fec
 William Saunders	D	Frank Mrvan	IN	House	M001214	C00727529	2055157	380	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	20314624	https://docquery.fec.gov/dcdev/posted/2055157.fec
+William Saunders	D	Emilia Sykes	OH	House	S001223	C00801274	2055440	22	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	11428217	https://docquery.fec.gov/dcdev/posted/2055440.fec
+William Saunders	D	Jared Moskowitz	FL	House	M001217	C00807628	2055661	2179	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	11400885	https://docquery.fec.gov/dcdev/posted/2055661.fec
 William Saunders	D	Darren Soto	FL	House	S001200	C00581074	2056704	239	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	12476435	https://docquery.fec.gov/dcdev/posted/2056704.fec
 William Saunders	D	Tom Suozzi	NY	House	S001201	C00607200	2057201	334	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	8725154	https://docquery.fec.gov/dcdev/posted/2057201.fec
 William Saunders	D	Henry Cuellar	TX	House	C001063	C00371302	2057415	105	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	9170946	https://docquery.fec.gov/dcdev/posted/2057415.fec
+William Saunders	D	Nellie Pou	NJ	House	P000621	C00887547	2057513	176	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	12688359	https://docquery.fec.gov/dcdev/posted/2057513.fec
+William Saunders	D	Shomari Figures	AL	House	F000481	C00856237	2057540	29	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	12476940	https://docquery.fec.gov/dcdev/posted/2057540.fec
+William Saunders	D	Vicente Gonzalez	TX	House	G000581	C00592659	2057576	276	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	25914922	https://docquery.fec.gov/dcdev/posted/2057576.fec
 William Saunders	D	Josh Riley	NY	House	R000622	C00793760	2058479	638	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	11438856	https://docquery.fec.gov/dcdev/posted/2058479.fec
 William Saunders	D	Adam Gray	CA	House	G000605	C00801431	2058713	68	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	11445961	https://docquery.fec.gov/dcdev/posted/2058713.fec
 William Saunders	D	Jahana Hayes	CT	House	H001081	C00677898	2059099	236	direct	SAUNDERS, WILLIAM	ANTHROPIC	3500.00	20261020	6791847	https://docquery.fec.gov/dcdev/posted/2059099.fec

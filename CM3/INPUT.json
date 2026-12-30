@@ -511,12 +511,12 @@
       "state": "OK"
     },
     {
-      "allocated_usd": "0.00",
+      "allocated_usd": "13000.00",
       "bioguide": "L000577",
       "chamber": "Senate",
       "direct_usd": "0.00",
       "name": "Mike Lee",
-      "own_usd": "0.00",
+      "own_usd": "13000.00",
       "party": "R",
       "state": "UT"
     },
@@ -1009,6 +1009,7 @@
     "outside": "0",
     "roster_as_of": "2026-12-21"
   },
+  "correction": "**Corrected on December 30, 2026:** all of the Senate is {ch[giving]} members with such gifts, {cht} in all and {cha} a member. The page said {pch[giving]}, {pcht} and {pcha}, because on three gift lines, $13,000, in [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. Lee doesn't sit on this committee, so its own numbers stay. The picture shows the numbers of the Senate as first published.",
   "lines": [
     {
       "bioguide": "B001299",
@@ -4948,6 +4949,19 @@
     }
   ],
   "point": "above the average",
+  "posted": {
+    "amounts": {
+      "L000577": {
+        "allocated_usd": "0.00",
+        "direct_usd": "0.00",
+        "own_usd": "0.00"
+      }
+    },
+    "chamber_usd": "2293350.00",
+    "lines_added_since": [],
+    "own_usd": "913100.00",
+    "when": "as first published"
+  },
   "roster": [
     {
       "bioguide": "W000437",

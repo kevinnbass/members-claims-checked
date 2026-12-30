@@ -9,5 +9,5 @@ def total(co,p):
     return a+b
 A=[r for r in F if r['company']=='Anthropic'];n=lambda f:sum(1 for r in A if f(r));s=lambda f:sum(D(r['signed_usd']) for r in A if f(r));f,m=(lambda r:r['date_of_receipt_by_the_fund'][:6]),(lambda r:r['date_on_the_recipients_report'][:6])
 got=[total('Anthropic','2026-09'),total('Anthropic','2025'),total('Jane Street','2026-09'),len(A),n(lambda r:r['match']=='same date'),n(lambda r:not f(r)),n(lambda r:f(r)=='202609'!=m(r)),s(lambda r:f(r)=='202609'!=m(r)),n(lambda r:f(r) and f(r)!='202609'==m(r)),s(lambda r:f(r) and f(r)!='202609'==m(r))]
-want=[D('1461556.44'),D('455537.12'),D('243500'),638,404,20,15,D(63000),4,D(20000)]
+want=[D('1461556.44'),D('458037.12'),D('243500'),643,409,20,15,D(63000),4,D(20000)]
 print('fund dates: PASS' if got==want else f'fund dates: FAIL {got}');sys.exit(got!=want)

@@ -17,6 +17,25 @@
   "leader": "Anthropic",
   "limits": "To campaigns and leadership PACs, before shared costs, refunds off.",
   "name": "Gifts to the {n} senators whose seats were not up in 2026, by the givers’ employer",
+  "posted": {
+    "day": "December 21, 2026",
+    "lines_added_since": [
+      [
+        "2050797",
+        "15"
+      ],
+      [
+        "2050797",
+        "16"
+      ],
+      [
+        "2050797",
+        "17"
+      ]
+    ],
+    "senators": 37,
+    "usd": "1075500.00"
+  },
   "principle": "Includes shares of joint fundraising committees. By direct gifts alone {leader} is first too: {first}, then {second} {second_usd}.",
   "senators": 65,
   "short": {

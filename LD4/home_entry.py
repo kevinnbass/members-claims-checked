@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 from decimal import Decimal, ROUND_HALF_UP
 from statistics import median
 
-from common import card, cents, finish, need, read, rows_of, seat, table, text, usd
+from common import card, cents, finish, labels, need, read, rows_of, seat, table, text, usd
 
 TABLES = {"COMPANIES.tsv": ("company company_state_left_out senators senators_with_a_gift_from_home senators_usd senators_usd_from_home house "
                             "house_with_a_gift_from_home house_usd house_usd_from_home"),
@@ -60,9 +60,26 @@ def recount(t, case):
                 under=round(100 * sum(c <= 5000 for c in small) / len(small)), left=left)
 
 
-def spec(t, case):
-    n = recount(t, case)
-    f = n["found"]
+def as_posted(t, case, n):
+    """The leader's row as the posted picture shows it: the same lines without those added since."""
+    since, by = {tuple(k) for k in case["posted"]["lines_added_since"]}, defaultdict(int)
+    mine = [l for l in t["LINES.tsv"] if l["company"] == case["leader"] and l["chamber"] == "Senate"]
+    need(len(since & {(l["filing"], l["filing_line"]) for l in mine}) == len(since), "a line added since the posting is missing")
+    for l in mine:
+        if (l["filing"], l["filing_line"]) not in since:
+            by[l["bioguide"]] += cents(l["signed_usd"])
+    row = {**n["found"][case["leader"]], "senators": sum(c > 0 for c in by.values()), "senators_usd": sum(c for c in by.values() if c > 0)}
+    need((row["senators"], row["senators_usd"]) == (case["posted"]["senators"], cents(case["posted"]["usd"])), "the numbers as posted differ")
+    return {**n["found"], case["leader"]: row}
+
+
+def corrected(page, case, new, old):
+    """The line on the correction, with the numbers now and the numbers as posted."""
+    line = [x for x in page.splitlines() if x.startswith("**Corrected on December 30, 2026:** ")]
+    need(len(line) == 1 and new in line[0] and old in line[0], "the README does not say what was corrected")
+
+
+def spec(case, f):
     need(f[case["leader"]]["senators_with_a_gift_from_home"] == 0, "the title says that not one gift came from home")
     words = dict(n=f[case["leader"]]["senators"], total=usd(f[case["leader"]]["senators_usd"]))
     rows = sorted(({"label": c, "value": str(f[c]["senators_with_a_gift_from_home"]), "of": str(f[c]["senators"])} for c in case["shown"]),
@@ -85,11 +102,18 @@ def readme(raw, t, case, n):
                   f"Of the {n['small']} gifts that Google's and Amazon's people gave to senators from home, {n['under']}% are $50 or less",
                   f"{lead['house']} House members from outside California have {usd(lead['house_usd'])}", f"the {len(t['LINES.tsv']):,} filing lines"):
         need(words in page, "the README does not say: " + words)
+    need(page.startswith(f"# {lead['senators']} senators from outside California have gifts from people"), "the README title differs from the recount")
+    was = as_posted(t, case, n)[case["leader"]]
+    corrected(page, case, f"it is {lead['senators']} senators and {usd(lead['senators_usd'])}.", f"said {was['senators']} and {usd(was['senators_usd'])}, because")
     return finish(page).encode()
 
 
 def files(raw, case, fonts):
     t = read(raw, TABLES, TEXTS)
-    s, n = spec(t, case), recount(t, case)
+    n = recount(t, case)
+    now, was = spec(case, n["found"]), spec(case, as_posted(t, case, n))       # the tables hold the corrected count, the picture stays as posted
+    a, b = n["found"][case["leader"]], as_posted(t, case, n)[case["leader"]]
+    facts = labels(now) + (f"Corrected on December 30, 2026: {a['senators']} senators and {usd(a['senators_usd'])}. The picture shows {b['senators']} and "
+                           f"{usd(b['senators_usd'])}, as posted on {case['posted']['day']}.\n").encode()
     rows = [dict(company=c, senators=r["senators"], from_home=r["senators_with_a_gift_from_home"]) for c, r in n["found"].items()]
-    return {**raw, **card(s, fonts), "README.md": readme(raw, t, case, n), "INPUT.json": text(case), "RECOUNT.tsv": table(["company", "senators", "from_home"], rows)}
+    return {**raw, **card(was, fonts), "CAPTION_FACTS.txt": facts, "README.md": readme(raw, t, case, n), "INPUT.json": text(case), "RECOUNT.tsv": table(["company", "senators", "from_home"], rows)}

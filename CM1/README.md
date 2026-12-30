@@ -1,6 +1,8 @@
 # 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all
 
-![The card: 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD.png)
+![The card as first published: 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD.png)
+
+**Corrected on December 30, 2026:** all of the House is 146 members with such gifts, $3,276,171.10 in all and $7,584 a member. The page said 143, $3,217,671.10 and $7,448, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. None of the 10 sits on this committee, so its own numbers stay. The picture shows the numbers of the House as first published.
 
 $862,186.55 in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of 30 of the committee's 54 members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
 
@@ -13,9 +15,9 @@ $862,186.55 in gifts whose donors list Anthropic as the employer went to the cam
 | Measure | Committee | All of the House |
 | --- | ---: | ---: |
 | Members | 54 | 432 |
-| Members with such gifts | 30 (56%) | 143 (33%) |
-| Total | $862,186.55 | $3,217,671.10 |
-| Average per member | $15,966 | $7,448 |
+| Members with such gifts | 30 (56%) | 146 (34%) |
+| Total | $862,186.55 | $3,276,171.10 |
+| Average per member | $15,966 | $7,584 |
 
 The House column counts every sitting member of the House, this committee's own members included. The card rounds to the dollar.
 
@@ -76,4 +78,4 @@ MEMBERS.tsv ranks the committee. AMOUNTS.tsv holds every sitting member of the H
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws the picture as first published, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

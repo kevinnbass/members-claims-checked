@@ -91,6 +91,12 @@ for name, n in S["numbers"].items():
     for file, there in places.items():
         if there and said not in page[file]:
             wrong.append(f"{file} lacks {said} ({name})")
+line = [x for x in page["README.md"].split("\n") if x.startswith("**Corrected on December 30, 2026:** ")]
+now = {r[0]: r[1:] for r in load("by_year")[1]}
+for year, old in S["posted"]["by_year"].items():
+    for value in [*old.values(), *now[year]]:
+        if len(line) != 1 or f"${Fraction(value).numerator * 100 // Fraction(value).denominator // 100:,}.{Fraction(value).numerator * 100 // Fraction(value).denominator % 100:02d}" not in line[0]:
+            wrong.append(f"the line on the correction lacks {value} ({year})")
 for a, sign, b in S.get("holds", []):
     x, y = (done[v] if v in done else Fraction(str(v)) for v in (a, b))
     if not {">": x > y, "<": x < y, "=": x == y}[sign]:

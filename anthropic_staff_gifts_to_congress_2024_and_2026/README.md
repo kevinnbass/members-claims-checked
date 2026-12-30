@@ -1,16 +1,18 @@
 # People who list Anthropic as their employer gave members of Congress $18,685 in 2024 and $5.1 million in 2026
 
-![Two large numbers with bars, $18,685 in 2024 and $5.1 million in 2026](CARD.png)
+![The card as first published: two large numbers with bars, $18,685 in 2024 and $5.1 million in 2026](CARD.png)
 
-With their shares of joint fundraisers, people who list Anthropic as their employer gave $18,685 in 2024 and $5,057,233.98 in 2026, through November 23, to those who sit in Congress today. That is more than 270 times as much.
+**Corrected on December 30, 2026:** 2026 is $5,126,233.98, $2,812,103.40 of it in direct gifts, and 2025 is $458,037.12 and $348,787.12. The page said $5,057,233.98 and $2,763,103.40 for 2026, $455,537.12 and $346,287.12 for 2025, and more than 270 and 179 times as much, because on 20 gift lines of Mike Lee's leadership PAC and of 10 members of the House employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. The picture shows the bars as first published; its rounded numbers are the same.
 
-By direct gifts alone it is $15,385 and $2,763,103.40, more than 179 times as much. The jump is there both ways.
+With their shares of joint fundraisers, people who list Anthropic as their employer gave $18,685 in 2024 and $5,126,233.98 in 2026, through November 23, to those who sit in Congress today. That is more than 274 times as much.
+
+By direct gifts alone it is $15,385 and $2,812,103.40, more than 182 times as much. The jump is there both ways.
 
 | Year | With shares of joint fundraisers | Direct gifts alone |
 | --- | ---: | ---: |
 | 2024 | $18,685 | $15,385 |
-| 2025 | $455,537.12 | $346,287.12 |
-| 2026, through November 23 | $5,057,233.98 | $2,763,103.40 |
+| 2025 | $458,037.12 | $348,787.12 |
+| 2026, through November 23 | $5,126,233.98 | $2,812,103.40 |
 
 - **The tables behind the card:**
   - [by_year.tsv](tables/by_year.tsv): the sums by year, both ways

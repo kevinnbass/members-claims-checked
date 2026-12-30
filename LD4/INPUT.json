@@ -4,6 +4,25 @@
   "limits": "Own state is the address on the filing. Each company’s own state is left out.",
   "measure": "From people who list Anthropic as their employer: {total}.\nBars: senators with a gift from their own state, by employer.",
   "name": "{n} senators from outside\nCalifornia. Not one gift\nfrom home.",
+  "posted": {
+    "day": "December 21, 2026",
+    "lines_added_since": [
+      [
+        "2050797",
+        "15"
+      ],
+      [
+        "2050797",
+        "16"
+      ],
+      [
+        "2050797",
+        "17"
+      ]
+    ],
+    "senators": 57,
+    "usd": "2182850.00"
+  },
   "principle": "Gifts from people, not companies.",
   "shown": [
     "Google",

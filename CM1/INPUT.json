@@ -264,9 +264,9 @@
       "allocated_usd": "0.00",
       "bioguide": "B001292",
       "chamber": "House",
-      "direct_usd": "38000.00",
+      "direct_usd": "45000.00",
       "name": "Don Beyer",
-      "own_usd": "38000.00",
+      "own_usd": "45000.00",
       "party": "D",
       "state": "VA"
     },
@@ -934,9 +934,9 @@
       "allocated_usd": "0.00",
       "bioguide": "D000631",
       "chamber": "House",
-      "direct_usd": "17000.00",
+      "direct_usd": "20500.00",
       "name": "Madeleine Dean",
-      "own_usd": "17000.00",
+      "own_usd": "20500.00",
       "party": "D",
       "state": "PA"
     },
@@ -1234,9 +1234,9 @@
       "allocated_usd": "0.00",
       "bioguide": "F000481",
       "chamber": "House",
-      "direct_usd": "6611.12",
+      "direct_usd": "10111.12",
       "name": "Shomari Figures",
-      "own_usd": "6611.12",
+      "own_usd": "10111.12",
       "party": "D",
       "state": "AL"
     },
@@ -1324,9 +1324,9 @@
       "allocated_usd": "7000.00",
       "bioguide": "F000480",
       "chamber": "House",
-      "direct_usd": "3500.00",
+      "direct_usd": "7000.00",
       "name": "Vince Fong",
-      "own_usd": "10500.00",
+      "own_usd": "14000.00",
       "party": "R",
       "state": "CA"
     },
@@ -1554,9 +1554,9 @@
       "allocated_usd": "0.00",
       "bioguide": "G000581",
       "chamber": "House",
-      "direct_usd": "3500.00",
+      "direct_usd": "7000.00",
       "name": "Vicente Gonzalez",
-      "own_usd": "3500.00",
+      "own_usd": "7000.00",
       "party": "D",
       "state": "TX"
     },
@@ -2551,12 +2551,12 @@
       "state": "KY"
     },
     {
-      "allocated_usd": "7000.00",
+      "allocated_usd": "14000.00",
       "bioguide": "M001199",
       "chamber": "House",
-      "direct_usd": "26000.00",
+      "direct_usd": "40000.00",
       "name": "Brian Mast",
-      "own_usd": "33000.00",
+      "own_usd": "54000.00",
       "party": "R",
       "state": "FL"
     },
@@ -2934,9 +2934,9 @@
       "allocated_usd": "0.00",
       "bioguide": "M001217",
       "chamber": "House",
-      "direct_usd": "0.00",
+      "direct_usd": "7000.00",
       "name": "Jared Moskowitz",
-      "own_usd": "0.00",
+      "own_usd": "7000.00",
       "party": "D",
       "state": "FL"
     },
@@ -3264,9 +3264,9 @@
       "allocated_usd": "0.00",
       "bioguide": "P000621",
       "chamber": "House",
-      "direct_usd": "0.00",
+      "direct_usd": "3500.00",
       "name": "Nellie Pou",
-      "own_usd": "0.00",
+      "own_usd": "3500.00",
       "party": "D",
       "state": "NJ"
     },
@@ -3754,9 +3754,9 @@
       "allocated_usd": "0.00",
       "bioguide": "S001211",
       "chamber": "House",
-      "direct_usd": "0.00",
+      "direct_usd": "2500.00",
       "name": "Greg Stanton",
-      "own_usd": "0.00",
+      "own_usd": "2500.00",
       "party": "D",
       "state": "AZ"
     },
@@ -3864,9 +3864,9 @@
       "allocated_usd": "0.00",
       "bioguide": "S001223",
       "chamber": "House",
-      "direct_usd": "1500.00",
+      "direct_usd": "5000.00",
       "name": "Emilia Sykes",
-      "own_usd": "1500.00",
+      "own_usd": "5000.00",
       "party": "D",
       "state": "OH"
     },
@@ -4329,6 +4329,7 @@
     "outside": "0",
     "roster_as_of": "2026-12-03"
   },
+  "correction": "**Corrected on December 30, 2026:** all of the House is {ch[giving]} members with such gifts, {cht} in all and {cha} a member. The page said {pch[giving]}, {pcht} and {pcha}, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. None of the 10 sits on this committee, so its own numbers stay. The picture shows the numbers of the House as first published.",
   "lines": [
     {
       "bioguide": "A000148",
@@ -8124,6 +8125,64 @@
     }
   ],
   "point": "twice the average",
+  "posted": {
+    "amounts": {
+      "B001292": {
+        "allocated_usd": "0.00",
+        "direct_usd": "38000.00",
+        "own_usd": "38000.00"
+      },
+      "D000631": {
+        "allocated_usd": "0.00",
+        "direct_usd": "17000.00",
+        "own_usd": "17000.00"
+      },
+      "F000480": {
+        "allocated_usd": "7000.00",
+        "direct_usd": "3500.00",
+        "own_usd": "10500.00"
+      },
+      "F000481": {
+        "allocated_usd": "0.00",
+        "direct_usd": "6611.12",
+        "own_usd": "6611.12"
+      },
+      "G000581": {
+        "allocated_usd": "0.00",
+        "direct_usd": "3500.00",
+        "own_usd": "3500.00"
+      },
+      "M001199": {
+        "allocated_usd": "7000.00",
+        "direct_usd": "26000.00",
+        "own_usd": "33000.00"
+      },
+      "M001217": {
+        "allocated_usd": "0.00",
+        "direct_usd": "0.00",
+        "own_usd": "0.00"
+      },
+      "P000621": {
+        "allocated_usd": "0.00",
+        "direct_usd": "0.00",
+        "own_usd": "0.00"
+      },
+      "S001211": {
+        "allocated_usd": "0.00",
+        "direct_usd": "0.00",
+        "own_usd": "0.00"
+      },
+      "S001223": {
+        "allocated_usd": "0.00",
+        "direct_usd": "1500.00",
+        "own_usd": "1500.00"
+      }
+    },
+    "chamber_usd": "3217671.10",
+    "lines_added_since": [],
+    "own_usd": "862186.55",
+    "when": "as first published"
+  },
   "roster": [
     {
       "bioguide": "G000558",

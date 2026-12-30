@@ -72,8 +72,22 @@ def recount(t, case):
                 mr=sum(party[b] == "R" and v > 0 for b, v in member.items()), all_d=sum(v["D"] for v in gave.values()), all_r=sum(v["R"] for v in gave.values()))
 
 
-def spec(t, case):
-    n = recount(t, case)
+def as_posted(t, case, n):
+    """The count as the posted picture shows it: the same lines without those added since."""
+    since, every, straight = {tuple(k) for k in case["posted"]["lines_added_since"]}, defaultdict(lambda: defaultdict(int)), defaultdict(lambda: defaultdict(int))
+    need(len(since & {(l["filing"], l["filing_line"]) for l in t["LINES.tsv"]}) == len(since), "a line added since the posting is missing")
+    for l in t["LINES.tsv"]:
+        if (l["filing"], l["filing_line"]) not in since:
+            every[l["giver"]][l["party"]] += cents(l["signed_usd"])
+            straight[l["giver"]][l["party"]] += cents(l["signed_usd"]) if l["kind"] != "joint" else 0
+    both = sorted((g for g, v in every.items() if v["D"] > 0 and v["R"] > 0), key=lambda g: -every[g]["D"] - every[g]["R"])
+    money = lambda c: f"{Decimal(c) / 100:.2f}"
+    d, r, dd, dr = (sum(of[g][p] for g in both) for of in (every, straight) for p in "DR")
+    need((len(both), d + r) == (case["people"], cents(case["posted"]["usd"])), "the numbers as posted differ")
+    return {**n, "people": [dict(giver=g, to_democrats_usd=money(every[g]["D"]), to_republicans_usd=money(every[g]["R"])) for g in both], "straight": straight, "d": d, "r": r, "dd": dd, "dr": dr}
+
+
+def spec(case, n):
     side = lambda g, p: whole(n["straight"][g][p])
     return dict(group=f"{len(n['people'])} people", total=whole(n["d"] + n["r"]),
                 people=[dict(name=p["giver"], first=whole(cents(p["to_democrats_usd"])), second=whole(cents(p["to_republicans_usd"])),
@@ -96,6 +110,10 @@ def readme(raw, t, case, n):
     exact = lambda c: f"${c // 100:,}.{c % 100:02d}"
     cuts = [f"| With shares of joint funds | {exact(n['d'])} | {exact(n['r'])} | {len(n['people'])} |", f"| Direct gifts alone | {exact(n['dd'])} | {exact(n['dr'])} | {n['both_direct']} |"]
     need(rows_of(page) == cuts + first + second, "a README table differs from the recount")
+    line, was = [x for x in page.splitlines() if x.startswith("**Corrected on December 30, 2026:** ")], as_posted(t, case, n)
+    need(len(line) == 1 and f"the same {len(n['people'])} people gave {usd(n['d'] + n['r'])}: {usd(n['d'])} to Democrats and {usd(n['r'])} to Republicans. "
+         f"The page said {usd(was['d'] + was['r'])}, {usd(was['d'])} and {usd(was['r'])}, because" in line[0], "the README does not say what was corrected")
+    need(page.startswith(f"# {len(n['people'])} people who list {case['employer']} as their employer gave to both parties, {usd(n['d'] + n['r'])} in all"), "the README title differs from the recount")
     share = (Decimal(100) * (n["d"] + n["r"]) / n["everything"]).quantize(Decimal("0.1"), ROUND_HALF_UP)
     alone = (Decimal(100) * (n["dd"] + n["dr"]) / n["every_direct"]).quantize(Decimal("0.1"), ROUND_HALF_UP)
     for words in (f"gave {usd(n['d'] + n['r'])} to members of Congress, and every one of them gave to both parties", f"and {alone}% of the {usd(n['every_direct'])} in direct gifts",
@@ -111,10 +129,12 @@ def readme(raw, t, case, n):
 
 def files(raw, case, fonts):
     t = read(raw, TABLES, TEXTS)
-    s, n = spec(t, case), recount(t, case)
+    n = recount(t, case)
+    now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
+    facts = labels(now) + f"Corrected on December 30, 2026: {now['total']}. The picture shows {s['total']}, as posted on {case['posted']['day']}.\n".encode()
     image, boxes = people_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": labels(s),
+    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["giver", "to_democrats_usd", "to_republicans_usd"], [{k: p[k] for k in ("giver", "to_democrats_usd", "to_republicans_usd")} for p in n["people"]])}

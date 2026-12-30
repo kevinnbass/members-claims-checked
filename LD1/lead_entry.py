@@ -22,13 +22,13 @@ TABLES = {
     "WORD_TEST.tsv": "word_or_pair members_40000"}
 TEXTS = ("README.md", "LIMITS.md")               # written by the owner of the count; README gets REDRAW at its end
 REDRAW = """
-RECOUNT.tsv repeats the count of the seven employers on the card, made from LINES_TOP_COMPANIES.tsv by the script below.
+RECOUNT.tsv holds the count of the seven employers on the card as corrected on December 30, 2026, made from LINES_TOP_COMPANIES.tsv by the script below.
 
 ## Check and redraw
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the 21 lines added since (20 gifts and a refund), which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """
 KINDS = {"direct", "joint", "partner", "moved", "refund"}
 RECOUNT = "company members_40000 members_any total_usd gift_lines".split()
@@ -146,8 +146,21 @@ def recount(t, case):
     return dict(top=top, found=found, members=members, total=sum(order), givers=t["GIVERS_45.tsv"], spellings=len(joined), sums=sums)
 
 
-def spec(t, case):
-    n = recount(t, case)
+def as_posted(t, case, n):
+    """The count as the posted picture shows it: the same lines without those added since."""
+    since, by, who = {tuple(k) for k in case["posted"]["lines_added_since"]}, defaultdict(int), case["leader"]
+    mine = [l for l in t["LINES_TOP_COMPANIES.tsv"] if l["company"] == who]
+    need(len(since & {(l["filing"], l["filing_line"]) for l in mine}) == len(since), "a line added since the posting is missing")
+    for l in mine:
+        if (l["filing"], l["filing_line"]) not in since:
+            by[l["bioguide"]] += cents(l["signed_usd"])
+    count = sum(c >= case["size_usd"] * 100 for c in by.values())
+    row = dict(members_40000=count, members_any=sum(c > 0 for c in by.values()), total_usd=f"{Decimal(sum(by.values())) / 100:.2f}")
+    need((count, row["members_any"], row["total_usd"]) == tuple(case["posted"][k] for k in ("members", "members_any", "total_usd")), "the numbers as posted differ")
+    return {**n, "found": {**n["found"], who: {**n["found"][who], **row}}, "sums": {**n["sums"], who: by}}
+
+
+def spec(case, n):
     words = dict(n=n["found"][case["leader"]]["members_40000"], size=f"{case['size_usd']:,}", members=case["members"])
     bar = lambda k: dict(label=case["labels"].get(k, k), value=str(n["found"][k]["members_40000"]))
     return {**{k: v.format(**words) for k, v in case["card"].items()}, "rows": [bar(k) for k in n["top"]], "apart": [bar(case["apart"])]}
@@ -170,6 +183,14 @@ def readme(raw, t, case, s, n):
               f"{usd(cents(r['allocated_usd']))} |" for r in n["members"]]
     shown = [l for l in have if l.startswith("| ") and "---" not in l and not l.startswith(("| | ", "| Employer "))]
     need(shown == first + second, "a README table differs from the recount")
+    line = [x for x in have if x.startswith("**Corrected on December 30, 2026:** ")]
+    lead = n["found"][case["leader"]]
+    need(len(line) == 1 and f"it is {lead['members_40000']} members, " in line[0] and f"The page said {case['posted']['members']}, because" in line[0] and
+         f"{lead['members_any']} members have a gift from people who list {case['leader']}, {usd(cents(lead['total_usd']))} in all" in line[0] and
+         f"The page said {case['posted']['members_any']} and {usd(cents(case['posted']['total_usd']))}." in line[0], "the README does not say what was corrected")
+    before = as_posted(t, case, n)["sums"][case["leader"]]
+    new = [r for r in n["members"] if before[r["bioguide"]] < case["size_usd"] * 100]
+    need("with " + " and ".join(f"{r['name']} ({usd(cents(r['own_usd']))})" for r in new) + "." in line[0], "the README does not name the members added since with their sums")
     count = lambda key, value: sum(r[key] == value for r in n["members"])
     ten = sum(cents(g["usd"]) for g in n["givers"][:10])
     second_place = n["found"][n["top"][1]]["members_40000"]
@@ -190,7 +211,10 @@ def readme(raw, t, case, s, n):
 
 def files(raw, case, fonts):
     t = read(raw)
-    s, n = spec(t, case), recount(t, case)
+    n = recount(t, case)
+    now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
+    facts = labels(now) + (f"Corrected on December 30, 2026: {n['found'][case['leader']]['members_40000']} members. The picture shows {case['posted']['members']}, "
+                           f"as posted on {case['posted']['day']}.\n").encode()
     image, boxes = bars_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
@@ -198,5 +222,5 @@ def files(raw, case, fonts):
     w = csv.DictWriter(out, RECOUNT, delimiter="\t", lineterminator="\n", extrasaction="raise")
     w.writeheader()
     w.writerows(n["found"][k] for k in n["top"] + [case["apart"]])
-    return {**raw, "README.md": readme(raw, t, case, s, n), "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": labels(s),
+    return {**raw, "README.md": readme(raw, t, case, now, n), "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "RECOUNT.tsv": out.getvalue().encode(), "INPUT.json": text(case)}

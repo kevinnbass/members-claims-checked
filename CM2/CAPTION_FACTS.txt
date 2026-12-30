@@ -1,12 +1,12 @@
 House China Select Committee
-$316,218 · Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026
-Half of its 24 members have such gifts, against a third of the House.
+$318,718 · Gifts listing Anthropic as the employer · Since Jan. 1, 2025 · reports received through Dec. 9, 2026
+13 of its 24 members have such gifts, against 146 of the 432 in the House.
 Members with such gifts
-China Select · 50%
-All of the House · 33%
+China Select · 54%
+All of the House · 34%
 Average per member
-China Select · $13,176
-All of the House · $7,448
+China Select · $13,280
+All of the House · $7,584
 The five largest on the committee
 Nathaniel Moran R-TX · $60,500
 Ro Khanna D-CA · $52,250
@@ -16,3 +16,4 @@ John Moolenaar R-MI · $31,750
 Personal gifts from donors, not from the company.
 Joint fundraising shares count as allocated, before shared costs. No PAC, ad or lobbyist money is in these figures.
 FEC filings. Roster from the House Clerk, Dec. 3, 2026.
+Corrected on December 30, 2026: 13 of 24 members and $318,718.26; all of the House $7,584 a member. The picture shows 12, $316,218 and $7,448, as posted on December 22, 2026.

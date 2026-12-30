@@ -6,6 +6,14 @@
   "measure": "Members for whom each employer’s people gave the most",
   "members": 532,
   "name": "For {n} members of Congress,\nno other company’s people\ngave more than Anthropic’s",
+  "posted": {
+    "day": "December 21, 2026",
+    "direct": 41,
+    "members": 56,
+    "members_added_since": [
+      "D000631"
+    ]
+  },
   "principle": "Includes shares of joint fundraising committees.\nBy direct gifts alone: {leader} {direct}, {second} {second_direct}.",
   "short": {
     "Marquis (all firms of the name)": "Marquis",

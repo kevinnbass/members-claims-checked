@@ -39,6 +39,7 @@ K000391	Raja Krishnamoorthi	D	IL	House	28000.00
 P000034	Frank Pallone Jr.	D	NJ	House	27500.00
 S001200	Darren Soto	D	FL	House	26500.00
 R000122	Jack Reed	D	RI	Senate	26000.00
+M001199	Brian Mast	R	FL	House	26000.00
 D000624	Debbie Dingell	D	MI	House	25500.00
 H001072	French Hill	R	AR	House	25500.00
 L000595	Julia Letlow	R	LA	House	25500.00
@@ -61,6 +62,7 @@ C001119	Angie Craig	D	MN	House	21000.00
 M001194	John Moolenaar	R	MI	House	21000.00
 M001228	Celeste Maloy	R	UT	House	21000.00
 M001223	Seth Magaziner	D	RI	House	20500.00
+D000631	Madeleine Dean	D	PA	House	20500.00
 H001066	Steven Horsford	D	NV	House	20000.00
 R000305	Deborah Ross	D	NC	House	20000.00
 T000250	John Thune	R	SD	Senate	20000.00
@@ -69,7 +71,6 @@ L000601	Greg Landsman	D	OH	House	19500.00
 B001292	Don Beyer	D	VA	House	19000.00
 L000590	Susie Lee	D	NV	House	18500.00
 B001321	Tom Barrett	R	MI	House	17000.00
-D000631	Madeleine Dean	D	PA	House	17000.00
 R000610	Guy Reschenthaler	R	PA	House	17000.00
 S001216	Kim Schrier	D	WA	House	17000.00
 S001226	Andrea Salinas	D	OR	House	17000.00
@@ -88,15 +89,16 @@ L000585	Darin LaHood	R	IL	House	13500.00
 M001111	Patty Murray	D	WA	Senate	13000.00
 M001237	Kristen McDonald Rivet	D	MI	House	13000.00
 V000136	Gabe Vasquez	D	NM	House	13000.00
+L000577	Mike Lee	R	UT	Senate	13000.00
 B001318	Becca Balint	D	VT	House	12000.00
 G000583	Josh Gottheimer	D	NJ	House	12000.00
-M001199	Brian Mast	R	FL	House	12000.00
 S001227	Eric Schmitt	R	MO	Senate	12000.00
 A000381	Yassamin Ansari	D	AZ	House	10500.00
 D000230	Don Davis	D	NC	House	10500.00
 F000477	Valerie Foushee	D	NC	House	10500.00
 J000298	Pramila Jayapal	D	WA	House	10500.00
 M001198	Roger Marshall	R	KS	Senate	10500.00
+F000480	Vince Fong	R	CA	House	10500.00
 C001066	Kathy Castor	D	FL	House	10111.11
 B001319	Katie Britt	R	AL	Senate	10000.00
 G000386	Chuck Grassley	R	IA	Senate	10000.00
@@ -126,7 +128,6 @@ C001056	John Cornyn	R	TX	Senate	7000.00
 C001067	Yvette Clarke	D	NY	House	7000.00
 C001096	Kevin Cramer	R	ND	Senate	7000.00
 F000476	Maxwell Frost	D	FL	House	7000.00
-F000480	Vince Fong	R	CA	House	7000.00
 H000601	Bill Hagerty	R	TN	Senate	7000.00
 H001089	Josh Hawley	R	MO	Senate	7000.00
 H001101	Pat Harrigan	R	NC	House	7000.00
@@ -153,6 +154,7 @@ M001232	April McClain Delaney	D	MD	House	3500.00
 S001229	Jefferson Shreve	R	IN	House	3500.00
 W000830	George Whitesides	D	CA	House	3500.00
 W000832	Aisha Wahab	D	CA	House	3500.00
+M001217	Jared Moskowitz	D	FL	House	3500.00
 L000575	James Lankford	R	OK	Senate	3000.00
 G000602	Laura Gillen	D	NY	House	2500.00
 G000605	Adam Gray	D	CA	House	2500.00

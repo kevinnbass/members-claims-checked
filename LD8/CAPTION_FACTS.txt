@@ -2,7 +2,7 @@ Gifts to the 65 senators whose seats were not up in 2026, by the givers’ emplo
 $1.1 million · from people who list Anthropic as their employer
 Direct gifts
 Shares of joint funds
-Anthropic · $1,075,500
+Anthropic · $1,088,500
 BGR Group · $482,425
 Arnold Ventures · $437,533
 Apollo · $431,302
@@ -15,3 +15,4 @@ Google, Microsoft, Amazon, Apple, Meta and Nvidia together
 Includes shares of joint fundraising committees. By direct gifts alone Anthropic is first too: $508,500, then Arnold Ventures $435,200.
 To campaigns and leadership PACs, before shared costs, refunds off.
 Gifts from people, not companies. FEC reports received through Dec. 9, 2026.
+Corrected on December 30, 2026: $1,088,500 to 38 senators. The picture shows $1,075,500, as posted on December 21, 2026, then to 37 senators.

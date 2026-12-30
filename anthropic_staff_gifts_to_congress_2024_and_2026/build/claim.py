@@ -209,10 +209,25 @@ def table(settings, numbers, read):
     return "\n".join(["| " + " | ".join(t["heads"]) + " |", "| " + " | ".join("---:" if r else "---" for r in right) + " |"] + ["| " + " | ".join(map(cell, b)) + " |" for b in body])
 
 
+def as_posted(settings, tables):
+    """Every number as the first picture shows it: the same count from the sums by year of that day, which claim.json keeps under "posted"."""
+    old, read = settings["posted"]["by_year"], rows(tables["by_year"])
+    need(set(old) <= {r["year"] for r in read}, "a year of the first picture is missing")
+    body = [{**r, **old.get(r["year"], {})} for r in read]
+    return number(settings, {**tables, "by_year": ("\t".join(body[0]) + "\n" + "".join("\t".join(r.values()) + "\n" for r in body)).encode()})
+
+
+def corrected(settings, numbers, was):
+    """The paragraph on the correction: {b} is the number now, {was_b} the number before."""
+    both = {**settings, "numbers": {**settings["numbers"], **{"was_" + k: n for k, n in settings["numbers"].items()}}}
+    return fill(settings["page"]["correction"], {**numbers, **{"was_" + k: n for k, n in was.items()}}, both)
+
+
 def outputs(settings, tables, pictures, fonts):
     numbers, read = number(settings, tables), {n: rows(d) for n, d in tables.items()}
     say, p = lambda t: fill(t, numbers, settings), settings["page"]
-    card = spec(settings, numbers, pictures)
+    was = as_posted(settings, tables)                                                     # the tables hold the corrected sums, the picture stays as it was
+    card = spec(settings, was, pictures)
     image, record = claim_art.draw(card, fonts, pictures)
     png = BytesIO()
     image.save(png, format="PNG")
@@ -221,6 +236,8 @@ def outputs(settings, tables, pictures, fonts):
     readme = f"""# {say(settings['finding'])}
 
 ![{say(p['picture'])}](CARD.png)
+
+{corrected(settings, numbers, was)}
 
 {(chr(10) * 2).join(map(say, p['text']))}
 

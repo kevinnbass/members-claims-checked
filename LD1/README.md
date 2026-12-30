@@ -1,10 +1,12 @@
-# 45 members of Congress have $40,000 or more from people who list Anthropic as their employer
+# 47 members of Congress have $40,000 or more from people who list Anthropic as their employer
 
-![The card: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer](CARD.png)
+![The card as posted on December 21, 2026: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer](CARD.png)
 
-No other company has more than 18. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+**Corrected on December 30, 2026:** it is 47 members, with Brian Mast ($54,000) and Don Beyer ($45,000). The page said 45, because on 20 gift lines in 12 reports, of Mike Lee's leadership PAC and of 10 members of the House, employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. With these lines 206 members have a gift from people who list Anthropic, $5,584,271.10 in all. The page said 202 and $5,512,771.10. The picture shows the numbers as posted on December 21.
 
-- **The tables behind the card:** [the companies](COMPANIES.tsv), [the 45 members](MEMBERS_45.tsv), [the 62 people who gave](GIVERS_45.tsv), [every filing line of the seven employers on the card](LINES_TOP_COMPANIES.tsv), [the same count at nine levels](THRESHOLDS.tsv), [the count made again](RECOUNT.tsv).
+No other company has more than 18. (The other companies are counted by the employer column alone. On 32 gift lines of theirs employer and job are swapped as well, see [LIMITS.md](LIMITS.md): with those lines Apollo would have 19.) Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
+
+- **The tables behind the card:** [the companies](COMPANIES.tsv), [the 47 members](MEMBERS_45.tsv), [the 62 people who gave](GIVERS_45.tsv), [every filing line of the seven employers on the card](LINES_TOP_COMPANIES.tsv), [the same count at nine levels](THRESHOLDS.tsv), [the count made again](RECOUNT.tsv).
 - **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing, and [REPORTS.tsv](REPORTS.tsv) lists every report read.
 - **How to check it and draw it again:** in this folder run `python3 -IB redraw.py --out ../redrawn` (Python 3 with Pillow). It checks every file, counts again, draws the card and compares it.
 - **What it does not show:** why anyone gave. That the company gave: the gifts are the people's own. The same order at small sums: at $1,000 a lobbying firm's people reach more members. How much a member keeps of a joint fund's shares after its costs. All of its limits are in [LIMITS.md](LIMITS.md).
@@ -12,7 +14,7 @@ No other company has more than 18. Gifts since Jan. 1, 2025, to the campaign com
 
 | Employer the givers list | Members at $40,000 or more | Members with any gift | All gifts |
 | --- | ---: | ---: | ---: |
-| Anthropic | 45 | 202 | $5,512,771.10 |
+| Anthropic | 47 | 206 | $5,584,271.10 |
 | Blackstone | 18 | 197 | $3,398,701.80 |
 | Apollo | 18 | 134 | $2,684,495.27 |
 | KKR | 15 | 92 | $1,689,319.53 |
@@ -47,9 +49,9 @@ No other company has more than 18. Gifts since Jan. 1, 2025, to the campaign com
 | Nvidia | 0 | 82 | $256,542.81 |
 | Citadel | 0 | 57 | $225,422.12 |
 
-## The 45 members
+## The 47 members
 
-24 senators and 21 members of the House. 29 Democrats and 16 Republicans. Together $3,080,244.90.
+24 senators and 23 members of the House. 30 Democrats and 17 Republicans. Together $3,179,244.90.
 
 | | Member | | Total | Given directly | Allocated by joint fundraisers |
 | ---: | --- | --- | ---: | ---: | ---: |
@@ -80,28 +82,30 @@ No other company has more than 18. Gifts since Jan. 1, 2025, to the campaign com
 | 25 | Ted Budd | R-NC | $55,500 | $0 | $55,500 |
 | 26 | Kirsten Gillibrand | D-NY | $55,000 | $7,000 | $48,000 |
 | 27 | Jennifer McClellan | D-VA | $54,500 | $54,500 | $0 |
-| 28 | Bill Foster | D-IL | $53,000 | $53,000 | $0 |
-| 29 | Gregory Meeks | D-NY | $53,000 | $28,000 | $25,000 |
-| 30 | Ro Khanna | D-CA | $52,250 | $52,250 | $0 |
-| 31 | Jack Reed | D-RI | $52,000 | $52,000 | $0 |
-| 32 | Mike Lawler | R-NY | $51,357.14 | $0 | $51,357.14 |
-| 33 | Tom Emmer | R-MN | $50,330.58 | $0 | $50,330.58 |
-| 34 | Patty Murray | D-WA | $49,500 | $49,500 | $0 |
-| 35 | Cory Booker | D-NJ | $48,000 | $5,000 | $43,000 |
-| 36 | Jake Auchincloss | D-MA | $46,250 | $12,250 | $34,000 |
-| 37 | Mike Rogers | R-AL | $45,000 | $45,000 | $0 |
-| 38 | Henry Cuellar | D-TX | $44,500 | $44,500 | $0 |
-| 39 | Jill Tokuda | D-HI | $44,500 | $44,500 | $0 |
-| 40 | Troy Carter | D-LA | $44,500 | $10,500 | $34,000 |
-| 41 | Sam Liccardo | D-CA | $43,500 | $19,000 | $24,500 |
-| 42 | Doris Matsui | D-CA | $43,000 | $27,000 | $16,000 |
-| 43 | Katherine Clark | D-MA | $42,500 | $14,000 | $28,500 |
-| 44 | Roger Wicker | R-MS | $42,000 | $37,000 | $5,000 |
-| 45 | Raphael Warnock | D-GA | $40,000 | $40,000 | $0 |
+| 28 | Brian Mast | R-FL | $54,000 | $40,000 | $14,000 |
+| 29 | Bill Foster | D-IL | $53,000 | $53,000 | $0 |
+| 30 | Gregory Meeks | D-NY | $53,000 | $28,000 | $25,000 |
+| 31 | Ro Khanna | D-CA | $52,250 | $52,250 | $0 |
+| 32 | Jack Reed | D-RI | $52,000 | $52,000 | $0 |
+| 33 | Mike Lawler | R-NY | $51,357.14 | $0 | $51,357.14 |
+| 34 | Tom Emmer | R-MN | $50,330.58 | $0 | $50,330.58 |
+| 35 | Patty Murray | D-WA | $49,500 | $49,500 | $0 |
+| 36 | Cory Booker | D-NJ | $48,000 | $5,000 | $43,000 |
+| 37 | Jake Auchincloss | D-MA | $46,250 | $12,250 | $34,000 |
+| 38 | Don Beyer | D-VA | $45,000 | $45,000 | $0 |
+| 39 | Mike Rogers | R-AL | $45,000 | $45,000 | $0 |
+| 40 | Henry Cuellar | D-TX | $44,500 | $44,500 | $0 |
+| 41 | Jill Tokuda | D-HI | $44,500 | $44,500 | $0 |
+| 42 | Troy Carter | D-LA | $44,500 | $10,500 | $34,000 |
+| 43 | Sam Liccardo | D-CA | $43,500 | $19,000 | $24,500 |
+| 44 | Doris Matsui | D-CA | $43,000 | $27,000 | $16,000 |
+| 45 | Katherine Clark | D-MA | $42,500 | $14,000 | $28,500 |
+| 46 | Roger Wicker | R-MS | $42,000 | $37,000 | $5,000 |
+| 47 | Raphael Warnock | D-GA | $40,000 | $40,000 | $0 |
 
 ## Who gave it
 
-62 people gave all of it. Ten of them gave $1,516,344.26, 49%. GIVERS_45.tsv names each of them with the 74 spellings on the filings. Spellings were joined where the ZIP code and the job agree or only a hyphen or space differs. Anthropic had approximately 5,300 employees on Sept. 30, 2026, by its prospectus.
+62 people gave all of it. Ten of them gave $1,583,344.26, 50%. GIVERS_45.tsv names each of them with the 74 spellings on the filings. Spellings were joined where the ZIP code and the job agree or only a hyphen or space differs. Anthropic had approximately 5,300 employees on Sept. 30, 2026, by its prospectus.
 
 ## What counts
 
@@ -109,8 +113,9 @@ No other company has more than 18. Gifts since Jan. 1, 2025, to the campaign com
 - Gifts to the member's own campaign committees and leadership PACs, with refunds taken off. Gifts a committee says it will refund are left out.
 - Shares from joint fundraising committees as allocated, before shared costs, by the date of the donor's gift. Gifts made in 2023 and 2024 are out, also where a joint fund passed them on in 2025.
 - One set of name rules for every company. Misspellings and subsidiaries are counted with their company: Athene with Apollo, Global Atlantic with KKR, YouTube, Waymo, DeepMind and Verily with Google, LinkedIn and GitHub with Microsoft. NAME_RULES.tsv lists every spelling. Without the subsidiaries the counts of the first six are the same.
+- On 20 gift lines of people at Anthropic, $75,000, employer and job stand in each other's columns: three in FEC report 2050797 of Mike Lee's leadership PAC, and 17 in reports of House members: Brian Mast (2043226), Don Beyer (1994264), Jared Moskowitz (2024027, 2055661), Vince Fong (1994385, with a refund of $3,500), Vicente Gonzalez (2057576), Emilia Sykes (2055440), Shomari Figures (2057540), Nellie Pou (2057513), Madeleine Dean (2038641) and Greg Stanton (1952424). The tables here show the employer as the employer.
 - Retired, self-employed and unnamed employers are left out. LEFT_OUT.tsv lists those entries.
-- No PAC or ad money. Two $500 gifts of Jared Powell, a registered lobbyist who lists Anthropic, stay in the count by employer, for Brett Guthrie and Jay Obernolte. The table of the 45 leaves them out.
+- No PAC or ad money. Two $500 gifts of Jared Powell, a registered lobbyist who lists Anthropic, stay in the count by employer, for Brett Guthrie and Jay Obernolte. The table of the 47 leaves them out.
 
 ## How it was tested
 
@@ -120,17 +125,17 @@ No other company has more than 18. Gifts since Jan. 1, 2025, to the campaign com
 
 ## Files
 
-LINES_TOP_COMPANIES.tsv holds 9,962 filing lines: every gift counted for Anthropic, Blackstone, Apollo, KKR, Jane Street and Google, and the 732 for Nvidia, each with filing number, line and address. They add to the counts. MEMBERS_OTHER_COMPANIES.tsv names the members at $40,000 for the other five. THRESHOLDS.tsv repeats the count at nine levels. REPORTS.tsv lists the 11,460 reports read. MEMBERS_45.tsv and COMPANIES.tsv hold the tables above.
+LINES_TOP_COMPANIES.tsv holds 9,983 filing lines: every gift counted for Anthropic, Blackstone, Apollo, KKR, Jane Street and Google, and the 732 for Nvidia, each with filing number, line and address. They add to the counts. MEMBERS_OTHER_COMPANIES.tsv names the members at $40,000 for the other five. THRESHOLDS.tsv repeats the count at nine levels. REPORTS.tsv lists the 11,460 reports read. MEMBERS_45.tsv and COMPANIES.tsv hold the tables above.
 
 - reports: https://docquery.fec.gov/dcdev/ · each line names its own filing
 - house: https://clerk.house.gov/xml/lists/MemberData.xml · published Dec. 3, 2026
 - senate: https://www.senate.gov/general/contact_information/senators_cfm.xml · read Dec. 21, 2026
 - employees: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm · prospectus of Nov. 19, 2026
 
-RECOUNT.tsv repeats the count of the seven employers on the card, made from LINES_TOP_COMPANIES.tsv by the script below.
+RECOUNT.tsv holds the count of the seven employers on the card as corrected on December 30, 2026, made from LINES_TOP_COMPANIES.tsv by the script below.
 
 ## Check and redraw
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the 21 lines added since (20 gifts and a refund), which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

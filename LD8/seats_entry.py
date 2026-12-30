@@ -55,12 +55,26 @@ def recount(t, case):
     return dict(rank=rank, people=people, total=total, straight=straight, order=order, six=sum(six.values()), six_direct=sum(cents(rank[e]["direct_usd_refunds_off"]) for e in case["giants"]))
 
 
-def spec(t, case):
-    n = recount(t, case)
+def as_posted(t, case, n):
+    """The count as the posted picture shows it: the same lines without those added since."""
+    since, by, straight = {tuple(k) for k in case["posted"]["lines_added_since"]}, defaultdict(int), 0
+    need(len(since & {(l["filing"], l["filing_line"]) for l in t["LINES.tsv"]}) == len(since), "a line added since the posting is missing")
+    for l in t["LINES.tsv"]:
+        if (l["filing"], l["filing_line"]) not in since:
+            by[l["bioguide"]] += cents(l["signed_usd"])
+            straight += cents(l["signed_usd"]) if l["kind"] != "joint" else 0
+    total, senators = sum(by.values()), sum(c > 0 for c in by.values())
+    need((senators, total) == (case["posted"]["senators"], cents(case["posted"]["usd"])), "the numbers as posted differ")
+    money = lambda c: f"{Decimal(c) / 100:.2f}"
+    row = {**n["rank"][case["leader"]], "to_senators_not_up_usd": money(total), "direct_usd_refunds_off": money(straight), "senators": str(senators)}
+    return {**n, "rank": {**n["rank"], case["leader"]: row}, "total": total, "straight": straight, "senators": senators}
+
+
+def spec(case, n):
     row = lambda r: dict(label=case["short"].get(r["employer"], r["employer"]), value=whole(cents(r["to_senators_not_up_usd"])), direct=whole(cents(r["direct_usd_refunds_off"])))
     million = f"${(Decimal(n['total']) / 10**8).quantize(Decimal('.1'), ROUND_HALF_UP)} million"
     second = n["order"][1]
-    return dict(rows=[row(r) for r in t["RANK.tsv"][:case["bars"]]], apart=dict(label=case["apart"], value=whole(n["six"]), direct=whole(n["six_direct"])), amount=million,
+    return dict(rows=[row(r) for r in list(n["rank"].values())[:case["bars"]]], apart=dict(label=case["apart"], value=whole(n["six"]), direct=whole(n["six_direct"])), amount=million,
                 principle=case["principle"].format(leader=case["leader"], first=whole(n["straight"]), second=second, second_usd=whole(cents(n["rank"][second]["direct_usd_refunds_off"]))),
                 name=case["name"].format(n=len(n["people"])), **{k: case[k] for k in ("kicker", "amount_label", "key_full", "key_light", "apart_names", "limits", "source")})
 
@@ -86,6 +100,11 @@ def readme(raw, t, case, n):
                   f"gave less as well: {usd(n['six'])}, or {usd(n['six_direct'])} by direct gifts alone", f"{len(n['people'])} of the 100 senators", f"LINES.tsv ({len(t['LINES.tsv'])} filing lines"):
         need(words in page, "the README does not say: " + words)
     need(f"{usd(n['total'] - n['straight'])}, is shares of joint funds" in raw["LIMITS.md"].decode("utf-8"), "the LIMITS do not name the joint shares")
+    need(page.startswith(f"# {a['senators']} senators whose seats were not up in 2026 got {usd(n['total'])} from people"), "the README title differs from the recount")
+    was = as_posted(t, case, n)
+    line = [x for x in page.splitlines() if x.startswith("**Corrected on December 30, 2026:** ")]
+    need(len(line) == 1 and f"it is {a['senators']} senators and {usd(n['total'])}." in line[0] and f"said {was['senators']} and {usd(was['total'])}, because" in line[0],
+         "the README does not say what was corrected")
     return finish(page).encode()
 
 
@@ -95,10 +114,14 @@ def cents_of(row):
 
 def files(raw, case, fonts):
     t = read(raw, TABLES, TEXTS)
-    s, n = spec(t, case), recount(t, case)
+    n = recount(t, case)
+    was = as_posted(t, case, n)
+    now, s = spec(case, n), spec(case, was)                    # the tables hold the corrected count, the picture stays as posted
+    facts = labels(now) + (f"Corrected on December 30, 2026: {usd(n['total'])} to {n['rank'][case['leader']]['senators']} senators. The picture shows {usd(was['total'])}, "
+                           f"as posted on {case['posted']['day']}, then to {was['senators']} senators.\n").encode()
     image, boxes = tiers_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": labels(s), "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
+    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts, "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["employer", "usd", "direct_usd"], [dict(employer=r["employer"], usd=r["to_senators_not_up_usd"], direct_usd=r["direct_usd_refunds_off"]) for r in t["RANK.tsv"][:case["bars"]]] +
                                  [dict(employer=case["apart"], usd=f"{Decimal(n['six']) / 100:.2f}", direct_usd=f"{Decimal(n['six_direct']) / 100:.2f}")])}

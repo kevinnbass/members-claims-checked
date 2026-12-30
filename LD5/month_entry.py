@@ -81,8 +81,20 @@ def recount(t, case):
                 pale=[r["month"] for r in rows if r["reports"] != "complete"])
 
 
-def spec(t, case):
-    n = recount(t, case)
+def as_posted(t, case, n):
+    """The count as the posted picture shows it: the same lines without those added since."""
+    since, by, straight = {tuple(k) for k in case["posted"]["lines_added_since"]}, dict(n["by"]), n["direct_year"]
+    mine = [l for l in t["LINES.tsv"] if l["company"] == case["leader"] and (l["filing"], l["filing_line"]) in since]
+    need(len(mine) == len(since), "a line added since the posting is missing")
+    for l in mine:
+        by[l["month"]] -= cents(l["signed_usd"])
+        straight -= cents(l["signed_usd"]) if l["month"][:4] == case["year"] and l["kind"] != "joint" else 0
+    year = sum(v for m, v in by.items() if m[:4] == case["year"])
+    need((year, straight, by[case["month"]]) == (cents(case["posted"]["year_usd"]), cents(case["posted"]["year_direct_usd"]), n["top"]), "the numbers as posted differ")
+    return {**n, "by": by, "year": year, "direct_year": straight}
+
+
+def spec(case, n):
     whole = lambda c: usd(c // 100 * 100)               # whole dollars on the card, the cents stand in the tables
     need(n["pale"] == case["pale"], "months whose reports are not complete")
     need(case["name"].startswith(f"${Decimal(n['top']) / 10**8:.1f} million "), "the title differs from the month")
@@ -111,6 +123,9 @@ def readme(raw, t, case, n):
     party = {k: sum(cents(p["september_usd"]) for p in t["SEPTEMBER_MEMBERS.tsv"] if p["party"] == k) for k in "DR"}
     senate = [p for p in t["SEPTEMBER_MEMBERS.tsv"] if p["chamber"] == "Senate"]
     share = (Decimal(100) * n["total"](n["late"]) / n["total"](senate)).quantize(Decimal("0.1"), ROUND_HALF_UP)
+    line, was = [x for x in page.splitlines() if x.startswith("**Corrected on December 30, 2026:** ")], case["posted"]
+    need(len(line) == 1 and f"All of {case['year']} is {usd(n['year'])}, {usd(n['direct_year'])} of it in direct gifts. The page said {usd(cents(was['year_usd']))} and {usd(cents(was['year_direct_usd']))}, because" in line[0],
+         "the README does not say what was corrected")
     for words in (f"{named(case['month'])}: {usd(n['top'])} in one month", f"In all of {case['year']} such gifts came to {usd(n['year'])}.",
                   f"alone is {Decimal(n['top']) / n['year']:.1f} times that",
                   f"it is {usd(n['direct'])} in {named(case['month'])} against {usd(n['direct_year'])} in {case['year']}", f"{n['givers']} people. That is about ${round(n['top'] / 3000000):,},000 a day",
@@ -123,10 +138,13 @@ def readme(raw, t, case, n):
 
 def files(raw, case, fonts):
     t = tables(raw)
-    s, n = spec(t, case), recount(t, case)
+    n = recount(t, case)
+    now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
+    facts = labels(now) + (f"Corrected on December 30, 2026: {usd(n['year'])} in all of {case['year']}, {usd(n['direct_year'])} in direct gifts. The picture shows {s['span_label'].split(': ')[1]} and "
+                           f"{usd(cents(case['posted']['year_direct_usd']) // 100 * 100)}, as posted on {case['posted']['day']}.\n").encode()
     image, boxes = month_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": labels(s),
+    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["month", "usd"], [dict(month=m, usd=f"{Decimal(v) / 100:.2f}") for m, v in n["by"].items()])}

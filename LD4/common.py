@@ -8,13 +8,13 @@ import re
 import rank_art
 
 REDRAW = """
-RECOUNT.tsv repeats the numbers on the card, made from the tables by the script below.
+RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, made from the tables by the script below.
 
 ## Check and redraw
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the three Senate lines added since, which INPUT.json names. The picture has no number of the House. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """
 
 

@@ -117,7 +117,7 @@
   "foot": "With shares of joint fundraisers. Direct gifts alone: {da} and {db}."
  },
  "page": {
-  "picture": "Two large numbers with bars, {a} in 2024 and {b} in 2026",
+  "picture": "The card as first published: two large numbers with bars, {a} in 2024 and {b} in 2026",
   "text": [
    "With their shares of joint fundraisers, people who list Anthropic as their employer gave {a} in 2024 and {b:exact} in 2026, through November 23, to those who sit in Congress today. That is more than {times} times as much.",
    "By direct gifts alone it is {da} and {db:exact}, more than {dtimes} times as much. The jump is there both ways."
@@ -155,7 +155,8 @@
    "The company grew many times over in these two years, and both are election years.",
    "Counted are the campaigns and own committees of those who sit in Congress today. Some of them were candidates in 2024.",
    "The sum of 2024 is an upper bound: one gift to a joint fund is counted whole.",
-   "With shares of joint fundraisers means the part of a gift to a joint fund that the member's committees reported, before the costs of the fund. Direct gifts alone leave them out."
+   "With shares of joint fundraisers means the part of a gift to a joint fund that the member's committees reported, before the costs of the fund. Direct gifts alone leave them out.",
+   "The reports of 2024 were not looked through for gifts with employer and job in each other's columns. The reports of 2025 and 2026 were."
   ],
   "sources": [
    {
@@ -171,8 +172,22 @@
    {
     "what": "The September entry of the same repository, every gift of 2025 and 2026 with its filing and line, LINES.tsv",
     "address": "https://github.com/kevinnbass/members-claims-checked",
-    "sha256": "e031ae61b97947e93ff3088821719dbb50ac447d03090d01685f5b7e7a9be7f0"
+    "sha256": "6e7c728fdcd2df64a138f121c49c8cfcfb67532a8ae97e16871ee9c8f5db5fe2"
    }
-  ]
+  ],
+  "correction": "**Corrected on December 30, 2026:** 2026 is {b:exact}, {db:exact} of it in direct gifts, and 2025 is {mid:exact} and {dmid:exact}. The page said {was_b:exact} and {was_db:exact} for 2026, {was_mid:exact} and {was_dmid:exact} for 2025, and more than {was_times} and {was_dtimes} times as much, because on 20 gift lines of Mike Lee's leadership PAC and of 10 members of the House employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. The picture shows the bars as first published; its rounded numbers are the same."
+ },
+ "posted": {
+  "when": "as first published",
+  "by_year": {
+   "2025": {
+    "with_shares_of_joint_funds": "455537.12",
+    "direct_gifts_alone": "346287.12"
+   },
+   "2026": {
+    "with_shares_of_joint_funds": "5057233.98",
+    "direct_gifts_alone": "2763103.40"
+   }
+  }
  }
 }

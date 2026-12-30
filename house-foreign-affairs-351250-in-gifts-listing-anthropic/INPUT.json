@@ -264,9 +264,9 @@
       "allocated_usd": "0.00",
       "bioguide": "B001292",
       "chamber": "House",
-      "direct_usd": "38000.00",
+      "direct_usd": "45000.00",
       "name": "Don Beyer",
-      "own_usd": "38000.00",
+      "own_usd": "45000.00",
       "party": "D",
       "state": "VA"
     },
@@ -934,9 +934,9 @@
       "allocated_usd": "0.00",
       "bioguide": "D000631",
       "chamber": "House",
-      "direct_usd": "17000.00",
+      "direct_usd": "20500.00",
       "name": "Madeleine Dean",
-      "own_usd": "17000.00",
+      "own_usd": "20500.00",
       "party": "D",
       "state": "PA"
     },
@@ -1234,9 +1234,9 @@
       "allocated_usd": "0.00",
       "bioguide": "F000481",
       "chamber": "House",
-      "direct_usd": "6611.12",
+      "direct_usd": "10111.12",
       "name": "Shomari Figures",
-      "own_usd": "6611.12",
+      "own_usd": "10111.12",
       "party": "D",
       "state": "AL"
     },
@@ -1324,9 +1324,9 @@
       "allocated_usd": "7000.00",
       "bioguide": "F000480",
       "chamber": "House",
-      "direct_usd": "3500.00",
+      "direct_usd": "7000.00",
       "name": "Vince Fong",
-      "own_usd": "10500.00",
+      "own_usd": "14000.00",
       "party": "R",
       "state": "CA"
     },
@@ -1554,9 +1554,9 @@
       "allocated_usd": "0.00",
       "bioguide": "G000581",
       "chamber": "House",
-      "direct_usd": "3500.00",
+      "direct_usd": "7000.00",
       "name": "Vicente Gonzalez",
-      "own_usd": "3500.00",
+      "own_usd": "7000.00",
       "party": "D",
       "state": "TX"
     },
@@ -2551,12 +2551,12 @@
       "state": "KY"
     },
     {
-      "allocated_usd": "7000.00",
+      "allocated_usd": "14000.00",
       "bioguide": "M001199",
       "chamber": "House",
-      "direct_usd": "26000.00",
+      "direct_usd": "40000.00",
       "name": "Brian Mast",
-      "own_usd": "33000.00",
+      "own_usd": "54000.00",
       "party": "R",
       "state": "FL"
     },
@@ -2934,9 +2934,9 @@
       "allocated_usd": "0.00",
       "bioguide": "M001217",
       "chamber": "House",
-      "direct_usd": "0.00",
+      "direct_usd": "7000.00",
       "name": "Jared Moskowitz",
-      "own_usd": "0.00",
+      "own_usd": "7000.00",
       "party": "D",
       "state": "FL"
     },
@@ -3264,9 +3264,9 @@
       "allocated_usd": "0.00",
       "bioguide": "P000621",
       "chamber": "House",
-      "direct_usd": "0.00",
+      "direct_usd": "3500.00",
       "name": "Nellie Pou",
-      "own_usd": "0.00",
+      "own_usd": "3500.00",
       "party": "D",
       "state": "NJ"
     },
@@ -3754,9 +3754,9 @@
       "allocated_usd": "0.00",
       "bioguide": "S001211",
       "chamber": "House",
-      "direct_usd": "0.00",
+      "direct_usd": "2500.00",
       "name": "Greg Stanton",
-      "own_usd": "0.00",
+      "own_usd": "2500.00",
       "party": "D",
       "state": "AZ"
     },
@@ -3864,9 +3864,9 @@
       "allocated_usd": "0.00",
       "bioguide": "S001223",
       "chamber": "House",
-      "direct_usd": "1500.00",
+      "direct_usd": "5000.00",
       "name": "Emilia Sykes",
-      "own_usd": "1500.00",
+      "own_usd": "5000.00",
       "party": "D",
       "state": "OH"
     },
@@ -4329,6 +4329,7 @@
     "outside": "2",
     "roster_as_of": "2026-12-03"
   },
+  "correction": "**Corrected on December 30, 2026:** it is {own[giving]} of the {own[members]} members and {ownt}. The page said {pown[giving]} and {pownt}, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. Ten of the lines, $34,000, went to members of this committee: Brian Mast $21,000, Jared Moskowitz $7,000, Madeleine Dean $3,500 and Greg Stanton $2,500. Mast, the chair, is now second with $54,000; he was fourth with $33,000. All of the House is {ch[giving]} members, {cht} in all and {cha} a member, not {pch[giving]}, {pcht} and {pcha}. The committee is still below that average. The picture shows the numbers as first published.",
   "lines": [
     {
       "bioguide": "A000380",
@@ -4473,6 +4474,22 @@
       "public_url": "https://docquery.fec.gov/dcdev/posted/2038641.fec",
       "signed_usd": "3500.00",
       "transaction_id": "25459259"
+    },
+    {
+      "bioguide": "D000631",
+      "bucket": "direct_leadership",
+      "committee": "Mad 4 PA PAC",
+      "committee_id": "C00670844",
+      "committee_kind": "leadership PAC",
+      "date": "20260813",
+      "donor": "Kingsland, Neerav",
+      "employer": "Anthropic",
+      "filing": "2038641",
+      "filing_line": "887",
+      "occupation": "Technology",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2038641.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "25497971"
     },
     {
       "bioguide": "D000631",
@@ -5452,6 +5469,70 @@
     },
     {
       "bioguide": "M001199",
+      "bucket": "direct_campaign",
+      "committee": "MAST FOR CONGRESS",
+      "committee_id": "C00632257",
+      "committee_kind": "campaign committee",
+      "date": "20260429",
+      "donor": "ZIEGLER, DANIEL",
+      "employer": "ANTHROPIC",
+      "filing": "2043226",
+      "filing_line": "2119",
+      "occupation": "MACHINE LEARNING RESEARCHER",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2043226.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "SA11A.682557"
+    },
+    {
+      "bioguide": "M001199",
+      "bucket": "direct_campaign",
+      "committee": "MAST FOR CONGRESS",
+      "committee_id": "C00632257",
+      "committee_kind": "campaign committee",
+      "date": "20260429",
+      "donor": "ZIEGLER, DANIEL",
+      "employer": "ANTHROPIC",
+      "filing": "2043226",
+      "filing_line": "2120",
+      "occupation": "MACHINE LEARNING RESEARCHER",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2043226.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "SA11A.682558"
+    },
+    {
+      "bioguide": "M001199",
+      "bucket": "direct_campaign",
+      "committee": "MAST FOR CONGRESS",
+      "committee_id": "C00632257",
+      "committee_kind": "campaign committee",
+      "date": "20260511",
+      "donor": "JOHNSTON, SCOTT",
+      "employer": "ANTHROPIC",
+      "filing": "2043226",
+      "filing_line": "885",
+      "occupation": "MEMBER OF TECHNICAL STAFF",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2043226.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "SA11A.684104"
+    },
+    {
+      "bioguide": "M001199",
+      "bucket": "direct_campaign",
+      "committee": "MAST FOR CONGRESS",
+      "committee_id": "C00632257",
+      "committee_kind": "campaign committee",
+      "date": "20260511",
+      "donor": "JOHNSTON, SCOTT",
+      "employer": "ANTHROPIC",
+      "filing": "2043226",
+      "filing_line": "886",
+      "occupation": "MEMBER OF TECHNICAL STAFF",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2043226.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "SA11A.684105"
+    },
+    {
+      "bioguide": "M001199",
       "bucket": "joint_leadership",
       "committee": "VALOR PAC",
       "committee_id": "C00583153",
@@ -5657,6 +5738,38 @@
       "public_url": "https://docquery.fec.gov/dcdev/posted/2043226.fec",
       "signed_usd": "3500.00",
       "transaction_id": "SA11A.685589"
+    },
+    {
+      "bioguide": "M001199",
+      "bucket": "joint_campaign",
+      "committee": "MAST FOR CONGRESS",
+      "committee_id": "C00632257",
+      "committee_kind": "campaign committee",
+      "date": "20260630",
+      "donor": "GUPTA, RISHI",
+      "employer": "ANTHROPIC",
+      "filing": "2043226",
+      "filing_line": "2647",
+      "occupation": "SOFTWARE ENGINEER",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2043226.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "SA.682510.14.0045"
+    },
+    {
+      "bioguide": "M001199",
+      "bucket": "joint_campaign",
+      "committee": "MAST FOR CONGRESS",
+      "committee_id": "C00632257",
+      "committee_kind": "campaign committee",
+      "date": "20260630",
+      "donor": "GUPTA, RISHI",
+      "employer": "ANTHROPIC",
+      "filing": "2043226",
+      "filing_line": "2656",
+      "occupation": "SOFTWARE ENGINEER",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2043226.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "SA.682510.15.0045"
     },
     {
       "bioguide": "M001199",
@@ -5995,6 +6108,38 @@
       "transaction_id": "10655243"
     },
     {
+      "bioguide": "M001217",
+      "bucket": "direct_campaign",
+      "committee": "Jared Moskowitz for Congress",
+      "committee_id": "C00807628",
+      "committee_kind": "campaign committee",
+      "date": "20260829",
+      "donor": "Markov, Todor",
+      "employer": "Anthropic",
+      "filing": "2024027",
+      "filing_line": "2567",
+      "occupation": "Member Of Technical Staff",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2024027.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "10703821"
+    },
+    {
+      "bioguide": "M001217",
+      "bucket": "direct_campaign",
+      "committee": "Jared Moskowitz for Congress",
+      "committee_id": "C00807628",
+      "committee_kind": "campaign committee",
+      "date": "20261020",
+      "donor": "Saunders, William",
+      "employer": "Anthropic",
+      "filing": "2055661",
+      "filing_line": "2179",
+      "occupation": "Ai Researcher",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/2055661.fec",
+      "signed_usd": "3500.00",
+      "transaction_id": "11400885"
+    },
+    {
       "bioguide": "P000605",
       "bucket": "joint_campaign",
       "committee": "Patriots for Perry",
@@ -6041,9 +6186,25 @@
       "public_url": "https://docquery.fec.gov/dcdev/posted/1995196.fec",
       "signed_usd": "1857.14",
       "transaction_id": "SA12.226345"
+    },
+    {
+      "bioguide": "S001211",
+      "bucket": "direct_leadership",
+      "committee": "Getting Results by Engaging the Grassroots PAC",
+      "committee_id": "C00758862",
+      "committee_kind": "leadership PAC",
+      "date": "20251006",
+      "donor": "Bills, Steven",
+      "employer": "Antropic",
+      "filing": "1952424",
+      "filing_line": "3",
+      "occupation": "AI Researcher",
+      "public_url": "https://docquery.fec.gov/dcdev/posted/1952424.fec",
+      "signed_usd": "2500.00",
+      "transaction_id": "27501381"
     }
   ],
-  "occupation_limit": "- The count takes the employer box of each filing line. Ten more gifts, $34,000, print Anthropic only in the occupation box: Brian Mast $21,000 in six, Jared Moskowitz $7,000 in two, Madeleine Dean $3,500 in one, Greg Stanton $2,500 in one, typed \"Antropic\". They are in no figure here. With such gifts counted on both sides, 17 of the 51 have gifts, $385,250 in all and $7,554 a member, against $7,584 across the House, and Brian Mast is second with $54,000. The ten, and the eight lines of other House members ($24,500), are in [OCCUPATION_ONLY.tsv](OCCUPATION_ONLY.tsv).\n",
+  "occupation_limit": "- On ten of the lines, $34,000, the filing prints Anthropic in the occupation box and the job in the employer box: Brian Mast $21,000 in six, Jared Moskowitz $7,000 in two, Madeleine Dean $3,500 in one, Greg Stanton $2,500 in one, typed \"Antropic\". The tables here show the employer as the employer. Without such lines on both sides, 15 of the 51 have gifts, $351,250 in all and $6,887 a member, against $7,448 across the House, and Brian Mast is fourth with $33,000. The ten, and the eight lines of other House members ($24,500), stand as filed in [OCCUPATION_ONLY.tsv](OCCUPATION_ONLY.tsv).\n",
   "occupation_lines": [
     {
       "bioguide": "M001199",
@@ -6298,8 +6459,107 @@
       "signed_usd": "-3500.00"
     }
   ],
-  "occupation_note": " For Jared Moskowitz and Greg Stanton the filings print Anthropic in the occupation box only. See [LIMITS.md](LIMITS.md).",
+  "occupation_note": "",
   "point": "below the average",
+  "posted": {
+    "amounts": {
+      "B001292": {
+        "allocated_usd": "0.00",
+        "direct_usd": "38000.00",
+        "own_usd": "38000.00"
+      },
+      "D000631": {
+        "allocated_usd": "0.00",
+        "direct_usd": "17000.00",
+        "own_usd": "17000.00"
+      },
+      "F000480": {
+        "allocated_usd": "7000.00",
+        "direct_usd": "3500.00",
+        "own_usd": "10500.00"
+      },
+      "F000481": {
+        "allocated_usd": "0.00",
+        "direct_usd": "6611.12",
+        "own_usd": "6611.12"
+      },
+      "G000581": {
+        "allocated_usd": "0.00",
+        "direct_usd": "3500.00",
+        "own_usd": "3500.00"
+      },
+      "M001199": {
+        "allocated_usd": "7000.00",
+        "direct_usd": "26000.00",
+        "own_usd": "33000.00"
+      },
+      "M001217": {
+        "allocated_usd": "0.00",
+        "direct_usd": "0.00",
+        "own_usd": "0.00"
+      },
+      "P000621": {
+        "allocated_usd": "0.00",
+        "direct_usd": "0.00",
+        "own_usd": "0.00"
+      },
+      "S001211": {
+        "allocated_usd": "0.00",
+        "direct_usd": "0.00",
+        "own_usd": "0.00"
+      },
+      "S001223": {
+        "allocated_usd": "0.00",
+        "direct_usd": "1500.00",
+        "own_usd": "1500.00"
+      }
+    },
+    "chamber_usd": "3217671.10",
+    "lines_added_since": [
+      [
+        "2043226",
+        "885"
+      ],
+      [
+        "2043226",
+        "886"
+      ],
+      [
+        "2043226",
+        "2119"
+      ],
+      [
+        "2043226",
+        "2120"
+      ],
+      [
+        "2043226",
+        "2647"
+      ],
+      [
+        "2043226",
+        "2656"
+      ],
+      [
+        "2038641",
+        "887"
+      ],
+      [
+        "1952424",
+        "3"
+      ],
+      [
+        "2024027",
+        "2567"
+      ],
+      [
+        "2055661",
+        "2179"
+      ]
+    ],
+    "own_usd": "351250.00",
+    "when": "as first published"
+  },
   "roster": [
     {
       "bioguide": "M001199",

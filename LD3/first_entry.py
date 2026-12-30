@@ -2,7 +2,7 @@
 from collections import Counter, defaultdict
 import re
 
-from common import card, cents, finish, need, read, rows_of, seat, table, text, usd
+from common import card, cents, finish, labels, need, read, rows_of, seat, table, text, usd
 
 TABLES = {"EVERY_MEMBER_TOP_3.tsv": "bioguide name party state chamber employer_1 usd_1 flagged_not_counted_1 employer_2 usd_2 flagged_not_counted_2 "
                                     "employer_3 usd_3 flagged_not_counted_3 anthropic_usd anthropic_flagged_not_counted counted_as_first",
@@ -61,8 +61,16 @@ def recount(t, case):
     return dict(direct=direct, alone=alone, new=new, first=listed, top=order[:case["bars"]], people=people, ties=ties)
 
 
-def spec(t, case):
-    n = recount(t, case)
+def as_posted(case, n):
+    """The count as the posted picture shows it: without the members added since."""
+    since, who = set(case["posted"]["members_added_since"]), case["leader"]
+    need(all(since <= {p["bioguide"] for p in n[k]} for k in ("people", "alone")), "a member added since the posting is missing")
+    was = {**n, "first": {**n["first"], who: n["first"][who] - len(since)}, "direct": {**n["direct"], who: n["direct"][who] - len(since)}}
+    need((was["first"][who], was["direct"][who]) == (case["posted"]["members"], case["posted"]["direct"]), "the numbers as posted differ")
+    return was
+
+
+def spec(case, n):
     need(n["top"][0] == case["leader"], "another employer leads")
     second = list(n["direct"])[1]
     return {**{k: case[k].format(n=n["first"][case["leader"]], leader=case["leader"], direct=n["direct"][case["leader"]], second=second, second_direct=n["direct"][second]) for k in ("kicker", "name", "measure", "principle", "limits", "source")}, "mark": case["leader"],
@@ -79,6 +87,12 @@ def readme(raw, case, n):
     plain = lambda rows: [re.sub(r",? (?:INC|LLC|LLP)\.? \| \$", " | $", r.upper()) for r in rows]        # the page may drop these endings
     need(plain(shown[len(head):]) == plain(second), "the second README table differs")
     party, chamber = Counter(p["party"] for p in n["people"]), Counter(p["chamber"] for p in n["people"])
+    line = [x for x in page.splitlines() if x.startswith("**Corrected on December 30, 2026:** ")]
+    need(len(line) == 1 and f"it is {len(n['people'])} members, and {len(n['alone'])} by direct gifts alone. The page said {case['posted']['members']} and {case['posted']['direct']}, because" in line[0],
+         "the README does not say what was corrected")
+    for p in (p for p in n["people"] if p["bioguide"] in case["posted"]["members_added_since"]):
+        need(f"With it {p['name'].split()[-1]} has {usd(cents(p['anthropic_usd']))} from {case['leader']}'s people, more than from {p['next_employer']}'s, {usd(cents(p['next_usd']))}." in line[0], "the README does not give the sums of the member added since")
+    need(page.startswith(f"# For {len(n['people'])} members of Congress"), "the README title differs from the recount")
     for words in (f"{len(n['people'])} members of Congress have more money", f"With them {n['top'][1]} is second, with {n['first'][n['top'][1]]}.",
                   f"By direct gifts alone {case['leader']} is first for {n['direct'][case['leader']]} members and {list(n['direct'])[1]} for {list(n['direct'].values())[1]}.",
                   f"{chamber['Senate']} senators and {chamber['House']} members of the House. {party['D']} Democrats and {party['R']} Republicans."):
@@ -94,6 +108,9 @@ def readme(raw, case, n):
 
 def files(raw, case, fonts):
     t = read(raw, TABLES, TEXTS)
-    s, n = spec(t, case), recount(t, case)
-    return {**raw, **card(s, fonts), "README.md": readme(raw, case, n), "INPUT.json": text(case),
+    n = recount(t, case)
+    now, s = spec(case, n), spec(case, as_posted(case, n))      # the tables hold the corrected count, the picture stays as posted
+    facts = labels(now) + (f"Corrected on December 30, 2026: {len(n['people'])} members, {len(n['alone'])} by direct gifts alone. The picture shows {case['posted']['members']} and {case['posted']['direct']}, "
+                           f"as posted on {case['posted']['day']}.\n").encode()
+    return {**raw, **card(s, fonts), "CAPTION_FACTS.txt": facts, "README.md": readme(raw, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["employer", "members"], [dict(employer=k, members=n["first"][k]) for k in n["top"]])}

@@ -1,8 +1,10 @@
-# 37 senators whose seats were not up in 2026 got $1,075,500 from people who list Anthropic as their employer, the most of any employer
+# 38 senators whose seats were not up in 2026 got $1,088,500 from people who list Anthropic as their employer, the most of any employer
 
-![The card: 37 senators whose seats were not up in 2026 got $1,075,500 from people who list Anthropic as their employer, the most of any employer](CARD.png)
+![The card as posted on December 21, 2026: 37 senators whose seats were not up in 2026 got $1,075,500 from people who list Anthropic as their employer, the most of any employer](CARD.png)
 
-People who list Anthropic as their employer gave $1,075,500 to 37 senators whose seats are not up until 2028 or 2030. That is the most of any employer, with the shares of joint funds and without them. With them BGR Group is second at $482,425. By direct gifts alone it is $508,500, and Arnold Ventures is second at $435,200. The people of Google, Microsoft, Amazon, Apple, Meta and Nvidia together gave less as well: $521,106.61, or $455,525.93 by direct gifts alone. Gifts since Jan. 1, 2025, to the senators' campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
+**Corrected on December 30, 2026:** it is 38 senators and $1,088,500. The page said 37 and $1,075,500, because [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC, received Nov. 30, 2026, has employer and job in each other's columns, and the count had looked for Anthropic in the employer column only. Three gifts, $13,000, are added; Lee's seat is up in 2028. The picture shows the number as posted on December 21.
+
+People who list Anthropic as their employer gave $1,088,500 to 38 senators whose seats are not up until 2028 or 2030. That is the most of any employer, with the shares of joint funds and without them. With them BGR Group is second at $482,425. By direct gifts alone it is $508,500, and Arnold Ventures is second at $435,200. The people of Google, Microsoft, Amazon, Apple, Meta and Nvidia together gave less as well: $521,106.61, or $455,525.93 by direct gifts alone. Gifts since Jan. 1, 2025, to the senators' campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
 
 - **The tables behind the card:** [the employers](RANK.tsv), [the senators](SENATORS.tsv), [every filing line of people who list Anthropic](LINES.tsv), [the seats that were up](SEATS_2026.tsv), [the names joined](FIRST_15_BY_NAME_AND_SENATOR.tsv), [the count made again](RECOUNT.tsv).
 - **The sources:** reports filed with the Federal Election Commission, in [its folder of filings](https://docquery.fec.gov/dcdev/). Every line names its own filing. The year of each seat is from [the commission's candidate file](https://www.fec.gov/files/bulk-downloads/2026/cn26.zip).
@@ -12,7 +14,7 @@ People who list Anthropic as their employer gave $1,075,500 to 37 senators whose
 
 | | Employer the givers list | To senators not up in 2026 | Direct gifts alone | Senators |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | Anthropic | $1,075,500 | $508,500 | 37 |
+| 1 | Anthropic | $1,088,500 | $508,500 | 38 |
 | 2 | BGR Group | $482,425 | $371,425 | 41 |
 | 3 | Arnold Ventures | $437,533.33 | $435,200 | 30 |
 | 4 | Apollo | $431,302.13 | $408,302.13 | 23 |
@@ -54,19 +56,20 @@ People who list Anthropic as their employer gave $1,075,500 to 37 senators whose
 - 65 of the 100 senators in office in December 2026 hold seats that are up in 2028 or 2030. The year is the election year in the FEC's candidate file for each of them. The other 35 seats, two of them by special election, were on the ballot in 2026.
 - Shares from joint fundraising committees as allocated, before shared costs. Refunds are taken off. The rule is the same for every employer.
 - Every employer named on the reports was ranked. Retired and self-employed people and entries that name no employer are left out.
+- On three lines of FEC report 2050797, Mike Lee's leadership PAC, employer and job stand in each other's columns. The tables here show the employer as the employer.
 - No PAC or ad money.
 
 ## Files
 
-RANK.tsv (every employer at $25,000 or more), SENATORS.tsv (all 65), SEATS_2026.tsv (the other 35), LINES.tsv (305 filing lines of people who list Anthropic), FIRST_15_BY_NAME_AND_SENATOR.tsv (every spelling behind the first 15 and the six tech giants, by senator).
+RANK.tsv (every employer at $25,000 or more), SENATORS.tsv (all 65), SEATS_2026.tsv (the other 35), LINES.tsv (308 filing lines of people who list Anthropic), FIRST_15_BY_NAME_AND_SENATOR.tsv (every spelling behind the first 15 and the six tech giants, by senator).
 
 - reports: https://docquery.fec.gov/dcdev/ · each line names its own filing
 - candidate file: https://www.fec.gov/files/bulk-downloads/2026/cn26.zip · read Nov. 28, 2026
 
-RECOUNT.tsv repeats the numbers on the card, made from the tables by the script below.
+RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, made from the tables by the script below.
 
 ## Check and redraw
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the three lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

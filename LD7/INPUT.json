@@ -5,6 +5,96 @@
   "key_light": "Joint fund shares",
   "key_second": "To Republicans",
   "people": 24,
+  "posted": {
+    "day": "December 21, 2026",
+    "lines_added_since": [
+      [
+        "2050797",
+        "15"
+      ],
+      [
+        "2050797",
+        "16"
+      ],
+      [
+        "2050797",
+        "17"
+      ],
+      [
+        "2043226",
+        "885"
+      ],
+      [
+        "2043226",
+        "886"
+      ],
+      [
+        "2043226",
+        "2119"
+      ],
+      [
+        "2043226",
+        "2120"
+      ],
+      [
+        "2043226",
+        "2647"
+      ],
+      [
+        "2043226",
+        "2656"
+      ],
+      [
+        "1994264",
+        "914"
+      ],
+      [
+        "1994264",
+        "916"
+      ],
+      [
+        "1994385",
+        "45"
+      ],
+      [
+        "1994385",
+        "287"
+      ],
+      [
+        "2057576",
+        "276"
+      ],
+      [
+        "2055440",
+        "22"
+      ],
+      [
+        "2057540",
+        "29"
+      ],
+      [
+        "2057513",
+        "176"
+      ],
+      [
+        "2038641",
+        "887"
+      ],
+      [
+        "1952424",
+        "3"
+      ],
+      [
+        "2024027",
+        "2567"
+      ],
+      [
+        "2055661",
+        "2179"
+      ]
+    ],
+    "usd": "3259989.93"
+  },
   "principle": "Includes shares of joint fundraising committees, before shared costs.",
   "retired": "`pairs_art.py` drew the first version of this card and is no longer used.",
   "sentence": "to members of Congress since Jan. 1, 2025.\nEvery one of them gave to both parties.\nAll {n} list Anthropic as their employer.",

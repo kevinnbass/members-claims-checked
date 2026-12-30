@@ -15,6 +15,16 @@
     "ANTROPIC"
   ],
   "first_day": "20250101",
+  "posted": {
+    "day": "December 21, 2026",
+    "givers": 62,
+    "members": 45,
+    "members_added_since": [
+      "B001292",
+      "M001199"
+    ],
+    "usd": "3080244.90"
+  },
   "size_usd": 40000,
   "staff": 5300
 }

@@ -21,16 +21,16 @@ Folder names stay as they are, codes included (LD1, DC64, GM3): posts already li
 
 How many sitting members of Congress have $40,000 or more from people who list the same employer, for every employer in the filings, by one rule. The money is from people, not from the companies. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
 
-- [45 members of Congress have $40,000 or more from people who list Anthropic as their employer](LD1/) · No other company has more than 18
-- [Anthropic 45, Nvidia 0](SM1/) · For Nvidia it is no member
+- [47 members of Congress have $40,000 or more from people who list Anthropic as their employer](LD1/) · No other company has more than 18 by the employer column, 19 at Apollo with lines that have employer and job in each other's columns · Corrected on Dec. 30, 2026: the page said 45
+- [Anthropic 47, Nvidia 0](SM1/) · For Nvidia it is no member · Corrected on Dec. 30, 2026: the page said 45
 - [The Senate Democrats' campaign committee: Anthropic $269,500, Nvidia $15,156](dscc_gifts_anthropic_against_nvidia/) · Gifts to the DSCC since Jan. 1, 2025, from people who list each company as their employer. The same people's gifts to the Republicans' Senate committee are on the page.
-- [62 people gave all of the money behind the 45 members with $40,000 or more](LD2/) · $3,080,244.90
-- [For 56 members of Congress, no other company's people gave more than Anthropic's](LD3/) · Jane Street is second, with 19
-- [57 senators from outside California, and not one gift from the senator's own state](LD4/) · $2,182,850
-- [September 2026: $1,418,556.44 in one month from people who list Anthropic as their employer](LD5/) · In all of 2025 such gifts came to $455,537.12
-- [Gifts to members of Congress from people who list Anthropic: under $20,000 in 2024, $5.1 million in 2026](anthropic_staff_gifts_to_congress_2024_and_2026/) · $18,685 in 2024 and $5,057,233.98 in 2026 with shares of joint funds. Direct gifts alone, $15,385 and $2,763,103.40
-- [24 people who list Anthropic as their employer gave to both parties](LD7/) · $3,259,989.93
-- [Gifts to senators whose seats were not up in 2026](LD8/) · $1,075,500 to 37 senators
+- [62 people gave all of the money behind the 47 members with $40,000 or more](LD2/) · $3,179,244.90 · Corrected on Dec. 30, 2026: the page said 45 members and $3,080,244.90
+- [For 57 members of Congress, no other company's people gave more than Anthropic's](LD3/) · Jane Street is second, with 19 · Corrected on Dec. 30, 2026: the page said 56
+- [58 senators from outside California, and not one gift from the senator's own state](LD4/) · $2,195,850 · Corrected on Dec. 30, 2026: the page said 57 senators and $2,182,850
+- [September 2026: $1,418,556.44 in one month from people who list Anthropic as their employer](LD5/) · In all of 2025 such gifts came to $458,037.12 · Corrected on Dec. 30, 2026: the page said $455,537.12 for 2025
+- [Gifts to members of Congress from people who list Anthropic: under $20,000 in 2024, $5.1 million in 2026](anthropic_staff_gifts_to_congress_2024_and_2026/) · $18,685 in 2024 and $5,126,233.98 in 2026 with shares of joint funds. Direct gifts alone, $15,385 and $2,812,103.40 · Corrected on Dec. 30, 2026: the page said $5,057,233.98 and $2,763,103.40
+- [24 people who list Anthropic as their employer gave to both parties](LD7/) · $3,297,489.93 · Corrected on Dec. 30, 2026: the page said $3,259,989.93
+- [Gifts to senators whose seats were not up in 2026](LD8/) · $1,088,500 to 38 senators · Corrected on Dec. 30, 2026: the page said $1,075,500 to 37 senators
 - [Andy Kim and the five highest on the Senate Banking Committee](AK1/) · Andy Kim (D-NJ) has $500
 
 ## Committees
@@ -38,8 +38,8 @@ How many sitting members of Congress have $40,000 or more from people who list t
 Each card adds up the members' own campaign committees and leadership PACs on the same measure as the member entries, beside the average of the whole chamber. The money is from people, not from the company.
 
 - [House Energy and Commerce Committee](CM1/) · $862,186.55 · reports through Dec. 9, 2026
-- [House Select Committee on China](CM2/) · $316,218.26 · reports through Dec. 9, 2026
-- [House Foreign Affairs Committee](house-foreign-affairs-351250-in-gifts-listing-anthropic/) · $351,250 · 15 of 51 members, below the House average · reports through Dec. 9, 2026
+- [House Select Committee on China](CM2/) · $318,718.26 · 13 of 24 members · reports through Dec. 9, 2026 · Corrected on Dec. 30, 2026: the page said $316,218.26 and 12 members
+- [House Foreign Affairs Committee](house-foreign-affairs-351250-in-gifts-listing-anthropic/) · $385,250 · 17 of 51 members, below the House average · reports through Dec. 9, 2026 · Corrected on Dec. 30, 2026: the page said $351,250 and 15 members
 - [Senate Armed Services Committee](CM3/) · $913,100 · reports through Dec. 9, 2026
 
 ## Members, A to Z

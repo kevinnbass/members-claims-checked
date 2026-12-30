@@ -16,13 +16,13 @@ TEXTS = ("README.md", "LIMITS.md")               # written by the owner of the c
 KINDS = {"direct", "joint", "partner", "moved", "refund"}
 RECOUNT = "measure value".split()
 REDRAW = """
-RECOUNT.tsv repeats the count, made from LINES_45.tsv by the script below. DOTS.json holds the place of every dot on the card. The 5,300 grey dots stand for the company's own approximate figure.
+RECOUNT.tsv holds the count as corrected on December 30, 2026, made from LINES_45.tsv by the script below. DOTS.json holds the place of every dot on the card. The 5,300 grey dots stand for the company's own approximate figure.
 
 ## Check and redraw
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds up every gift line again, compares each table and the table above with it, and compares every label and picture byte before it writes. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the table above with it, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the two members added since, whom INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """
 
 
@@ -88,8 +88,19 @@ def recount(t, case):
     return dict(givers=givers, members=members, total=total, ten=sum(cents(g["usd"]) for g in givers[:10]), spellings=len(spelled), lines=len(seen))
 
 
-def spec(t, case):
-    n = recount(t, case)
+def as_posted(t, case, n):
+    """The count as the posted picture shows it: the same lines without those of the members added since."""
+    since, by = set(case["posted"]["members_added_since"]), defaultdict(int)
+    need(since <= {m["bioguide"] for m in n["members"]}, "a member added since the posting is missing")
+    for l in t["LINES_45.tsv"]:
+        if l["bioguide"] not in since:
+            by[l["giver"]] += cents(l["signed_usd"])
+    was = {**n, "givers": [g for g in n["givers"] if by.get(g["giver"], 0) > 0], "members": [m for m in n["members"] if m["bioguide"] not in since], "total": sum(by.values())}
+    need((len(was["givers"]), len(was["members"]), was["total"]) == (case["posted"]["givers"], case["posted"]["members"], cents(case["posted"]["usd"])), "the numbers as posted differ")
+    return was
+
+
+def spec(case, n):
     millions = (Decimal(n["total"]) / 100000000).quantize(Decimal("0.1"), ROUND_HALF_UP)
     words = dict(givers=len(n["givers"]), members=len(n["members"]), total=usd(n["total"]), millions=millions, staff=f"{case['staff']:,}")
     return {**{k: v.format(**words) for k, v in case["card"].items()}, "few": len(n["givers"]), "many": case["staff"]}
@@ -110,6 +121,10 @@ def readme(raw, case, n):
     for m, g in zip(shown, n["givers"]):
         last, first = g["giver"].split(",")
         need(re.sub(r"[^A-Z]", "", m[2].upper()) == re.sub(r"[^A-Z]", "", first + last), "a README name differs: " + m[2])
+    line, was = [x for x in page.splitlines() if x.startswith("**Corrected on December 30, 2026:** ")], case["posted"]
+    need(len(line) == 1 and f"it is {len(n['members'])} members and {usd(n['total'])}, from the same {len(n['givers'])} people." in line[0] and
+         f"The page said {was['members']} and {usd(cents(was['usd']))}, because" in line[0], "the README does not say what was corrected")
+    need(page.startswith(f"# {len(n['givers'])} people who list Anthropic as their employer gave {usd(n['total'])} to {len(n['members'])} members"), "the README title differs from the recount")
     for words in (f"{len(n['members'])} members of Congress have ${case['size_usd']:,} or more",
                   f"{len(n['givers'])} people gave all of it: {usd(n['total'])} to", f"Ten of them gave {usd(n['ten'])}, {round(n['ten'] * 100 / n['total'])}%.",
                   f"approximately {case['staff']:,} employees", f"the {n['spellings']} spellings", f"the {n['lines']} filing lines"):
@@ -119,7 +134,11 @@ def readme(raw, case, n):
 
 def files(raw, case, fonts):
     t = read(raw)
-    s, n = spec(t, case), recount(t, case)
+    n = recount(t, case)
+    now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
+    was = case["posted"]
+    facts = labels(now) + (f"Corrected on December 30, 2026: {len(n['members'])} members and {usd(n['total'])}. The picture shows {was['members']} and {usd(cents(was['usd']))}, "
+                           f"as posted on {was['day']}.\n").encode()
     image, boxes, dots = dots_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
@@ -129,5 +148,5 @@ def files(raw, case, fonts):
     out = "\t".join(RECOUNT) + "\n" + "".join(f"{a}\t{b}\n" for a, b in rows)
     places = {k: [[round(x, 1), round(y, 1)] for x, y in v] for k, v in dots.items()}
     return {**raw, "README.md": readme(raw, case, n), "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes),
-            "DOTS.json": (json.dumps(places, separators=(",", ":")) + "\n").encode(), "CAPTION_FACTS.txt": labels(s),
+            "DOTS.json": (json.dumps(places, separators=(",", ":")) + "\n").encode(), "CAPTION_FACTS.txt": facts,
             "RECOUNT.tsv": out.encode(), "INPUT.json": text(case)}
