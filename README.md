@@ -108,6 +108,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Chuck Schumer** (Senate, D-NY): [what he said on dark money, and the checks that came after](schumer_on_dark_money_and_the_checks_that_came_after/) $175,500,000 to the super PAC for Senate Democrats, not to him
 - **Elissa Slotkin** (Senate, D-MI): [claim check: Nvidia chips in Chinese satellites](slotkin_satellite_post_dec18_2026/); [card on a post of Dec. 18](slotkin_ai_limits_legislation_post_dec18_2026/) $13,000
 - **Adam Smith** (House, D-WA): [gifts](DC94/) $65,000
+- **Darren Soto** (House, D-FL): [gifts](DC205/) $38,500
 - **Dan Sullivan** (Senate, R-AK): [gifts](DC98/) $110,000
 - **Jill Tokuda** (House, D-HI): [gifts](DC99/) $44,500
 - **Chris Van Hollen** (Senate, D-MD): [card on a post of Dec. 18](van_hollen_pause_on_frontier_ai_post_dec18_2026/) $84,000; [card on a post of Dec. 17](van_hollen_lutnick_refused_post_dec17_2026/) $84,000; [gifts](DC100/) $84,000

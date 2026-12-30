@@ -1,0 +1,27 @@
+{
+  "amount": "$38,500",
+  "kicker": "Campaign and leadership PAC gifts   /   U.S. House   /   D–FL",
+  "label": "Gifts listing Anthropic as the employer\nSince Jan. 1, 2025 · reports received through Dec. 9, 2026",
+  "name": "Darren Soto",
+  "note": "All gifts in the employer count went directly to the two committees.",
+  "rows": [
+    {
+      "label": "To the campaign committee",
+      "value": "$23,500"
+    },
+    {
+      "label": "To the leadership PAC",
+      "value": "$15,000"
+    },
+    {
+      "label": "Separate · People at OpenAI, Google DeepMind and\nTrajectory Labs, gifts to the campaign",
+      "value": "$5,500"
+    },
+    {
+      "label": "Separate · Anthropic lobbyists’ gifts (LD-203) to the campaign\nPersonal gifts Jan. 1, 2025 to June 30, 2026",
+      "value": "$2,750"
+    }
+  ],
+  "source": "FEC filings and LD-203 filings.",
+  "subtitle": "All of it came in since August 2, 2026. The reports run through Nov. 23, 2026."
+}
