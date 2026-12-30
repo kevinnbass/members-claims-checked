@@ -75,6 +75,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Maggie Hassan** (Senate, D-NH): [gifts](DC67/) $64,500
 - **Josh Hawley** (Senate, R-MO): [card on a post of Dec. 18](hawley_ai_chatbots_bill_post_dec18_2026/) $8,000
 - **John W. Hickenlooper** (Senate, D-CO): [card on a post of Dec. 20](hickenlooper_act_on_ai_safety_without_delay_post_dec20_2026/) $91,000; [card on a post of Dec. 18](hickenlooper_securing_ai_technologies_post_dec18_2026/) $92,000; [card on a post of Dec. 17](hickenlooper_ai_companies_at_their_word_post_dec17_2026/) $92,000
+- **Jon Husted** (Senate, R-OH): [gifts](DC202/) $74,000
 - **Mark Kelly** (Senate, D-AZ): [card on a post of Dec. 17](kelly_ai_safety_standards_post_dec17_2026/) $28,660
 - **Ro Khanna** (House, D-CA): [card on a post of Dec. 19](khanna_pause_new_ai_model_development_post_dec19_2026/) $52,300; [gifts](DC72/) $52,250
 - **Raja Krishnamoorthi** (House, D-IL): [card on a post of Dec. 18](krishnamoorthi_huang_investigation_post_dec18_2026/) $37,535
@@ -87,7 +88,8 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Jennifer McClellan** (House, D-VA): [gifts](DC82/) $54,500
 - **Dave McCormick** (Senate, R-PA): [card on a post of Dec. 20](mccormick_remote_access_security_act_in_package_post_dec20_2026/) $91,000; [card on a post of Dec. 18](mccormick_export_control_gaps_post_dec18_2026/) $98,000; [card on a post of Dec. 17](mccormick_export_controls_fallen_short_post_dec17_2026/) $98,000; [gifts](GM7/) $91,000
 - **Gregory Meeks** (House, D-NY): [gifts](DC79/) $53,000
-- **Nathaniel Moran** (House, R-TX): [card on a post of Dec. 17](moran_ai_safety_innovation_caucus_post_dec17_2026/) $64,500
+- **Ashley Moody** (Senate, R-FL): [gifts](DC201/) $113,000
+- **Nathaniel Moran** (House, R-TX): [gifts](DC203/) $60,500; [card on a post of Dec. 17](moran_ai_safety_innovation_caucus_post_dec17_2026/) $64,500
 - **Kevin Mullin** (House, D-CA): [card on a post of Dec. 18](mullin_ai_chatbot_ads_post_dec18_2026/) $41,000
 - **Patty Murray** (Senate, D-WA): [card on a post of Dec. 17](murray_ai_needs_guardrails_post_dec17_2026/) $53,000; [gifts](DC78/) $49,500
 - **Jay Obernolte** (House, R-CA): [card on a post of Dec. 20](obernolte_developers_and_their_safety_plans_post_dec20_2026/) $97,757.18
@@ -97,6 +99,7 @@ One line a member, by last name; each member's entries newest first. Three kinds
 - **Jimmy Panetta** (House, D-CA): [his post on SpaceX of Dec. 24, and his father's brief for Anthropic](panetta_spacex_and_anthropic/)
 - **Jack Reed** (Senate, D-RI): [card on a post of Dec. 17](reed_lutnick_no_excuse_post_dec17_2026/) $62,000; [gifts](DC90/) $52,000
 - **Pete Ricketts** (Senate, R-NE): [card on a post of Dec. 20, version with the funding line](ricketts_house_should_act_on_match_act_post_dec20_2026__with_the_funding_line_and_its_period/) $262,625; [card on a post of Dec. 20](ricketts_house_should_act_on_match_act_post_dec20_2026/) $262,625; [card on a post of Dec. 17](ricketts_ai_chips_lutnick_post_dec17_2026/) $203,500; [gifts](GM1/) $101,500
+- **Mike Rogers** (House, R-AL): [gifts](DC204/) $45,000
 - **Mike Rounds** (Senate, R-SD): [gifts](DC92/) $161,600
 - **Bernie Sanders** (Senate, I-VT): [the sentence on white-collar jobs in his bill to stop new data centers](twenty_of_1206374_job_cuts_blamed_on_moving_overseas/), [the seventeen quotations in the same bill](the_quotations_in_sanders_bill_to_stop_data_centers/)
 - **Patrick Ryan** (House, D-NY): [card on a post of Dec. 18](pat_ryan_trillion_dollar_ai_companies_post_dec18_2026/) $40,000; [card on a post of Dec. 18](pat_ryan_ai_evaluation_office_post_dec18_2026/) $40,000

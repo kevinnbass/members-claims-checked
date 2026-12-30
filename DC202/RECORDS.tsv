@@ -1,0 +1,67 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00204	employee	transfer_context	496784.22	2025-09-30	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	27	1919823	A27918EC1897543389CE	3083	https://docquery.fec.gov/dcdev/posted/1919823.fec
+V00205	employee	joint_whole	7000.00	2025-08-05	C00896928	TEAM HUSTED	S46B635EC4CB18CB	56	1939642	A988E73DD135D48FAAF6	741	https://docquery.fec.gov/dcdev/posted/1939642.fec
+V00206	employee	joint_campaign	3500.00	2025-08-05	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	28	1919823	ADE45BFB2012A4437AD8	3129	https://docquery.fec.gov/dcdev/posted/1919823.fec
+V00207	employee	transfer_context	1043819.07	2025-09-30	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	29	1919823	A2B663ABE2453473786E	3327	https://docquery.fec.gov/dcdev/posted/1919823.fec
+V00208	employee	joint_campaign	3500.00	2025-08-05	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	30	1919823	ADD6BBBBB41BA44BEA8B	3442	https://docquery.fec.gov/dcdev/posted/1919823.fec
+V00209	employee	lobbyist_overlap	500.00	2026-03-19	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	198	1987429	A43EF0004E14648539D4	16085	https://docquery.fec.gov/dcdev/posted/1987429.fec
+V00210	employee	direct_campaign	500.00	2026-05-02	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	232	1993936	A883D87F3D27D46E6861	17524	https://docquery.fec.gov/dcdev/posted/1993936.fec
+V00211	employee	transfer_context	13519.16	2026-08-06	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	650	2023761	SA12.1535140	21288	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00212	employee	additional_joint_source	8500.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	713	2024256	SA11A.908021	24	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00213	employee	additional_campaign_share	3500.00	2026-07-13	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	651	2023761	SA12.1535144	21292	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00214	employee	transfer_context	28510.21	2026-09-02	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	652	2023761	SA12.1557083	21293	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00215	employee	additional_joint_source	70247.93	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	708	2024256	SA11A.908025	19	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00216	employee	additional_campaign_share	3500.00	2026-07-14	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	653	2023761	SA12.1557086	21294	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00217	employee	additional_joint_source	20500.00	2026-07-17	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	716	2024256	SA11A.924850	29	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00218	employee	additional_campaign_share	3500.00	2026-07-17	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	654	2023761	SA12.1557088	21295	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00219	employee	additional_joint_source	8500.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	711	2024256	SA11A.908020	22	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00220	employee	additional_campaign_share	3500.00	2026-07-13	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	655	2023761	SA12.1557085	21297	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00221	employee	additional_joint_source	48000.00	2026-07-15	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	700	2024256	SA11A.908012	8	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00222	employee	additional_joint_source	20000.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	704	2024256	SA11A.907991	13	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00223	employee	additional_campaign_share	3500.00	2026-07-15	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	656	2023761	SA12.1557084	21298	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00224	employee	additional_joint_source	8780.99	2026-07-15	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	715	2024256	SA11A.908036	27	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00225	employee	additional_campaign_share	3500.00	2026-07-15	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	657	2023761	SA12.1557087	21299	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00226	employee	additional_joint_source	8500.00	2026-07-23	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	719	2024256	SA11A.925837	33	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00227	employee	additional_campaign_share	3500.00	2026-07-23	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	658	2023761	SA12.1557089	21301	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00228	employee	transfer_context	99570.78	2026-09-23	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	659	2023761	SA12.1574263	21999	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00229	employee	joint_whole	8500.00	2026-09-04	C00896928	TEAM HUSTED	S46B635EC4CB18CB	647	2023702	SA11A.1559318	366	https://docquery.fec.gov/dcdev/posted/2023702.fec
+V00230	employee	joint_campaign	3500.00	2026-09-04	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	660	2023761	SA.1559318.2.2609	22052	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00231	employee	transfer_context	86591.93	2026-09-30	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	661	2023761	SA12.1585969	22125	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00232	employee	joint_whole	8500.00	2026-09-23	C00896928	TEAM HUSTED	S46B635EC4CB18CB	646	2023702	SA11A.1575446	110	https://docquery.fec.gov/dcdev/posted/2023702.fec
+V00233	employee	joint_campaign	3500.00	2026-09-23	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	662	2023761	SA.1575446.2.2611	22140	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00234	employee	transfer_context	9766.49	2026-08-06	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	637	2023659	SA12.1535145	30	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00235	employee	additional_leadership_share	5000.00	2026-07-13	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	638	2023659	SA12.1535147	33	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00236	employee	transfer_context	28972.39	2026-09-02	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	639	2023659	SA12.1557095	34	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00237	employee	additional_leadership_share	5000.00	2026-07-14	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	640	2023659	SA12.1557098	35	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00238	employee	additional_leadership_share	5000.00	2026-07-17	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	641	2023659	SA12.1557100	36	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00239	employee	additional_leadership_share	5000.00	2026-07-13	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	642	2023659	SA12.1557097	37	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00240	employee	additional_leadership_share	5000.00	2026-07-13	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	643	2023659	SA12.1557096	38	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00241	employee	additional_leadership_share	5000.00	2026-07-15	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	644	2023659	SA12.1557099	39	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00242	employee	additional_leadership_share	5000.00	2026-07-23	C00896688	JOBS OPPORTUNITY NOW POLITICAL ACTION COMMITTEE	S46B635EC4CB18CB	645	2023659	SA12.1557101	40	https://docquery.fec.gov/dcdev/posted/2023659.fec
+V00243	employee	joint_other	5000.00	2026-09-04	C00912865	OHIO FLYER PAC	S46B635EC4CB18CB	626	2023178	SA12.4897.4	194	https://docquery.fec.gov/dcdev/posted/2023178.fec
+V00244	employee	joint_other	5000.00	2026-09-23	C00912865	OHIO FLYER PAC	S46B635EC4CB18CB	1266	2043264	SA12.4915.21	33	https://docquery.fec.gov/dcdev/posted/2043264.fec
+V00245	employee	outside_joint_whole	7500.00	2026-09-04	C00896928	TEAM HUSTED	S865895BB73DF6F7	5	2023702	SA11A.1559268	536	https://docquery.fec.gov/dcdev/posted/2023702.fec
+V00246	employee	outside_committee	5000.00	2026-09-04	C00912865	OHIO FLYER PAC	S46B635EC4CB18CB	625	2023178	SA12.4897.2	192	https://docquery.fec.gov/dcdev/posted/2023178.fec
+V00247	employee	outside_committee	2500.00	2026-09-04	C00027466	NRSC	S46B635EC4CB18CB	1170	2032982	SA12.31130130	53559	https://docquery.fec.gov/dcdev/posted/2032982.fec
+V00248	employee	outside_joint_whole	8500.00	2026-09-18	C00896928	TEAM HUSTED	S865895BB73DF6F7	4	2023702	SA11A.1570958	160	https://docquery.fec.gov/dcdev/posted/2023702.fec
+V00249	employee	outside_committee	3500.00	2026-09-18	C00027466	NRSC	S46B635EC4CB18CB	1171	2032982	SA12.31187147	53563	https://docquery.fec.gov/dcdev/posted/2032982.fec
+V00250	employee	outside_joint_whole	8500.00	2026-09-21	C00896928	TEAM HUSTED	S865895BB73DF6F7	6	2023702	SA11A.1572977	676	https://docquery.fec.gov/dcdev/posted/2023702.fec
+V00251	employee	outside_committee	5000.00	2026-09-21	C00912865	OHIO FLYER PAC	S46B635EC4CB18CB	1265	2043264	SA12.4915.20	32	https://docquery.fec.gov/dcdev/posted/2043264.fec
+V00252	employee	outside_committee	3500.00	2026-09-21	C00027466	NRSC	S46B635EC4CB18CB	1247	2038496	SA17.31210948	53042	https://docquery.fec.gov/dcdev/posted/2038496.fec
+V00253	pac	payment	2500.00	2026-08-06	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	553	2013792	23134221	99	https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00254	pac	receipt	2500.00	2026-08-31	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	649	2023761	SA11C.1569050	20897	https://docquery.fec.gov/dcdev/posted/2023761.fec
+V00255	lobbyist	ld203_item	1750.00	2026-01-26		HUSTED FOR SENATE	SC479EB4119722C5	results/2/contribution_items/2	444b6fd0-a8c7-47d4-adb1-89997a6a7e12	LD203-444b6fd0-a8c7-47d4-adb1-89997a6a7e12-003		https://lda.gov/api/v1/contributions/444b6fd0-a8c7-47d4-adb1-89997a6a7e12/
+V00256	lobbyist	ld2_quarter		2026-04-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/5/lobbying_activities/0/lobbyists/5/lobbyist	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	150286		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+V00257	lobbyist	direct_receipt_check	1750.00	2026-02-26	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	194	1987429	AB5D134BEEFF943E6B58	3858	https://docquery.fec.gov/dcdev/posted/1987429.fec
+V00258	lobbyist	ld203_item	3500.00	2026-02-24		HUSTED FOR SENATE	S8A094DE1BB5D779	results/22/contribution_items/5	3a724b44-a4ba-4771-a080-760be0ef3d0a	LD203-3a724b44-a4ba-4771-a080-760be0ef3d0a-006		https://lda.gov/api/v1/contributions/3a724b44-a4ba-4771-a080-760be0ef3d0a/
+V00259	lobbyist	ld2_quarter		2026-04-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/5/lobbying_activities/0/lobbyists/2/lobbyist	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	62605		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+V00260	lobbyist	direct_receipt_check	3500.00	2026-02-24	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	193	1987429	A8B0A550DD20A4470823	1835	https://docquery.fec.gov/dcdev/posted/1987429.fec
+V00261	lobbyist	ld203_item	500.00	2026-03-19		HUSTED FOR SENATE	S341AEA19EFE3C7F	results/2/contribution_items/0	4929fffa-404d-4e30-bb36-da3e6ae73834	LD203-4929fffa-404d-4e30-bb36-da3e6ae73834-001		https://lda.gov/api/v1/contributions/4929fffa-404d-4e30-bb36-da3e6ae73834/
+V00262	lobbyist	ld2_quarter		2026-04-20		ANTHROPIC	S78CD1AB7C64BE29	results/8/lobbying_activities/0/lobbyists/2/lobbyist	90cc74f3-1bd5-40c1-bba0-8d6e00fbb200	151129		https://lda.gov/api/v1/filings/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/
+V00263	lobbyist	direct_receipt_check	500.00	2026-03-19	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	198	1987429	A43EF0004E14648539D4	16085	https://docquery.fec.gov/dcdev/posted/1987429.fec
+V00264	lobbyist	ld203_item	2000.00	2026-03-24		HUSTED FOR SENATE	SA6612C19E1A625F	results/8/contribution_items/3	9a20b432-d6ff-44fd-8da8-ba4786f8e6a0	LD203-9a20b432-d6ff-44fd-8da8-ba4786f8e6a0-004		https://lda.gov/api/v1/contributions/9a20b432-d6ff-44fd-8da8-ba4786f8e6a0/
+V00265	lobbyist	ld2_quarter		2026-04-19		AQUIA GROUP INC.	S78CD1AB7C64BE29	results/3/lobbying_activities/0/lobbyists/0/lobbyist	342832c2-08e4-49cf-99d3-8c0a79549a6c	142229		https://lda.gov/api/v1/filings/342832c2-08e4-49cf-99d3-8c0a79549a6c/
+V00266	lobbyist	direct_receipt_check	2000.00	2026-03-24	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	197	1987429	A7910F46E2B4E41B5A6F	4380	https://docquery.fec.gov/dcdev/posted/1987429.fec
+V00267	lobbyist	ld203_item	1850.00	2026-03-27		HUSTED FOR SENATE	SC479EB4119722C5	results/2/contribution_items/4	444b6fd0-a8c7-47d4-adb1-89997a6a7e12	LD203-444b6fd0-a8c7-47d4-adb1-89997a6a7e12-005		https://lda.gov/api/v1/contributions/444b6fd0-a8c7-47d4-adb1-89997a6a7e12/
+V00268	lobbyist	ld2_quarter		2026-04-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/5/lobbying_activities/0/lobbyists/5/lobbyist	8fa765f2-dcfb-4741-8fd7-9b0856c5b417	150286		https://lda.gov/api/v1/filings/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/
+V00269	lobbyist	direct_receipt_check	1850.00	2026-03-27	C00896019	HUSTED FOR SENATE	S46B635EC4CB18CB	195	1987429	AF242D1943C064D43981	3861	https://docquery.fec.gov/dcdev/posted/1987429.fec

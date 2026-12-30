@@ -1,0 +1,69 @@
+record_id	category	component	usd	date	committee_id	committee	source_key	source_line	filing	transaction	original_line	link
+V00312	employee	direct_campaign	5000.00	2026-03-11	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	115	1964260	A463DCAAA8093414B844	6989	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00313	employee	adjustment_campaign	-1500.00	2026-03-19	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	116	1964260	A09D70E478C1A461FA4E	6991	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00314	employee	adjustment_campaign	1500.00	2026-03-19	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	117	1964260	A1102BAEB4C374540B8F	6992	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00315	employee	transfer_context	16860.84	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	899	2026655	SA12.162267	11575	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00316	employee	additional_joint_source	20500.00	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	699	2024256	SA11A.907934	7	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00317	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	900	2026655	SA12.18764	11579	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00318	employee	additional_joint_source	20500.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	703	2024256	SA11A.907992	12	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00319	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	901	2026655	SA12.42213	11580	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00320	employee	transfer_context	10204.04	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	902	2026655	SA12.244734	11581	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00321	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	903	2026655	SA12.228661	11583	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00322	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	904	2026655	SA12.174571	11584	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00323	employee	transfer_context	13423.12	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	905	2026655	SA12.58018	11589	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00324	employee	additional_joint_source	70247.93	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	708	2024256	SA11A.908025	19	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00325	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	906	2026655	SA12.155840	11590	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00326	employee	additional_joint_source	12396.69	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	709	2024256	SA11A.908022	20	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00327	employee	additional_joint_source	49070.25	2026-07-14	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	710	2024256	SA11A.908024	21	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00328	employee	additional_joint_source	12396.69	2026-07-23	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	718	2024256	SA11A.925839	32	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00329	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	907	2026655	SA12.243992	11591	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00330	employee	additional_joint_source	36000.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	702	2024256	SA11A.907993	11	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00331	employee	additional_joint_source	35500.00	2026-07-15	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	714	2024256	SA11A.908037	26	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00332	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	908	2026655	SA12.184375	11592	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00333	employee	additional_joint_source	48000.00	2026-07-15	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	700	2024256	SA11A.908012	8	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00334	employee	additional_joint_source	20000.00	2026-07-13	C00897918	ONE TEAM SENATE MAJORITY	S46B635EC4CB18CB	704	2024256	SA11A.907991	13	https://docquery.fec.gov/dcdev/posted/2024256.fec
+V00335	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	909	2026655	SA12.91479	11593	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00336	employee	transfer_context	13417.95	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	910	2026655	SA12.87194	11594	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00337	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	911	2026655	SA12.149915	11595	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00338	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	912	2026655	SA12.91833	11596	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00339	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	913	2026655	SA12.107680	11597	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00340	employee	additional_campaign_share	3500.00	2026-08-17	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	914	2026655	SA12.107437	11598	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00341	employee	transfer_context	458533.59	2026-10-12	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1237	2038472	SA12.252837	1769	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00342	employee	additional_joint_source	12000.00	2026-08-03	C00896332	ASHLEY MOODY VICTORY FUND	S46B635EC4CB18CB	888	2026647	SA11A.215115	31	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00343	employee	additional_campaign_share	3500.00	2026-07-24	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1238	2038472	SA.215115.1.1011	1824	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00344	employee	additional_joint_source	12000.00	2026-08-10	C00896332	ASHLEY MOODY VICTORY FUND	S46B635EC4CB18CB	889	2026647	SA11A.120871	48	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00345	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1239	2038472	SA.120871.1.1011	1854	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00346	employee	additional_joint_source	12000.00	2026-07-27	C00896332	ASHLEY MOODY VICTORY FUND	S46B635EC4CB18CB	887	2026647	SA11A.99880	16	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00347	employee	additional_campaign_share	3500.00	2026-07-22	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1240	2038472	SA.99880.1.1011	1860	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00348	employee	transfer_context	301941.07	2026-10-12	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1241	2038472	SA12.252838	2115	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00349	employee	additional_campaign_share	3500.00	2026-07-24	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1242	2038472	SA.215115.2.1011	2157	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00350	employee	additional_campaign_share	3500.00	2026-08-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1243	2038472	SA.120871.2.1011	2177	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00351	employee	additional_campaign_share	3500.00	2026-07-22	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	1244	2038472	SA.99880.2.1011	2181	https://docquery.fec.gov/dcdev/posted/2038472.fec
+V00352	employee	transfer_context	24611.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	890	2026650	SA12.245163	26	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00353	employee	additional_leadership_share	5000.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	891	2026650	SA12.224335	28	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00354	employee	additional_leadership_share	5000.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	892	2026650	SA12.223260	29	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00355	employee	transfer_context	19346.33	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	893	2026650	SA12.243832	37	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00356	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	894	2026650	SA12.224929	38	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00357	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	895	2026650	SA12.244192	39	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00358	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	896	2026650	SA12.244191	40	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00359	employee	additional_leadership_share	5000.00	2026-09-02	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	897	2026650	SA12.245161	41	https://docquery.fec.gov/dcdev/posted/2026650.fec
+V00360	employee	transfer_context	176106.40	2026-10-12	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1232	2038470	SA12.252839	5	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00361	employee	additional_leadership_share	5000.00	2026-08-06	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1233	2038470	SA.120871.3.1011	8	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00362	employee	additional_leadership_share	5000.00	2026-07-24	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1234	2038470	SA.215115.3.1011	29	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00363	employee	additional_leadership_share	5000.00	2026-07-22	C00896092	FLORIDA LEADS	S46B635EC4CB18CB	1235	2038470	SA.99880.3.1011	38	https://docquery.fec.gov/dcdev/posted/2038470.fec
+V00364	employee	outside_split	12000.00	2026-07-27	C00896332	ASHLEY MOODY VICTORY FUND	S5DB4F2D77D7FCB7	2	2026647	SA11C.155872	13	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00365	employee	outside_split	12000.00	2026-07-27	C00896332	ASHLEY MOODY VICTORY FUND	S5DB4F2D77D7FCB7	3	2026647	SA11A.41743	14	https://docquery.fec.gov/dcdev/posted/2026647.fec
+V00366	employee	outside_split	42957.64	2026-10-13	C00896332	ASHLEY MOODY VICTORY FUND	S5DB4F2D77D7FCB7	4	2038465	SB22.I2566	39	https://docquery.fec.gov/dcdev/posted/2038465.fec
+V00367	employee	outside_split	42957.64	2026-10-13	C00027466	NRSC	S5DB4F2D77D7FCB7	5	2038496	SA17.31250435	52765	https://docquery.fec.gov/dcdev/posted/2038496.fec
+V00368	employee	outside_split	12000.00	2026-07-17	C00027466	NRSC	S5DB4F2D77D7FCB7	6	2038496	SA17.31252009	52767	https://docquery.fec.gov/dcdev/posted/2038496.fec
+V00369	pac	payment	2000.00	2026-08-25	C00946111	Anthropic PBC Political Action Committee	S46B635EC4CB18CB	567	2013792	23212604	113	https://docquery.fec.gov/dcdev/posted/2013792.fec
+V00370	pac	receipt	2000.00	2026-09-15	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	898	2026655	SA11C.115161	11501	https://docquery.fec.gov/dcdev/posted/2026655.fec
+V00371	lobbyist	ld203_item	500.00	2026-03-31		MOODY FOR FLORIDA	S5E5ABBFE8140A46	results/14/contribution_items/14	0e625f27-dafe-4513-89b1-dd4ec66b087f	LD203-0e625f27-dafe-4513-89b1-dd4ec66b087f-015		https://lda.gov/api/v1/contributions/0e625f27-dafe-4513-89b1-dd4ec66b087f/
+V00372	lobbyist	ld2_quarter		2026-04-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/7/lobbying_activities/0/lobbyists/0/lobbyist	2797e93c-4d13-4570-aee7-d61488b3023e	32310		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+V00373	lobbyist	direct_receipt_check	500.00	2026-03-31	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	114	1964260	AFD12183D388240C6AC8	988	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00374	lobbyist	ld203_item	500.00	2026-03-31		MOODY FOR FLORIDA	SE569330FC1D5035	results/14/contribution_items/3	9e957f22-97a4-456e-be64-55c273abeb38	LD203-9e957f22-97a4-456e-be64-55c273abeb38-004		https://lda.gov/api/v1/contributions/9e957f22-97a4-456e-be64-55c273abeb38/
+V00375	lobbyist	ld2_quarter		2026-04-20		NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)	S78CD1AB7C64BE29	results/7/lobbying_activities/0/lobbyists/2/lobbyist	2797e93c-4d13-4570-aee7-d61488b3023e	70436		https://lda.gov/api/v1/filings/2797e93c-4d13-4570-aee7-d61488b3023e/
+V00376	lobbyist	direct_receipt_check	500.00	2026-03-31	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	113	1964260	A8222B260AE7547DFB83	278	https://docquery.fec.gov/dcdev/posted/1964260.fec
+V00377	lobbyist	ld203_item	3500.00	2026-06-06		ASHLEY MOODY FOR US SENATE	S8A094DE1BB5D779	results/22/contribution_items/15	3a724b44-a4ba-4771-a080-760be0ef3d0a	LD203-3a724b44-a4ba-4771-a080-760be0ef3d0a-016		https://lda.gov/api/v1/contributions/3a724b44-a4ba-4771-a080-760be0ef3d0a/
+V00378	lobbyist	ld2_quarter		2026-07-20		FIERCE GOVERNMENT RELATIONS	S78CD1AB7C64BE29	results/15/lobbying_activities/0/lobbyists/2/lobbyist	9389667a-a5ea-4572-bf77-a71207627990	62605		https://lda.gov/api/v1/filings/9389667a-a5ea-4572-bf77-a71207627990/
+V00379	lobbyist	direct_receipt_check	3500.00	2026-06-06	C00895763	MOODY FOR FLORIDA	S46B635EC4CB18CB	345	1996683	AC0A5366A0D824A2E988	1054	https://docquery.fec.gov/dcdev/posted/1996683.fec
