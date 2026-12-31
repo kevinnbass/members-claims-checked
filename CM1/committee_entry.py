@@ -246,6 +246,15 @@ The script checks SHA256SUMS, adds the gift lines again, recounts both columns a
 """.encode()
 
 
+def refund(view, n):
+    """One gift that goes back: it is still in the total of the House."""
+    if view["committee"]["chamber"] != "House":
+        return ""
+    back, foster = 350000, next(r for r in view["amounts"] if r["name"] == "Bill Foster")
+    return (f"- The House total counts {exact(cents(foster['own_usd']))} for Bill Foster. The Foster campaign says that it will refund {exact(back)} of that, and our other pages leave it out already. "
+            f"Without it the House average is {usd(n['chamber']['average'] - back / Decimal(n['chamber']['members']))}.\n")
+
+
 def limits(view, s):
     n, c = recount(view), view["committee"]
     fifth, sixth = n["members"][4], n["members"][5]
@@ -260,7 +269,7 @@ def limits(view, s):
 - Joint fundraising shares count as allocated, before shared costs.
 - The reports end on different dates. Most run through Nov. 23, 2026, and some end Sept. 30. All were received by Dec. 9, 2026.
 - A zero means no such gift was found in these reports. It is not proof of none.
-""".encode()
+{refund(view, n)}""".encode()
 
 
 def files(view, fonts):
