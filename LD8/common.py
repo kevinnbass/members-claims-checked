@@ -14,7 +14,7 @@ RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, mad
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the three lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the three lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """
 
 

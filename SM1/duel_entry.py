@@ -74,7 +74,7 @@ def corrected(case, n, was):
     now, then, level = n[a], was[a], case["level"]
     return (f"**Corrected on December 30, 2026:** it is {now['at'][level]} members and {usd(now['total'])} for {a}. The page said {then['at'][level]} and {usd(then['total'])}, because on 20 gift lines "
             f"in 12 reports, of Mike Lee's leadership PAC and of 10 members of the House, employer and job stand in each other's columns, and the count had looked for {a} in the employer column only. "
-            f"New at $40,000 are Brian Mast ($54,000) and Don Beyer ($45,000). The picture shows the numbers as posted on December 21.")
+            f"New at $40,000 are Brian Mast ($54,000) and Don Beyer ($45,000). The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.")
 
 
 def spec(case, n):
@@ -119,7 +119,7 @@ def readme(t, case, n, was):
     rules = "\n".join(f"| {r['company']} | {r['employer_as_filed']} | {usd(cents(r['usd']))} |" for r in t["NAME_RULES.tsv"])
     return finish(f"""# {finding(case, n)}
 
-![The card as posted on {case['posted']['day']}: {finding(case, was)}](CARD.png)
+![The card of December 30, 2026: {finding(case, n)}](CARD_2026-12-30.png)
 
 {corrected(case, n, was)}
 
@@ -154,6 +154,10 @@ LINES.tsv holds {len(t['LINES.tsv']):,} filing lines, {n[a]['lines']:,} for {a} 
 | --- | --- | ---: |
 {rules}
 
+## The card as posted on December 21, 2026
+
+![The card as posted on {case['posted']['day']}: {finding(case, was)}](CARD.png)
+
 ## What counts
 
 - Personal gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -184,12 +188,14 @@ def files(raw, case, fonts):
     was = as_posted(t, case, n)
     now, s = spec(case, n), spec(case, was)                    # the tables hold the corrected count, the picture stays as posted
     a, level = case["companies"][0], case["level"]
-    facts = labels(now) + (f"Corrected on December 30, 2026: {n[a]['at'][level]} members and {usd(n[a]['total'])}. The picture shows {was[a]['at'][level]} and {whole(was[a]['total'])}, "
-                           f"as posted on {case['posted']['day']}.\n").encode()
+    facts = labels(now) + (f"Corrected on December 30, 2026: {n[a]['at'][level]} members and {usd(n[a]['total'])}. The picture of December 30 shows this in whole dollars. "
+                           f"The picture posted on {case['posted']['day']} shows {was[a]['at'][level]} and {whole(was[a]['total'])}.\n").encode()
     image, boxes = duel_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
+    fixed = BytesIO()                                          # the same card with the corrected count
+    duel_art.render(now, fonts)[0].save(fixed, format="PNG")
+    return {**raw, "CARD.png": png.getvalue(), "CARD_2026-12-30.png": fixed.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "README.md": readme(t, case, n, was), "LIMITS.md": limits(case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["company", "members_40000", "total_usd"], [dict(company=c, members_40000=n[c]["at"][case["level"]],
                                  total_usd=f"{Decimal(n[c]['total']) / 100:.2f}") for c in case["companies"]])}

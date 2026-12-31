@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Count the members again from the filing lines in this entry and rebuild the picture and every table."""
+"""Count the members again from the filing lines in this entry and rebuild both pictures and every table."""
 import argparse
 import hashlib
 import json
@@ -12,7 +12,7 @@ sys.path.insert(0, str(HERE))
 import lead_entry
 
 FILES = {
-    "INPUT.json", "CARD.json", "ARTWORK.json", "CARD.png", "CAPTION_FACTS.txt", "README.md", "LIMITS.md", "RECOUNT.tsv",
+    "INPUT.json", "CARD.json", "ARTWORK.json", "CARD.png", "CARD_2026-12-30.png", "CAPTION_FACTS.txt", "README.md", "LIMITS.md", "RECOUNT.tsv",
     "COMPANIES.tsv", "MEMBERS_45.tsv", "MEMBERS_OTHER_COMPANIES.tsv", "THRESHOLDS.tsv", "LINES_TOP_COMPANIES.tsv", "NAME_RULES.tsv",
     "LEFT_OUT.tsv", "GIVERS_45.tsv", "REPORTS.tsv", "EVERY_EMPLOYER_5000.tsv", "WORD_TEST.tsv",
     "art.py", "bars_art.py", "lead_entry.py", "redraw.py",
@@ -51,7 +51,7 @@ def redraw(directory, fonts, out):
     if out.resolve().is_relative_to(directory.resolve()):
         raise ValueError("use a fresh directory outside this entry")
     out.mkdir(parents=True, exist_ok=False)
-    for name in ("CARD.png", "RECOUNT.tsv", "ARTWORK.json"):
+    for name in ("CARD.png", "CARD_2026-12-30.png", "RECOUNT.tsv", "ARTWORK.json"):
         with (out / name).open("xb") as target:
             target.write(outputs[name])
         print(name, hashlib.sha256(outputs[name]).hexdigest())

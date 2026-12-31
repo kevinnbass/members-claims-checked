@@ -1,8 +1,8 @@
 # 47 members of Congress have $40,000 or more from people who list Anthropic as their employer
 
-![The card as posted on December 21, 2026: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer](CARD.png)
+![The card of December 30, 2026: 47 members of Congress have $40,000 or more from people who list Anthropic as their employer](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** it is 47 members, with Brian Mast ($54,000) and Don Beyer ($45,000). The page said 45, because on 20 gift lines in 12 reports, of Mike Lee's leadership PAC and of 10 members of the House, employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. With these lines 206 members have a gift from people who list Anthropic, $5,584,271.10 in all. The page said 202 and $5,512,771.10. The picture shows the numbers as posted on December 21.
+**Corrected on December 30, 2026:** it is 47 members, with Brian Mast ($54,000) and Don Beyer ($45,000). The page said 45, because on 20 gift lines in 12 reports, of Mike Lee's leadership PAC and of 10 members of the House, employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. With these lines 206 members have a gift from people who list Anthropic, $5,584,271.10 in all. The page said 202 and $5,512,771.10. The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.
 
 No other company has more than 18. (The other companies are counted by the employer column alone. On 32 gift lines of theirs employer and job are swapped as well, see [LIMITS.md](LIMITS.md): with those lines Apollo would have 19.) Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
 
@@ -107,6 +107,10 @@ No other company has more than 18. (The other companies are counted by the emplo
 
 62 people gave all of it. Ten of them gave $1,583,344.26, 50%. GIVERS_45.tsv names each of them with the 74 spellings on the filings. Spellings were joined where the ZIP code and the job agree or only a hyphen or space differs. Anthropic had approximately 5,300 employees on Sept. 30, 2026, by its prospectus.
 
+## The card as posted on December 21, 2026
+
+![The card as posted on December 21, 2026: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer](CARD.png)
+
 ## What counts
 
 - Personal gifts of people, by the employer the giver listed on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -138,4 +142,4 @@ RECOUNT.tsv holds the count of the seven employers on the card as corrected on D
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the 21 lines added since (20 gifts and a refund), which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the 21 lines added since (20 gifts and a refund), which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

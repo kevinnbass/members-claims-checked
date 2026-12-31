@@ -1,8 +1,8 @@
 # 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all
 
-![The card as first published: 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD.png)
+![The card of December 30, 2026: 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** all of the House is 146 members with such gifts, $3,276,171.10 in all and $7,584 a member. The page said 143, $3,217,671.10 and $7,448, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. None of the 10 sits on this committee, so its own numbers stay. The picture shows the numbers of the House as first published.
+**Corrected on December 30, 2026:** all of the House is 146 members with such gifts, $3,276,171.10 in all and $7,584 a member. The page said 143, $3,217,671.10 and $7,448, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. None of the 10 sits on this committee, so its own numbers stay. The picture above has the numbers of December 30; [the picture as first published](#the-card-as-first-published) stands further down.
 
 $862,186.55 in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of 30 of the committee's 54 members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
 
@@ -58,6 +58,10 @@ The House column counts every sitting member of the House, this committee's own 
 
 No such gift was found in these reports for Bob Latta (R-OH), Buddy Carter (R-GA), Cliff Bentz (R-OR), Craig Goldman (R-TX), Diana Harshbarger (R-TN), Gabe Evans (R-CO), Gary Palmer (R-AL), Gus Bilirakis (R-FL), Jan Schakowsky (D-IL), John James (R-MI), John Joyce (R-PA), Julie Fedorchak (R-ND), Kat Cammack (R-FL), Marc Veasey (D-TX), Michael Rulli (R-OH), Nanette Barragán (D-CA), Neal Dunn (R-FL), Nick Langworthy (R-NY), Randy Weber (R-TX), Raul Ruiz (D-CA), Rick Allen (R-GA), Rob Menendez (D-NJ), Robin Kelly (D-IL) and Russ Fulcher (R-ID). That is not proof of none.
 
+## The card as first published
+
+![The card as first published: 30 of the 54 members of the House Energy and Commerce Committee in 2025 and 2026 have gifts from people who list Anthropic as their employer, $862,186.55 in all](CARD.png)
+
 ## What counts
 
 - Personal gifts of people who list Anthropic as their employer, counting the filers' typing errors ANTRHOPIC and ANTRHOPIC PBC. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -78,4 +82,4 @@ MEMBERS.tsv ranks the committee. AMOUNTS.tsv holds every sitting member of the H
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws the picture as first published, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as first published, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

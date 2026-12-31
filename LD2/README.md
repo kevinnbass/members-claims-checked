@@ -1,8 +1,8 @@
 # 62 people who list Anthropic as their employer gave $3,179,244.90 to 47 members of Congress, $40,000 or more to each of the 47
 
-![The card as posted on December 21, 2026: 62 people who list Anthropic as their employer gave $3,080,244.90 to 45 members of Congress, $40,000 or more to each of the 45](CARD.png)
+![The card of December 30, 2026: 62 people who list Anthropic as their employer gave $3,179,244.90 to 47 members of Congress, $40,000 or more to each of the 47](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** it is 47 members and $3,179,244.90, from the same 62 people. The page said 45 and $3,080,244.90, because in reports of Brian Mast (2043226) and Don Beyer (1994264) employer and job stand in each other's columns on eight gift lines, $28,000, and the count had looked for Anthropic in the employer column only. Mast now has $54,000 and Beyer $45,000. The picture shows the numbers as posted on December 21.
+**Corrected on December 30, 2026:** it is 47 members and $3,179,244.90, from the same 62 people. The page said 45 and $3,080,244.90, because in reports of Brian Mast (2043226) and Don Beyer (1994264) employer and job stand in each other's columns on eight gift lines, $28,000, and the count had looked for Anthropic in the employer column only. Mast now has $54,000 and Beyer $45,000. The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.
 
 47 members of Congress have $40,000 or more from people who list Anthropic as their employer. 62 people gave all of it: $3,179,244.90 to the members' campaign committees and leadership PACs since Jan. 1, 2025, in reports received through Dec. 9, 2026. Ten of them gave $1,583,344.26, 50%.
 
@@ -81,6 +81,10 @@ Anthropic had approximately 5,300 employees worldwide on Sept. 30, 2026, by its 
 | 61 | Jacob Klein | 1 | $250 |
 | 62 | Jackson Kernion | 1 | $250 |
 
+## The card as posted on December 21, 2026
+
+![The card as posted on December 21, 2026: 62 people who list Anthropic as their employer gave $3,080,244.90 to 45 members of Congress, $40,000 or more to each of the 45](CARD.png)
+
 ## What counts
 
 - Gifts of people who list Anthropic as their employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -102,4 +106,4 @@ RECOUNT.tsv holds the count as corrected on December 30, 2026, made from LINES_4
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds up every gift line again, compares each table and the table above with it, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the two members added since, whom INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the table above with it, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the two members added since, whom INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

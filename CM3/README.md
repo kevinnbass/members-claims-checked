@@ -1,8 +1,8 @@
 # 19 of the 27 members of the Senate Armed Services Committee have gifts from people who list Anthropic as their employer, $913,100 in all
 
-![The card as first published: 19 of the 27 members of the Senate Armed Services Committee have gifts from people who list Anthropic as their employer, $913,100 in all](CARD.png)
+![The card of December 30, 2026: 19 of the 27 members of the Senate Armed Services Committee have gifts from people who list Anthropic as their employer, $913,100 in all](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** all of the Senate is 60 members with such gifts, $2,306,350 in all and $23,064 a member. The page said 59, $2,293,350 and $22,934, because on three gift lines, $13,000, in [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. Lee doesn't sit on this committee, so its own numbers stay. The picture shows the numbers of the Senate as first published.
+**Corrected on December 30, 2026:** all of the Senate is 60 members with such gifts, $2,306,350 in all and $23,064 a member. The page said 59, $2,293,350 and $22,934, because on three gift lines, $13,000, in [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. Lee doesn't sit on this committee, so its own numbers stay. The picture above has the numbers of December 30; [the picture as first published](#the-card-as-first-published) stands further down.
 
 $913,100 in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of 19 of the committee's 27 members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
 
@@ -47,6 +47,10 @@ The Senate column counts every sitting member of the Senate, this committee's ow
 
 No such gift was found in these reports for Elizabeth Warren (D-MA), Gary Peters (D-MI), Jeanne Shaheen (D-NH), Joni Ernst (R-IA), Mazie Hirono (D-HI), Rick Scott (R-FL), Tim Kaine (D-VA) and Tommy Tuberville (R-AL). That is not proof of none.
 
+## The card as first published
+
+![The card as first published: 19 of the 27 members of the Senate Armed Services Committee have gifts from people who list Anthropic as their employer, $913,100 in all](CARD.png)
+
 ## What counts
 
 - Personal gifts of people who list Anthropic as their employer. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -67,4 +71,4 @@ MEMBERS.tsv ranks the committee. AMOUNTS.tsv holds every sitting member of the S
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws the picture as first published, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as first published, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

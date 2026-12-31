@@ -89,6 +89,9 @@ def spec(case, f):
 
 def readme(raw, t, case, n):
     page = raw["README.md"].decode("utf-8")
+    pictures = [x for x in page.splitlines() if x.startswith("![")]
+    need(len(pictures) == 2 and pictures[0] == f"![The card of December 30, 2026: {page.splitlines()[0][2:]}](CARD_2026-12-30.png)" and
+         pictures[1].startswith(f"![The card as posted on {case['posted']['day']}: ") and pictures[1].endswith("](CARD.png)"), "the README does not show both pictures")
     f, who = n["found"], n["people"]
     first = [f"| {c} | {STATES[n['left'][c]]} | {r['senators']} | {r['senators_with_a_gift_from_home']} | {usd(r['senators_usd_from_home'])} |" for c, r in f.items()]
     second = [f"| {p['place']} | {p['name']} | {seat(p)} | {usd(cents(p['usd']))} | {usd(cents(p['usd_from_home']))} |" for p in who]
@@ -113,7 +116,7 @@ def files(raw, case, fonts):
     n = recount(t, case)
     now, was = spec(case, n["found"]), spec(case, as_posted(t, case, n))       # the tables hold the corrected count, the picture stays as posted
     a, b = n["found"][case["leader"]], as_posted(t, case, n)[case["leader"]]
-    facts = labels(now) + (f"Corrected on December 30, 2026: {a['senators']} senators and {usd(a['senators_usd'])}. The picture shows {b['senators']} and "
-                           f"{usd(b['senators_usd'])}, as posted on {case['posted']['day']}.\n").encode()
+    facts = labels(now) + (f"Corrected on December 30, 2026: {a['senators']} senators and {usd(a['senators_usd'])}. The picture of December 30 shows this. "
+                           f"The picture posted on {case['posted']['day']} shows {b['senators']} and {usd(b['senators_usd'])}.\n").encode()
     rows = [dict(company=c, senators=r["senators"], from_home=r["senators_with_a_gift_from_home"]) for c, r in n["found"].items()]
-    return {**raw, **card(was, fonts), "CAPTION_FACTS.txt": facts, "README.md": readme(raw, t, case, n), "INPUT.json": text(case), "RECOUNT.tsv": table(["company", "senators", "from_home"], rows)}
+    return {**raw, **card(was, fonts), "CARD_2026-12-30.png": card(now, fonts)["CARD.png"], "CAPTION_FACTS.txt": facts, "README.md": readme(raw, t, case, n), "INPUT.json": text(case), "RECOUNT.tsv": table(["company", "senators", "from_home"], rows)}

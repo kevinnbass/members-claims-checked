@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Count again from the tables in this entry and rebuild the picture and every table."""
+"""Count again from the tables in this entry and rebuild both pictures and every table."""
 import argparse
 import hashlib
 import json
@@ -13,6 +13,7 @@ FILES = {
     'CAPTION_FACTS.txt',
     'CARD.json',
     'CARD.png',
+    'CARD_2026-12-30.png',
     'COMPANIES.tsv',
     'FROM_HOME.tsv',
     'INPUT.json',
@@ -70,7 +71,7 @@ def redraw(directory, fonts, out):
     if out.resolve().is_relative_to(directory.resolve()):
         raise ValueError("use a fresh directory outside this entry")
     out.mkdir(parents=True, exist_ok=False)
-    for name in ("CARD.png", "RECOUNT.tsv", "ARTWORK.json"):
+    for name in ("CARD.png", "CARD_2026-12-30.png", "RECOUNT.tsv", "ARTWORK.json"):
         with (out / name).open("xb") as target:
             target.write(outputs[name])
         print(name, hashlib.sha256(outputs[name]).hexdigest())

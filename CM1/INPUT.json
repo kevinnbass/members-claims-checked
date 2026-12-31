@@ -4329,7 +4329,7 @@
     "outside": "0",
     "roster_as_of": "2026-12-03"
   },
-  "correction": "**Corrected on December 30, 2026:** all of the House is {ch[giving]} members with such gifts, {cht} in all and {cha} a member. The page said {pch[giving]}, {pcht} and {pcha}, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. None of the 10 sits on this committee, so its own numbers stay. The picture shows the numbers of the House as first published.",
+  "correction": "**Corrected on December 30, 2026:** all of the House is {ch[giving]} members with such gifts, {cht} in all and {cha} a member. The page said {pch[giving]}, {pcht} and {pcha}, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. None of the 10 sits on this committee, so its own numbers stay. The picture above has the numbers of December 30; [the picture as first published](#the-card-as-first-published) stands further down.",
   "lines": [
     {
       "bioguide": "A000148",

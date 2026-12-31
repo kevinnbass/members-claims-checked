@@ -22,7 +22,7 @@ RECOUNT.tsv holds the count as corrected on December 30, 2026, made from LINES_4
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds up every gift line again, compares each table and the table above with it, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the two members added since, whom INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the table above with it, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the two members added since, whom INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """
 
 
@@ -115,6 +115,9 @@ def labels(s):
 def readme(raw, case, n):
     """The owner's text with the redraw section. Its table and sentences must be the recounted ones."""
     page = raw["README.md"].decode("utf-8")
+    pictures = [x for x in page.splitlines() if x.startswith("![")]
+    need(len(pictures) == 2 and pictures[0] == f"![The card of December 30, 2026: {page.splitlines()[0][2:]}](CARD_2026-12-30.png)" and
+         pictures[1].startswith(f"![The card as posted on {case['posted']['day']}: ") and pictures[1].endswith("](CARD.png)"), "the README does not show both pictures")
     shown = [re.fullmatch(r"\| (\d+) \| (.+) \| (\d+) \| (\$\S+) \|", l) for l in page.splitlines() if re.match(r"\| \d", l)]
     need(all(shown) and [(m[1], m[3], m[4]) for m in shown] == [(g["place"], g["members"], usd(cents(g["usd"]))) for g in n["givers"]],
          "the README table differs from the recount")
@@ -137,16 +140,18 @@ def files(raw, case, fonts):
     n = recount(t, case)
     now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
     was = case["posted"]
-    facts = labels(now) + (f"Corrected on December 30, 2026: {len(n['members'])} members and {usd(n['total'])}. The picture shows {was['members']} and {usd(cents(was['usd']))}, "
-                           f"as posted on {was['day']}.\n").encode()
+    facts = labels(now) + (f"Corrected on December 30, 2026: {len(n['members'])} members and {usd(n['total'])}. The picture of December 30 shows this. "
+                           f"The picture posted on {was['day']} shows {was['members']} and {usd(cents(was['usd']))}.\n").encode()
     image, boxes, dots = dots_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
+    fixed = BytesIO()                                          # the same card with the corrected count
+    dots_art.render(now, fonts)[0].save(fixed, format="PNG")
     rows = [("people who gave", len(n["givers"])), ("members", len(n["members"])), ("total usd", f"{n['total'] / 100:.2f}"),
             ("given by the first ten usd", f"{n['ten'] / 100:.2f}"), ("filing lines", n["lines"]), ("spellings of names", n["spellings"]),
             ("staff on Sept. 30, 2026, approximate", case["staff"])]
     out = "\t".join(RECOUNT) + "\n" + "".join(f"{a}\t{b}\n" for a, b in rows)
     places = {k: [[round(x, 1), round(y, 1)] for x, y in v] for k, v in dots.items()}
-    return {**raw, "README.md": readme(raw, case, n), "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes),
+    return {**raw, "README.md": readme(raw, case, n), "CARD.png": png.getvalue(), "CARD_2026-12-30.png": fixed.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes),
             "DOTS.json": (json.dumps(places, separators=(",", ":")) + "\n").encode(), "CAPTION_FACTS.txt": facts,
             "RECOUNT.tsv": out.encode(), "INPUT.json": text(case)}

@@ -195,7 +195,7 @@ def readme(view, s):
     src = "\n".join(f"- {r['source_id']}: {r['public_url']} · {r['locator']}" for r in view["sources"])
     return f"""# {finding(view, n)}
 
-![The card {view['posted']['when']}: {finding(as_posted(view), recount(as_posted(view)))}](CARD.png)
+![The card of December 30, 2026: {finding(view, n)}](CARD_2026-12-30.png)
 
 {corrected(view)}
 
@@ -220,6 +220,10 @@ The {house} column counts every sitting member of the {house}, this committee's 
 
 No such gift was found in these reports for {', '.join(none[:-1]) + ' and ' + none[-1] if len(none) > 1 else ''.join(none)}. That is not proof of none.
 
+## The card {view['posted']['when']}
+
+![The card {view['posted']['when']}: {finding(as_posted(view), recount(as_posted(view)))}](CARD.png)
+
 ## What counts
 
 - Personal gifts of people who list Anthropic as their employer{typed}. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -238,7 +242,7 @@ MEMBERS.tsv ranks the committee. AMOUNTS.tsv holds every sitting member of the {
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws the picture {view['posted']['when']}, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png {view['posted']['when']}, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """.encode()
 
 
@@ -263,15 +267,17 @@ def files(view, fonts):
     s, n = spec(as_posted(view)), recount(view)                # the tables hold the corrected count, the picture stays as it was
     old, new = recount(as_posted(view)), n
     facts = labels(spec(view)) + (f"Corrected on December 30, 2026: {new['own']['giving']} of {new['own']['members']} members and {exact(new['own']['total'])}; all of the {view['committee']['chamber']} {usd(new['chamber']['average'])} a member. "
-                                  f"The picture shows {old['own']['giving']}, {usd(old['own']['total'])} and {usd(old['chamber']['average'])}, {view['posted']['when']}.\n").encode()
+                                  f"The picture of December 30 shows this in whole dollars. The picture {view['posted']['when'].removeprefix('as ')} shows {old['own']['giving']}, {usd(old['own']['total'])} and {usd(old['chamber']['average'])}.\n").encode()
     image, boxes = committee_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
+    fixed = BytesIO()                                          # the same card with the corrected count
+    committee_art.render(spec(view), fonts)[0].save(fixed, format="PNG")
     count = {}
     for l in view["lines"]:
         count[l["bioguide"]] = count.get(l["bioguide"], 0) + 1
     own, ch = n["own"], n["chamber"]
-    return {"CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
+    return {"CARD.png": png.getvalue(), "CARD_2026-12-30.png": fixed.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "README.md": readme(view, s), "LIMITS.md": limits(view, s), "AMOUNTS.tsv": table(AMOUNTS, view["amounts"]),
             "MEMBERS.tsv": table(MEMBERS, [dict({k: r[k] for k in AMOUNTS if k != "chamber"}, rank=i, role=r["role"],
                                                 gift_lines=count.get(r["bioguide"], 0)) for i, r in enumerate(n["members"], 1)]),

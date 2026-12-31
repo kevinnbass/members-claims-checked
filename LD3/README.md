@@ -1,8 +1,8 @@
 # For 57 members of Congress, no other company's people gave more than Anthropic's
 
-![The card as posted on December 21, 2026: For 56 members of Congress, no other company's people gave more than Anthropic's](CARD.png)
+![The card of December 30, 2026: For 57 members of Congress, no other company's people gave more than Anthropic's](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** it is 57 members, and 42 by direct gifts alone. The page said 56 and 41, because in a report of Madeleine Dean's leadership PAC (2038641) employer and job stand in each other's columns on one gift line, $3,500, and the count had looked for Anthropic in the employer column only. With it Dean has $20,500 from Anthropic's people, more than from KBRA's, $18,050. The same fault in 11 other reports raises the sums of Brian Mast, Don Beyer and others in the tables, but no other member's first place moves. The picture shows the numbers as posted on December 21.
+**Corrected on December 30, 2026:** it is 57 members, and 42 by direct gifts alone. The page said 56 and 41, because in a report of Madeleine Dean's leadership PAC (2038641) employer and job stand in each other's columns on one gift line, $3,500, and the count had looked for Anthropic in the employer column only. With it Dean has $20,500 from Anthropic's people, more than from KBRA's, $18,050. The same fault in 11 other reports raises the sums of Brian Mast, Don Beyer and others in the tables, but no other member's first place moves. The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.
 
 57 members of Congress have more money from people who list Anthropic as their employer than from the people of any other company. No other company is first for as many, with the shares of joint funds or without them. With them Jane Street is second, with 19. By direct gifts alone Anthropic is first for 42 members and Apollo for 28. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
 
@@ -92,6 +92,10 @@ The table counts the shares of joint funds. By direct gifts alone it is Anthropi
 | 56 | Maxwell Frost | D-FL | $17,500 | Microsoft | $12,045 |
 | 57 | Diana DeGette | D-CO | $12,000 | Austin Sports Academy | $8,500 |
 
+## The card as posted on December 21, 2026
+
+![The card as posted on December 21, 2026: For 56 members of Congress, no other company's people gave more than Anthropic's](CARD.png)
+
 ## What counts
 
 - Gifts of people, by the employer the giver listed. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -116,4 +120,4 @@ RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, mad
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the member added since, whom INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the member added since, whom INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

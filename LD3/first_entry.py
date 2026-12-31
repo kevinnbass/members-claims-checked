@@ -79,6 +79,9 @@ def spec(case, n):
 
 def readme(raw, case, n):
     page = raw["README.md"].decode("utf-8")
+    pictures = [x for x in page.splitlines() if x.startswith("![")]
+    need(len(pictures) == 2 and pictures[0] == f"![The card of December 30, 2026: {page.splitlines()[0][2:]}](CARD_2026-12-30.png)" and
+         pictures[1].startswith(f"![The card as posted on {case['posted']['day']}: ") and pictures[1].endswith("](CARD.png)"), "the README does not show both pictures")
     shown = rows_of(page)
     names = lambda v: v.replace("(all firms of the name)", ", all firms of the name").replace(" ,", ",").upper()
     head = shown[:len(shown) - len(n["people"])]
@@ -110,7 +113,7 @@ def files(raw, case, fonts):
     t = read(raw, TABLES, TEXTS)
     n = recount(t, case)
     now, s = spec(case, n), spec(case, as_posted(case, n))      # the tables hold the corrected count, the picture stays as posted
-    facts = labels(now) + (f"Corrected on December 30, 2026: {len(n['people'])} members, {len(n['alone'])} by direct gifts alone. The picture shows {case['posted']['members']} and {case['posted']['direct']}, "
-                           f"as posted on {case['posted']['day']}.\n").encode()
-    return {**raw, **card(s, fonts), "CAPTION_FACTS.txt": facts, "README.md": readme(raw, case, n), "INPUT.json": text(case),
+    facts = labels(now) + (f"Corrected on December 30, 2026: {len(n['people'])} members, {len(n['alone'])} by direct gifts alone. The picture of December 30 shows this. "
+                           f"The picture posted on {case['posted']['day']} shows {case['posted']['members']} and {case['posted']['direct']}.\n").encode()
+    return {**raw, **card(s, fonts), "CARD_2026-12-30.png": card(now, fonts)["CARD.png"], "CAPTION_FACTS.txt": facts, "README.md": readme(raw, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["employer", "members"], [dict(employer=k, members=n["first"][k]) for k in n["top"]])}

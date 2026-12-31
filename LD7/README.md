@@ -1,8 +1,8 @@
 # 24 people who list Anthropic as their employer gave to both parties, $3,297,489.93 in all
 
-![The card as posted on December 21, 2026: 24 people who list Anthropic as their employer gave to both parties, $3,259,989.93 in all](CARD.png)
+![The card of December 30, 2026: 24 people who list Anthropic as their employer gave to both parties, $3,297,489.93 in all](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** the same 24 people gave $3,297,489.93: $1,634,722.23 to Democrats and $1,662,767.70 to Republicans. The page said $3,259,989.93, $1,627,722.23 and $1,632,267.70, because in reports of Mike Lee's leadership PAC, Brian Mast, Vince Fong, Jared Moskowitz and Madeleine Dean employer and job stand in each other's columns on 10 of their gift lines, and the count had looked for Anthropic in the employer column only. The picture shows the numbers as posted on December 21.
+**Corrected on December 30, 2026:** the same 24 people gave $3,297,489.93: $1,634,722.23 to Democrats and $1,662,767.70 to Republicans. The page said $3,259,989.93, $1,627,722.23 and $1,632,267.70, because in reports of Mike Lee's leadership PAC, Brian Mast, Vince Fong, Jared Moskowitz and Madeleine Dean employer and job stand in each other's columns on 10 of their gift lines, and the count had looked for Anthropic in the employer column only. The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.
 
 24 people who list Anthropic as their employer gave $3,297,489.93 to members of Congress, and every one of them gave to both parties. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the sitting members of Congress, in reports received through Dec. 9, 2026.
 
@@ -64,6 +64,10 @@ People at other firms give to both parties as well. The share of the money that 
 
 For the other companies people are joined by family name and the first three letters of the first name. By the exact name the shares are 62.3% for Apollo and 62.5% for KKR. By direct gifts alone the shares are 45.4% at Anthropic, 64.0% at Apollo, 56.7% at Jane Street, 47.3% at KKR, 26.8% at Google and 7.1% at Blackstone.
 
+## The card as posted on December 21, 2026
+
+![The card as posted on December 21, 2026: 24 people who list Anthropic as their employer gave to both parties, $3,259,989.93 in all](CARD.png)
+
 ## What counts
 
 - Gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -86,4 +90,4 @@ RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, mad
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the 21 lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the 21 lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

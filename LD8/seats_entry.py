@@ -87,6 +87,9 @@ def labels(s):
 
 def readme(raw, t, case, n):
     page = raw["README.md"].decode("utf-8")
+    pictures = [x for x in page.splitlines() if x.startswith("![")]
+    need(len(pictures) == 2 and pictures[0] == f"![The card of December 30, 2026: {page.splitlines()[0][2:]}](CARD_2026-12-30.png)" and
+         pictures[1].startswith(f"![The card as posted on {case['posted']['day']}: ") and pictures[1].endswith("](CARD.png)"), "the README does not show both pictures")
     first = [f"| {r['place']} | {r['employer']} | {usd(cents(r['to_senators_not_up_usd']))} | {usd(cents(r['direct_usd_refunds_off']))} | {r['senators']} |" for r in t["RANK.tsv"][:15]]
     best = sorted(t["SENATORS.tsv"], key=lambda s: -cents(s["from_people_who_list_anthropic_usd"]))[:15]
     second = {f"| {s['senator']} | {s['party']}-{s['state']} | {s['seat_up']} | {usd(cents(s['from_people_who_list_anthropic_usd']))} |" for s in best}
@@ -117,11 +120,13 @@ def files(raw, case, fonts):
     n = recount(t, case)
     was = as_posted(t, case, n)
     now, s = spec(case, n), spec(case, was)                    # the tables hold the corrected count, the picture stays as posted
-    facts = labels(now) + (f"Corrected on December 30, 2026: {usd(n['total'])} to {n['rank'][case['leader']]['senators']} senators. The picture shows {usd(was['total'])}, "
-                           f"as posted on {case['posted']['day']}, then to {was['senators']} senators.\n").encode()
+    facts = labels(now) + (f"Corrected on December 30, 2026: {usd(n['total'])} to {n['rank'][case['leader']]['senators']} senators. The picture of December 30 shows this sum. "
+                           f"The picture posted on {case['posted']['day']} shows {usd(was['total'])}, then to {was['senators']} senators.\n").encode()
     image, boxes = tiers_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts, "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
+    fixed = BytesIO()                                          # the same card with the corrected count
+    tiers_art.render(now, fonts)[0].save(fixed, format="PNG")
+    return {**raw, "CARD.png": png.getvalue(), "CARD_2026-12-30.png": fixed.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts, "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["employer", "usd", "direct_usd"], [dict(employer=r["employer"], usd=r["to_senators_not_up_usd"], direct_usd=r["direct_usd_refunds_off"]) for r in t["RANK.tsv"][:case["bars"]]] +
                                  [dict(employer=case["apart"], usd=f"{Decimal(n['six']) / 100:.2f}", direct_usd=f"{Decimal(n['six_direct']) / 100:.2f}")])}

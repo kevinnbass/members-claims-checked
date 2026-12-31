@@ -1,8 +1,8 @@
 # 58 senators from outside California have gifts from people who list Anthropic as their employer, and not one gift came from the senator's own state
 
-![The card as posted on December 21, 2026: 57 senators from outside California have gifts from people who list Anthropic as their employer, and not one gift came from the senator's own state](CARD.png)
+![The card of December 30, 2026: 58 senators from outside California have gifts from people who list Anthropic as their employer, and not one gift came from the senator's own state](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** it is 58 senators and $2,195,850. The page said 57 and $2,182,850, because [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC, received Nov. 30, 2026, has employer and job in each other's columns, and the count had looked for Anthropic in the employer column only. Three gifts, $13,000, are added. For the same reason it is 128 House members and $2,787,306.77, not 125 and $2,732,306.77: 16 gift lines, $55,000, in reports of nine House members have the same fault. The picture shows the numbers as posted on December 21.
+**Corrected on December 30, 2026:** it is 58 senators and $2,195,850. The page said 57 and $2,182,850, because [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC, received Nov. 30, 2026, has employer and job in each other's columns, and the count had looked for Anthropic in the employer column only. Three gifts, $13,000, are added. For the same reason it is 128 House members and $2,787,306.77, not 125 and $2,732,306.77: 16 gift lines, $55,000, in reports of nine House members have the same fault. The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.
 
 58 senators from outside California have $2,195,850 from people who list Anthropic as their employer. Not one of those gifts came from the senator's own state, by the address on the filing. Gifts since Jan. 1, 2025, to the senators' campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
 
@@ -100,6 +100,10 @@ Of the 606 gifts to the 58, the middle one is $3,500. Of the 415 gifts that Goog
 
 128 House members from outside California have $2,787,306.77 from people who list Anthropic. Three have anything from their own state: Tom Emmer $10,000, Pramila Jayapal $4,000, Don Davis $3,500.
 
+## The card as posted on December 21, 2026
+
+![The card as posted on December 21, 2026: 57 senators from outside California have gifts from people who list Anthropic as their employer, and not one gift came from the senator's own state](CARD.png)
+
 ## What counts
 
 - Gifts of people, by the employer and the address on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -120,4 +124,4 @@ RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, mad
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the three Senate lines added since, which INPUT.json names. The picture has no number of the House. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the three Senate lines added since, which INPUT.json names. The picture has no number of the House. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

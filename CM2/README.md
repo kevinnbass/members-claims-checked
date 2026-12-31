@@ -1,8 +1,8 @@
 # 13 of the 24 members of the House Select Committee on China have gifts from people who list Anthropic as their employer, $318,718.26 in all
 
-![The card as posted on December 22, 2026: 12 of the 24 members of the House Select Committee on China have gifts from people who list Anthropic as their employer, $316,218.26 in all](CARD.png)
+![The card of December 30, 2026: 13 of the 24 members of the House Select Committee on China have gifts from people who list Anthropic as their employer, $318,718.26 in all](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** it is 13 of the 24 members and $318,718.26, with Greg Stanton ($2,500). The page said 12 and $316,218.26, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. One of the lines is Stanton's. With the others all of the House is 146 members, $3,276,171.10 in all and $7,584 a member, not 143, $3,217,671.10 and $7,448. The picture shows the numbers as posted on December 22.
+**Corrected on December 30, 2026:** it is 13 of the 24 members and $318,718.26, with Greg Stanton ($2,500). The page said 12 and $316,218.26, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. One of the lines is Stanton's. With the others all of the House is 146 members, $3,276,171.10 in all and $7,584 a member, not 143, $3,217,671.10 and $7,448. The picture above has the numbers of December 30; [the picture as posted on December 22, 2026](#the-card-as-posted-on-december-22-2026) stands further down.
 
 $318,718.26 in gifts whose donors list Anthropic as the employer went to the campaign committees and leadership PACs of 13 of the committee's 24 members. Gifts since Jan. 1, 2025, in reports received through Dec. 9, 2026.
 
@@ -41,6 +41,10 @@ The House column counts every sitting member of the House, this committee's own 
 
 No such gift was found in these reports for André Carson (D-IN), Andy Barr (R-KY), Carlos Gimenez (R-FL), Dan Newhouse (R-WA), Dusty Johnson (R-SD), Gus Bilirakis (R-FL), Haley Stevens (D-MI), Neal Dunn (R-FL), Ritchie Torres (D-NY), Shontel Brown (D-OH) and Zach Nunn (R-IA). That is not proof of none.
 
+## The card as posted on December 22, 2026
+
+![The card as posted on December 22, 2026: 12 of the 24 members of the House Select Committee on China have gifts from people who list Anthropic as their employer, $316,218.26 in all](CARD.png)
+
 ## What counts
 
 - Personal gifts of people who list Anthropic as their employer, counting the filers' typing errors ANTRHOPIC and ANTROPIC. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -61,4 +65,4 @@ MEMBERS.tsv ranks the committee. AMOUNTS.tsv holds every sitting member of the H
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws the picture as posted on December 22, 2026, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds the gift lines again, recounts both columns and compares every table, label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 22, 2026, with the sums and without the lines that INPUT.json names under "posted". It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

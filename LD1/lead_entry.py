@@ -28,7 +28,7 @@ RECOUNT.tsv holds the count of the seven employers on the card as corrected on D
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the 21 lines added since (20 gifts and a refund), which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, adds up every gift line again, compares each table and the tables above with it, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the 21 lines added since (20 gifts and a refund), which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
 """
 KINDS = {"direct", "joint", "partner", "moved", "refund"}
 RECOUNT = "company members_40000 members_any total_usd gift_lines".split()
@@ -176,6 +176,9 @@ def labels(s):
 def readme(raw, t, case, s, n):
     """The owner's text with the redraw section. Its title and both of its tables must be the recounted ones."""
     page = raw["README.md"].decode("utf-8")
+    pictures = [x for x in page.splitlines() if x.startswith("![")]
+    need(len(pictures) == 2 and pictures[0] == f"![The card of December 30, 2026: {page.splitlines()[0][2:]}](CARD_2026-12-30.png)" and
+         pictures[1].startswith(f"![The card as posted on {case['posted']['day']}: ") and pictures[1].endswith("](CARD.png)"), "the README does not show both pictures")
     have = page.splitlines()
     need(have[0] == "# " + " ".join(s["name"].splitlines()), "the README title differs from the card")
     first = [f"| {r['company']} | {r['members_40000']} | {r['members_any']} | {usd(cents(r['total_usd']))} |" for r in t["COMPANIES.tsv"]]
@@ -213,14 +216,16 @@ def files(raw, case, fonts):
     t = read(raw)
     n = recount(t, case)
     now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
-    facts = labels(now) + (f"Corrected on December 30, 2026: {n['found'][case['leader']]['members_40000']} members. The picture shows {case['posted']['members']}, "
-                           f"as posted on {case['posted']['day']}.\n").encode()
+    facts = labels(now) + (f"Corrected on December 30, 2026: {n['found'][case['leader']]['members_40000']} members. The picture of December 30 shows this. "
+                           f"The picture posted on {case['posted']['day']} shows {case['posted']['members']}.\n").encode()
     image, boxes = bars_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
+    fixed = BytesIO()                                          # the same card with the corrected count
+    bars_art.render(now, fonts)[0].save(fixed, format="PNG")
     out = StringIO(newline="")
     w = csv.DictWriter(out, RECOUNT, delimiter="\t", lineterminator="\n", extrasaction="raise")
     w.writeheader()
     w.writerows(n["found"][k] for k in n["top"] + [case["apart"]])
-    return {**raw, "README.md": readme(raw, t, case, now, n), "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
+    return {**raw, "README.md": readme(raw, t, case, now, n), "CARD.png": png.getvalue(), "CARD_2026-12-30.png": fixed.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "RECOUNT.tsv": out.getvalue().encode(), "INPUT.json": text(case)}

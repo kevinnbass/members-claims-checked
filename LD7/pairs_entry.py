@@ -105,6 +105,9 @@ def labels(s):
 
 def readme(raw, t, case, n):
     page = raw["README.md"].decode("utf-8")
+    pictures = [x for x in page.splitlines() if x.startswith("![")]
+    need(len(pictures) == 2 and pictures[0] == f"![The card of December 30, 2026: {page.splitlines()[0][2:]}](CARD_2026-12-30.png)" and
+         pictures[1].startswith(f"![The card as posted on {case['posted']['day']}: ") and pictures[1].endswith("](CARD.png)"), "the README does not show both pictures")
     first = [f"| {p['place']} | {p['giver']} | {usd(cents(p['to_democrats_usd']))} | {p['democrats']} | {usd(cents(p['to_republicans_usd']))} | {p['republicans']} |" for p in n["people"]]
     second = [f"| {c['company']} | {c['people']} | {c['people_who_gave_to_both']} | {c['share_from_givers_to_both_pct']}% |" for c in t["COMPANIES.tsv"]]
     exact = lambda c: f"${c // 100:,}.{c % 100:02d}"
@@ -131,10 +134,12 @@ def files(raw, case, fonts):
     t = read(raw, TABLES, TEXTS)
     n = recount(t, case)
     now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
-    facts = labels(now) + f"Corrected on December 30, 2026: {now['total']}. The picture shows {s['total']}, as posted on {case['posted']['day']}.\n".encode()
+    facts = labels(now) + f"Corrected on December 30, 2026: {now['total']}. The picture of December 30 shows this. The picture posted on {case['posted']['day']} shows {s['total']}.\n".encode()
     image, boxes = people_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
+    fixed = BytesIO()                                          # the same card with the corrected count
+    people_art.render(now, fonts)[0].save(fixed, format="PNG")
+    return {**raw, "CARD.png": png.getvalue(), "CARD_2026-12-30.png": fixed.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["giver", "to_democrats_usd", "to_republicans_usd"], [{k: p[k] for k in ("giver", "to_democrats_usd", "to_republicans_usd")} for p in n["people"]])}

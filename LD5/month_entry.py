@@ -112,6 +112,9 @@ def labels(s):
 
 def readme(raw, t, case, n):
     page = raw["README.md"].decode("utf-8")
+    pictures = [x for x in page.splitlines() if x.startswith("![")]
+    need(len(pictures) == 2 and pictures[0] == f"![The card of December 30, 2026: {page.splitlines()[0][2:]}](CARD_2026-12-30.png)" and
+         pictures[1].startswith(f"![The card as posted on {case['posted']['day']}: ") and pictures[1].endswith("](CARD.png)"), "the README does not show both pictures")
     months = [f"| {named(r['month'])} | {usd(cents(r['Anthropic']))} | {usd(cents(r['Jane Street']))} | {usd(cents(r['Blackstone']))} | {usd(cents(r['Google (Alphabet)']))} |" for r in t["MONTHS.tsv"]]
     firms = [f"| {r['place']} | {r['employer']} | {usd(cents(r['usd']))} |" for r in t["SEPTEMBER_EMPLOYERS.tsv"][:10]]
     big = [f"| {r['place']} | {r['employer']} | {named(r['month'])} | {usd(cents(r['usd']))} |" for r in t["BIGGEST_MONTHS.tsv"][:10]]
@@ -140,11 +143,13 @@ def files(raw, case, fonts):
     t = tables(raw)
     n = recount(t, case)
     now, s = spec(case, n), spec(case, as_posted(t, case, n))      # the tables hold the corrected count, the picture stays as posted
-    facts = labels(now) + (f"Corrected on December 30, 2026: {usd(n['year'])} in all of {case['year']}, {usd(n['direct_year'])} in direct gifts. The picture shows {s['span_label'].split(': ')[1]} and "
-                           f"{usd(cents(case['posted']['year_direct_usd']) // 100 * 100)}, as posted on {case['posted']['day']}.\n").encode()
+    facts = labels(now) + (f"Corrected on December 30, 2026: {usd(n['year'])} in all of {case['year']}, {usd(n['direct_year'])} in direct gifts. The picture of December 30 shows this in whole dollars. "
+                           f"The picture posted on {case['posted']['day']} shows {s['span_label'].split(': ')[1]} and {usd(cents(case['posted']['year_direct_usd']) // 100 * 100)}.\n").encode()
     image, boxes = month_art.render(s, fonts)
     png = BytesIO()
     image.save(png, format="PNG")
-    return {**raw, "CARD.png": png.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
+    fixed = BytesIO()                                          # the same card with the corrected count
+    month_art.render(now, fonts)[0].save(fixed, format="PNG")
+    return {**raw, "CARD.png": png.getvalue(), "CARD_2026-12-30.png": fixed.getvalue(), "CARD.json": text(s), "ARTWORK.json": text(boxes), "CAPTION_FACTS.txt": facts,
             "README.md": readme(raw, t, case, n), "INPUT.json": text(case),
             "RECOUNT.tsv": table(["month", "usd"], [dict(month=m, usd=f"{Decimal(v) / 100:.2f}") for m, v in n["by"].items()])}

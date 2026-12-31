@@ -1,8 +1,8 @@
 # 38 senators whose seats were not up in 2026 got $1,088,500 from people who list Anthropic as their employer, the most of any employer
 
-![The card as posted on December 21, 2026: 37 senators whose seats were not up in 2026 got $1,075,500 from people who list Anthropic as their employer, the most of any employer](CARD.png)
+![The card of December 30, 2026: 38 senators whose seats were not up in 2026 got $1,088,500 from people who list Anthropic as their employer, the most of any employer](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** it is 38 senators and $1,088,500. The page said 37 and $1,075,500, because [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC, received Nov. 30, 2026, has employer and job in each other's columns, and the count had looked for Anthropic in the employer column only. Three gifts, $13,000, are added; Lee's seat is up in 2028. The picture shows the number as posted on December 21.
+**Corrected on December 30, 2026:** it is 38 senators and $1,088,500. The page said 37 and $1,075,500, because [one report](https://docquery.fec.gov/dcdev/posted/2050797.fec) of Mike Lee's leadership PAC, received Nov. 30, 2026, has employer and job in each other's columns, and the count had looked for Anthropic in the employer column only. Three gifts, $13,000, are added; Lee's seat is up in 2028. The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.
 
 People who list Anthropic as their employer gave $1,088,500 to 38 senators whose seats are not up until 2028 or 2030. That is the most of any employer, with the shares of joint funds and without them. With them BGR Group is second at $482,425. By direct gifts alone it is $508,500, and Arnold Ventures is second at $435,200. The people of Google, Microsoft, Amazon, Apple, Meta and Nvidia together gave less as well: $521,106.61, or $455,525.93 by direct gifts alone. Gifts since Jan. 1, 2025, to the senators' campaign committees and leadership PACs, in reports received through Dec. 9, 2026.
 
@@ -50,6 +50,10 @@ People who list Anthropic as their employer gave $1,088,500 to 38 senators whose
 | Alex Padilla | D-CA | 2028 | $30,000 |
 | Jerry Moran | R-KS | 2028 | $30,000 |
 
+## The card as posted on December 21, 2026
+
+![The card as posted on December 21, 2026: 37 senators whose seats were not up in 2026 got $1,075,500 from people who list Anthropic as their employer, the most of any employer](CARD.png)
+
 ## What counts
 
 - Gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -72,4 +76,4 @@ RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, mad
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the three lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the three lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.

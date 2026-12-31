@@ -1,8 +1,8 @@
 # 47 members of Congress have $40,000 or more from people who list Anthropic as their employer, and no member has that much from people who list Nvidia
 
-![The card as posted on December 21, 2026: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer, and no member has that much from people who list Nvidia](CARD.png)
+![The card of December 30, 2026: 47 members of Congress have $40,000 or more from people who list Anthropic as their employer, and no member has that much from people who list Nvidia](CARD_2026-12-30.png)
 
-**Corrected on December 30, 2026:** it is 47 members and $5,584,271.10 for Anthropic. The page said 45 and $5,512,771.10, because on 20 gift lines in 12 reports, of Mike Lee's leadership PAC and of 10 members of the House, employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. New at $40,000 are Brian Mast ($54,000) and Don Beyer ($45,000). The picture shows the numbers as posted on December 21.
+**Corrected on December 30, 2026:** it is 47 members and $5,584,271.10 for Anthropic. The page said 45 and $5,512,771.10, because on 20 gift lines in 12 reports, of Mike Lee's leadership PAC and of 10 members of the House, employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. New at $40,000 are Brian Mast ($54,000) and Don Beyer ($45,000). The picture above has the numbers of December 30; [the picture as posted on December 21, 2026](#the-card-as-posted-on-december-21-2026) stands further down.
 
 47 members of Congress have $40,000 or more in campaign gifts from people who list Anthropic as their employer. For Nvidia it is no member. Gifts since Jan. 1, 2025, to the campaign committees and leadership PACs of the 532 sitting members, in reports received through Dec. 9, 2026.
 
@@ -58,6 +58,10 @@ LINES.tsv holds 2,374 filing lines, 1,642 for Anthropic and 732 for Nvidia, each
 | Nvidia | NVDIA CORP | $7,166.66 |
 | Nvidia | NVIDIA COPORATION | $250 |
 
+## The card as posted on December 21, 2026
+
+![The card as posted on December 21, 2026: 45 members of Congress have $40,000 or more from people who list Anthropic as their employer, and no member has that much from people who list Nvidia](CARD.png)
+
 ## What counts
 
 - Personal gifts of people, by the employer on the recipient's report. They are not gifts of the company, and the filings do not show why anyone gave.
@@ -70,4 +74,4 @@ RECOUNT.tsv holds the numbers of the card as corrected on December 30, 2026, mad
 
     python3 -IB redraw.py --out ../redrawn
 
-The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws the picture as posted on December 21, 2026, by leaving out the 21 lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
+The script checks SHA256SUMS, counts again, compares each table and the tables above with the count, and compares every label and picture byte before it writes. It draws two pictures: CARD_2026-12-30.png from the tables as they are, and CARD.png as posted on December 21, 2026, by leaving out the 21 lines added since, which INPUT.json names. It needs Python 3 and Pillow with RAQM and WOFF2 support. Other font libraries may give other pixels, and the comparison then stops.
