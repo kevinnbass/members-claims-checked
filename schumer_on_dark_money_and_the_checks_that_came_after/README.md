@@ -2,6 +2,12 @@
 
 ![The title says, In March Chuck Schumer said that dark money is "corrupting our elections." Since then $175.5 million of it has come in for his side. Money in elections is on his list for 2029. March 4, 2026, Chuck Schumer for his bill against dark money, he says that we have to shine a light on the groups that are currently thriving in the shadows, corrupting our elections with dark money. Eleven bars show what a nonprofit that doesn't name its donors gave his side's super PAC, in millions. January 28, 2025, 2, December 30, 2025, 6, then the mark for March 4, then March 30, 25, June 30, 28, September 30, 41, October 19, 30, October 22, 30, October 26, 10, October 27, 3, October 30, 3.5, then Election Day, then November 12, 5. That's $175.5 million since March 4, and the last six came out on December 3, after the election. Five more nonprofits like it gave another $61 million since March. On a dark field, December 7, 2026, what he plans with his new majority, in three buckets, first 100 days, minimum wage, health care, tariffs, first six months, rules for AI on top, and in 2029, marked in yellow, the money in our elections. Bucket 3 in his words, to get rid of Citizens United and stop the deluge of special interest money flooding into our elections. The small print says that the Republicans do it, too, more than $173 million to their Senate super PAC and more than $245 million to his side's since January 2025, that he has a bill to name the donors and the Republicans voted it down in 2012 and in 2022, that a super PAC works on its own, so these aren't his checks, that he wants Citizens United gone, and that Trump is unlikely to go along, he says, so it should be ready for 2029](CARD.png)
 
+**A second card, one point only:**
+
+![Schumer said dark money corrupts our elections. His side kept taking it](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 | Day | What | As the paper has it |
 |---|---|---|
 | March 4, 2026 | Schumer on dark money | ["corrupting our elections"](https://www.whitehouse.senate.gov/news/release/whitehouse-pappas-and-colleagues-reintroduce-updated-disclose-act-to-end-corrupting-influence-of-dark-money-in-american-elections/) |
