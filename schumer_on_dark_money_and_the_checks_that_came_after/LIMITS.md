@@ -1,6 +1,6 @@
 # What this page does not show
 
-- **That Schumer raised this money, asked for it or decides about it.** We found no paper that says so.
+- **That Schumer raised this money, asked for it or decides about it.** No paper here says so.
 - **That he's against his own bill,** or that he said the bill has to wait. He put the money in elections into the third bucket.
 - **Who the donors of the nonprofits are.** Their tax returns don't say it in public.
 - **That anybody broke a rule.**

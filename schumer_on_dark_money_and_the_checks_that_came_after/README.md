@@ -1,6 +1,8 @@
 # Chuck Schumer said in March 2026 that dark money is corrupting our elections. Since then one nonprofit that doesn't name its donors has given $175.5 million to the super PAC for Senate Democrats
 
-![The title says, In March Chuck Schumer said that dark money is "corrupting our elections." Since then $175.5 million of it has come in for his side. Money in elections is on his list for 2029. March 4, 2026, Chuck Schumer for his bill against dark money, he says that we have to shine a light on the groups that are currently thriving in the shadows, corrupting our elections with dark money. Eleven bars show what a nonprofit that doesn't name its donors gave his side's super PAC, in millions. January 28, 2025, 2, December 30, 2025, 6, then the mark for March 4, then March 30, 25, June 30, 28, September 30, 41, October 19, 30, October 22, 30, October 26, 10, October 27, 3, October 30, 3.5, then Election Day, then November 12, 5. That's $175.5 million since March 4, and the last six came out on December 3, after the election. Five more nonprofits like it gave another $61 million since March. On a dark field, December 7, 2026, what he plans with his new majority, in three buckets, first 100 days, minimum wage, health care, tariffs, first six months, rules for AI on top, and in 2029, marked in yellow, the money in our elections. Bucket 3 in his words, to get rid of Citizens United and stop the deluge of special interest money flooding into our elections. The small print says that the Republicans do it, too, more than $173 million to their Senate super PAC and more than $245 million to his side's since January 2025, that he has a bill to name the donors and the Republicans voted it down in 2012 and in 2022, that a super PAC works on its own, so these aren't his checks, that he wants Citizens United gone, and that Trump is unlikely to go along, he says, so it should be ready for 2029](CARD.png)
+![The title says, In March 2026 Chuck Schumer said that dark money is "corrupting our elections." Since then $175.5 million of it has come in for his side. Money in elections is on his list for 2029. March 4, 2026, Chuck Schumer for his bill against dark money, he says that we have to shine a light on the groups that are currently thriving in the shadows, corrupting our elections with dark money. Eleven bars show what a nonprofit that doesn't name its donors gave his side's super PAC, in millions. January 28, 2025, 2, December 30, 2025, 6, then the mark for March 4, then March 30, 25, June 30, 28, September 30, 41, October 19, 30, October 22, 30, October 26, 10, October 27, 3, October 30, 3.5, then Election Day, then November 12, 5. That's $175.5 million since March 4, 2026, and the last six came out on December 3, 2026, after the election. Five more nonprofits like it gave another $61 million since March 2026. On a dark field, December 7, 2026, what he plans with his new majority, in three buckets, first 100 days, minimum wage, health care, tariffs, first six months, rules for AI on top, and in 2029, marked in yellow, the money in our elections. Bucket 3 in his words, to get rid of Citizens United and stop the deluge of special interest money flooding into our elections. The small print says that the Republicans do it, too, more than $173 million to their Senate super PAC and more than $245 million to his side's since January 2025, that he had a bill to name the donors and the Republicans voted it down in 2012 and in 2022, that a super PAC works on its own, so these aren't his checks, that he wants Citizens United gone, and that Trump is unlikely to go along, he says, so it should be ready for 2029](CARD__v3.png)
+
+The older card stands beside it as [CARD.png](CARD.png). The words now say 2026; the numbers are the same.
 
 **A second card, one point only:**
 
@@ -96,11 +98,11 @@ SLF PAC, in its older reports Senate Leadership Fund, is the Republicans' super 
 | SLF PAC | [Solana Institute](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip) | $1,000,000.00 | $0.00 | $0.00 |
 | **SLF PAC** | **Together** | **$173,357,000.00** | **$134,337,000.00** | **$29,300,000.00** |
 
-Not in it are groups for which we found no paper that says what kind they are: Common Action Network ($3,500,000), EMILY's Fund Action ($3,000,000) and Midnight Sun Independence Fund ($1,000,000) with the Democrats, American Jobs and Growth Fund and Conservatives for a Better Tomorrow ($1,000,000 each) with the Republicans. Unions, trade groups and companies aren't in it either. Solana Institute gave the Democrats' super PAC $500,000, too, that's under the line.
+Not in it are groups for which no paper here says what kind they are: Common Action Network ($3,500,000), EMILY's Fund Action ($3,000,000) and Midnight Sun Independence Fund ($1,000,000) with the Democrats, American Jobs and Growth Fund and Conservatives for a Better Tomorrow ($1,000,000 each) with the Republicans. Unions, trade groups and companies aren't in it either. Solana Institute gave the Democrats' super PAC $500,000, too, that's under the line.
 
 The Democrats' super PAC paid $400,000 to Opportunity Action Fund on October 21, 2026, in its report as a donation. It isn't taken off here. If it were, the six would have $245,150,000.02 in all and $236,150,000.00 since March 4.
 
-The government's list has one Opportunity Action Fund of this kind, today with an address in Lake St. Louis, Missouri. The super PAC's reports have 1362 K Street NE in Washington.
+The government's list has one Opportunity Action Fund of this kind, in December 2026 with an address in Lake St. Louis, Missouri. The super PAC's reports have 1362 K Street NE in Washington.
 
 Two of the groups on the Democrats' side and how much they report in donations, promises included: [Economic Opportunity Fund](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11B.zip) $101,416,700 in the six months from July to December 2025, [American Opportunity Action](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11A.zip) $80,744,000 in 2025. Duty and Honor's president by [its return](https://apps.irs.gov/pub/epostcard/990/xml/2026/2026_TEOS_XML_11B.zip) is JB Poersch again.
 
@@ -165,12 +167,12 @@ Counted in the whole speech:
 
 ## What speaks for him
 
-- **He wants the rule changed for both parties,** and every Democrat in the Senate is on the bill.
+- **He wants the rule changed for both parties,** and every Democrat in the Senate was on the bill of 2026.
 - **The Republicans voted it down** three times, by the release.
-- **He doesn't run the super PAC.** It has to work on its own, and we found no paper that says he asked for this money.
+- **He doesn't run the super PAC.** It has to work on its own, and no paper here says that he asked for this money.
 - **He does have the money in elections on his list,** and by the speech the list isn't complete.
 - **Trump would have to sign it,** and he doesn't expect that.
-- **The Republicans' side does the same,** and until the summer it had more of this money.
+- **The Republicans' side does the same,** and until the summer of 2026 it had more of this money.
 - **These nonprofits don't have to name their donors** by the rules of today.
 
 ## What is in this folder
@@ -214,6 +216,7 @@ The first program holds this page against its tables. Its last line is `count: P
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v3.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The bars are the eleven checks of [the_checks.tsv](tables/the_checks.tsv) on one scale, and the program reads them again out of the seven raw reports to the election commission. Both prints are lines of the saved pages, nothing is set anew, "[...]" stands where a sentence begins earlier or goes on, and the yellow is ours. The line under the last six checks says that they stand in the report that came in on December 3, 2026. The sums of both sides are from [both_sides.tsv](tables/both_sides.tsv). The words in the first two buckets are short for what he says there at length. The `.json` beside each print has its source, its hash and its places.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. `draw_card__v3.py` does the same for [CARD__v3.png](CARD__v3.png). It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The bars are the eleven checks of [the_checks.tsv](tables/the_checks.tsv) on one scale, and the program reads them again out of the seven raw reports to the election commission. Both prints are lines of the saved pages, nothing is set anew, "[...]" stands where a sentence begins earlier or goes on, and the yellow is ours. The line under the last six checks says that they stand in the report that came in on December 3, 2026. The sums of both sides are from [both_sides.tsv](tables/both_sides.tsv). The words in the first two buckets are short for what he says there at length. The `.json` beside each print has its source, its hash and its places.
