@@ -1,12 +1,12 @@
-# 17 of the 51 members of the House Foreign Affairs Committee in 2025 and 2026 have $385,250 from people who list Anthropic as their employer
+# 17 of the 51 representatives on the House Foreign Affairs Committee in 2025 and 2026 have $385,250 from people who list Anthropic as their employer
 
 ![The card as first published. House Foreign Affairs Committee: $351,250, 15 of 51 members in 2025 and 2026, and the five largest](CARD.png)
 
 The card with the corrected numbers of December 30, 2026:
 
-![The card with the corrected numbers of December 30, 2026. House Foreign Affairs Committee: $385,250, 17 of 51 members in 2025 and 2026, and the five largest](CARD_corrected_dec30_2026.png)
+![The card with the corrected numbers of December 30, 2026. House Foreign Affairs Committee: $385,250, 17 of 51 representatives in 2025 and 2026, and the five largest](CARD_corrected_dec30_2026.png)
 
-**Corrected on December 30, 2026:** it is 17 of the 51 members and $385,250. The page said 15 and $351,250, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. Ten of the lines, $34,000, went to members of this committee: Brian Mast $21,000, Jared Moskowitz $7,000, Madeleine Dean $3,500 and Greg Stanton $2,500. Mast, the chair, is now second with $54,000; he was fourth with $33,000. All of the House is 146 members, $3,276,171.10 in all and $7,584 a member, not 143, $3,217,671.10 and $7,448. The committee is still below that average. The first picture shows the numbers as first published, the second the corrected ones.
+**Corrected on December 30, 2026:** it is 17 of the 51 representatives and $385,250. The page said 15 and $351,250, because on 17 gift lines in the reports of 10 House members employer and job stand in each other's columns, and the count had looked for Anthropic in the employer column only. Ten of the lines, $34,000, went to members of this committee: Brian Mast $21,000, Jared Moskowitz $7,000, Madeleine Dean $3,500 and Greg Stanton $2,500. Mast, the chair, is now second with $54,000; he was fourth with $33,000. All of the House is 146 members, $3,276,171.10 in all and $7,584 a member, not 143, $3,217,671.10 and $7,448. The committee is still below that average. The first picture shows the numbers as first published, the second the corrected ones.
 
 The gifts went to the members' own campaign committees and leadership PACs since Jan. 1, 2025, in reports received through Dec. 9, 2026. The committee does not stand out: its members average less than the whole House, with joint fundraising shares and by direct gifts alone.
 

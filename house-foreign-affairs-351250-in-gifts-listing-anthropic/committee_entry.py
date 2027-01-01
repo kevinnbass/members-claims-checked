@@ -101,7 +101,7 @@ def as_posted(view):
     """The same view as the first picture shows it: without the lines added since, and with the members' sums of that day."""
     old, since = view["posted"], {tuple(k) for k in view["posted"]["lines_added_since"]}
     need(len(since & {(l["filing"], l["filing_line"]) for l in view["lines"]}) == len(since), "a line added since is missing")
-    was = {**view, "point": old.get("point", view["point"]), "lines": [l for l in view["lines"] if (l["filing"], l["filing_line"]) not in since],
+    was = {**view, "point": old.get("point", view["point"]), "who": "members", "lines": [l for l in view["lines"] if (l["filing"], l["filing_line"]) not in since],
            "amounts": [{**r, **old["amounts"].get(r["bioguide"], {})} for r in view["amounts"]]}
     n = recount(was)
     need((n["own"]["total"], n["chamber"]["total"]) == (cents(old["own_usd"]), cents(old["chamber_usd"])), "the numbers as first published differ")
@@ -127,7 +127,7 @@ def point(view, n):
         return f"Half of its {own['members']} members have such gifts,\nagainst a third of the {house}."
     if kind == "below the average":
         need(own["average"] < ch["average"] and own["giving"] * ch["members"] < ch["giving"] * own["members"] and own["direct"] * ch["members"] < ch["direct"] * own["members"], "not below the chamber both ways")
-        return (f"{own['giving']} of its {own['members']} members in 2025 and 2026 have such gifts.\n{usd(own['average'])} a member, "
+        return (f"{own['giving']} of its {own['members']} {view.get('who', 'members')} in 2025 and 2026 have such gifts.\n{usd(own['average'])} a member, "
                 f"against {usd(ch['average'])} across the {house}.")
     need(kind == "above the average" and own["average"] > ch["average"], "not above the chamber average")
     return (f"{own['giving']} of its {own['members']} members have such gifts.\n{usd(own['average'])} a member, "
@@ -175,13 +175,13 @@ def readme(view, s):
     typed = f", counting the filers' typing error{'s' if len(odd) > 1 else ''} {' and '.join(odd)}" if odd else ""
     src = "\n".join(f"- {r['source_id']}: {r['public_url']} · {r['locator']}" for r in view["sources"])
     was = recount(as_posted(view))["own"]
-    return f"""# {own['giving']} of the {own['members']} members of the {c['name']} in 2025 and 2026 have {exact(own['total'])} from people who list Anthropic as their employer
+    return f"""# {own['giving']} of the {own['members']} {view.get('who', 'members of').replace('representatives', 'representatives on')} the {c['name']} in 2025 and 2026 have {exact(own['total'])} from people who list Anthropic as their employer
 
 ![The card {view['posted']['when']}. {view['title']}: {exact(was['total'])}, {was['giving']} of {was['members']} members in 2025 and 2026, and the five largest](CARD.png)
 
 The card with the corrected numbers of December 30, 2026:
 
-![The card with the corrected numbers of December 30, 2026. {view['title']}: {exact(own['total'])}, {own['giving']} of {own['members']} members in 2025 and 2026, and the five largest](CARD_corrected_dec30_2026.png)
+![The card with the corrected numbers of December 30, 2026. {view['title']}: {exact(own['total'])}, {own['giving']} of {own['members']} {view.get('who', 'members')} in 2025 and 2026, and the five largest](CARD_corrected_dec30_2026.png)
 
 {corrected(view)}
 
